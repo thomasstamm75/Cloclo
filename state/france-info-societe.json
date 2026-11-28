@@ -1,14 +1,8 @@
 {
- "etag": "\"4b95819b0c62f5bb72b1434cf5b04611-gzip\"",
+ "etag": "\"907ca9a1201128927d3c21d91e51b6f2-gzip\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.franceinfo.fr/monde/europe/de-l-espagne-a-l-albanie-en-passant-par-la-france-une-jeunesse-europeenne-unie-par-des-causes-communes-descend-dans-la-rue_8290049.html": "2026-11-23T13:01:18.596580+00:00",
-  "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/temoignage-des-qu-il-y-a-un-nouveau-telephone-tout-le-monde-fait-un-credit-comment-le-surendettement-explose-chez-les-moins-de-30-ans_8266763.html": "2026-11-25T19:22:52.476570+00:00",
   "https://www.franceinfo.fr/sports/foot/ligue-europa/deux-enquetes-ouvertes-apres-les-violences-entre-supporters-lors-du-match-om-levski-sofia_8303013.html": "2026-11-27T12:37:36.687401+00:00",
-  "https://www.franceinfo.fr/faits-divers/police/la-suspension-de-l-usage-des-grenades-assourdissantes-prolongee-et-etendue-a-toutes-les-manifestations_8302995.html": "2026-11-27T12:37:36.687401+00:00",
-  "https://www.franceinfo.fr/societe/armee-securite-defense/reportage-face-a-une-menace-qui-se-densifie-la-france-veut-se-doter-massivement-de-systemes-antidrones_8302677.html": "2026-11-27T12:37:36.687401+00:00",
-  "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/mairie-de-limoges-incendiee-un-depute-lfi-de-haute-vienne-demande-a-l-etat-de-prendre-en-charge-a-100-la-restauration-du-batiment_8302698.html": "2026-11-27T12:37:36.687401+00:00",
-  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-on-a-etudie-une-semaine-deux-semaines-en-presentiel-a-paris-des-etudiants-etrangers-temoignent-de-leur-isolement-depuis-les-blocages-et-fermetures-d-universite_8302596.html": "2026-11-27T12:37:36.687401+00:00",
   "https://www.franceinfo.fr/societe/harcelement-sexuel/un-accord-trouve-entre-le-collectif-noustoutes-et-la-prefecture-sur-le-parcours-de-la-manifestation-a-lille-samedi-contre-les-violences-sexistes-et-sexuelles_8303724.html": "2026-11-27T23:30:16.253491+00:00",
   "https://www.franceinfo.fr/faits-divers/des-lettres-de-menaces-de-mort-ont-ete-adressees-a-deux-membres-du-personnel-du-lycee-emile-dubois-a-paris-des-plaintes-ont-ete-deposees-rectorat_8303700.html": "2026-11-27T23:30:16.253491+00:00",
   "https://www.franceinfo.fr/societe/education/blocage-des-lycees/25-eleves-pris-en-charge-par-les-secours-apres-l-explosion-de-petards-dans-un-lycee-de-rennes-et-plusieurs-interpellations_8303640.html": "2026-11-27T23:30:16.253491+00:00",
@@ -31,15 +25,69 @@
   "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html": "2026-11-28T17:37:13.009686+00:00",
   "https://www.franceinfo.fr/societe/nos-jours-heureux/": "2026-11-28T17:37:13.009686+00:00",
   "https://www.franceinfo.fr/societe/euthanasie/comprendre-les-debats-sur-la-fin-de-vie/": "2026-11-28T17:37:13.009686+00:00",
-  "https://www.franceinfo.fr/faits-divers/une-plainte-deposee-contre-x-pour-discriminations-dans-l-oise-apres-la-fermeture-d-une-ecole-privee-musulmane-par-la-prefecture_8303229.html": "2026-11-28T17:37:13.009686+00:00"
+  "https://www.franceinfo.fr/faits-divers/une-plainte-deposee-contre-x-pour-discriminations-dans-l-oise-apres-la-fermeture-d-une-ecole-privee-musulmane-par-la-prefecture_8303229.html": "2026-11-28T17:37:13.009686+00:00",
+  "https://www.franceinfo.fr/societe/droits-des-femmes/si-denoncer-des-discriminations-c-est-politique-oui-nous-sommes-politiques-repond-la-presidente-du-planning-familial-a-marine-le-pen_8305155.html": "2026-11-28T23:43:58.785875+00:00",
+  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/protoxyde-d-azote-500-000-cartouches-saisies-a-rosny-sous-bois_8305044.html": "2026-11-28T23:43:58.785875+00:00",
+  "https://www.franceinfo.fr/societe/harcelement-sexuel/violences-sexuelles-a-nancy-la-maison-de-la-resilience-accompagne-les-victimes_8305071.html": "2026-11-28T23:43:58.785875+00:00",
+  "https://www.franceinfo.fr/politique/en-albanie-des-milliers-de-personnes-manifestent-contre-le-pouvoir-de-nouveaux-heurts-avec-la-police_8305065.html": "2026-11-28T23:43:58.785875+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/l-interdiction-de-vente-et-d-utilisation-de-mortiers-d-artifice-prolongee-jusqu-au-12-decembre_8305023.html": "2026-11-28T23:43:58.785875+00:00",
+  "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/cet-outil-ne-va-pas-tout-faire-a-la-place-de-l-eleve-en-estonie-une-version-specifique-de-chatgpt-fait-son-entree-dans-les-salles-de-classe_8268662.html": "2026-11-28T23:43:58.785875+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Le Bleuet de France a-t-il vraiment supprimé un commentaire publié sous la vidéo de Tibo InShape et Leïla Zidani ? L'association qui défend les victimes de guerre avait salué la vidéo postée le 11 novembre sur Instagram par le Youtubeur et l'influenceuse fitness. Aujourd'hui 2:44 audio 2 minutes 44",
+   "title": "\"Si dénoncer des discriminations, c'est politique, oui nous sommes politiques\", répond la présidente du Planning familial à Marine Le Pen \"On sait très bien qu'il y a des mesures conservatrices ou d'extrême droite qui attaquent le droit des femmes, attaquent le droit à l'avortement\", justifie Sarah Durocher, samedi sur franceinfo. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/droits-des-femmes/si-denoncer-des-discriminations-c-est-politique-oui-nous-sommes-politiques-repond-la-presidente-du-planning-familial-a-marine-le-pen_8305155.html",
+   "summary": "\"Si dénoncer des discriminations, c'est politique, oui nous sommes politiques\", répond la présidente du Planning familial à Marine Le Pen",
+   "image": "https://www.franceinfo.fr/pictures/Y0fX78Ooq9w09z3sJ6E88IvxO20/2106x1315:6941x4640/432x297/filters:format(jpg)/2026/11/28/6b0b5174716de295388441.jpg",
+   "date": null,
+   "pubdate": "2026-11-28T23:43:58.785875+00:00"
+  },
+  {
+   "title": "Protoxyde d’azote : 500 000 cartouches saisies à Rosny-sous-Bois Aujourd'hui 1:53 vidéo 1 minute 53",
+   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/protoxyde-d-azote-500-000-cartouches-saisies-a-rosny-sous-bois_8305044.html",
+   "summary": "Protoxyde d’azote : 500 000 cartouches saisies à Rosny-sous-Bois",
+   "image": "https://www.franceinfo.fr/pictures/BGbFVS8Xh1usSzphuI3KNh3757g/0x0:1920x1080/432x243/filters:format(jpg)/2026/11/28/6b0b323b739d3888414439.jpg",
+   "date": null,
+   "pubdate": "2026-11-28T23:43:58.785875+00:00"
+  },
+  {
+   "title": "Violences sexuelles : à Nancy, la Maison de la Résilience accompagne les victimes Aujourd'hui 2:52 vidéo 2 minutes 52",
+   "link": "https://www.franceinfo.fr/societe/harcelement-sexuel/violences-sexuelles-a-nancy-la-maison-de-la-resilience-accompagne-les-victimes_8305071.html",
+   "summary": "Violences sexuelles : à Nancy, la Maison de la Résilience accompagne les victimes",
+   "image": "https://www.franceinfo.fr/pictures/ejSw5HQn91VrKMkTyH5bKSNv6tQ/0x0:1920x1080/432x243/filters:format(jpg)/2026/11/28/6b0b3338827c1364981326.jpg",
+   "date": null,
+   "pubdate": "2026-11-28T23:43:58.785875+00:00"
+  },
+  {
+   "title": "En Albanie, des milliers de personnes manifestent contre le pouvoir, de nouveaux heurts avec la police Aujourd'hui",
+   "link": "https://www.franceinfo.fr/politique/en-albanie-des-milliers-de-personnes-manifestent-contre-le-pouvoir-de-nouveaux-heurts-avec-la-police_8305065.html",
+   "summary": "En Albanie, des milliers de personnes manifestent contre le pouvoir, de nouveaux heurts avec la police",
+   "image": "https://www.franceinfo.fr/pictures/BCFLwAfEhjwu3-N7SoQrhQHD924/0x359:4558x2922/432x243/filters:format(jpg)/2026/11/28/6b0b2c3e9fcd3402508051.jpg",
+   "date": null,
+   "pubdate": "2026-11-28T23:43:58.785875+00:00"
+  },
+  {
+   "title": "L'interdiction de vente et d'utilisation de mortiers d'artifice prolongée jusqu'au 12 décembre Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/l-interdiction-de-vente-et-d-utilisation-de-mortiers-d-artifice-prolongee-jusqu-au-12-decembre_8305023.html",
+   "summary": "L'interdiction de vente et d'utilisation de mortiers d'artifice prolongée jusqu'au 12 décembre",
+   "image": "https://www.franceinfo.fr/pictures/BLvX5Sn9DlqUNA3A4DtQBtvsqSY/0x75:4053x2355/432x243/filters:format(jpg)/2026/11/28/6b0b226baf400551751805.jpg",
+   "date": null,
+   "pubdate": "2026-11-28T23:43:58.785875+00:00"
+  },
+  {
+   "title": ": Reportage \"Cet outil ne va pas tout faire à la place de l'élève\" : en Estonie, une version spécifique de ChatGPT fait son entrée dans les salles de classe : Reportage 5:10 audio 5 minutes 10",
+   "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/cet-outil-ne-va-pas-tout-faire-a-la-place-de-l-eleve-en-estonie-une-version-specifique-de-chatgpt-fait-son-entree-dans-les-salles-de-classe_8268662.html",
+   "summary": "\"Cet outil ne va pas tout faire à la place de l'élève\" : en Estonie, une version spécifique de ChatGPT fait son entrée dans les salles de classe",
+   "image": "https://www.franceinfo.fr/pictures/nO9YryGsyz6tWzUfcFFvUlI-Lyc/0x0:5464x5464/100x100/filters:format(jpg)/2026/11/19/6afe8d5d83b2c564518561.jpg",
+   "date": null,
+   "pubdate": "2026-11-28T23:43:58.785875+00:00"
+  },
+  {
+   "title": "Le Bleuet de France a-t-il vraiment supprimé un commentaire publié sous la vidéo de Tibo InShape et Leïla Zidani ? Aujourd'hui 2:44 audio 2 minutes 44",
    "link": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/le-bleuet-de-france-a-t-il-vraiment-supprime-un-commentaire-publie-sous-la-video-de-tibo-inshape-et-leila-zidani_8281886.html",
    "summary": "Le Bleuet de France a-t-il vraiment supprimé un commentaire publié sous la vidéo de Tibo InShape et Leïla Zidani ?",
-   "image": "https://www.franceinfo.fr/pictures/Et7IyfC7ltKcSRCZRN5cSpG9cn8/63x0:4368x2960/432x297/filters:format(jpg)/2026/11/28/6b0a916c6c417010191618.jpg",
+   "image": "https://www.franceinfo.fr/pictures/_Nirs7JGMJ7PZ5ywX-VByeyEZu8/0x233:4432x2726/432x243/filters:format(jpg)/2026/11/28/6b0a916c6c417010191618.jpg",
    "date": null,
    "pubdate": "2026-11-28T17:37:13.009686+00:00"
   },
@@ -76,30 +124,6 @@
    "pubdate": "2026-11-28T17:37:13.009686+00:00"
   },
   {
-   "title": "Des centaines de personnes rassemblées à Biarritz contre la tenue d'un banquet du très controversé \"Canon français\" Aujourd'hui",
-   "link": "https://www.franceinfo.fr/societe/racisme/des-centaines-de-personnes-rassemblees-a-biarritz-contre-la-tenue-d-un-banquet-du-tres-controverse-canon-francais_8304570.html",
-   "summary": "Des centaines de personnes rassemblées à Biarritz contre la tenue d'un banquet du très controversé \"Canon français\"",
-   "image": "https://www.franceinfo.fr/pictures/ytny_1hFZL8fCKcZJ4AEC91kkr8/0x151:4712x2801/432x243/filters:format(jpg)/2026/11/28/6b0abe7be828b484753588.jpg",
-   "date": null,
-   "pubdate": "2026-11-28T17:37:13.009686+00:00"
-  },
-  {
-   "title": "Dieudonné interdit de scène dans toute l'agglomération parisienne en décembre Aujourd'hui",
-   "link": "https://www.franceinfo.fr/societe/justice/dieudonne/dieudonne-interdit-de-scene-dans-toute-l-agglomeration-parisienne-en-decembre_8304396.html",
-   "summary": "Dieudonné interdit de scène dans toute l'agglomération parisienne en décembre",
-   "image": "https://www.franceinfo.fr/pictures/m_JRMDvOEGjaPLhccYLfDoWvf5E/0x0:6000x3375/432x243/filters:format(jpg)/2026/11/28/6b0aa63c54556812194753.jpg",
-   "date": null,
-   "pubdate": "2026-11-28T17:37:13.009686+00:00"
-  },
-  {
-   "title": "• Direct Manifestations : quelque 44 500 personnes ont défilé en France contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur Aujourd'hui • Direct",
-   "link": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html",
-   "summary": "Manifestations : quelque 44 500 personnes ont défilé en France contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur",
-   "image": "https://www.franceinfo.fr/pictures/6ic0O0bNiNcdhQEBZwoUMvI1muU/0x72:6000x3447/432x243/filters:format(jpg)/2026/11/28/6b0b06c82bcaf699242705.jpg",
-   "date": null,
-   "pubdate": "2026-11-28T17:37:13.009686+00:00"
-  },
-  {
    "title": "Nos jours heureux 5 contenus",
    "link": "https://www.franceinfo.fr/societe/nos-jours-heureux/",
    "summary": "",
@@ -116,6 +140,30 @@
    "pubdate": "2026-11-28T17:37:13.009686+00:00"
   },
   {
+   "title": "Des centaines de personnes rassemblées à Biarritz contre la tenue d'un banquet du très controversé \"Canon français\" Cofinancé par le milliardaire ultraconservateur Pierre-Edouard Stérin, le Canon français, est accusé de véhiculer des idées d'extrême droite derrière sa vitrine patriotique et franchouillarde. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/racisme/des-centaines-de-personnes-rassemblees-a-biarritz-contre-la-tenue-d-un-banquet-du-tres-controverse-canon-francais_8304570.html",
+   "summary": "Des centaines de personnes rassemblées à Biarritz contre la tenue d'un banquet du très controversé \"Canon français\"",
+   "image": "https://www.franceinfo.fr/pictures/ytny_1hFZL8fCKcZJ4AEC91kkr8/0x151:4712x2801/432x243/filters:format(jpg)/2026/11/28/6b0abe7be828b484753588.jpg",
+   "date": null,
+   "pubdate": "2026-11-28T17:37:13.009686+00:00"
+  },
+  {
+   "title": "Dieudonné interdit de scène dans toute l'agglomération parisienne en décembre La préfecture de police de Paris a pris la même décision que plusieurs départements du Sud-Ouest, où toute représentation de Dieudonné a été interdite, y compris dans les \"meetings\" du chanteur Francis Lalanne, candidat à l'élection présidentielle. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/justice/dieudonne/dieudonne-interdit-de-scene-dans-toute-l-agglomeration-parisienne-en-decembre_8304396.html",
+   "summary": "Dieudonné interdit de scène dans toute l'agglomération parisienne en décembre",
+   "image": "https://www.franceinfo.fr/pictures/m_JRMDvOEGjaPLhccYLfDoWvf5E/0x0:6000x3375/432x243/filters:format(jpg)/2026/11/28/6b0aa63c54556812194753.jpg",
+   "date": null,
+   "pubdate": "2026-11-28T17:37:13.009686+00:00"
+  },
+  {
+   "title": "Manifestations : quelque 44 500 personnes ont défilé en France contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur Les deux manifestations organisées à Paris, à l'appel des associations féministes auxquelles se sont joints des syndicats, des organisations de jeunesse et des gilets jaunes, ont réuni 12 500 personnes, a annoncé la préfecture de police. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html",
+   "summary": "Manifestations : quelque 44 500 personnes ont défilé en France contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur",
+   "image": "https://www.franceinfo.fr/pictures/6ic0O0bNiNcdhQEBZwoUMvI1muU/0x72:6000x3447/432x243/filters:format(jpg)/2026/11/28/6b0b06c82bcaf699242705.jpg",
+   "date": null,
+   "pubdate": "2026-11-28T17:37:13.009686+00:00"
+  },
+  {
    "title": "Une plainte déposée contre X pour discriminations dans l'Oise après la fermeture d'une école privée musulmane, la préfecture pointe des manquements à la sécurité des élèves Trois conseils départementaux du culte musulman dénoncent un acharnement institutionnel à l'encontre de cet établissement, et réclament une enquête indépendante sur cet arrêté préfectoral de quatre mois. 27 novembre",
    "link": "https://www.franceinfo.fr/faits-divers/une-plainte-deposee-contre-x-pour-discriminations-dans-l-oise-apres-la-fermeture-d-une-ecole-privee-musulmane-par-la-prefecture_8303229.html",
    "summary": "Une plainte déposée contre X pour discriminations dans l'Oise après la fermeture d'une école privée musulmane, la préfecture pointe des manquements à la sécurité des élèves",
@@ -124,7 +172,15 @@
    "pubdate": "2026-11-28T17:37:13.009686+00:00"
   },
   {
-   "title": "Est-il possible d'obliger les journalistes à \"respecter le secret de l'instruction\", comme le souhaite Marine Le Pen ? Aujourd'hui",
+   "title": "\"Ça fait pschitt !\" : pourquoi les accusations d'antisémitisme visant Jordan Bardella n'entament pas (encore) la popularité du RN 8:00 article 8 minutes",
+   "link": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/ca-fait-pschitt-pourquoi-les-accusations-d-antisemitisme-visant-jordan-bardella-n-entament-pas-encore-la-popularite-du-rn_8303220.html",
+   "summary": "\"Ça fait pschitt !\" : pourquoi les accusations d'antisémitisme visant Jordan Bardella n'entament pas (encore) la popularité du RN",
+   "image": "https://www.franceinfo.fr/pictures/UgaY2Yt9WucYI7rNE68KRRhZFt8/973x0:3842x2869/100x100/filters:format(jpg)/2026/11/27/6b099bcb88bc5740060301.jpg",
+   "date": null,
+   "pubdate": "2026-11-28T07:57:43.779205+00:00"
+  },
+  {
+   "title": "Est-il possible d'obliger les journalistes à \"respecter le secret de l'instruction\", comme le souhaite Marine Le Pen ? La présidente du Rassemblement national souhaite limiter le partage d'informations pendant une enquête. Toutefois, les journalistes ne sont pas soumis à cette obligation légale et peuvent s'abriter derrière la protection de leurs sources. Aujourd'hui",
    "link": "https://www.franceinfo.fr/politique/marine-le-pen/est-il-possible-d-obliger-les-journalistes-a-respecter-le-secret-de-l-instruction-comme-le-souhaite-marine-le-pen_8303805.html",
    "summary": "Est-il possible d'obliger les journalistes à \"respecter le secret de l'instruction\", comme le souhaite Marine Le Pen ?",
    "image": "https://www.franceinfo.fr/pictures/Cj_AP3KQXTIi714F2MUlCdptvDQ/432x243/filters:format(jpg)/2026/08/19/6a85c4b9da98e913088548.jpg",
@@ -132,18 +188,10 @@
    "pubdate": "2026-11-28T07:57:43.779205+00:00"
   },
   {
-   "title": ": Reportage \"Les immigrés sont instrumentalisés par les politiques\" : en Espagne, le modèle d'immigration défendu par Pedro Sanchez au cœur de la campagne des législatives Aujourd'hui : Reportage",
+   "title": ": Reportage \"Les immigrés sont instrumentalisés par les politiques\" : en Espagne, le modèle d'immigration défendu par Pedro Sanchez au cœur de la campagne des législatives A Barcelone, la possible victoire de la droite et de l'extrême droite lors du scrutin de dimanche inquiète certains étrangers qui espèrent bénéficier d'une récente loi de régularisation. Comme ailleurs en Europe, le débat politique se crispe autour du sujet. Aujourd'hui : Reportage",
    "link": "https://www.franceinfo.fr/monde/espagne/reportage-les-immigres-sont-instrumentalises-par-les-politiques-en-espagne-le-modele-d-immigration-defendu-par-pedro-sanchez-au-c-ur-de-la-campagne-des-legislatives_8303004.html",
    "summary": "\"Les immigrés sont instrumentalisés par les politiques\" : en Espagne, le modèle d'immigration défendu par Pedro Sanchez au cœur de la campagne des législatives",
    "image": "https://www.franceinfo.fr/pictures/Zb2Iy2L9Ed9pc69_sh62C8nKWhs/0x0:1920x1080/432x243/filters:format(jpg)/2026/11/27/6b09b586edc0f099008844.jpg",
-   "date": null,
-   "pubdate": "2026-11-28T07:57:43.779205+00:00"
-  },
-  {
-   "title": "\"Ça fait pschitt !\" : pourquoi les accusations d'antisémitisme visant Jordan Bardella n'entament pas (encore) la popularité du RN 8:00 article 8 minutes",
-   "link": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/ca-fait-pschitt-pourquoi-les-accusations-d-antisemitisme-visant-jordan-bardella-n-entament-pas-encore-la-popularite-du-rn_8303220.html",
-   "summary": "\"Ça fait pschitt !\" : pourquoi les accusations d'antisémitisme visant Jordan Bardella n'entament pas (encore) la popularité du RN",
-   "image": "https://www.franceinfo.fr/pictures/UgaY2Yt9WucYI7rNE68KRRhZFt8/973x0:3842x2869/100x100/filters:format(jpg)/2026/11/27/6b099bcb88bc5740060301.jpg",
    "date": null,
    "pubdate": "2026-11-28T07:57:43.779205+00:00"
   },
@@ -226,54 +274,6 @@
    "image": "https://www.franceinfo.fr/pictures/dNSDGaOYHxHcj87wuJaH1Jsgk24/0x0:1920x1080/432x243/filters:format(jpg)/2026/11/27/6b0949821271c647874512.jpg",
    "date": null,
    "pubdate": "2026-11-27T12:37:36.687401+00:00"
-  },
-  {
-   "title": "La suspension de l'usage des grenades assourdissantes prolongée et étendue à toutes les manifestations Le directeur général de la police nationale (DGPN) fait cette annonce dans un télégramme consulté par franceinfo vendredi. 27 novembre",
-   "link": "https://www.franceinfo.fr/faits-divers/police/la-suspension-de-l-usage-des-grenades-assourdissantes-prolongee-et-etendue-a-toutes-les-manifestations_8302995.html",
-   "summary": "La suspension de l'usage des grenades assourdissantes prolongée et étendue à toutes les manifestations",
-   "image": "https://www.franceinfo.fr/pictures/YIASpNh405b3SzxI2_ee6wSf0gM/0x155:4000x2405/432x243/filters:format(jpg)/2026/11/27/6b0969f585caa265425563.jpg",
-   "date": null,
-   "pubdate": "2026-11-27T12:37:36.687401+00:00"
-  },
-  {
-   "title": ": Reportage Face à une menace qui \"se densifie\", la France veut se doter massivement de systèmes antidrones Prisons, hôpitaux, centrales nucléaires, aéroports… Les survols de drones au-dessus de sites sensibles se multiplient. Face à cette menace, l'État soutient plusieurs entreprises spécialisées dans la lutte antidrone, qui utilise brouillage, interception ou encore logiciels de détection. 27 novembre : Reportage",
-   "link": "https://www.franceinfo.fr/societe/armee-securite-defense/reportage-face-a-une-menace-qui-se-densifie-la-france-veut-se-doter-massivement-de-systemes-antidrones_8302677.html",
-   "summary": "Face à une menace qui \"se densifie\", la France veut se doter massivement de systèmes antidrones",
-   "image": "https://www.franceinfo.fr/pictures/FKTDwuIDUdZKe9ssNrqRwinvrf4/0x0:4032x2268/432x243/filters:format(jpg)/2026/11/27/6b095b1ac4f33920869416.jpg",
-   "date": null,
-   "pubdate": "2026-11-27T12:37:36.687401+00:00"
-  },
-  {
-   "title": "Mairie de Limoges incendiée : un député LFI de Haute-Vienne demande à l'Etat de prendre en charge à 100% la restauration du bâtiment Un mois après l'incendie, Guillaume Guérin, le maire Les Républicains de Limoges espère pour sa part une prise en charge financière à 80% de l'Etat pour reconstruire le bâtiment. 27 novembre",
-   "link": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/mairie-de-limoges-incendiee-un-depute-lfi-de-haute-vienne-demande-a-l-etat-de-prendre-en-charge-a-100-la-restauration-du-batiment_8302698.html",
-   "summary": "Mairie de Limoges incendiée : un député LFI de Haute-Vienne demande à l'Etat de prendre en charge à 100% la restauration du bâtiment",
-   "image": "https://www.franceinfo.fr/pictures/Rew2Lxk6dU5rYxtz1anDdRvWeRg/0x0:5472x3078/432x243/filters:format(jpg)/2026/11/27/6b093dfe3e14c104974071.jpg",
-   "date": null,
-   "pubdate": "2026-11-27T12:37:36.687401+00:00"
-  },
-  {
-   "title": ": Reportage \"On a étudié deux semaines en présentiel\" : arrivés en France pour un échange universitaire, des étudiants étrangers confrontés aux blocages et fermetures d'universités Pour contourner les blocages d'universités, de nombreuses facultés ont décidé de fermer administrativement et de basculer vers un enseignement en distanciel. La situation isole ceux qui n'avaient pas eu le temps de s'intégrer dans leur nouvel environnement, notamment les étudiants étrangers. 27 novembre : Reportage",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-on-a-etudie-une-semaine-deux-semaines-en-presentiel-a-paris-des-etudiants-etrangers-temoignent-de-leur-isolement-depuis-les-blocages-et-fermetures-d-universite_8302596.html",
-   "summary": "\"On a étudié deux semaines en présentiel\" : arrivés en France pour un échange universitaire, des étudiants étrangers confrontés aux blocages et fermetures d'universités",
-   "image": "https://www.franceinfo.fr/pictures/MwF8exzJdgs0o-aaEGE3bu0AGOs/0x443:4252x2835/432x243/filters:format(jpg)/2026/11/27/6b092c875501d891649957.jpg",
-   "date": null,
-   "pubdate": "2026-11-27T12:37:36.687401+00:00"
-  },
-  {
-   "title": ": Témoignage \"C'est vrai que c'est devenu un peu banal\" : entre crédit à la consommation et paiement fractionné, le surendettement explose chez les moins de 30 ans : Témoignage 4:26 audio 4 minutes 26",
-   "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/temoignage-des-qu-il-y-a-un-nouveau-telephone-tout-le-monde-fait-un-credit-comment-le-surendettement-explose-chez-les-moins-de-30-ans_8266763.html",
-   "summary": "\"C'est vrai que c'est devenu un peu banal\" : entre crédit à la consommation et paiement fractionné, le surendettement explose chez les moins de 30 ans",
-   "image": "https://www.franceinfo.fr/pictures/dLymeSCwjQxA8hIDpW5YVM45nKk/1433x0:7166x5733/100x100/filters:format(jpg)/2026/11/17/6afc627606ac2930035633.jpg",
-   "date": null,
-   "pubdate": "2026-11-25T19:22:52.476570+00:00"
-  },
-  {
-   "title": "De l'Espagne à l'Albanie en passant par la France, une jeunesse européenne unie par des causes communes descend dans la rue 9:00 article 9 minutes",
-   "link": "https://www.franceinfo.fr/monde/europe/de-l-espagne-a-l-albanie-en-passant-par-la-france-une-jeunesse-europeenne-unie-par-des-causes-communes-descend-dans-la-rue_8290049.html",
-   "summary": "De l'Espagne à l'Albanie en passant par la France, une jeunesse européenne unie par des causes communes descend dans la rue",
-   "image": "https://www.franceinfo.fr/pictures/HfyGcLM64b1Zmf-Qbz00_MsZ44g/437x0:1562x1125/100x100/filters:format(jpg)/2026/11/19/6afef8f20352c032597013.jpg",
-   "date": null,
-   "pubdate": "2026-11-23T13:01:18.596580+00:00"
   }
  ]
 }
