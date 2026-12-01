@@ -1,8 +1,7 @@
 {
- "etag": "W/\"1795998039\"",
- "last_modified": "Mon, 30 Nov 2026 00:20:39 GMT",
+ "etag": "W/\"1796101668\"",
+ "last_modified": "Tue, 01 Dec 2026 05:07:48 GMT",
  "first_seen": {
-  "https://www.ccomptes.fr/fr/publications/la-caisse-generale-de-securite-sociale-de-la-guadeloupe-et-de-saint-martin": "2026-11-10T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/la-fondation-louis-lepine": "2026-11-12T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/la-cour-des-comptes-publie-trois-nouvelles-notes-thematiques-consacrees-aux-politiques": "2026-11-16T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/lassociation-sos-villages-denfants": "2026-11-17T11:00:00+00:00",
@@ -11,10 +10,19 @@
   "https://www.ccomptes.fr/fr/publications/la-cour-des-comptes-publie-deux-nouvelles-notes-thematiques-retraites-et-politique": "2026-11-24T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/les-abus-et-les-fraudes-aux-aides-lapprentissage": "2026-11-25T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/les-entrepots-de-donnees-de-sante-hospitaliers-edsh": "2026-11-27T11:00:00+00:00",
-  "https://www.ccomptes.fr/fr/publications/les-marches-interministeriels-de-formation-des-agents-de-letat-un-usage-recentrer": "2026-11-26T11:00:00+00:00"
+  "https://www.ccomptes.fr/fr/publications/les-marches-interministeriels-de-formation-des-agents-de-letat-un-usage-recentrer": "2026-11-26T11:00:00+00:00",
+  "https://www.ccomptes.fr/fr/publications/le-conservatoire-national-superieur-dart-dramatique": "2026-11-30T11:00:00+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "Le Conservatoire national supérieur d’art dramatique",
+   "link": "https://www.ccomptes.fr/fr/publications/le-conservatoire-national-superieur-dart-dramatique",
+   "summary": "Le Conservatoire national supérieur d’art dramatique (CNSAD) est l’un des plus anciens établissements européens d’enseignement artistique supérieur. Héritier de l’École royale de chant et de déclamation créée en 1784, érigé en établissement distinct en 1946, il a retrouvé depuis 1947 la rue du Conse...",
+   "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2026-10/Conservatoire-national-superieur-d-art-dramatique-182x98.jpg?itok=9AXzacZ6",
+   "date": "2026-11-30T11:00:00+00:00",
+   "pubdate": "2026-11-30T11:00:00+00:00"
+  },
   {
    "title": "Les entrepôts de données de santé hospitaliers (EDSH)",
    "link": "https://www.ccomptes.fr/fr/publications/les-entrepots-de-donnees-de-sante-hospitaliers-edsh",
@@ -86,14 +94,6 @@
    "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2026-11/Fondation-Louis-Lepine-182x98.jpg?itok=NTIUfE2j",
    "date": "2026-11-12T11:00:00+00:00",
    "pubdate": "2026-11-12T11:00:00+00:00"
-  },
-  {
-   "title": "La Caisse générale de sécurité sociale de la Guadeloupe et de Saint-Martin",
-   "link": "https://www.ccomptes.fr/fr/publications/la-caisse-generale-de-securite-sociale-de-la-guadeloupe-et-de-saint-martin",
-   "summary": "Dans le cadre de son cycle de contrôle des caisses générales de sécurité sociale (CGSS) engagé en 2024 avec la caisse de la Martinique et poursuivi en 2025 avec celle de La Réunion, la Cour des comptes publie un rapport sur la CGSS de la Guadeloupe et de Saint-Martin, portant sur les années 2020 à 2...",
-   "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2024-10/Caisse-generale-securite-sociale-Martinique-182x98.jpg?itok=t2tIOffo",
-   "date": "2026-11-10T11:00:00+00:00",
-   "pubdate": "2026-11-10T11:00:00+00:00"
   }
  ]
 }
