@@ -1,8 +1,7 @@
 {
- "etag": "W/\"8ytr8u\"",
+ "etag": "\"q88y1r\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/faut-il-augmenter-le-smic-1087463": "2026-11-03T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/midterms-trump-sous-controle-ou-incontrolable-2549983": "2026-11-04T23:44:42.905624+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/prix-litteraire-qu-est-ce-qu-un-bon-roman-8992280": "2026-11-06T23:14:32.799846+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/trappes-la-recuperation-politique-est-elle-inevitable-6057460": "2026-11-09T19:53:30.223464+00:00",
@@ -19,10 +18,19 @@
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/comment-les-milliardaires-pesent-ils-sur-la-democratie-3733738": "2026-11-25T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/la-baltique-nouveau-front-de-la-guerre-russo-ukrainienne-6924225": "2026-11-26T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/la-probite-est-elle-une-exigence-democratique-1626579": "2026-11-27T23:30:30.055369+00:00",
-  "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/espagne-une-bascule-historique-4286741": "2026-11-30T11:00:00+00:00"
+  "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/espagne-une-bascule-historique-4286741": "2026-11-30T11:00:00+00:00",
+  "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/nvidia-jensen-huang-est-il-plus-puissant-que-donald-trump-2646283": "2026-12-02T02:52:08.670732+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "Nvidia : Jensen Huang est-il plus puissant que Donald Trump ?",
+   "link": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/nvidia-jensen-huang-est-il-plus-puissant-que-donald-trump-2646283",
+   "summary": "Onze jours après son éviction, Jensen Huang reprend les commandes de Nvidia. Soutenu par une mobilisation massive, Elon Musk et Donald Trump, le fondateur revient au cœur du pouvoir technologique américain. Les intérêts de la tech passent-ils avant ceux de la sécurité nationale ?",
+   "image": "https://www.radiofrance.fr/pikapi/images/b850906f-8a1f-4ecf-b3dc-cc4fadf23287/2048",
+   "date": null,
+   "pubdate": "2026-12-02T02:52:08.670732+00:00"
+  },
   {
    "title": "Espagne, une bascule historique ?",
    "link": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/espagne-une-bascule-historique-4286741",
@@ -158,14 +166,6 @@
    "image": "https://www.radiofrance.fr/pikapi/images/e80d4b34-b994-4bc9-ba97-3f783bcef798/2048",
    "date": "2026-11-04T11:00:00+00:00",
    "pubdate": "2026-11-04T11:00:00+00:00"
-  },
-  {
-   "title": "Faut-il augmenter le Smic ?",
-   "link": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/faut-il-augmenter-le-smic-1087463",
-   "summary": "Le Smic sera-t-il revalorisé dès décembre 2026, avec en prime un coup de pouce inédit depuis 2012 ? Entre soutien au pouvoir d’achat, inquiétudes des entreprises et risque de tensions sociales, le débat divise. Faut-il augmenter le salaire minimum, et jusqu’où ?",
-   "image": "https://www.radiofrance.fr/pikapi/images/b1e53e8e-28b1-4fb6-993f-5476b6b2bfd5/2048",
-   "date": "2026-11-03T11:00:00+00:00",
-   "pubdate": "2026-11-03T11:00:00+00:00"
   }
  ]
 }

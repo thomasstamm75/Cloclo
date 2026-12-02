@@ -1,20 +1,44 @@
 {
- "etag": "W/\"1796101668\"",
- "last_modified": "Tue, 01 Dec 2026 05:07:48 GMT",
+ "etag": "W/\"1796178488\"",
+ "last_modified": "Wed, 02 Dec 2026 02:28:08 GMT",
  "first_seen": {
-  "https://www.ccomptes.fr/fr/publications/la-fondation-louis-lepine": "2026-11-12T11:00:00+00:00",
-  "https://www.ccomptes.fr/fr/publications/la-cour-des-comptes-publie-trois-nouvelles-notes-thematiques-consacrees-aux-politiques": "2026-11-16T11:00:00+00:00",
-  "https://www.ccomptes.fr/fr/publications/lassociation-sos-villages-denfants": "2026-11-17T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/note-thematique-les-soutiens-de-letat-en-faveur-du-sport": "2026-11-19T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/les-jeux-olympiques-et-paralympiques-de-paris-2024-bilan-financier-et-heritage": "2026-11-19T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/la-cour-des-comptes-publie-deux-nouvelles-notes-thematiques-retraites-et-politique": "2026-11-24T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/les-abus-et-les-fraudes-aux-aides-lapprentissage": "2026-11-25T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/les-entrepots-de-donnees-de-sante-hospitaliers-edsh": "2026-11-27T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/les-marches-interministeriels-de-formation-des-agents-de-letat-un-usage-recentrer": "2026-11-26T11:00:00+00:00",
-  "https://www.ccomptes.fr/fr/publications/le-conservatoire-national-superieur-dart-dramatique": "2026-11-30T11:00:00+00:00"
+  "https://www.ccomptes.fr/fr/publications/le-conservatoire-national-superieur-dart-dramatique": "2026-11-30T11:00:00+00:00",
+  "https://www.ccomptes.fr/fr/publications/note-thematique-les-moyens-de-la-politique-de-defense": "2026-12-01T11:00:00+00:00",
+  "https://www.ccomptes.fr/fr/publications/groupement-de-cooperation-sanitaire-gcs-logistique-de-lorne": "2026-12-01T11:00:00+00:00",
+  "https://www.ccomptes.fr/fr/publications/note-thematique-lexecution-des-sanctions-penales": "2026-12-01T11:00:00+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "Note thématique - Les moyens de la politique de défense",
+   "link": "https://www.ccomptes.fr/fr/publications/note-thematique-les-moyens-de-la-politique-de-defense",
+   "summary": "Comment faire face au changement d’échelle ?Dans un contexte de nécessaire redressement des finances publiques, la Cour des comptes poursuit la publication de ses notes de synthèse sectorielles. Fondées sur des travaux antérieurs dont elles actualisent et mettent en perspective les principaux consta...",
+   "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2026-09/Notes%20structurelles-182x98.jpg?itok=s2UZMOhh",
+   "date": "2026-12-01T11:00:00+00:00",
+   "pubdate": "2026-12-01T11:00:00+00:00"
+  },
+  {
+   "title": "Groupement de coopération sanitaire (GCS) Logistique de l’Orne",
+   "link": "https://www.ccomptes.fr/fr/publications/groupement-de-cooperation-sanitaire-gcs-logistique-de-lorne",
+   "summary": "La procureure générale près la Cour des comptes avait renvoyé devant celle-ci l’administratrice du groupement de coopération sanitaire (GCS) Logistique de l’Orne pour qu’il soit statué sur sa responsabilité au regard des infractions relatives au défaut de production des comptes (1° de l’article L. 1...",
+   "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2024-07/balance-182x98.jpg?itok=LL1Wvw-F",
+   "date": "2026-12-01T11:00:00+00:00",
+   "pubdate": "2026-12-01T11:00:00+00:00"
+  },
+  {
+   "title": "Note thématique - L’exécution des sanctions pénales",
+   "link": "https://www.ccomptes.fr/fr/publications/note-thematique-lexecution-des-sanctions-penales",
+   "summary": "Dans un contexte de nécessaire redressement des finances publiques, la Cour des comptes poursuit la publication de ses notes sectorielles. Fondées sur des travaux antérieurs dont elles actualisent et mettent en perspective les principaux constats, ces notes visent à nourrir le débat public et à écla...",
+   "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2026-09/Notes%20structurelles-182x98.jpg?itok=s2UZMOhh",
+   "date": "2026-12-01T11:00:00+00:00",
+   "pubdate": "2026-12-01T11:00:00+00:00"
+  },
   {
    "title": "Le Conservatoire national supérieur d’art dramatique",
    "link": "https://www.ccomptes.fr/fr/publications/le-conservatoire-national-superieur-dart-dramatique",
@@ -70,30 +94,6 @@
    "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2023-01/JO-Paris-2024-182x98.png?itok=1j89x8sF",
    "date": "2026-11-19T11:00:00+00:00",
    "pubdate": "2026-11-19T11:00:00+00:00"
-  },
-  {
-   "title": "L'association SOS Villages d'Enfants",
-   "link": "https://www.ccomptes.fr/fr/publications/lassociation-sos-villages-denfants",
-   "summary": "L’association SOS Villages d’Enfants a été fondée en 1956 par Gilbert Cotteau dans le département du Nord. Initialement créée pour recueillir les orphelins, l’association est devenue un acteur important de la protection de l’enfance opérant en France métropolitaine principalement sous forme de « vil...",
-   "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2026-06/SOS-village-d-enfants-182x98.jpg?itok=MvGeHTgT",
-   "date": "2026-11-17T11:00:00+00:00",
-   "pubdate": "2026-11-17T11:00:00+00:00"
-  },
-  {
-   "title": "La Cour des comptes publie trois nouvelles notes thématiques consacrées aux politiques publiques sur l’agriculture, les transports et l’énergie",
-   "link": "https://www.ccomptes.fr/fr/publications/la-cour-des-comptes-publie-trois-nouvelles-notes-thematiques-consacrees-aux-politiques",
-   "summary": "Dans le prolongement de la première série de travaux, publiée en septembre, la Cour des comptes publie trois nouvelles synthèses thématiques portant sur les soutiens publics aux agriculteurs, les investissements de l’État dans les infrastructures de transports et les soutiens de l’État à la producti...",
-   "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2026-09/Notes%20structurelles-182x98.jpg?itok=s2UZMOhh",
-   "date": "2026-11-16T11:00:00+00:00",
-   "pubdate": "2026-11-16T11:00:00+00:00"
-  },
-  {
-   "title": "La fondation Louis Lépine",
-   "link": "https://www.ccomptes.fr/fr/publications/la-fondation-louis-lepine",
-   "summary": "Créée et reconnue d’utilité publique en 1950 pour délivrer des prestations d’action sociale aux agents et personnels retraités de la préfecture de police de Paris, la fondation Louis Lépine avait fait l’objet de nombreuses critiques de la part de la Cour des comptes lors de sa précédente interventio...",
-   "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2026-11/Fondation-Louis-Lepine-182x98.jpg?itok=NTIUfE2j",
-   "date": "2026-11-12T11:00:00+00:00",
-   "pubdate": "2026-11-12T11:00:00+00:00"
   }
  ]
 }

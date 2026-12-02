@@ -1,211 +1,220 @@
 {
- "etag": "\"2b17e8bda41029ae2b445e290869a717-gzip\"",
+ "etag": "\"3faf031bb63f071315bddeb1731ba335-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/ca-fait-pschitt-pourquoi-les-accusations-d-antisemitisme-visant-jordan-bardella-n-entament-pas-encore-la-popularite-du-rn_8303220.html": "2026-11-28T07:57:43.779205+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/cet-outil-ne-va-pas-tout-faire-a-la-place-de-l-eleve-en-estonie-une-version-specifique-de-chatgpt-fait-son-entree-dans-les-salles-de-classe_8268662.html": "2026-11-28T23:43:58.785875+00:00",
   "https://www.franceinfo.fr/monde/europe/de-l-espagne-a-l-albanie-en-passant-par-la-france-une-jeunesse-europeenne-unie-par-des-causes-communes-descend-dans-la-rue_8290049.html": "2026-11-29T07:37:48.974067+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/temoignage-des-qu-il-y-a-un-nouveau-telephone-tout-le-monde-fait-un-credit-comment-le-surendettement-explose-chez-les-moins-de-30-ans_8266763.html": "2026-11-29T07:37:48.974067+00:00",
-  "https://www.franceinfo.fr/societe/le-collectif-nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt-apres-des-heurts-en-manifestation_8305887.html": "2026-11-29T17:56:24.173889+00:00",
-  "https://www.franceinfo.fr/replay-radio/nouveau-monde/ia-si-on-parlait-plutot-de-communication-artificielle_8250541.html": "2026-11-29T17:56:24.173889+00:00",
-  "https://www.franceinfo.fr/societe/pedocriminalite/temoignages-j-apprehende-de-le-revoir-la-derniere-fois-j-avais-des-yeux-d-enfant-a-bordeaux-d-anciennes-eleves-se-preparent-au-proces-de-leur-instituteur-juge-pour-viols-et-agressions-sexuelles_8304687.html": "2026-11-29T17:56:24.173889+00:00",
-  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/environ-10-des-etablissements-sont-perturbes-lundi-matin-par-la-mobilisation-etudiante-annonce-le-ministre-de-l-enseignement-superieur_8306991.html": "2026-11-30T13:54:03.839187+00:00",
-  "https://www.franceinfo.fr/societe/harcelement-sexuel/une-minorite-d-etablissements-scolaires-a-mis-en-place-le-questionnaire-sur-les-violences-sexistes-et-sexuelles-selon-les-syndicats_8306853.html": "2026-11-30T13:54:03.839187+00:00",
-  "https://www.franceinfo.fr/politique/des-lyceens-signent-une-tribune-pour-demander-le-droit-de-vote-a-16-ans-afin-de-renouer-le-lien-entre-les-jeunes-et-la-democratie_8306796.html": "2026-11-30T13:54:03.839187+00:00",
-  "https://www.franceinfo.fr/replay-radio/l-il-de-constance/blaspheme-un-cure-americain-appelle-a-boycotter-netflix-a-cause-de-la-serie-the-body_8284058.html": "2026-11-30T13:54:03.839187+00:00",
-  "https://www.franceinfo.fr/faits-divers/un-couple-place-en-garde-a-vue-apres-un-assassinat-dans-le-doubs-sur-fond-de-trafic-de-drogue_8306571.html": "2026-11-30T13:54:03.839187+00:00",
-  "https://www.franceinfo.fr/replay-radio/les-informes-du-matin/les-informes-du-matin-du-lundi-30-novembre-2026_8284046.html": "2026-11-30T11:00:00+00:00",
-  "https://www.franceinfo.fr/societe/securite-routiere/reportage-on-est-dans-les-clous-les-communes-obligees-de-supprimer-toutes-les-places-de-stationnement-situees-avant-un-passage-pieton_8306508.html": "2026-11-30T13:54:03.839187+00:00",
-  "https://www.franceinfo.fr/politique/edouard-philippe/ca-n-est-pas-une-vendetta-contre-edouard-philippe-estime-la-lanceuse-d-alerte-dans-l-affaire-de-detournement-de-fonds-publics-au-havre_8306610.html": "2026-11-30T13:54:03.839187+00:00",
-  "https://www.franceinfo.fr/societe/harcelement-sexuel/apres-plus-d-un-an-d-enquete-sur-des-accusations-d-agressions-sexuelles-au-sein-d-un-etablissement-scolaire-catholique-prive-de-moselle-l-enquete-classee-sans-suite_8306538.html": "2026-11-30T13:54:03.839187+00:00",
-  "https://www.franceinfo.fr/faits-divers/justice-proces/18-mois-de-prison-ferme-pour-un-jeune-homme-de-21-ans-juge-pour-l-incendie-d-un-lycee-a-salon-de-provence_8307564.html": "2026-12-01T05:51:11.629039+00:00",
-  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/impossible-de-faire-autrement-la-police-intervient-pour-debloquer-les-facs_8307552.html": "2026-12-01T05:51:11.629039+00:00",
-  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/l-ancien-instituteur-d-une-ecole-catholique-de-bordeaux-juge-pour-viols-et-agressions-sexuelles-sur-mineurs_8307528.html": "2026-12-01T05:51:11.629039+00:00",
-  "https://www.franceinfo.fr/societe/affaire/les-affaires-sarkozy/nicolas-sarkozy-condamne-en-appel-a-5-ans-de-prison-ferme_8307543.html": "2026-12-01T05:51:11.629039+00:00",
-  "https://www.franceinfo.fr/l-actu-pour-les-jeunes/le-numero-d-urgence-119-enfance-en-danger-complique-a-joindre-en-raison-du-manque-de-professionnels_8307324.html": "2026-12-01T05:51:11.629039+00:00",
-  "https://www.franceinfo.fr/l-actu-pour-les-jeunes/des-adolescentes-decouvrent-des-photos-d-elles-denudees-sur-un-groupe-de-la-plateforme-de-conversation-discord_8307315.html": "2026-12-01T05:51:11.629039+00:00",
-  "https://www.franceinfo.fr/faits-divers/justice-proces/l-ex-instituteur-d-une-ecole-catholique-juge-pour-viols_8307168.html": "2026-12-01T05:51:11.629039+00:00",
-  "https://www.franceinfo.fr/economie/pouvoir-achat/manifestations-transports-ecoles-a-quoi-faut-il-s-attendre-pour-la-mobilisation-du-mardi-1er-decembre_8306931.html": "2026-12-01T05:51:11.629039+00:00",
-  "https://www.franceinfo.fr/economie/votre-argent/en-france-600-millions-d-euros-de-petite-monnaie-dormiraient-dans-nos-poches-les-machines-qui-transforment-ces-pieces-en-bons-d-achat-font-recette-dans-les-supermarches_8307075.html": "2026-12-01T05:51:11.629039+00:00",
-  "https://www.franceinfo.fr/monde/espagne/reportage-vox-c-est-juste-un-parti-populaire-avec-un-peu-plus-de-poigne-l-extreme-droite-seduit-une-partie-de-la-jeunesse-espagnole_8306982.html": "2026-12-01T05:51:11.629039+00:00"
+  "https://www.franceinfo.fr/societe/drogue/un-probable-laboratoire-de-drogues-de-synthese-decouvert-dans-un-pavillon-au-beau-milieu-de-l-essonne_8310120.html": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/societe/pedocriminalite/on-parle-quand-meme-de-commercialiser-des-victimes-enquete-sur-les-photos-de-mineures-sexualisees-qui-circulent-encore-dans-les-maisons-de-vente_8310042.html": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/societe/prisons/la-cour-des-comptes-deplore-un-systeme-carceral-en-surchauffe-face-a-la-surpopulation-des-prisons_8310105.html": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/hausse-du-smic-que-font-nos-voisins-europeens-en-matiere-de-salaire-minimum_8310108.html": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/incendies-tags-vandalisme-des-sites-chretiens-attaques-par-des-colons-israeliens-en-cisjordanie-occupee_8310003.html": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/securite-routiere-les-bons-gestes-a-adopter-si-votre-vehicule-finit-dans-l-eau_8310024.html": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/societe/pauvrete/le-nombre-de-personnes-pauvres-en-france-a-bondi-de-pres-de-50-en-20-ans-pour-atteindre-5-6-millions_8309970.html": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/societe/securite-routiere/un-mort-par-semaine-dans-une-voiture-immergee-la-securite-routiere-devoile-les-gestes-qui-sauvent_8309919.html": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/pres-d-un-jeune-sur-cinq-avait-deja-manifeste-avant-le-dernier-mouvement-des-lyceens-et-etudiants-revele-le-cnrs_8309907.html": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/societe/l-assemblee-adopte-en-premiere-lecture-une-majoration-des-pensions-alimentaires-en-cas-de-non-respect-du-droit-de-visite_8309763.html": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/societe/nos-jours-heureux/": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/societe/euthanasie/comprendre-les-debats-sur-la-fin-de-vie/": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/pourquoi-nicolas-sarkozy-claude-gueant-et-brice-hortefeux-sont-condamnes-a-verser-5-millions-d-euros-a-l-etat-libyen-et-des-dommages-et-interets-aux-autres-parties-civiles_8308287.html": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/societe/armee-securite-defense/reportage-aujourd-hui-on-veut-envoyer-un-signal-on-est-prets-face-a-la-menace-russe-l-estonie-forme-ses-lyceens-au-pilotage-de-drones_8309628.html": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/monde/usa/un-francais-de-21-ans-accuse-d-avoir-tue-son-ex-compagne-est-emprisonne-aux-etats-unis-et-risque-la-peine-de-mort_8309541.html": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/faits-divers/justice-proces/le-maire-de-beziers-robert-menard-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-etranger-sous-obligation-de-quitter-le-territoire_8309523.html": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/societe/justice/le-nombre-de-femmes-impliquees-dans-des-violences-criminelles-en-hausse-de-plus-de-20-en-france-depuis-2020_8308296.html": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/il-y-a-eu-de-la-panique-apres-des-incidents-violents-certains-lycees-peinent-a-retrouver-un-fonctionnement-normal_8308218.html": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/l-ia-un-danger-cognitif-pour-les-eleves-selon-des-ecoles-americaines_8285639.html": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/replay-radio/l-il-de-constance/vous-faites-encore-ca-comment-le-hook-ce-gimmick-de-tiktok-a-empoisonne-nos-films-nos-romans-et-nos-chansons_8285669.html": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/societe/un-elu-derriere-chaque-livreur-la-mairie-de-paris-parraine-43-livreurs-sans-papiers-pour-les-soutenir-dans-leurs-demarches-administratives_8308236.html": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/societe/affaire/les-affaires-sarkozy/c-est-dur-pour-le-pays-et-pour-son-image-a-l-international-reagit-jean-noel-barrot-apres-la-condamnation-de-nicolas-sarkozy_8308224.html": "2026-12-02T02:51:53.641921+00:00",
+  "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-les-immigres-arrivant-en-france-sont-ils-en-moyenne-plus-diplomes-que-la-population-francaise_8285675.html": "2026-12-02T02:51:53.641921+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "18 mois de prison ferme pour un jeune homme de 21 ans jugé pour l'incendie d'un lycée à Salon-de-Provence Il n'a pas su expliquer son geste commis le 3 octobre à l'aube, que son avocat attribue à une influence des réseaux sociaux en pleine mobilisation lycéenne. Parti d'une poubelle, le sinistre a ravagé plusieurs façades et le bureau du CPE pour un préjudice estimé à 400 000 euros. 30 novembre",
-   "link": "https://www.franceinfo.fr/faits-divers/justice-proces/18-mois-de-prison-ferme-pour-un-jeune-homme-de-21-ans-juge-pour-l-incendie-d-un-lycee-a-salon-de-provence_8307564.html",
-   "summary": "18 mois de prison ferme pour un jeune homme de 21 ans jugé pour l'incendie d'un lycée à Salon-de-Provence",
-   "image": "https://www.franceinfo.fr/pictures/uXP-8JaS5em1B6aid5UNs6f_kFw/167x0:1214x720/432x297/filters:format(jpg)/2026/11/30/6b0dde6c57894617441815.jpeg",
+   "title": "Un probable laboratoire de drogues de synthèse découvert dans un pavillon au beau milieu de l'Essonne Plus de trois tonnes de produits chimiques ont été découverts par les gendarmes dans un pavillon de l’Essonne. Le fruit de plus d’un an d’enquête sur un réseau de trafiquants. Dans le sous-sol se trouvaient des aménagements qui leur font penser à un laboratoire clandestin destiné à fabriquer de la méthamphétamine. Cinq personnes ont été mises en examen et placées en détention provisoire. 1 décembre 2:03 vidéo 2 minutes 3",
+   "link": "https://www.franceinfo.fr/societe/drogue/un-probable-laboratoire-de-drogues-de-synthese-decouvert-dans-un-pavillon-au-beau-milieu-de-l-essonne_8310120.html",
+   "summary": "Un probable laboratoire de drogues de synthèse découvert dans un pavillon au beau milieu de l'Essonne",
+   "image": "https://www.franceinfo.fr/pictures/5aoStvkzOW84ZWyG-5LAszcfFg0/150x0:1168x700/432x297/filters:format(jpg)/2026/12/01/6b0f428c44a5b910221975.jpg",
    "date": null,
-   "pubdate": "2026-12-01T05:51:11.629039+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": "\"Impossible de faire autrement\" : la police intervient pour débloquer les facs 30 novembre 2:00 vidéo 2 minutes",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/impossible-de-faire-autrement-la-police-intervient-pour-debloquer-les-facs_8307552.html",
-   "summary": "\"Impossible de faire autrement\" : la police intervient pour débloquer les facs",
-   "image": "https://www.franceinfo.fr/pictures/AA1ONdaMsipMvSvb-7WmdT7XnQY/0x0:1920x1080/432x243/filters:format(jpg)/2026/11/30/6b0ddb0130b0a699504272.jpg",
+   "title": "\"On parle quand même de commercialiser des victimes\" : enquête sur les photos de mineures sexualisées qui circulent encore dans les maisons de vente 1 décembre 5:13 vidéo 5 minutes 13",
+   "link": "https://www.franceinfo.fr/societe/pedocriminalite/on-parle-quand-meme-de-commercialiser-des-victimes-enquete-sur-les-photos-de-mineures-sexualisees-qui-circulent-encore-dans-les-maisons-de-vente_8310042.html",
+   "summary": "\"On parle quand même de commercialiser des victimes\" : enquête sur les photos de mineures sexualisées qui circulent encore dans les maisons de vente",
+   "image": "https://www.franceinfo.fr/pictures/s180gm5QotP52Ht0iGpvaKwkDsE/147x0:1277x636/432x243/filters:format(jpg)/2026/12/01/6b0f317e4de23983432849.jpg",
    "date": null,
-   "pubdate": "2026-12-01T05:51:11.629039+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": "L'ancien instituteur d'une école catholique de Bordeaux jugé pour viols et agressions sexuelles sur mineurs 30 novembre 2:12 vidéo 2 minutes 12",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/l-ancien-instituteur-d-une-ecole-catholique-de-bordeaux-juge-pour-viols-et-agressions-sexuelles-sur-mineurs_8307528.html",
-   "summary": "L'ancien instituteur d'une école catholique de Bordeaux jugé pour viols et agressions sexuelles sur mineurs",
-   "image": "https://www.franceinfo.fr/pictures/huNnVmBcgiZYCFWnVtgo2-38Ups/0x0:1920x1080/432x243/filters:format(jpg)/2026/11/30/6b0dd655c0d35583911671.jpg",
+   "title": "La Cour des comptes déplore un système carcéral \"en surchauffe\" face à la surpopulation des prisons 1 décembre",
+   "link": "https://www.franceinfo.fr/societe/prisons/la-cour-des-comptes-deplore-un-systeme-carceral-en-surchauffe-face-a-la-surpopulation-des-prisons_8310105.html",
+   "summary": "La Cour des comptes déplore un système carcéral \"en surchauffe\" face à la surpopulation des prisons",
+   "image": "https://www.franceinfo.fr/pictures/3owY3rJeKkp408fvsMSt7UcMyxs/0x0:1024x576/432x243/filters:format(jpg)/2026/12/01/6b0f3b2cb3f11195562007.jpg",
    "date": null,
-   "pubdate": "2026-12-01T05:51:11.629039+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": "Nicolas Sarkozy condamné en appel à 5 ans de prison ferme 30 novembre 2:18 vidéo 2 minutes 18",
-   "link": "https://www.franceinfo.fr/societe/affaire/les-affaires-sarkozy/nicolas-sarkozy-condamne-en-appel-a-5-ans-de-prison-ferme_8307543.html",
-   "summary": "Nicolas Sarkozy condamné en appel à 5 ans de prison ferme",
-   "image": "https://www.franceinfo.fr/pictures/Cf_09WImf9TVO00gWw4RIs2Utak/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/11/30/6b0dd751988d7604434744.jpg",
+   "title": "Hausse du Smic : que font nos voisins européens en matière de salaire minimum ? 1 décembre 1:21 vidéo 1 minute 21",
+   "link": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/hausse-du-smic-que-font-nos-voisins-europeens-en-matiere-de-salaire-minimum_8310108.html",
+   "summary": "Hausse du Smic : que font nos voisins européens en matière de salaire minimum ?",
+   "image": "https://www.franceinfo.fr/pictures/MOzKmTCOIMy9Eqiqc66pbDgnl4g/0x32:1172x692/432x243/filters:format(jpg)/2026/12/01/6b0f3a589133f729543956.jpg",
    "date": null,
-   "pubdate": "2026-12-01T05:51:11.629039+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": "Le numéro d'urgence \"119 enfance en danger\" compliqué à joindre en raison du manque de professionnels 30 novembre 1:04 vidéo 1 minute 4",
-   "link": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/le-numero-d-urgence-119-enfance-en-danger-complique-a-joindre-en-raison-du-manque-de-professionnels_8307324.html",
-   "summary": "Le numéro d'urgence \"119 enfance en danger\" compliqué à joindre en raison du manque de professionnels",
-   "image": "https://www.franceinfo.fr/pictures/JZRCASipGl7RjEjOxCE9h8Zzkc8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/11/30/6b0dab0130742180039856.jpg",
+   "title": "Incendies, tags, vandalisme… Des sites chrétiens attaqués par des colons israéliens en Cisjordanie occupée 1 décembre 2:04 vidéo 2 minutes 4",
+   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/incendies-tags-vandalisme-des-sites-chretiens-attaques-par-des-colons-israeliens-en-cisjordanie-occupee_8310003.html",
+   "summary": "Incendies, tags, vandalisme… Des sites chrétiens attaqués par des colons israéliens en Cisjordanie occupée",
+   "image": "https://www.franceinfo.fr/pictures/Iaxm_aDB8BmJ3c4ttTzZjI7Oy6o/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/01/6b0f2f75a027c239340692.jpg",
    "date": null,
-   "pubdate": "2026-12-01T05:51:11.629039+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": "Des adolescentes découvrent des photos d'elles dénudées sur un groupe de la plateforme de conversation Discord 30 novembre 1:08 vidéo 1 minute 8",
-   "link": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/des-adolescentes-decouvrent-des-photos-d-elles-denudees-sur-un-groupe-de-la-plateforme-de-conversation-discord_8307315.html",
-   "summary": "Des adolescentes découvrent des photos d'elles dénudées sur un groupe de la plateforme de conversation Discord",
-   "image": "https://www.franceinfo.fr/pictures/IghTALR1jOgRRXhY8mmATwrNPNI/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/11/30/6b0da911b886e830061977.jpg",
+   "title": "Sécurité routière : les bons gestes à adopter si votre véhicule finit dans l’eau 1 décembre 2:27 vidéo 2 minutes 27",
+   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/securite-routiere-les-bons-gestes-a-adopter-si-votre-vehicule-finit-dans-l-eau_8310024.html",
+   "summary": "Sécurité routière : les bons gestes à adopter si votre véhicule finit dans l’eau",
+   "image": "https://www.franceinfo.fr/pictures/V3_ZnBhH3z5c8ptW82fk2zasuA8/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/01/6b0f268bda43f814307072.jpg",
    "date": null,
-   "pubdate": "2026-12-01T05:51:11.629039+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": "L'ex-instituteur d'une école catholique jugé pour viols 30 novembre 2:12 vidéo 2 minutes 12",
-   "link": "https://www.franceinfo.fr/faits-divers/justice-proces/l-ex-instituteur-d-une-ecole-catholique-juge-pour-viols_8307168.html",
-   "summary": "L'ex-instituteur d'une école catholique jugé pour viols",
-   "image": "https://www.franceinfo.fr/pictures/ujJHim4E7lchY1dG3l2-1kTrczo/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/11/30/6b0d9969ddb25492844062.jpg",
+   "title": "Le nombre de personnes pauvres en France a bondi de près de 50% en 20 ans pour atteindre 5,6 millions 1 décembre",
+   "link": "https://www.franceinfo.fr/societe/pauvrete/le-nombre-de-personnes-pauvres-en-france-a-bondi-de-pres-de-50-en-20-ans-pour-atteindre-5-6-millions_8309970.html",
+   "summary": "Le nombre de personnes pauvres en France a bondi de près de 50% en 20 ans pour atteindre 5,6 millions",
+   "image": "https://www.franceinfo.fr/pictures/WNIY1ZCiek5TsqeUGtvg4yVxksY/0x106:1024x682/432x243/filters:format(jpg)/2026/12/01/6b0f1868be34b627144715.jpg",
    "date": null,
-   "pubdate": "2026-12-01T05:51:11.629039+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": "Manifestations, transports, écoles… A quoi faut-il s'attendre pour la mobilisation du mardi 1er décembre ? 30 novembre",
-   "link": "https://www.franceinfo.fr/economie/pouvoir-achat/manifestations-transports-ecoles-a-quoi-faut-il-s-attendre-pour-la-mobilisation-du-mardi-1er-decembre_8306931.html",
-   "summary": "Manifestations, transports, écoles… A quoi faut-il s'attendre pour la mobilisation du mardi 1er décembre ?",
-   "image": "https://www.franceinfo.fr/pictures/8pZtITp_OhlDzj5er8toMAoBbNM/0x249:4790x2943/432x243/filters:format(jpg)/2026/11/30/6b0d76269ac8b178908166.jpg",
+   "title": "Un mort par semaine dans une voiture immergée : la Sécurité routière dévoile les gestes qui sauvent 1 décembre",
+   "link": "https://www.franceinfo.fr/societe/securite-routiere/un-mort-par-semaine-dans-une-voiture-immergee-la-securite-routiere-devoile-les-gestes-qui-sauvent_8309919.html",
+   "summary": "Un mort par semaine dans une voiture immergée : la Sécurité routière dévoile les gestes qui sauvent",
+   "image": "https://www.franceinfo.fr/pictures/T1ZwfIIxykLdB_Y_WSK0_Cjhmbs/0x0:1600x900/432x243/filters:format(jpg)/2026/12/01/6b0f09d62412f569671676.jpg",
    "date": null,
-   "pubdate": "2026-12-01T05:51:11.629039+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": "Les machines qui transforment les pièces jaunes en bons d'achat font recette dans les supermarchés 30 novembre 1:59 vidéo 1 minute 59",
-   "link": "https://www.franceinfo.fr/economie/votre-argent/en-france-600-millions-d-euros-de-petite-monnaie-dormiraient-dans-nos-poches-les-machines-qui-transforment-ces-pieces-en-bons-d-achat-font-recette-dans-les-supermarches_8307075.html",
-   "summary": "Les machines qui transforment les pièces jaunes en bons d'achat font recette dans les supermarchés",
-   "image": "https://www.franceinfo.fr/pictures/Cu9sJj-pVAtSIuSXwLlG_fTNE5k/0x1:1192x671/432x243/filters:format(jpg)/2026/11/30/6b0d8dda20fa8378036808.jpg",
+   "title": "Près d'un jeune sur cinq avait déjà manifesté avant le dernier mouvement des lycéens et étudiants, révèle le CNRS 1 décembre",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/pres-d-un-jeune-sur-cinq-avait-deja-manifeste-avant-le-dernier-mouvement-des-lyceens-et-etudiants-revele-le-cnrs_8309907.html",
+   "summary": "Près d'un jeune sur cinq avait déjà manifesté avant le dernier mouvement des lycéens et étudiants, révèle le CNRS",
+   "image": "https://www.franceinfo.fr/pictures/kkLyGFDg3VvFQGE9IfAAYJaFGu4/0x364:5568x3496/432x243/filters:format(jpg)/2026/10/06/6ac4d2420eeb4577071470.jpg",
    "date": null,
-   "pubdate": "2026-12-01T05:51:11.629039+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": ": Reportage \"Vox, c'est juste un Parti populaire avec un peu plus de poigne !\" : l'extrême droite séduit une partie de la jeunesse espagnole 30 novembre : Reportage",
-   "link": "https://www.franceinfo.fr/monde/espagne/reportage-vox-c-est-juste-un-parti-populaire-avec-un-peu-plus-de-poigne-l-extreme-droite-seduit-une-partie-de-la-jeunesse-espagnole_8306982.html",
-   "summary": "\"Vox, c'est juste un Parti populaire avec un peu plus de poigne !\" : l'extrême droite séduit une partie de la jeunesse espagnole",
-   "image": "https://www.franceinfo.fr/pictures/r75c6jVDFOEGrFcdgzYjr5xRNPU/0x282:5424x3333/432x243/filters:format(jpg)/2026/11/30/6b0d832b9a297772035620.jpg",
+   "title": "L'Assemblée adopte en première lecture une majoration des pensions alimentaires en cas de non-respect du droit de visite 1 décembre",
+   "link": "https://www.franceinfo.fr/societe/l-assemblee-adopte-en-premiere-lecture-une-majoration-des-pensions-alimentaires-en-cas-de-non-respect-du-droit-de-visite_8309763.html",
+   "summary": "L'Assemblée adopte en première lecture une majoration des pensions alimentaires en cas de non-respect du droit de visite",
+   "image": "https://www.franceinfo.fr/pictures/S4sH1CFa5zd3wotdjpv_CGH39aw/0x0:4496x2529/432x243/filters:format(jpg)/2026/12/01/6b0ef7080b885640113810.jpg",
    "date": null,
-   "pubdate": "2026-12-01T05:51:11.629039+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": "Environ 10% des établissements sont perturbés lundi matin par la mobilisation étudiante, annonce le ministre de l'Enseignement supérieur Face aux fermetures administratives et aux blocages de bâtiments, Philippe Baptiste réaffirme que l'intervention des forces de l'ordre est désormais prioritaire tout en assurant que sa porte reste ouverte aux négociations. 30 novembre",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/environ-10-des-etablissements-sont-perturbes-lundi-matin-par-la-mobilisation-etudiante-annonce-le-ministre-de-l-enseignement-superieur_8306991.html",
-   "summary": "Environ 10% des établissements sont perturbés lundi matin par la mobilisation étudiante, annonce le ministre de l'Enseignement supérieur",
-   "image": "https://www.franceinfo.fr/pictures/UzPQh8FZaMHaD1r0MKUdcDvW_hU/0x0:1024x576/432x243/filters:format(jpg)/2026/10/30/6ae4b7e5c88d9464020279.jpg",
+   "title": "Nos jours heureux 5 contenus",
+   "link": "https://www.franceinfo.fr/societe/nos-jours-heureux/",
+   "summary": "",
+   "image": "https://www.franceinfo.fr/pictures/70hxXkCD_HnVl93vv3dfs138KJQ/432x297/filters:format(jpg)/2026/07/30/6a6b142e19c9c745704318.jpg",
    "date": null,
-   "pubdate": "2026-11-30T13:54:03.839187+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": "Une \"minorité\" d'établissements scolaires a mis en place le questionnaire sur les violences sexistes et sexuelles, selon les syndicats Les syndicats estiment que \"les conditions ne sont pas réunies\" partout pour une bonne mise en place du dispositif et demande sa suspension. 30 novembre",
-   "link": "https://www.franceinfo.fr/societe/harcelement-sexuel/une-minorite-d-etablissements-scolaires-a-mis-en-place-le-questionnaire-sur-les-violences-sexistes-et-sexuelles-selon-les-syndicats_8306853.html",
-   "summary": "Une \"minorité\" d'établissements scolaires a mis en place le questionnaire sur les violences sexistes et sexuelles, selon les syndicats",
-   "image": "https://www.franceinfo.fr/pictures/tqvnT-sM6GpC1a_PH3LjIozYyS0/0x0:1200x675/432x243/filters:format(jpg)/2026/11/30/6b0d5da9151a7087077827.jpg",
+   "title": "Comprendre les débats sur la fin de vie 15 contenus",
+   "link": "https://www.franceinfo.fr/societe/euthanasie/comprendre-les-debats-sur-la-fin-de-vie/",
+   "summary": "",
+   "image": "https://www.franceinfo.fr/pictures/gZwL6mlJ39yMRDzurzn4EQx_sgw/432x297/filters:format(jpg)/2025/05/27/illustration-aide-a-mourir-68357ca797624128014806.jpg",
    "date": null,
-   "pubdate": "2026-11-30T13:54:03.839187+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": "Des lycéens signent une tribune pour demander le droit de vote à 16 ans afin de \"renouer le lien entre les jeunes et la démocratie\" Le signataires estiment que le mouvement lycéen a montré que les plus jeunes étaient bien politisés et qu'ils méritent donc de pouvoir donner leur avis. 30 novembre",
-   "link": "https://www.franceinfo.fr/politique/des-lyceens-signent-une-tribune-pour-demander-le-droit-de-vote-a-16-ans-afin-de-renouer-le-lien-entre-les-jeunes-et-la-democratie_8306796.html",
-   "summary": "Des lycéens signent une tribune pour demander le droit de vote à 16 ans afin de \"renouer le lien entre les jeunes et la démocratie\"",
-   "image": "https://www.franceinfo.fr/pictures/KWAuWyg4lJRjm0goZZBoBs_KUgw/432x243/filters:format(jpg)/2026/10/19/6ad6002772ecf164915349.jpg",
+   "title": "Pourquoi Nicolas Sarkozy, Claude Guéant et Brice Hortefeux sont condamnés à verser 5 millions d'euros à l'Etat libyen et des dommages et intérêts aux autres parties civiles La cour d'appel de Paris a considéré que le régime libyen qui a succédé à Mouammar Kadhafi \"était légitime à demander des comptes\". Elle a aussi condamné l'ex-chef de l'Etat et ses anciens collaborateurs à verser 7 000 euros à chaque proche de victime de l'attentat du DC-10. 1 décembre",
+   "link": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/pourquoi-nicolas-sarkozy-claude-gueant-et-brice-hortefeux-sont-condamnes-a-verser-5-millions-d-euros-a-l-etat-libyen-et-des-dommages-et-interets-aux-autres-parties-civiles_8308287.html",
+   "summary": "Pourquoi Nicolas Sarkozy, Claude Guéant et Brice Hortefeux sont condamnés à verser 5 millions d'euros à l'Etat libyen et des dommages et intérêts aux autres parties civiles",
+   "image": "https://www.franceinfo.fr/pictures/UshlyldBOo4u6r1W89pfz1fh2zs/0x53:1024x629/432x243/filters:format(jpg)/2026/12/01/6b0eda6ccba75000488882.jpg",
    "date": null,
-   "pubdate": "2026-11-30T13:54:03.839187+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": "\"Blasphème\" : un curé américain appelle à boycotter Netflix à cause de la série \"The Body\" Pétition à 250 000 signatures, homélie enflammée, appels au boycott... \"The Body\", le nouveau carton de Netflix, déchaîne la colère des catholiques conservateurs américains. Une polémique qui pourrait bien profiter à la plateforme. 30 novembre 2:35 audio 2 minutes 35",
-   "link": "https://www.franceinfo.fr/replay-radio/l-il-de-constance/blaspheme-un-cure-americain-appelle-a-boycotter-netflix-a-cause-de-la-serie-the-body_8284058.html",
-   "summary": "\"Blasphème\" : un curé américain appelle à boycotter Netflix à cause de la série \"The Body\"",
-   "image": "https://www.franceinfo.fr/pictures/YZJLpFkrq8HqqrNx7cAkX430514/0x47:1080x655/432x243/filters:format(jpg)/2026/11/30/6b0d23b9e7e0b566996046.jpeg",
+   "title": ": Reportage \"Aujourd'hui, on veut envoyer un signal : on est prêts\" : face à la menace russe, l'Estonie forme ses lycéens au pilotage de drones En Estonie, apprendre à piloter un drone est désormais une matière qui s'enseigne au lycée. Voire à l'école ! Le plus petit des pays baltes veut à la fois renforcer sa défense face à la menace russe et s'adapter aux nouvelles technologies. 1 décembre : Reportage",
+   "link": "https://www.franceinfo.fr/societe/armee-securite-defense/reportage-aujourd-hui-on-veut-envoyer-un-signal-on-est-prets-face-a-la-menace-russe-l-estonie-forme-ses-lyceens-au-pilotage-de-drones_8309628.html",
+   "summary": "\"Aujourd'hui, on veut envoyer un signal : on est prêts\" : face à la menace russe, l'Estonie forme ses lycéens au pilotage de drones",
+   "image": "https://www.franceinfo.fr/pictures/YQtu09Acfog_rD-Jh9kFc_aDxHQ/0x103:889x604/432x243/filters:format(jpg)/2026/12/01/6b0ee7298cc12085106000.jpg",
    "date": null,
-   "pubdate": "2026-11-30T13:54:03.839187+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": "Un couple placé en garde à vue après un assassinat dans le Doubs, sur fond de trafic de drogue L'auteur des coups de feux et la victime ont déjà été condamnés pour trafic de stupéfiants. 30 novembre",
-   "link": "https://www.franceinfo.fr/faits-divers/un-couple-place-en-garde-a-vue-apres-un-assassinat-dans-le-doubs-sur-fond-de-trafic-de-drogue_8306571.html",
-   "summary": "Un couple placé en garde à vue après un assassinat dans le Doubs, sur fond de trafic de drogue",
-   "image": "https://www.franceinfo.fr/pictures/d6qksYzHtZb1jNzelpKZEodOoAI/0x62:1200x737/432x243/filters:format(jpg)/2026/11/30/6b0d3906e742d136408006.jpg",
+   "title": "Un Français de 21 ans, accusé d'avoir tué son ex-compagne, est emprisonné aux États-Unis et risque la peine de mort Terry, originaire de Haute-Savoie, est soupçonné d'avoir poignardé à mort Lauren, 22 ans, à Omaha dans le Nebraska. 1 décembre",
+   "link": "https://www.franceinfo.fr/monde/usa/un-francais-de-21-ans-accuse-d-avoir-tue-son-ex-compagne-est-emprisonne-aux-etats-unis-et-risque-la-peine-de-mort_8309541.html",
+   "summary": "Un Français de 21 ans, accusé d'avoir tué son ex-compagne, est emprisonné aux États-Unis et risque la peine de mort",
+   "image": "https://www.franceinfo.fr/pictures/xSCkZz1lGKc8Ir_LjWrYQ-zrjFs/0x0:768x432/432x243/filters:format(jpg)/2026/12/01/6b0ec541832e5174481882.jpg",
    "date": null,
-   "pubdate": "2026-11-30T13:54:03.839187+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": ": Reportage \"On est dans les clous !\" : les communes obligées de supprimer toutes les places de stationnement situées avant un passage piéton Les municipalités ont encore jusqu'au 31 décembre pour supprimer chaque place avant un passage piéton, afin de dégager la vue et d'éviter des accidents. Alors que Paris est en retard, Lille assure avoir presque terminé ce vaste chantier. 30 novembre : Reportage",
-   "link": "https://www.franceinfo.fr/societe/securite-routiere/reportage-on-est-dans-les-clous-les-communes-obligees-de-supprimer-toutes-les-places-de-stationnement-situees-avant-un-passage-pieton_8306508.html",
-   "summary": "\"On est dans les clous !\" : les communes obligées de supprimer toutes les places de stationnement situées avant un passage piéton",
-   "image": "https://www.franceinfo.fr/pictures/8dSTZZjv4ARwEaLbnaDJrXEuiBU/0x369:7086x4354/432x243/filters:format(jpg)/2026/11/30/6b0d219f6f032908635647.jpg",
+   "title": "Le maire de Béziers, Robert Ménard, condamné à 10 000 euros d'amende et un an d'inéligibilité pour avoir refusé de célébrer le mariage d'un étranger sous OQTF L'élu a assuré qu'il allait faire appel, se disant \"sidéré\" par la décision prononcée mardi par le tribunal correctionnel. La peine d'inéligibilité n'étant pas assortie d'une exécution provisoire, Robert Ménard peut rester maire dans l'immédiat. 1 décembre",
+   "link": "https://www.franceinfo.fr/faits-divers/justice-proces/le-maire-de-beziers-robert-menard-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-etranger-sous-obligation-de-quitter-le-territoire_8309523.html",
+   "summary": "Le maire de Béziers, Robert Ménard, condamné à 10 000 euros d'amende et un an d'inéligibilité pour avoir refusé de célébrer le mariage d'un étranger sous OQTF",
+   "image": "https://www.franceinfo.fr/pictures/QEUd_wqY7bFSAi64CQsAdT_lrAU/0x0:1200x675/432x243/filters:format(jpg)/2026/12/01/6b0ec29865d09716312152.jpg",
    "date": null,
-   "pubdate": "2026-11-30T13:54:03.839187+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": "Ça n'est pas \"une vendetta\" contre Edouard Philippe, estime la lanceuse d'alerte dans l'affaire de détournement de fonds publics au Havre Cornélia Findeisen, lanceuse d'alerte dans l'affaire qui implique Édouard Philippe pour favoritisme, prise illégale d'intérêt et détournement de fonds publics, estime que l'ex-Premier ministre s'attaque à sa personne pour éviter de parler du fond. 30 novembre",
-   "link": "https://www.franceinfo.fr/politique/edouard-philippe/ca-n-est-pas-une-vendetta-contre-edouard-philippe-estime-la-lanceuse-d-alerte-dans-l-affaire-de-detournement-de-fonds-publics-au-havre_8306610.html",
-   "summary": "Ça n'est pas \"une vendetta\" contre Edouard Philippe, estime la lanceuse d'alerte dans l'affaire de détournement de fonds publics au Havre",
-   "image": "https://www.franceinfo.fr/pictures/IibryFfudq-lsIw4GjHynPYxcjw/0x53:1024x629/432x243/filters:format(jpg)/2026/11/25/6b06917f7b9b1409339591.jpg",
+   "title": "Le nombre de femmes impliquées dans des violences criminelles en hausse de plus de 20% en France depuis 2020 Selon le renseignement criminel, les femmes sont non seulement plus nombreuses à s'impliquer dans la criminalité organisée mais leur rôle devient aussi de plus en plus important. 1 décembre",
+   "link": "https://www.franceinfo.fr/societe/justice/le-nombre-de-femmes-impliquees-dans-des-violences-criminelles-en-hausse-de-plus-de-20-en-france-depuis-2020_8308296.html",
+   "summary": "Le nombre de femmes impliquées dans des violences criminelles en hausse de plus de 20% en France depuis 2020",
+   "image": "https://www.franceinfo.fr/pictures/R3J7ICZy1SdYRBbJmk11azeNi3Q/0x172:3798x2308/432x243/filters:format(jpg)/2026/11/26/6b07c7d2aa62e344678335.jpg",
    "date": null,
-   "pubdate": "2026-11-30T13:54:03.839187+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": "Après plus d'un an d'enquête sur des accusations d'agressions sexuelles au sein d'un établissement scolaire catholique privé de Moselle, l'enquête classée sans suite L'un des mis en cause est mort en 2021, ce qui empêche toute action publique contre lui. Dans cette enquête, dix personnes ont témoigné auprès de la justice. 30 novembre",
-   "link": "https://www.franceinfo.fr/societe/harcelement-sexuel/apres-plus-d-un-an-d-enquete-sur-des-accusations-d-agressions-sexuelles-au-sein-d-un-etablissement-scolaire-catholique-prive-de-moselle-l-enquete-classee-sans-suite_8306538.html",
-   "summary": "Après plus d'un an d'enquête sur des accusations d'agressions sexuelles au sein d'un établissement scolaire catholique privé de Moselle, l'enquête classée sans suite",
-   "image": "https://www.franceinfo.fr/pictures/D5TT6MGczNmWePAZwFsHOqrtJ4o/0x378:4032x2646/432x243/filters:format(jpg)/2025/06/03/maxradiofr031684-683e2257da6e1857890134.jpg",
+   "title": ": Reportage \"Il y a eu de la panique\" : après des incidents violents, certains lycées peinent à retrouver un fonctionnement normal Le lycée Honoré-de-Balzac de Mitry-Mory, en Seine-et-Marne, a notamment subi des tirs de mortier au sein de l'établissement à plusieurs reprises, en octobre et novembre. 1 décembre : Reportage",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/il-y-a-eu-de-la-panique-apres-des-incidents-violents-certains-lycees-peinent-a-retrouver-un-fonctionnement-normal_8308218.html",
+   "summary": "\"Il y a eu de la panique\" : après des incidents violents, certains lycées peinent à retrouver un fonctionnement normal",
+   "image": "https://www.franceinfo.fr/pictures/SSuDLMl3PXfR9PA5lv1-Ob_ZEIc/0x0:1024x575/432x243/filters:format(jpg)/2025/02/25/000-1654or-67bd9aea9a237291980895.jpg",
    "date": null,
-   "pubdate": "2026-11-30T13:54:03.839187+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": "Les informés du matin du lundi 30 novembre 2026 Les informés débattent de l'actualité autour d'Agathe Lambret et Renaud Dély. 30 novembre 20:05 audio 20 minutes 5",
-   "link": "https://www.franceinfo.fr/replay-radio/les-informes-du-matin/les-informes-du-matin-du-lundi-30-novembre-2026_8284046.html",
-   "summary": "Les informés du matin du lundi 30 novembre 2026",
-   "image": "https://www.franceinfo.fr/pictures/TKWb09bmk3TJazMzKgqtt36pV4Q/0x292:5616x3451/432x243/filters:format(jpg)/2026/07/08/6a4e52a5b634b233317025.jpg",
-   "date": "2026-11-30T11:00:00+00:00",
-   "pubdate": "2026-11-30T11:00:00+00:00"
+   "title": "L'IA, un danger cognitif pour les élèves, selon des écoles américaines Quasiment tous les élèves américains sont désormais équipés d’un Chromebook, l’ordinateur à bas prix conçu par Google. Pour les encourager à réfléchir par eux-mêmes, des écoles de Los Angeles ont tout simplement fait désactiver l'option \"aperçu IA\" du moteur de recherche, contre l'avis de Google. 1 décembre 2:26 audio 2 minutes 26",
+   "link": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/l-ia-un-danger-cognitif-pour-les-eleves-selon-des-ecoles-americaines_8285639.html",
+   "summary": "L'IA, un danger cognitif pour les élèves, selon des écoles américaines",
+   "image": "https://www.franceinfo.fr/pictures/nJfLKuxKliyYkBIXvMrrIdPnUvg/0x0:961x540/432x243/filters:format(jpg)/2026/12/01/6b0e9ebe0bb18937855683.png",
+   "date": null,
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": "\"J'appréhende de le revoir, la dernière fois j'avais des yeux d'enfant\" : à Bordeaux, d'anciennes élèves se préparent au procès de leur instituteur jugé pour viols et agressions sexuelles Le procès de Gilles Delignac, ex-professeur à l'école catholique Saint-Genès, débute lundi devant la cour criminelle de Bordeaux. Franceinfo a rencontré des victimes et leurs proches dans cette affaire révélée en 2023 lors d'une sortie scolaire. 29 novembre",
-   "link": "https://www.franceinfo.fr/societe/pedocriminalite/temoignages-j-apprehende-de-le-revoir-la-derniere-fois-j-avais-des-yeux-d-enfant-a-bordeaux-d-anciennes-eleves-se-preparent-au-proces-de-leur-instituteur-juge-pour-viols-et-agressions-sexuelles_8304687.html",
-   "summary": "\"J'appréhende de le revoir, la dernière fois j'avais des yeux d'enfant\" : à Bordeaux, d'anciennes élèves se préparent au procès de leur instituteur jugé pour viols et agressions sexuelles",
-   "image": "https://www.franceinfo.fr/pictures/SjtE91kiRVEiELc6ikZ92nqiAIc/0x570:5472x3648/432x243/filters:format(jpg)/2026/11/28/6b0af018d78df844422130.jpg",
+   "title": "\"Vous faites encore ça !\" : comment le \"hook\", ce gimmick de TikTok, a empoisonné nos films, nos romans et nos chansons Né sur les réseaux sociaux pour empêcher l'internaute de faire défiler, le \"hook\", cette accroche choc des premières secondes, s'impose désormais partout. Cinéma, romance, musique... Dans un monde où tout le monde se bat pour notre attention, les créateurs s'adaptent. 1 décembre 2:25 audio 2 minutes 25",
+   "link": "https://www.franceinfo.fr/replay-radio/l-il-de-constance/vous-faites-encore-ca-comment-le-hook-ce-gimmick-de-tiktok-a-empoisonne-nos-films-nos-romans-et-nos-chansons_8285669.html",
+   "summary": "\"Vous faites encore ça !\" : comment le \"hook\", ce gimmick de TikTok, a empoisonné nos films, nos romans et nos chansons",
+   "image": "https://www.franceinfo.fr/pictures/-EacN2Vqv1L9HHmQRD-abjR2V7c/0x340:6545x4022/432x243/filters:format(jpg)/2026/05/21/6a0f174590b87156344601.jpg",
    "date": null,
-   "pubdate": "2026-11-29T17:56:24.173889+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": "Le collectif Nous vivrons porte plainte contre le service d'ordre de la CGT après des heurts lors d'une manifestation féministe Le collectif de lutte contre l'antisémitisme souhaitait participer au rassemblement contre les violences faites aux femmes, samedi, à Paris, malgré l'opposition des organisateurs. 29 novembre",
-   "link": "https://www.franceinfo.fr/societe/le-collectif-nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt-apres-des-heurts-en-manifestation_8305887.html",
-   "summary": "Le collectif Nous vivrons porte plainte contre le service d'ordre de la CGT après des heurts lors d'une manifestation féministe",
-   "image": "https://www.franceinfo.fr/pictures/fFTE_flzhuIhmUncl7SGGhbXiEQ/0x390:7500x4609/432x243/filters:format(jpg)/2026/11/29/6b0c4532834fb043753360.jpg",
+   "title": "\"Un élu derrière chaque livreur\" : la mairie de Paris parraine 43 livreurs sans papiers pour les soutenir dans leurs démarches administratives Certains de ces travailleurs estiment que leurs conditions de travail s'apparentent à de \"l'esclavage\". 1 décembre",
+   "link": "https://www.franceinfo.fr/societe/un-elu-derriere-chaque-livreur-la-mairie-de-paris-parraine-43-livreurs-sans-papiers-pour-les-soutenir-dans-leurs-demarches-administratives_8308236.html",
+   "summary": "\"Un élu derrière chaque livreur\" : la mairie de Paris parraine 43 livreurs sans papiers pour les soutenir dans leurs démarches administratives",
+   "image": "https://www.franceinfo.fr/pictures/DH0RdY_kQZzeS7cPLLP3DoKQL88/0x62:1200x737/432x243/filters:format(jpg)/2026/12/01/6b0e8ac87390e964379927.jpg",
    "date": null,
-   "pubdate": "2026-11-29T17:56:24.173889+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": "IA : si on parlait plutôt de \"communication artificielle\" ? Ne dites plus \"intelligence artificielle\" mais \"communication artificielle\". C’est la proposition de la sociologue italienne Elena Esposito. Elle vient de recevoir le prestigieux prix Balzan. (Rendez-vous en partenariat avec le magazine \"Sciences et Avenir\") 29 novembre 3:02 audio 3 minutes 2",
-   "link": "https://www.franceinfo.fr/replay-radio/nouveau-monde/ia-si-on-parlait-plutot-de-communication-artificielle_8250541.html",
-   "summary": "IA : si on parlait plutôt de \"communication artificielle\" ?",
-   "image": "https://www.franceinfo.fr/pictures/IreTL7fI_SJ6wvWAWg3r0Bv3A10/0x110:2121x1303/432x243/filters:format(jpg)/2026/11/28/6b0aad3500f8d374842127.jpg",
+   "title": "\"C'est dur pour le pays et pour son image à l'international\", réagit Jean-Noël Barrot après la condamnation de Nicolas Sarkozy L'ancien président de la République a été condamné pour association de malfaiteurs et relaxé de trois autres délits, dans le cadre de l'affaire du financement libyen de sa campagne de 2007. 1 décembre",
+   "link": "https://www.franceinfo.fr/societe/affaire/les-affaires-sarkozy/c-est-dur-pour-le-pays-et-pour-son-image-a-l-international-reagit-jean-noel-barrot-apres-la-condamnation-de-nicolas-sarkozy_8308224.html",
+   "summary": "\"C'est dur pour le pays et pour son image à l'international\", réagit Jean-Noël Barrot après la condamnation de Nicolas Sarkozy",
+   "image": "https://www.franceinfo.fr/pictures/t9NsNrFctkY5Bspgt51aCRwWSXg/149x0:1124x548/432x243/filters:format(jpg)/2026/12/01/6b0e7f4f1fee8179778987.jpg",
    "date": null,
-   "pubdate": "2026-11-29T17:56:24.173889+00:00"
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
+  },
+  {
+   "title": ": Vrai ou faux Les immigrés arrivant en France sont-ils \"en moyenne plus diplômés que la population française\" ? La présidente de France Terre d'Asile, Najat Vallaud-Belkacem, a affirmé que \"52%\" des immigrés venant sur le territoire français étaient diplômés de l'enseignement supérieur, alors que la moyenne française se situe à \"48%\", selon elle. Vrai ou Faux ? 1 décembre : Vrai ou faux 1:57 audio 1 minute 57",
+   "link": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-les-immigres-arrivant-en-france-sont-ils-en-moyenne-plus-diplomes-que-la-population-francaise_8285675.html",
+   "summary": "Les immigrés arrivant en France sont-ils \"en moyenne plus diplômés que la population française\" ?",
+   "image": "https://www.franceinfo.fr/pictures/0-WDcfjOkW3L4k7hiqnbhg1G7AI/0x221:4252x2613/432x243/filters:format(jpg)/2026/12/01/6b0e77585d3cb909501061.jpg",
+   "date": null,
+   "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
    "title": "De l'Espagne à l'Albanie en passant par la France, une jeunesse européenne unie par des causes communes descend dans la rue 9:00 article 9 minutes",
