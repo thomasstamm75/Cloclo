@@ -5,8 +5,15 @@
     <link>https://www.radiofrance.fr/franceculture/podcasts/le-temps-du-debat</link>
     <description>Flux fabriqué par Cloclo à partir de https://www.radiofrance.fr/franceculture/podcasts/le-temps-du-debat</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 02 Dec 2026 02:52:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:33:42 +0000</lastBuildDate>
     <atom:link href="https://thomasstamm75.github.io/Cloclo/france-culture-question-du-soir.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>"Génération maintenant": est-ce que c’était mieux avant ?</title>
+      <link>https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/generation-maintenant-est-ce-que-c-etait-mieux-avant-5838848</link>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/generation-maintenant-est-ce-que-c-etait-mieux-avant-5838848</guid>
+      <pubDate>Wed, 02 Dec 2026 11:00:00 +0000</pubDate>
+      <description>&lt;img src="https://www.radiofrance.fr/pikapi/images/49240b15-6de5-483f-82e8-4f2751e52ca7/2048" alt=""/&gt;&lt;p&gt;Blocages de lycées, manifestations, critiques de Parcoursup : derrière la contestation, un malaise générationnel s’exprime. La jeunesse est-elle plus isolée, plus anxieuse, ou au contraire plus libre et plus engagée que ses aînés ?&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Nvidia : Jensen Huang est-il plus puissant que Donald Trump ?</title>
       <link>https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/nvidia-jensen-huang-est-il-plus-puissant-que-donald-trump-2646283</link>
@@ -125,13 +132,6 @@
       <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/prix-litteraire-qu-est-ce-qu-un-bon-roman-8992280</guid>
       <pubDate>Fri, 06 Nov 2026 23:14:32 +0000</pubDate>
       <description>&lt;img src="https://www.radiofrance.fr/pikapi/images/feaf5183-38f8-4816-aeeb-d49ca768a5b4/2048" alt=""/&gt;&lt;p&gt;À l’heure des grands prix littéraires, nous interrogeons les critères qui fondent la qualité d’une œuvre, le rôle des jurys et des éditeurs, ainsi que l’irruption de l’intelligence artificielle dans l’écriture. Faut-il désormais juger les romans autrement ? On en débat avec nos invités.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Midterms : Trump sous contrôle ou incontrôlable ?</title>
-      <link>https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/midterms-trump-sous-controle-ou-incontrolable-2549983</link>
-      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/midterms-trump-sous-controle-ou-incontrolable-2549983</guid>
-      <pubDate>Wed, 04 Nov 2026 11:00:00 +0000</pubDate>
-      <description>&lt;img src="https://www.radiofrance.fr/pikapi/images/e80d4b34-b994-4bc9-ba97-3f783bcef798/2048" alt=""/&gt;&lt;p&gt;Après la défaite des républicains au Congrès et au Sénat, et la perte de bastions conservateurs historiques, Donald Trump est-il devenu incontrôlable ou, au contraire, davantage sous surveillance ? Entre contre-pouvoirs démocrates et enquêtes parlementaires, le débat est ouvert.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

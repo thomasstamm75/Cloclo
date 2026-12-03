@@ -1,66 +1,150 @@
 {
- "etag": "\"6a604d700e315b2553faa6282a6261d2-gzip\"",
+ "etag": "\"8c05acc489b20cea5588e8a692ba62d9-gzip\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.franceinfo.fr/replay-magazine/france-2/nous-les-europeens/nous-les-europeens-irlande-du-nord-l-amour-au-dela-des-divisions_8275328.html": "2026-11-27T23:30:20.906398+00:00",
-  "https://www.franceinfo.fr/monde/europe/migrants/au-moins-huit-migrants-retrouves-morts-et-six-gravement-blesses-au-large-des-canaries_8303316.html": "2026-11-27T23:30:20.906398+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-compare-la-relation-de-donald-trump-avec-vladimir-poutine-a-une-amitie-avec-hitler-pendant-la-seconde-guerre-mondiale_8303130.html": "2026-11-27T23:30:20.906398+00:00",
-  "https://www.franceinfo.fr/monde/europe/l-universitaire-radomir-saicic-novice-en-politique-designe-candidat-du-mouvement-etudiant-a-la-presidentielle-en-serbie_8303184.html": "2026-11-27T23:30:20.906398+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-ca-facilite-grandement-le-travail-de-nos-soldats-les-robots-de-combat-ukrainiens-deviennent-incontournables-sur-le-front-et-permettent-de-reprendre-du-terrain-aux-russes_8284292.html": "2026-11-27T23:30:20.906398+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-couper-le-robinet-de-petrole-russe-en-mission-avec-les-oiseaux-de-madyar-la-brigade-de-dronistes-ukrainiens-la-plus-pourchassee-par-les-russes_8255023.html": "2026-11-27T23:30:20.906398+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-annonce-l-interception-de-plus-de-1-200-drones-ukrainiens-sur-son-territoire_8304321.html": "2026-11-28T07:57:49.970315+00:00",
-  "https://www.franceinfo.fr/monde/espagne/reportage-les-immigres-sont-instrumentalises-par-les-politiques-en-espagne-le-modele-d-immigration-defendu-par-pedro-sanchez-au-c-ur-de-la-campagne-des-legislatives_8303004.html": "2026-11-28T07:57:49.970315+00:00",
-  "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-un-parti-de-gauche-radicale-approuve-une-collaboration-ponctuelle-avec-l-extreme-droite_8304822.html": "2026-11-28T17:37:17.145788+00:00",
-  "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/la-russie-flirte-de-plus-en-plus-avec-la-limite-l-inquietude-monte-dans-les-regions-orientales-de-l-europe_8281862.html": "2026-11-28T17:37:17.145788+00:00",
-  "https://www.franceinfo.fr/politique/melenchon/a-berlin-jean-luc-melenchon-defend-sa-vision-de-la-relation-franco-allemande-et-repond-aux-accusations-de-germanophobie_8304450.html": "2026-11-28T17:37:17.145788+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/profil-des-soldats-tues-batailles-les-plus-meurtrieres-ce-que-revele-la-gigantesque-fuite-de-donnees-russes-sur-le-bilan-de-la-guerre-en-ukraine_8297457.html": "2026-11-29T07:37:52.293577+00:00",
-  "https://www.franceinfo.fr/monde/europe/georgie/des-dizaines-de-milliers-de-pro-europeens-ont-manifeste-dans-les-rues-de-la-capitale-georgienne_8305638.html": "2026-11-29T17:56:28.438871+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-restreint-la-diffusion-d-informations-sur-l-impact-des-frappes-russes_8305584.html": "2026-11-29T17:56:28.438871+00:00",
   "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/face-a-la-frequence-des-arraisonnements-moscou-opere-le-rapatriement-de-sa-flotte-fantome-sous-pavillon-russe_8250496.html": "2026-11-30T00:24:02.994419+00:00",
   "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/guerre-de-la-patate-pourquoi-les-producteurs-japonais-resistent-a-donald-trump_8284043.html": "2026-11-30T13:54:07.317678+00:00",
   "https://www.franceinfo.fr/replay-radio/le-brief-eco/les-pays-exportateurs-de-petrole-repoussent-la-reorganisation-de-leur-production-de-brut_8284073.html": "2026-11-30T13:54:07.317678+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-crimee-un-veteran-russe-entraine-des-enfants-pour-l-armee-de-moscou_8306997.html": "2026-12-01T05:51:15.150737+00:00",
-  "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/hausse-du-smic-que-font-nos-voisins-europeens-en-matiere-de-salaire-minimum_8310108.html": "2026-12-02T02:51:58.531973+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-frappe-kiev-en-plein-jour_8310048.html": "2026-12-02T02:51:58.531973+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-visee-par-une-attaque-russe-d-ampleur-une-quarantaine-de-missiles-tires-au-moins-cinq-morts-et-54-blesses_8310000.html": "2026-12-02T02:51:58.531973+00:00",
   "https://www.franceinfo.fr/societe/armee-securite-defense/reportage-aujourd-hui-on-veut-envoyer-un-signal-on-est-prets-face-a-la-menace-russe-l-estonie-forme-ses-lyceens-au-pilotage-de-drones_8309628.html": "2026-12-02T02:51:58.531973+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-veut-une-treve-localisee-avec-l-ukraine-pour-effectuer-une-reparation-a-la-centrale-nucleaire-de-zaporijjia_8309493.html": "2026-12-02T02:51:58.531973+00:00",
-  "https://www.franceinfo.fr/elections/la-colere-de-jean-noel-barrot-contre-jean-luc-melenchon_8309427.html": "2026-12-02T02:51:58.531973+00:00",
   "https://www.franceinfo.fr/monde/russie/la-cour-europeenne-des-droits-de-l-homme-condamne-la-russie-pour-la-disparition-d-enfants-ukrainiens-apres-l-annexion-de-la-crimee_8308671.html": "2026-12-02T02:51:58.531973+00:00",
   "https://www.franceinfo.fr/replay-radio/les-informes-du-matin/les-informes-du-matin-du-mardi-01-decembre-2026_8285678.html": "2026-12-01T11:00:00+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/veuillez-rester-en-securite-volodymyr-zelensky-previent-d-une-possible-attaque-russe-de-missiles-sur-kiev-et-d-autres-villes-d-ukraine_8308200.html": "2026-12-02T02:51:58.531973+00:00",
-  "https://www.franceinfo.fr/monde/europe/pourquoi-l-estonie-decide-de-fermer-sa-frontiere-avec-la-russie_8308080.html": "2026-12-02T02:51:58.531973+00:00",
   "https://www.franceinfo.fr/monde/europe/de-l-espagne-a-l-albanie-en-passant-par-la-france-une-jeunesse-europeenne-unie-par-des-causes-communes-descend-dans-la-rue_8290049.html": "2026-12-02T02:51:58.531973+00:00",
-  "https://www.franceinfo.fr/monde/canada/le-premier-ministre-canadien-mark-carney-denonce-l-annulation-de-competitions-sportives-en-raison-de-la-decision-du-canada-de-bannir-les-athletes-russes_8307630.html": "2026-12-02T02:51:58.531973+00:00"
+  "https://www.franceinfo.fr/monde/canada/le-premier-ministre-canadien-mark-carney-denonce-l-annulation-de-competitions-sportives-en-raison-de-la-decision-du-canada-de-bannir-les-athletes-russes_8307630.html": "2026-12-02T02:51:58.531973+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ukraine-au-moins-huit-morts-dans-des-frappes-russes-sur-kiev-et-sa-region_8311692.html": "2026-12-03T02:32:43.228376+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/on-pense-qu-en-parlant-avec-poutine-la-guerre-en-ukraine-s-arretera-aussi-simplement-que-ca-melina-huet-grand-reporter_8311653.html": "2026-12-03T02:32:43.228376+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/huit-morts-dans-des-frappes-russes-a-kiev-et-sa-region-l-ambassade-d-allemagne-endommagee_8311467.html": "2026-12-03T02:32:43.228376+00:00",
+  "https://www.franceinfo.fr/monde/europe/plus-de-30-drones-ukrainiens-ont-viole-l-espace-aerien-estonien-en-2026_8311269.html": "2026-12-03T02:32:43.228376+00:00",
+  "https://www.franceinfo.fr/internet/intelligence-artificielle/un-nouveau-texte-europeen-contre-les-contenus-pornographiques-generes-par-intelligence-artificielle_8310879.html": "2026-12-03T02:32:43.228376+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-secretaire-d-etat-americain-marco-rubio-met-en-garde-contre-un-risque-d-extension-de-la-guerre-en-ukraine-a-d-autres-pays_8310972.html": "2026-12-03T02:32:43.228376+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-russe-sur-une-gare-routiere-a-kharkiv-dans-l-est-de-l-ukraine-fait-au-moins-six-morts-selon-les-autorites-locales_8310813.html": "2026-12-03T02:32:43.228376+00:00",
+  "https://www.franceinfo.fr/monde/russie/la-russie-annonce-avoir-abattu-852-drones-ukrainiens-dans-une-vague-d-attaques-qui-a-fait-trois-morts_8310687.html": "2026-12-03T02:32:43.228376+00:00",
+  "https://www.franceinfo.fr/elections/sur-l-otan-sur-l-ukraine-et-sur-l-europe-je-souscris-a-chaque-mot-de-l-accord-avec-lfi-pour-la-presidentielle-affirme-marine-tondelier_8310681.html": "2026-12-03T02:32:43.228376+00:00",
+  "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/candy-crush-fortnite-ea-sports-fc-bruxelles-veut-mieux-encadrer-nos-depenses-dans-les-jeux-video_8287382.html": "2026-12-03T02:32:43.228376+00:00",
+  "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/temoignages-j-ai-vraiment-cru-que-j-allais-y-rester-le-recit-de-soldats-ukrainiens-qui-ont-survecu-a-l-enfer-de-la-guerre-souterraine_8277137.html": "2026-12-03T02:32:43.228376+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vos-questions-sur-l-effort-de-guerre-de-la-france/": "2026-12-03T02:32:43.228376+00:00",
+  "https://www.franceinfo.fr/replay-radio/le-brief-eco/le-geant-automobile-americain-ford-va-cesser-de-produire-des-voitures-en-allemagne_8287376.html": "2026-12-03T02:32:43.228376+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Hausse du Smic : que font nos voisins européens en matière de salaire minimum ? Avec 24 euros nets de plus par mois pour les salariés au Smic à temps plein, le salaire minimum est passé, ce mardi 1er décembre, à 1 501 euros et 94 centimes nets. Le gouvernement a avancé d’un mois la revalorisation prévue en janvier et y a ajouté un coup de pouce. Mais comment se situe le salaire minimum français par rapport à celui de nos voisins européens ? Aujourd'hui 1:21 vidéo 1 minute 21",
-   "link": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/hausse-du-smic-que-font-nos-voisins-europeens-en-matiere-de-salaire-minimum_8310108.html",
-   "summary": "Hausse du Smic : que font nos voisins européens en matière de salaire minimum ?",
-   "image": "https://www.franceinfo.fr/pictures/aB96s5a1ZFYj2jYxTvpGW1EYf4U/58x0:1113x725/432x297/filters:format(jpg)/2026/12/01/6b0f3a589133f729543956.jpg",
+   "title": "Ukraine : au moins huit morts dans des frappes russes sur Kiev et sa région Des frappes russes ont touché Kiev ce mercredi 2 décembre, près de l’Opéra nationale de la ville. Huit personnes sont mortes et des “douzaines ont été blessées”, selon le président ukrainien Volodymyr Zelensky. Aujourd'hui 0:18 vidéo 18 secondes",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ukraine-au-moins-huit-morts-dans-des-frappes-russes-sur-kiev-et-sa-region_8311692.html",
+   "summary": "Ukraine : au moins huit morts dans des frappes russes sur Kiev et sa région",
+   "image": "https://www.franceinfo.fr/pictures/Onn7WHG1escDRN-S6doBzhThs0k/0x0:1080x1920/fit-in/432x297/filters:upscale():fill(blur):format(jpg)/2026/12/02/6b10796e70dfe675776723.jpg",
+   "date": null,
+   "pubdate": "2026-12-03T02:32:43.228376+00:00"
+  },
+  {
+   "title": "\"On pense qu'en parlant avec Poutine, la guerre en Ukraine s'arrêtera aussi simplement que ça\" : Mélina Huet, grand reporter Aujourd'hui 0:58 vidéo 58 secondes",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/on-pense-qu-en-parlant-avec-poutine-la-guerre-en-ukraine-s-arretera-aussi-simplement-que-ca-melina-huet-grand-reporter_8311653.html",
+   "summary": "\"On pense qu'en parlant avec Poutine, la guerre en Ukraine s'arrêtera aussi simplement que ça\" : Mélina Huet, grand reporter",
+   "image": "https://www.franceinfo.fr/pictures/EBd3M-tmWazoGKCwSqWmlWhjleI/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/02/6b106cf7b766e076311389.png",
+   "date": null,
+   "pubdate": "2026-12-03T02:32:43.228376+00:00"
+  },
+  {
+   "title": "De nouvelles frappes russes ont fait au moins 24 morts en Ukraine, dont dix à Kiev Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/huit-morts-dans-des-frappes-russes-a-kiev-et-sa-region-l-ambassade-d-allemagne-endommagee_8311467.html",
+   "summary": "De nouvelles frappes russes ont fait au moins 24 morts en Ukraine, dont dix à Kiev",
+   "image": "https://www.franceinfo.fr/pictures/VivRvrZSeRteEGgLwHq_kwj-j6E/0x358:4160x2698/432x243/filters:format(jpg)/2026/12/02/6b10499d154cf283360749.jpg",
+   "date": null,
+   "pubdate": "2026-12-03T02:32:43.228376+00:00"
+  },
+  {
+   "title": "Plus de 30 drones ukrainiens ont violé l'espace aérien estonien en 2026 Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/plus-de-30-drones-ukrainiens-ont-viole-l-espace-aerien-estonien-en-2026_8311269.html",
+   "summary": "Plus de 30 drones ukrainiens ont violé l'espace aérien estonien en 2026",
+   "image": "https://www.franceinfo.fr/pictures/83TZRTvycNAYu6tn9ayyL-JOKyc/0x0:1440x810/432x243/filters:format(jpg)/2026/12/02/6b1036a8d0407826291950.jpg",
+   "date": null,
+   "pubdate": "2026-12-03T02:32:43.228376+00:00"
+  },
+  {
+   "title": "Un nouveau texte européen interdit les outils d'intelligence artificielle permettant de générer des deepfakes sexuels Aujourd'hui",
+   "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-nouveau-texte-europeen-contre-les-contenus-pornographiques-generes-par-intelligence-artificielle_8310879.html",
+   "summary": "Un nouveau texte européen interdit les outils d'intelligence artificielle permettant de générer des deepfakes sexuels",
+   "image": "https://www.franceinfo.fr/pictures/HcNr3yA9CyvxgRZPsf_cz567adg/0x224:4300x2643/432x243/filters:format(jpg)/2026/09/10/6aa242ebb49f5614839531.jpg",
+   "date": null,
+   "pubdate": "2026-12-03T02:32:43.228376+00:00"
+  },
+  {
+   "title": "Le secrétaire d'Etat américain Marco Rubio met en garde contre un risque d'extension de la guerre en Ukraine à d'autres pays Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-secretaire-d-etat-americain-marco-rubio-met-en-garde-contre-un-risque-d-extension-de-la-guerre-en-ukraine-a-d-autres-pays_8310972.html",
+   "summary": "Le secrétaire d'Etat américain Marco Rubio met en garde contre un risque d'extension de la guerre en Ukraine à d'autres pays",
+   "image": "https://www.franceinfo.fr/pictures/t6bPCNxOv2YRGofMpd3v297YfNM/0x0:6606x3715/432x243/filters:format(jpg)/2026/12/02/6b10009f323d6887582904.jpg",
+   "date": null,
+   "pubdate": "2026-12-03T02:32:43.228376+00:00"
+  },
+  {
+   "title": "Une frappe russe sur une gare routière à Kharkiv, dans l'est de l'Ukraine, fait au moins six morts selon les autorités locales Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-russe-sur-une-gare-routiere-a-kharkiv-dans-l-est-de-l-ukraine-fait-au-moins-six-morts-selon-les-autorites-locales_8310813.html",
+   "summary": "Une frappe russe sur une gare routière à Kharkiv, dans l'est de l'Ukraine, fait au moins six morts selon les autorités locales",
+   "image": "https://www.franceinfo.fr/pictures/Ca3bJ2QPBREojEjlYxIIP7rHsSg/0x312:6000x3687/432x243/filters:format(jpg)/2026/12/02/6b0ff0060b5ee305873029.jpg",
+   "date": null,
+   "pubdate": "2026-12-03T02:32:43.228376+00:00"
+  },
+  {
+   "title": "La Russie annonce avoir abattu 852 drones ukrainiens dans une vague d'attaques qui a fait trois morts Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/russie/la-russie-annonce-avoir-abattu-852-drones-ukrainiens-dans-une-vague-d-attaques-qui-a-fait-trois-morts_8310687.html",
+   "summary": "La Russie annonce avoir abattu 852 drones ukrainiens dans une vague d'attaques qui a fait trois morts",
+   "image": "https://www.franceinfo.fr/pictures/DaJ4AESHY5rho-bDNVyF2vDAZMw/0x319:6135x3770/432x243/filters:format(jpg)/2026/12/02/6b0fd9db4be5a165563030.jpg",
+   "date": null,
+   "pubdate": "2026-12-03T02:32:43.228376+00:00"
+  },
+  {
+   "title": "\"Sur l'Otan, sur l'Ukraine et sur l'Europe, je souscris à chaque mot de l'accord\" avec LFI pour la présidentielle, affirme Marine Tondelier Aujourd'hui",
+   "link": "https://www.franceinfo.fr/elections/sur-l-otan-sur-l-ukraine-et-sur-l-europe-je-souscris-a-chaque-mot-de-l-accord-avec-lfi-pour-la-presidentielle-affirme-marine-tondelier_8310681.html",
+   "summary": "\"Sur l'Otan, sur l'Ukraine et sur l'Europe, je souscris à chaque mot de l'accord\" avec LFI pour la présidentielle, affirme Marine Tondelier",
+   "image": "https://www.franceinfo.fr/pictures/efw8UBrXsdM2-yyi61l-N7IzmGs/182x26:1148x570/432x243/filters:format(jpg)/2026/12/02/6b0fcfbf9e116708628730.jpg",
+   "date": null,
+   "pubdate": "2026-12-03T02:32:43.228376+00:00"
+  },
+  {
+   "title": "Candy Crush, Fortnite, EA Sports FC : Bruxelles veut mieux encadrer nos dépenses dans les jeux vidéo Aujourd'hui 2:22 audio 2 minutes 22",
+   "link": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/candy-crush-fortnite-ea-sports-fc-bruxelles-veut-mieux-encadrer-nos-depenses-dans-les-jeux-video_8287382.html",
+   "summary": "Candy Crush, Fortnite, EA Sports FC : Bruxelles veut mieux encadrer nos dépenses dans les jeux vidéo",
+   "image": "https://www.franceinfo.fr/pictures/5FMMqUseAmymzpBEl7u8FwFVvYo/0x289:5565x3420/432x243/filters:format(jpg)/2026/02/07/gettyimages-2186235571-698708746990f918374082.jpg",
+   "date": null,
+   "pubdate": "2026-12-03T02:32:43.228376+00:00"
+  },
+  {
+   "title": ": Témoignages \"J'ai vraiment cru que j'allais y rester\" : le récit de soldats ukrainiens qui ont survécu à l'enfer de la guerre souterraine : Témoignages 4:53 audio 4 minutes 53",
+   "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/temoignages-j-ai-vraiment-cru-que-j-allais-y-rester-le-recit-de-soldats-ukrainiens-qui-ont-survecu-a-l-enfer-de-la-guerre-souterraine_8277137.html",
+   "summary": "\"J'ai vraiment cru que j'allais y rester\" : le récit de soldats ukrainiens qui ont survécu à l'enfer de la guerre souterraine",
+   "image": "https://www.franceinfo.fr/pictures/s9xZcn-O_ATuq5juO7cYX93qcgQ/714x0:2856x2142/100x100/filters:format(jpg)/2026/11/25/6b068f2bb23c9648535518.jpg",
+   "date": null,
+   "pubdate": "2026-12-03T02:32:43.228376+00:00"
+  },
+  {
+   "title": "Vos questions sur l'effort de guerre de la France 6 contenus",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vos-questions-sur-l-effort-de-guerre-de-la-france/",
+   "summary": "Vos questions sur l'effort de guerre de la France",
+   "image": "https://www.franceinfo.fr/pictures/ntZoU9VrwR_yrQmHdJn-AC2Tq7o/432x297/filters:format(jpg)/2025/04/01/effort-de-guerre-couverture-de-dossier-01-light-67eba0e5ca0a7848911582.jpg",
+   "date": null,
+   "pubdate": "2026-12-03T02:32:43.228376+00:00"
+  },
+  {
+   "title": "Le géant automobile américain Ford va cesser de produire des voitures en Allemagne L'usine Ford de Cologne était l’un des sites historiques majeurs de l’industrie automobile européenne. Sa fermeture programmée à l'été 2028 est une nouvelle illustration de la crise que traverse le secteur automobile en Europe en général, et l'Allemagne en particulier. Aujourd'hui 2:29 audio 2 minutes 29",
+   "link": "https://www.franceinfo.fr/replay-radio/le-brief-eco/le-geant-automobile-americain-ford-va-cesser-de-produire-des-voitures-en-allemagne_8287376.html",
+   "summary": "Le géant automobile américain Ford va cesser de produire des voitures en Allemagne",
+   "image": "https://www.franceinfo.fr/pictures/GFx-gYdot7YZfcia19T4MH9KCkc/0x127:1920x1207/432x243/filters:format(jpg)/2026/12/02/6b0fbb7eb0d69233387961.jpg",
+   "date": null,
+   "pubdate": "2026-12-03T02:32:43.228376+00:00"
+  },
+  {
+   "title": "De l'Espagne à l'Albanie en passant par la France, une jeunesse européenne unie par des causes communes descend dans la rue 9:00 article 9 minutes",
+   "link": "https://www.franceinfo.fr/monde/europe/de-l-espagne-a-l-albanie-en-passant-par-la-france-une-jeunesse-europeenne-unie-par-des-causes-communes-descend-dans-la-rue_8290049.html",
+   "summary": "De l'Espagne à l'Albanie en passant par la France, une jeunesse européenne unie par des causes communes descend dans la rue",
+   "image": "https://www.franceinfo.fr/pictures/HfyGcLM64b1Zmf-Qbz00_MsZ44g/437x0:1562x1125/100x100/filters:format(jpg)/2026/11/19/6afef8f20352c032597013.jpg",
    "date": null,
    "pubdate": "2026-12-02T02:51:58.531973+00:00"
   },
   {
-   "title": "La Russie frappe Kiev en plein jour Aujourd'hui 1:42 vidéo 1 minute 42",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-frappe-kiev-en-plein-jour_8310048.html",
-   "summary": "",
-   "image": "https://www.franceinfo.fr/pictures/iYuwEP4WcK5UJemNI815kVbdU8Y/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/01/6b0f2759cf1bf862123298.jpg",
-   "date": null,
-   "pubdate": "2026-12-02T02:51:58.531973+00:00"
-  },
-  {
-   "title": "Kiev visée par une attaque russe d'ampleur : une quarantaine de missiles tirés, au moins cinq morts et 54 blessés Aujourd'hui 1:40 vidéo 1 minute 40",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-visee-par-une-attaque-russe-d-ampleur-une-quarantaine-de-missiles-tires-au-moins-cinq-morts-et-54-blesses_8310000.html",
-   "summary": "Kiev visée par une attaque russe d'ampleur : une quarantaine de missiles tirés, au moins cinq morts et 54 blessés",
-   "image": "https://www.franceinfo.fr/pictures/wsDoKcw6OLre57LHEv51UN-TX-A/0x19:921x538/432x243/filters:format(jpg)/2026/12/01/6b0f1f748523f401249577.jpg",
-   "date": null,
-   "pubdate": "2026-12-02T02:51:58.531973+00:00"
-  },
-  {
-   "title": ": Reportage \"Aujourd'hui, on veut envoyer un signal : on est prêts\" : face à la menace russe, l'Estonie forme ses lycéens au pilotage de drones Aujourd'hui : Reportage",
+   "title": ": Reportage \"Aujourd'hui, on veut envoyer un signal : on est prêts\" : face à la menace russe, l'Estonie forme ses lycéens au pilotage de drones En Estonie, apprendre à piloter un drone est désormais une matière qui s'enseigne au lycée. Voire à l'école ! Le plus petit des pays baltes veut à la fois renforcer sa défense face à la menace russe et s'adapter aux nouvelles technologies. 1 décembre : Reportage",
    "link": "https://www.franceinfo.fr/societe/armee-securite-defense/reportage-aujourd-hui-on-veut-envoyer-un-signal-on-est-prets-face-a-la-menace-russe-l-estonie-forme-ses-lyceens-au-pilotage-de-drones_8309628.html",
    "summary": "\"Aujourd'hui, on veut envoyer un signal : on est prêts\" : face à la menace russe, l'Estonie forme ses lycéens au pilotage de drones",
    "image": "https://www.franceinfo.fr/pictures/YQtu09Acfog_rD-Jh9kFc_aDxHQ/0x103:889x604/432x243/filters:format(jpg)/2026/12/01/6b0ee7298cc12085106000.jpg",
@@ -68,7 +152,7 @@
    "pubdate": "2026-12-02T02:51:58.531973+00:00"
   },
   {
-   "title": "La Russie veut une trêve localisée avec l'Ukraine pour effectuer une réparation à la centrale nucléaire de Zaporijjia Aujourd'hui",
+   "title": "La Russie veut une trêve localisée avec l'Ukraine pour effectuer une réparation à la centrale nucléaire de Zaporijjia Depuis le début du conflit, en 2022, l'Agence internationale de l'énergie atomique a négocié plusieurs cessez-le-feu localisés, afin de permettre la réparation des lignes électriques alimentant la centrale occupée par les Russes. 1 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-veut-une-treve-localisee-avec-l-ukraine-pour-effectuer-une-reparation-a-la-centrale-nucleaire-de-zaporijjia_8309493.html",
    "summary": "La Russie veut une trêve localisée avec l'Ukraine pour effectuer une réparation à la centrale nucléaire de Zaporijjia",
    "image": "https://www.franceinfo.fr/pictures/suTctZ5kFY6rC71ZVSumOhW70j8/0x474:4616x3071/432x243/filters:format(jpg)/2026/06/11/6a2a7b3b329e3796251086.jpg",
@@ -76,15 +160,7 @@
    "pubdate": "2026-12-02T02:51:58.531973+00:00"
   },
   {
-   "title": "La colère de Jean-Noël Barrot contre Jean-Luc Mélenchon Aujourd'hui 1:15 vidéo 1 minute 15",
-   "link": "https://www.franceinfo.fr/elections/la-colere-de-jean-noel-barrot-contre-jean-luc-melenchon_8309427.html",
-   "summary": "La colère de Jean-Noël Barrot contre Jean-Luc Mélenchon",
-   "image": "https://www.franceinfo.fr/pictures/YtFUY6Hp3gVU6W20YkiYufOgJ54/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/01/6b0eaf615aa09836694746.jpg",
-   "date": null,
-   "pubdate": "2026-12-02T02:51:58.531973+00:00"
-  },
-  {
-   "title": "La Cour européenne des droits de l'homme condamne la Russie pour la disparition d'enfants ukrainiens après l'annexion de la Crimée Aujourd'hui",
+   "title": "La Cour européenne des droits de l'homme condamne la Russie pour la disparition d'enfants ukrainiens après l'annexion de la Crimée Cette condamnation revêt un caractère surtout symbolique : depuis son exclusion en 2022 du Conseil de l'Europe, organisme dont émane la CEDH, à la suite de l'invasion massive de l'Ukraine, Moscou n'a plus aucun contact avec la Cour. 1 décembre",
    "link": "https://www.franceinfo.fr/monde/russie/la-cour-europeenne-des-droits-de-l-homme-condamne-la-russie-pour-la-disparition-d-enfants-ukrainiens-apres-l-annexion-de-la-crimee_8308671.html",
    "summary": "La Cour européenne des droits de l'homme condamne la Russie pour la disparition d'enfants ukrainiens après l'annexion de la Crimée",
    "image": "https://www.franceinfo.fr/pictures/-aSma7u_4EvuwUlY9lM_VeajsnM/0x196:3770x2316/432x243/filters:format(jpg)/2026/12/01/6b0e9fa1a9422248254482.jpg",
@@ -92,26 +168,10 @@
    "pubdate": "2026-12-02T02:51:58.531973+00:00"
   },
   {
-   "title": "Guerre en Ukraine : au moins cinq morts à Kiev après une attaque russe en pleine journée Aujourd'hui",
+   "title": "Guerre en Ukraine : au moins cinq morts à Kiev après une attaque russe en pleine journée \"Selon des données préliminaires, l'attaque a impliqué quatre missiles balistiques et 36 missiles de croisière et une centaine de drones\", a précisé Volodymyr Zelensky sur X. 1 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/veuillez-rester-en-securite-volodymyr-zelensky-previent-d-une-possible-attaque-russe-de-missiles-sur-kiev-et-d-autres-villes-d-ukraine_8308200.html",
    "summary": "Guerre en Ukraine : au moins cinq morts à Kiev après une attaque russe en pleine journée",
    "image": "https://www.franceinfo.fr/pictures/_Ful7MG6I6l6f5vhZxNOugPuLTk/0x125:1200x800/432x243/filters:format(jpg)/2026/12/01/6b0eb802c5752635456549.jpg",
-   "date": null,
-   "pubdate": "2026-12-02T02:51:58.531973+00:00"
-  },
-  {
-   "title": "Pourquoi l'Estonie décide de fermer sa frontière avec la Russie Aujourd'hui 1:55 vidéo 1 minute 55",
-   "link": "https://www.franceinfo.fr/monde/europe/pourquoi-l-estonie-decide-de-fermer-sa-frontiere-avec-la-russie_8308080.html",
-   "summary": "Pourquoi l'Estonie décide de fermer sa frontière avec la Russie",
-   "image": "https://www.franceinfo.fr/pictures/SxE7qjxKYvWYyr62k6JhoCv5t6o/209x0:1682x829/432x243/filters:format(jpg)/2026/12/01/6b0e661c4a47d595966274.jpg",
-   "date": null,
-   "pubdate": "2026-12-02T02:51:58.531973+00:00"
-  },
-  {
-   "title": "De l'Espagne à l'Albanie en passant par la France, une jeunesse européenne unie par des causes communes descend dans la rue 9:00 article 9 minutes",
-   "link": "https://www.franceinfo.fr/monde/europe/de-l-espagne-a-l-albanie-en-passant-par-la-france-une-jeunesse-europeenne-unie-par-des-causes-communes-descend-dans-la-rue_8290049.html",
-   "summary": "De l'Espagne à l'Albanie en passant par la France, une jeunesse européenne unie par des causes communes descend dans la rue",
-   "image": "https://www.franceinfo.fr/pictures/HfyGcLM64b1Zmf-Qbz00_MsZ44g/437x0:1562x1125/100x100/filters:format(jpg)/2026/11/19/6afef8f20352c032597013.jpg",
    "date": null,
    "pubdate": "2026-12-02T02:51:58.531973+00:00"
   },
@@ -124,7 +184,7 @@
    "pubdate": "2026-12-02T02:51:58.531973+00:00"
   },
   {
-   "title": "Les informés du matin du mardi 01 décembre 2026 Aujourd'hui 20:29 audio 20 minutes 29",
+   "title": "Les informés du matin du mardi 01 décembre 2026 Les informés débattent de l'actualité autour d'Agathe Lambret et Renaud Dély. 1 décembre 20:29 audio 20 minutes 29",
    "link": "https://www.franceinfo.fr/replay-radio/les-informes-du-matin/les-informes-du-matin-du-mardi-01-decembre-2026_8285678.html",
    "summary": "Les informés du matin du mardi 01 décembre 2026",
    "image": "https://www.franceinfo.fr/pictures/TKWb09bmk3TJazMzKgqtt36pV4Q/0x292:5616x3451/432x243/filters:format(jpg)/2026/07/08/6a4e52a5b634b233317025.jpg",
@@ -164,70 +224,6 @@
    "pubdate": "2026-11-30T00:24:02.994419+00:00"
   },
   {
-   "title": "Des dizaines de milliers de pro-européens ont manifesté dans les rues de la capitale géorgienne Les partisans de l'opposition géorgienne se sont rassemblés samedi à l'occasion du deuxième anniversaire des manifestations de masse déclenchées par la décision du gouvernement de suspendre les pourparlers d'adhésion à l'Union européenne. 29 novembre",
-   "link": "https://www.franceinfo.fr/monde/europe/georgie/des-dizaines-de-milliers-de-pro-europeens-ont-manifeste-dans-les-rues-de-la-capitale-georgienne_8305638.html",
-   "summary": "Des dizaines de milliers de pro-européens ont manifesté dans les rues de la capitale géorgienne",
-   "image": "https://www.franceinfo.fr/pictures/YLGiTd87Yh4GvTk1GiWuq2hc0qI/0x22:1200x697/432x243/filters:format(jpg)/2026/11/29/6b0c01f13dba6984174908.jpg",
-   "date": null,
-   "pubdate": "2026-11-29T17:56:28.438871+00:00"
-  },
-  {
-   "title": "L'Ukraine restreint la diffusion d'informations sur l'impact des frappes russes Le pays estime que ces informations sur les dégâts ou l'emplacement des frappes russes peuvent aider l'armée russe à cibler ses futures attaques. 29 novembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-restreint-la-diffusion-d-informations-sur-l-impact-des-frappes-russes_8305584.html",
-   "summary": "L'Ukraine restreint la diffusion d'informations sur l'impact des frappes russes",
-   "image": "https://www.franceinfo.fr/pictures/PKpXbTNhg9pHss7bVnBfbGZia9M/0x14:1200x689/432x243/filters:format(jpg)/2026/11/29/6b0bfde946115729045093.jpg",
-   "date": null,
-   "pubdate": "2026-11-29T17:56:28.438871+00:00"
-  },
-  {
-   "title": "Profil des soldats tués, batailles les plus meurtrières... Ce que révèle la gigantesque fuite de données russes sur le bilan de la guerre en Ukraine Le piratage de l'agence nationale des statistiques russe par des hackers pro-ukrainiens permet d'éclairer l'effroyable bilan humain de la guerre initiée par Vladimir Poutine en février 2022. 29 novembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/profil-des-soldats-tues-batailles-les-plus-meurtrieres-ce-que-revele-la-gigantesque-fuite-de-donnees-russes-sur-le-bilan-de-la-guerre-en-ukraine_8297457.html",
-   "summary": "Profil des soldats tués, batailles les plus meurtrières... Ce que révèle la gigantesque fuite de données russes sur le bilan de la guerre en Ukraine",
-   "image": "https://www.franceinfo.fr/pictures/BpZw2MSivGa_O9J2dnlCj5cDsqc/0x592:6000x3967/432x243/filters:format(jpg)/2026/11/25/6b06b061c149d845682756.jpg",
-   "date": null,
-   "pubdate": "2026-11-29T07:37:52.293577+00:00"
-  },
-  {
-   "title": "En Allemagne, un parti populiste issu de la gauche approuve une collaboration ponctuelle avec l'extrême droite Le parti d'extrême droite AfD est arrivé largement en tête des élections régionales début septembre en Saxe-Anhalt, mais il lui a manqué trois sièges pour obtenir la majorité absolue au parlement, où le parti anti-immigration BSW dispose de cinq élus. 28 novembre",
-   "link": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-un-parti-de-gauche-radicale-approuve-une-collaboration-ponctuelle-avec-l-extreme-droite_8304822.html",
-   "summary": "En Allemagne, un parti populiste issu de la gauche approuve une collaboration ponctuelle avec l'extrême droite",
-   "image": "https://www.franceinfo.fr/pictures/k3bw2I8D2j0ciJMbT9obxsUVNiA/0x180:5620x3341/432x243/filters:format(jpg)/2026/11/28/6b0b0959ea4df150613049.jpg",
-   "date": null,
-   "pubdate": "2026-11-28T17:37:17.145788+00:00"
-  },
-  {
-   "title": "\"La Russie flirte de plus en plus avec la limite\" : l'inquiétude monte dans les régions orientales de l'Europe Depuis deux semaines, les incidents militaires se multiplient sur le flanc oriental de l’Europe, en marge de la guerre en Ukraine. Mer Baltique, mer Noire, pays baltes, Pologne et Roumanie... Jamais le climat n’a été aussi tendu sur ce flanc Est de l’Europe. 28 novembre 2:48 audio 2 minutes 48",
-   "link": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/la-russie-flirte-de-plus-en-plus-avec-la-limite-l-inquietude-monte-dans-les-regions-orientales-de-l-europe_8281862.html",
-   "summary": "\"La Russie flirte de plus en plus avec la limite\" : l'inquiétude monte dans les régions orientales de l'Europe",
-   "image": "https://www.franceinfo.fr/pictures/Wll7kgwsHp3aH-nwC22tnv2sDPo/0x0:1200x675/432x243/filters:format(jpg)/2026/11/28/6b0ab8f00241a855765104.jpg",
-   "date": null,
-   "pubdate": "2026-11-28T17:37:17.145788+00:00"
-  },
-  {
-   "title": "À Berlin, Jean-Luc Mélenchon défend sa vision de la relation franco-allemande et répond aux accusations de germanophobie Devant une salle comble, majoritairement composée de jeunes Français, le chef de file de La France insoumise est venu présenter son livre \"Faites mieux ! Vers une révolution citoyenne\", traduit en allemand, à quelques mois de la présidentielle. 28 novembre",
-   "link": "https://www.franceinfo.fr/politique/melenchon/a-berlin-jean-luc-melenchon-defend-sa-vision-de-la-relation-franco-allemande-et-repond-aux-accusations-de-germanophobie_8304450.html",
-   "summary": "À Berlin, Jean-Luc Mélenchon défend sa vision de la relation franco-allemande et répond aux accusations de germanophobie",
-   "image": "https://www.franceinfo.fr/pictures/mPyAvx_5hhhccNWM6Irdy3q51GM/0x62:1200x737/432x243/filters:format(jpg)/2026/11/28/6b0aa5c82624d564396178.jpg",
-   "date": null,
-   "pubdate": "2026-11-28T17:37:17.145788+00:00"
-  },
-  {
-   "title": "La Russie annonce l'interception de plus de 1 200 drones ukrainiens sur son territoire Le maire de Moscou avait déclaré auparavant que 462 drones ukrainiens avaient été lancés vers la capitale russe dans la nuit de vendredi à samedi. 28 novembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-annonce-l-interception-de-plus-de-1-200-drones-ukrainiens-sur-son-territoire_8304321.html",
-   "summary": "La Russie annonce l'interception de plus de 1 200 drones ukrainiens sur son territoire",
-   "image": "https://www.franceinfo.fr/pictures/wmi_Lh8tC8sIRfwBJNH158Iok6Y/0x573:5510x3673/432x243/filters:format(jpg)/2026/11/28/6b0a858b1bd77947567394.jpg",
-   "date": null,
-   "pubdate": "2026-11-28T07:57:49.970315+00:00"
-  },
-  {
-   "title": ": Reportage \"Les immigrés sont instrumentalisés par les politiques\" : en Espagne, le modèle d'immigration défendu par Pedro Sanchez au cœur de la campagne des législatives A Barcelone, la possible victoire de la droite et de l'extrême droite lors du scrutin de dimanche inquiète certains étrangers qui espèrent bénéficier d'une récente loi de régularisation. Comme ailleurs en Europe, le débat politique se crispe autour du sujet. 28 novembre : Reportage",
-   "link": "https://www.franceinfo.fr/monde/espagne/reportage-les-immigres-sont-instrumentalises-par-les-politiques-en-espagne-le-modele-d-immigration-defendu-par-pedro-sanchez-au-c-ur-de-la-campagne-des-legislatives_8303004.html",
-   "summary": "\"Les immigrés sont instrumentalisés par les politiques\" : en Espagne, le modèle d'immigration défendu par Pedro Sanchez au cœur de la campagne des législatives",
-   "image": "https://www.franceinfo.fr/pictures/Zb2Iy2L9Ed9pc69_sh62C8nKWhs/0x0:1920x1080/432x243/filters:format(jpg)/2026/11/27/6b09b586edc0f099008844.jpg",
-   "date": null,
-   "pubdate": "2026-11-28T07:57:49.970315+00:00"
-  },
-  {
    "title": ": Reportage \"Ça facilite grandement le travail de nos soldats\" : les robots de combat ukrainiens deviennent incontournables sur le front et permettent de reprendre du terrain aux Russes : Reportage 3:00 article 3 minutes",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-ca-facilite-grandement-le-travail-de-nos-soldats-les-robots-de-combat-ukrainiens-deviennent-incontournables-sur-le-front-et-permettent-de-reprendre-du-terrain-aux-russes_8284292.html",
    "summary": "\"Ça facilite grandement le travail de nos soldats\" : les robots de combat ukrainiens deviennent incontournables sur le front et permettent de reprendre du terrain aux Russes",
@@ -240,38 +236,6 @@
    "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-couper-le-robinet-de-petrole-russe-en-mission-avec-les-oiseaux-de-madyar-la-brigade-de-dronistes-ukrainiens-la-plus-pourchassee-par-les-russes_8255023.html",
    "summary": "\"Ce soir, on est en mission pour qu'ils passent une mauvaise nuit\" : en immersion avec une brigade de dronistes ukrainiens qui vise les raffineries russes",
    "image": "https://www.franceinfo.fr/pictures/HhojOyKEnjff8FJ258_6fxmOmD0/200x0:1400x1200/100x100/filters:format(jpg)/2026/11/09/6af22c0dbfe8f915408614.jpg",
-   "date": null,
-   "pubdate": "2026-11-27T23:30:20.906398+00:00"
-  },
-  {
-   "title": "\"Nous, les Européens\". Irlande du Nord : l’amour au-delà des divisions Grand reportage, invités et actualité européenne sont au sommaire de ce magazine d'information, présenté par Eléonore Gay et diffusé le dimanche à midi sur France 3 ainsi que le jeudi en fin de soirée sur France 2. 29 novembre 28:33 vidéo 28 minutes 33",
-   "link": "https://www.franceinfo.fr/replay-magazine/france-2/nous-les-europeens/nous-les-europeens-irlande-du-nord-l-amour-au-dela-des-divisions_8275328.html",
-   "summary": "\"Nous, les Européens\". Irlande du Nord : l’amour au-delà des divisions",
-   "image": "https://www.franceinfo.fr/pictures/mNRlHaveph1mdew3QLjPFejX8nA/0x0:1920x1080/432x243/filters:format(jpg)/2026/11/29/6b0c0f126678d364866404.jpg",
-   "date": null,
-   "pubdate": "2026-11-27T23:30:20.906398+00:00"
-  },
-  {
-   "title": "Au moins 14 migrants retrouvés morts et six gravement blessés au large des Canaries Le service espagnol de sauvetage maritime a également secouru 84 personnes à bord de l'embarcation qui se dirigeait vers l'île d'El Hierro. 27 novembre",
-   "link": "https://www.franceinfo.fr/monde/europe/migrants/au-moins-huit-migrants-retrouves-morts-et-six-gravement-blesses-au-large-des-canaries_8303316.html",
-   "summary": "Au moins 14 migrants retrouvés morts et six gravement blessés au large des Canaries",
-   "image": "https://www.franceinfo.fr/pictures/J5j0bCBLu0LmsSGiDbqcFpge6t0/0x174:3361x2065/432x243/filters:format(jpg)/2026/11/27/6b09a209ad932943793257.jpg",
-   "date": null,
-   "pubdate": "2026-11-27T23:30:20.906398+00:00"
-  },
-  {
-   "title": "Volodymyr Zelensky compare la relation de Donald Trump avec Vladimir Poutine à une amitié avec Hitler pendant la Seconde Guerre mondiale Le président ukrainien a déploré que les Etats-Unis ne fassent pas assez pression sur la Russie dans les négociations pour mettre fin à la guerre en Ukraine. 27 novembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-compare-la-relation-de-donald-trump-avec-vladimir-poutine-a-une-amitie-avec-hitler-pendant-la-seconde-guerre-mondiale_8303130.html",
-   "summary": "Volodymyr Zelensky compare la relation de Donald Trump avec Vladimir Poutine à une amitié avec Hitler pendant la Seconde Guerre mondiale",
-   "image": "https://www.franceinfo.fr/pictures/kYhaXoyN8_DPlbvJwdX2zomYsHY/0x0:5846x3288/432x243/filters:format(jpg)/2026/11/27/6b098e22dc68e408322993.jpg",
-   "date": null,
-   "pubdate": "2026-11-27T23:30:20.906398+00:00"
-  },
-  {
-   "title": "L'universitaire Radomir Saicic, novice en politique, désigné candidat du mouvement étudiant à l'élection présidentielle en Serbie Le scrutin aura lieu le 27 décembre, trois mois après la démission du chef de l'Etat, Aleksandar Vucic, dont le parti a perdu les élections législatives. 27 novembre",
-   "link": "https://www.franceinfo.fr/monde/europe/l-universitaire-radomir-saicic-novice-en-politique-designe-candidat-du-mouvement-etudiant-a-la-presidentielle-en-serbie_8303184.html",
-   "summary": "L'universitaire Radomir Saicic, novice en politique, désigné candidat du mouvement étudiant à l'élection présidentielle en Serbie",
-   "image": "https://www.franceinfo.fr/pictures/tk3cORK3IcD1hEAbpcfDk9gKYIE/0x359:5000x3171/432x243/filters:format(jpg)/2026/11/27/6b09900a0a4b5894763689.jpg",
    "date": null,
    "pubdate": "2026-11-27T23:30:20.906398+00:00"
   }
