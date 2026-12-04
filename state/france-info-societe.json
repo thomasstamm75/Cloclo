@@ -1,117 +1,203 @@
 {
- "etag": "\"f6c2ce57b09968628d718acb4a9bd00d-gzip\"",
+ "etag": "\"8f4029250d784fba70ad27612cdcbfa0-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/ca-fait-pschitt-pourquoi-les-accusations-d-antisemitisme-visant-jordan-bardella-n-entament-pas-encore-la-popularite-du-rn_8303220.html": "2026-11-28T07:57:43.779205+00:00",
-  "https://www.franceinfo.fr/monde/europe/de-l-espagne-a-l-albanie-en-passant-par-la-france-une-jeunesse-europeenne-unie-par-des-causes-communes-descend-dans-la-rue_8290049.html": "2026-11-29T07:37:48.974067+00:00",
   "https://www.franceinfo.fr/societe/nos-jours-heureux/": "2026-12-02T02:51:53.641921+00:00",
   "https://www.franceinfo.fr/societe/euthanasie/comprendre-les-debats-sur-la-fin-de-vie/": "2026-12-02T02:51:53.641921+00:00",
-  "https://www.franceinfo.fr/societe/l-assemblee-nationale-adopte-un-texte-pour-autoriser-dans-certains-cas-des-tests-d-anomalies-chromosomiques-sur-les-embryons-dans-le-cadre-pma_8311797.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/economie/greve/greve/les-organisations-patronales-demandent-une-treve-des-manifestations-jusqu-a-la-fin-des-fetes-de-fin-d-annee-pour-laisser-travailler-les-artisans-commercants-et-restaurateurs_8311767.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/societe/drogue/j-ai-une-part-de-responsabilite-piegee-par-son-petit-ami-elle-se-retrouve-au-c-ur-d-un-double-meurtre-de-la-dz-mafia_8311755.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/monde/chine/la-chine-teste-t-elle-une-nouvelle-arme-capable-d-attaquer-des-satellites-dans-l-espace_8311758.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/politique/droit-de-vote-a-16-ans-qu-en-pensent-les-jeunes_8311749.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/societe/feminicides/le-haut-savoyard-accuse-d-avoir-tue-son-ex-petite-amie-aux-etats-unis-refuse-l-extradition-vers-le-nebraska-ou-il-risque-la-peine-de-mort_8311731.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/societe/justice/14-francais-juges-au-chili-pour-deterioration-d-un-site-archeologique_8311728.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/faits-divers/affaire-marion-wagon-une-paire-de-sandalettes-saisie-dans-la-propriete-fouillee-a-serignac-sur-garonne_8311686.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/societe/drogue/haiti-quand-la-methode-bukele-fait-trembler-les-gangs_8311593.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/societe/justice/les-14-francais-entres-illegalement-sur-un-site-archeologique-au-chili-renvoyes-en-france-apres-avoir-presente-des-excuses-publiques_8311671.html": "2026-12-03T02:32:39.217486+00:00",
   "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/travail-et-handicap/infographie-plus-diplomes-mieux-payes-mais-plombes-par-l-immobilier-decouvrez-comment-la-vie-des-trentenaires-a-change-en-30-ans_8288429.html": "2026-12-03T02:32:39.217486+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-on-est-en-train-de-revolutionner-la-guerre-de-demain-la-france-developpe-son-programme-d-unite-robotique-autonome_8287412.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/monde/usa/pourquoi-la-population-des-etats-unis-risque-de-baisser-de-maniere-exceptionnelle-en-2026_8311353.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/faits-divers/un-pretre-mis-en-examen-pour-viol-et-agression-sexuelle-en-saone-et-loire-la-deuxieme-affaire-en-quelques-jours-dans-le-diocese-d-autun_8311470.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/societe/education/la-baisse-du-nombre-d-eleves-est-une-occasion-historique-pour-faire-evoluer-le-systeme-scolaire-selon-la-cour-des-comptes_8311410.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/monde/europe/plus-de-30-drones-ukrainiens-ont-viole-l-espace-aerien-estonien-en-2026_8311269.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/societe/justice/les-14-sportifs-francais-qui-avaient-ete-arretes-au-chili-apres-etre-entres-illegalement-sur-un-site-archeologique-ont-ete-liberes_8311260.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/elections/droit-de-vote-a-16-ans-quels-sont-les-pays-qui-ont-deja-franchi-le-pas_8311110.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/societe/service-civique-obligatoire/on-a-l-impression-d-avoir-vraiment-une-utilite-au-quotidien-le-service-civique-en-territoire-rural-seduit-les-jeunes_8311059.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/monde/palestine/le-pape-leon-xiv-denonce-les-attaques-racistes-et-antichretiennes-contre-des-lieux-de-cultes-en-cisjordanie-occupee_8311074.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/societe/prisons/surpopulation-carcerale-le-syndicat-national-des-directeurs-penitentiaires-evoque-un-systeme-completement-sature-et-denonce-des-injonctions-contradictoires_8311047.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-tablettes-des-eleves-et-des-enseignants-de-la-region-sud-provence-alpes-cote-d-azur-visees-par-une-cyberattaque_8311017.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/la-liste-de-choses-a-ne-plus-faire-apres-40-ans-selon-les-jeunes-coreens_8287403.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/politique/jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-le-parquet-de-paris-ouvre-une-enquete-pour-faux-et-usage-de-faux-apres-une-plainte-du-president-du-rn_8310981.html": "2026-12-03T02:32:39.217486+00:00"
+  "https://www.franceinfo.fr/sports/foot/un-supporter-marseillais-mis-en-examen-apres-des-violences-lors-du-match-om-levski-sofia_8313360.html": "2026-12-04T04:28:03.575986+00:00",
+  "https://www.franceinfo.fr/replay-magazine/france-2/envoye-special/video-maroc-les-lions-de-l-x_8306670.html": "2026-12-04T04:28:03.575986+00:00",
+  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/je-n-arrive-plus-a-articuler-grace-au-telethon-elle-rencontre-son-idole-charles-leclerc_8313345.html": "2026-12-04T04:28:03.575986+00:00",
+  "https://www.franceinfo.fr/replay-magazine/france-2/envoye-special/video-christophe-ce-pere-qui-n-abandonne-jamais_8306667.html": "2026-12-04T04:28:03.575986+00:00",
+  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/voitures-montres-maroquinerie-des-biens-de-luxe-saisis-aux-trafiquants-mis-aux-encheres_8313330.html": "2026-12-04T04:28:03.575986+00:00",
+  "https://www.franceinfo.fr/economie/impots/jusqu-a-cinq-milliards-d-euros-et-non-imposables-ou-presque-de-grandes-fortunes-francaises-qui-ont-echappe-a-l-impot-en-2017-listees-dans-un-document-de-bercy_8313333.html": "2026-12-04T04:28:03.575986+00:00",
+  "https://www.franceinfo.fr/societe/le-canon-francais/il-peut-y-avoir-des-bagarres-apres-le-prochain-banquet-du-canon-francais-cree-des-tensions-a-vannes-des-manifestations-annoncees_8313303.html": "2026-12-04T04:28:03.575986+00:00",
+  "https://www.franceinfo.fr/internet/nvidia/je-ne-savais-pas-qu-elle-pouvait-etre-une-espionne-jensen-huang-le-patron-de-nvidia-a-nouveau-entendu-par-le-congres-americain_8313282.html": "2026-12-04T04:28:03.575986+00:00",
+  "https://www.franceinfo.fr/l-actu-pour-les-jeunes/est-ce-que-tous-les-adolescents-ont-rempli-le-questionnaire-a-l-ecole-sur-les-violences-sexuelles_8313201.html": "2026-12-04T04:28:03.575986+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/une-personne-interpellee-dans-les-bouches-du-rhone-apres-des-tirs-de-mortiers-d-artifice-contre-un-lycee-a-istres_8313219.html": "2026-12-04T04:28:03.575986+00:00",
+  "https://www.franceinfo.fr/societe/pma/il-n-assure-pas-une-grossesse-mais-evite-des-souffrances-des-femmes-racontent-leur-combat-pour-autoriser-le-dpi-a-ce-test-genetique-d-embryons_8284544.html": "2026-12-04T04:28:03.575986+00:00",
+  "https://www.franceinfo.fr/societe/pedocriminalite/douze-hommes-soupconnes-d-avoir-commandite-des-viols-et-agressions-sexuelles-de-mineurs-en-direct-ont-ete-interpelles-en-france_8313084.html": "2026-12-04T04:28:03.575986+00:00",
+  "https://www.franceinfo.fr/societe/des-inegalites-a-tous-les-etages-persistent-entre-les-femmes-et-les-hommes-sur-le-marche-du-travail-selon-l-insee_8313063.html": "2026-12-04T04:28:03.575986+00:00",
+  "https://www.franceinfo.fr/culture/arts-expos/mucem/le-mucem-de-marseille-reporte-son-conseil-d-administration-et-s-enfonce-dans-la-crise_8312895.html": "2026-12-04T04:28:03.575986+00:00",
+  "https://www.franceinfo.fr/monde/espagne/en-espagne-les-prisons-concentrent-de-plus-en-plus-de-personnes-souffrant-de-troubles-mentaux-40-ans-apres-la-fermeture-des-asiles_8312766.html": "2026-12-04T04:28:03.575986+00:00",
+  "https://www.franceinfo.fr/politique/la-condamnation-de-robert-menard-pour-avoir-refuse-de-marier-un-etranger-sous-oqtf-divise-l-association-des-maires-de-france_8312748.html": "2026-12-04T04:28:03.575986+00:00",
+  "https://www.franceinfo.fr/societe/violences-faites-aux-femmes/le-streamer-fugu-presente-a-la-justice-pour-des-violences-presumees-sur-une-ancienne-compagne_8312709.html": "2026-12-04T04:28:03.575986+00:00",
+  "https://www.franceinfo.fr/internet/intelligence-artificielle/la-haute-commissaire-a-l-enfance-appelle-a-suspendre-la-commercialisation-des-jouets-dotes-d-ia-tant-que-leur-innocuite-n-est-pas-demontree_8312700.html": "2026-12-04T04:28:03.575986+00:00",
+  "https://www.franceinfo.fr/societe/harcelement-sexuel/vous-n-etes-pas-seules-gisele-pelicot-inaugure-a-avignon-un-banc-rouge-symbolisant-la-lutte-contre-les-violences-faites-aux-femmes_8312568.html": "2026-12-04T04:28:03.575986+00:00",
+  "https://www.franceinfo.fr/faits-divers/soumission-chimique-le-proces-en-appel-de-l-ex-senateur-joel-guerriau-se-tiendra-les-7-et-8-juin-a-paris_8312433.html": "2026-12-04T04:28:03.575986+00:00",
+  "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/reportage-j-appuie-sur-le-bouton-vert-une-fois-sur-deux-l-arrondi-en-caisse-un-don-non-negligeable-pour-les-associations_8289842.html": "2026-12-04T04:28:03.575986+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "L'Assemblée nationale adopte un texte pour autoriser dans certains cas des tests d'anomalies chromosomiques sur les embryons dans le cadre d'une PMA Ce test, appelé diagnostic préimplantatoire des aneuploïdies (DPI-A), consiste à vérifier qu'un embryon n'a pas un nombre anormal de chromosomes avant de l'implanter dans l'utérus. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/societe/l-assemblee-nationale-adopte-un-texte-pour-autoriser-dans-certains-cas-des-tests-d-anomalies-chromosomiques-sur-les-embryons-dans-le-cadre-pma_8311797.html",
-   "summary": "L'Assemblée nationale adopte un texte pour autoriser dans certains cas des tests d'anomalies chromosomiques sur les embryons dans le cadre d'une PMA",
-   "image": "https://www.franceinfo.fr/pictures/ENLj6ydD0jRHqaedAY0q9Cn62Jc/55x0:3606x2441/432x297/filters:format(jpg)/2026/12/03/6b10a37457f41995677695.jpg",
+   "title": "Un supporter marseillais mis en examen après des violences lors du match OM-Levski Sofia Le casier judiciaire de ce supporter interpellé et placé en garde à vue mardi comporte 16 mentions, \"notamment pour des faits de violences\", a précisé le parquet. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/sports/foot/un-supporter-marseillais-mis-en-examen-apres-des-violences-lors-du-match-om-levski-sofia_8313360.html",
+   "summary": "Un supporter marseillais mis en examen après des violences lors du match OM-Levski Sofia",
+   "image": "https://www.franceinfo.fr/pictures/Lodu5e2_zip226bI2RScRZ4eH6Q/424x0:3559x2155/432x297/filters:format(jpg)/2026/12/03/6b11ec57a4bcf043409673.jpg",
    "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
   },
   {
-   "title": "Les organisations patronales demandent \"une trêve des manifestations\" jusqu'à la fin des fêtes de fin d'année pour \"laisser travailler\" les artisans, commerçants et restaurateurs 2 décembre",
-   "link": "https://www.franceinfo.fr/economie/greve/greve/les-organisations-patronales-demandent-une-treve-des-manifestations-jusqu-a-la-fin-des-fetes-de-fin-d-annee-pour-laisser-travailler-les-artisans-commercants-et-restaurateurs_8311767.html",
-   "summary": "Les organisations patronales demandent \"une trêve des manifestations\" jusqu'à la fin des fêtes de fin d'année pour \"laisser travailler\" les artisans, commerçants et restaurateurs",
-   "image": "https://www.franceinfo.fr/pictures/b9vRcSTgadsoAa0CNatwQ4aEzuE/0x474:4551x3034/432x243/filters:format(jpg)/2026/12/02/6b1092f447c30810057680.jpg",
+   "title": ": Vidéo Maroc, les lions de l'X Aujourd'hui : Vidéo 28:31 vidéo 28 minutes 31",
+   "link": "https://www.franceinfo.fr/replay-magazine/france-2/envoye-special/video-maroc-les-lions-de-l-x_8306670.html",
+   "summary": "",
+   "image": "https://www.franceinfo.fr/pictures/_2tgBdK5D0oI4UKj1pSSQ2SebFo/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11e9783d721164038009.jpg",
    "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
   },
   {
-   "title": "\"J'ai une part de responsabilité\" : piégée par son petit ami, elle se retrouve au cœur d'un double meurtre de la DZ Mafia 2 décembre 2:27 vidéo 2 minutes 27",
-   "link": "https://www.franceinfo.fr/societe/drogue/j-ai-une-part-de-responsabilite-piegee-par-son-petit-ami-elle-se-retrouve-au-c-ur-d-un-double-meurtre-de-la-dz-mafia_8311755.html",
-   "summary": "\"J'ai une part de responsabilité\" : piégée par son petit ami, elle se retrouve au cœur d'un double meurtre de la DZ Mafia",
-   "image": "https://www.franceinfo.fr/pictures/log9vx3p03UXE2S32diJ5qktyjc/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/02/6b10914501f08571451357.jpg",
+   "title": "\"Je n'arrive plus à articuler\" : grâce au Téléthon, elle rencontre son idole Charles Leclerc Aujourd'hui 2:12 vidéo 2 minutes 12",
+   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/je-n-arrive-plus-a-articuler-grace-au-telethon-elle-rencontre-son-idole-charles-leclerc_8313345.html",
+   "summary": "\"Je n'arrive plus à articuler\" : grâce au Téléthon, elle rencontre son idole Charles Leclerc",
+   "image": "https://www.franceinfo.fr/pictures/4UYdv_0oIkJgUarMPBHtdBScDv4/134x0:1511x775/432x243/filters:format(jpg)/2026/12/03/6b11e05cb95df479208239.png",
    "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
   },
   {
-   "title": "La Chine teste-t-elle une nouvelle arme capable d'attaquer des satellites dans l'espace ? 2 décembre 2:17 vidéo 2 minutes 17",
-   "link": "https://www.franceinfo.fr/monde/chine/la-chine-teste-t-elle-une-nouvelle-arme-capable-d-attaquer-des-satellites-dans-l-espace_8311758.html",
-   "summary": "La Chine teste-t-elle une nouvelle arme capable d'attaquer des satellites dans l'espace ?",
-   "image": "https://www.franceinfo.fr/pictures/TzniJemrJdQ8g8YqDeiXKkLLgZQ/28x0:1248x686/432x243/filters:format(jpg)/2026/12/02/6b10910a1aed5862475391.jpg",
+   "title": ": Vidéo Christophe, ce père qui n’abandonne jamais Aujourd'hui : Vidéo 21:15 vidéo 21 minutes 15",
+   "link": "https://www.franceinfo.fr/replay-magazine/france-2/envoye-special/video-christophe-ce-pere-qui-n-abandonne-jamais_8306667.html",
+   "summary": "Christophe, ce père qui n’abandonne jamais",
+   "image": "https://www.franceinfo.fr/pictures/BE27O3GETVBYQXxoT_8HscHOG_w/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11e22d2acb8434117633.jpg",
    "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
   },
   {
-   "title": "Droit de vote à 16 ans : qu'en pensent les jeunes ? 2 décembre 2:07 vidéo 2 minutes 7",
-   "link": "https://www.franceinfo.fr/politique/droit-de-vote-a-16-ans-qu-en-pensent-les-jeunes_8311749.html",
-   "summary": "Droit de vote à 16 ans : qu'en pensent les jeunes ?",
-   "image": "https://www.franceinfo.fr/pictures/IQ8SiPxRXzMhht72_h98c-8Lr2E/0x44:954x581/432x243/filters:format(jpg)/2026/12/02/6b108cefbd99e531062448.jpg",
+   "title": "Voitures, montres, maroquinerie… Des biens de luxe saisis aux trafiquants mis aux enchères Aujourd'hui 1:59 vidéo 1 minute 59",
+   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/voitures-montres-maroquinerie-des-biens-de-luxe-saisis-aux-trafiquants-mis-aux-encheres_8313330.html",
+   "summary": "Voitures, montres, maroquinerie… Des biens de luxe saisis aux trafiquants mis aux enchères",
+   "image": "https://www.franceinfo.fr/pictures/V5VSIQW52ywR3kBYvVoq3MLcOOg/131x0:1493x766/432x243/filters:format(jpg)/2026/12/03/6b11dc1e66e32108538465.png",
    "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
   },
   {
-   "title": "Le Haut-Savoyard accusé d'avoir tué son ex-petite amie aux États-Unis refuse l'extradition vers le Nebraska, où il risque la peine de mort 2 décembre 2:11 vidéo 2 minutes 11",
-   "link": "https://www.franceinfo.fr/societe/feminicides/le-haut-savoyard-accuse-d-avoir-tue-son-ex-petite-amie-aux-etats-unis-refuse-l-extradition-vers-le-nebraska-ou-il-risque-la-peine-de-mort_8311731.html",
-   "summary": "Le Haut-Savoyard accusé d'avoir tué son ex-petite amie aux États-Unis refuse l'extradition vers le Nebraska, où il risque la peine de mort",
-   "image": "https://www.franceinfo.fr/pictures/zLqgzLNHrU5vsj94cp0FeyVk8yI/0x125:959x665/432x243/filters:format(jpg)/2026/12/02/6b108a0371fd6206029665.jpg",
+   "title": "Jusqu'à cinq milliards d'euros et non imposables, ou presque : de grandes fortunes françaises qui ont échappé à l'impôt en 2017 listées dans un document de Bercy Aujourd'hui 2:04 vidéo 2 minutes 4",
+   "link": "https://www.franceinfo.fr/economie/impots/jusqu-a-cinq-milliards-d-euros-et-non-imposables-ou-presque-de-grandes-fortunes-francaises-qui-ont-echappe-a-l-impot-en-2017-listees-dans-un-document-de-bercy_8313333.html",
+   "summary": "Jusqu'à cinq milliards d'euros et non imposables, ou presque : de grandes fortunes françaises qui ont échappé à l'impôt en 2017 listées dans un document de Bercy",
+   "image": "https://www.franceinfo.fr/pictures/fle2hs6JpssZo1vhrigV-8zEyh4/63x0:1012x534/432x243/filters:format(jpg)/2026/12/03/6b11dd4784309525900705.jpg",
    "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
   },
   {
-   "title": "14 Français jugés au Chili pour détérioration d'un site archéologique 2 décembre 1:44 vidéo 1 minute 44",
-   "link": "https://www.franceinfo.fr/societe/justice/14-francais-juges-au-chili-pour-deterioration-d-un-site-archeologique_8311728.html",
-   "summary": "14 Français jugés au Chili pour détérioration d'un site archéologique",
-   "image": "https://www.franceinfo.fr/pictures/3E7rJMFbBaW2xxJ5pTVYRDapOts/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/02/6b10842df1232600410569.jpg",
+   "title": "\"Il peut y avoir des bagarres après\" : le prochain banquet du Canon français créé des tensions à Vannes, des manifestations annoncées Aujourd'hui 2:27 vidéo 2 minutes 27",
+   "link": "https://www.franceinfo.fr/societe/le-canon-francais/il-peut-y-avoir-des-bagarres-apres-le-prochain-banquet-du-canon-francais-cree-des-tensions-a-vannes-des-manifestations-annoncees_8313303.html",
+   "summary": "\"Il peut y avoir des bagarres après\" : le prochain banquet du Canon français créé des tensions à Vannes, des manifestations annoncées",
+   "image": "https://www.franceinfo.fr/pictures/m4LrGtHEeI_Xqcu1F545n3gGKqQ/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11d73167bdd837688546.jpg",
    "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
   },
   {
-   "title": "Affaire Marion Wagon : une paire de sandalettes saisie dans la propriété fouillée à Sérignac-sur-Garonne 2 décembre 1:49 vidéo 1 minute 49",
-   "link": "https://www.franceinfo.fr/faits-divers/affaire-marion-wagon-une-paire-de-sandalettes-saisie-dans-la-propriete-fouillee-a-serignac-sur-garonne_8311686.html",
-   "summary": "Affaire Marion Wagon : une paire de sandalettes saisie dans la propriété fouillée à Sérignac-sur-Garonne",
-   "image": "https://www.franceinfo.fr/pictures/q02al-oWTIrrQqi3Pk0pK-aR3OI/60x0:1085x577/432x243/filters:format(jpg)/2026/12/02/6b107a7c48d9a752698330.jpg",
+   "title": "\"Je ne savais pas qu'elle pouvait être une espionne\" : Jensen Huang, le patron de Nvidia, à nouveau entendu par le congrès américain Aujourd'hui 1:50 vidéo 1 minute 50",
+   "link": "https://www.franceinfo.fr/internet/nvidia/je-ne-savais-pas-qu-elle-pouvait-etre-une-espionne-jensen-huang-le-patron-de-nvidia-a-nouveau-entendu-par-le-congres-americain_8313282.html",
+   "summary": "\"Je ne savais pas qu'elle pouvait être une espionne\" : Jensen Huang, le patron de Nvidia, à nouveau entendu par le congrès américain",
+   "image": "https://www.franceinfo.fr/pictures/dp5nOmngHJe0ovQwXRTEEbTPJLg/0x2:1061x599/432x243/filters:format(jpg)/2026/12/03/6b11cdaf10656070799921.jpg",
    "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
   },
   {
-   "title": "Haïti : quand \"la méthode Bukele\" fait trembler les gangs 2 décembre 1:34 vidéo 1 minute 34",
-   "link": "https://www.franceinfo.fr/societe/drogue/haiti-quand-la-methode-bukele-fait-trembler-les-gangs_8311593.html",
-   "summary": "Haïti : quand \"la méthode Bukele\" fait trembler les gangs",
-   "image": "https://www.franceinfo.fr/pictures/d06NG_b3St463l1EkEsKKEojxCs/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/02/6b105bc200170111288867.png",
+   "title": "Est-ce que tous les adolescents ont rempli le questionnaire à l'école sur les violences sexuelles ? Aujourd'hui 1:19 vidéo 1 minute 19",
+   "link": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/est-ce-que-tous-les-adolescents-ont-rempli-le-questionnaire-a-l-ecole-sur-les-violences-sexuelles_8313201.html",
+   "summary": "Est-ce que tous les adolescents ont rempli le questionnaire à l'école sur les violences sexuelles ?",
+   "image": "https://www.franceinfo.fr/pictures/VkVC-dlt-kYQV_Ns2R4pqw1bQdM/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/03/6b11ae2cd1cc3490046748.jpg",
    "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
   },
   {
-   "title": "Les 14 Français entrés illégalement sur un site archéologique au Chili renvoyés en France après avoir présenté des excuses publiques 2 décembre 1:42 vidéo 1 minute 42",
-   "link": "https://www.franceinfo.fr/societe/justice/les-14-francais-entres-illegalement-sur-un-site-archeologique-au-chili-renvoyes-en-france-apres-avoir-presente-des-excuses-publiques_8311671.html",
-   "summary": "Les 14 Français entrés illégalement sur un site archéologique au Chili renvoyés en France après avoir présenté des excuses publiques",
-   "image": "https://www.franceinfo.fr/pictures/3i3LNFjeu3Hp37FMoOakT7re0AU/81x0:1001x517/432x243/filters:format(jpg)/2026/12/02/6b10769d55aec330737447.jpg",
+   "title": "Une personne interpellée dans les Bouches-du-Rhône après des tirs de mortiers d'artifice contre un lycée à Istres Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/une-personne-interpellee-dans-les-bouches-du-rhone-apres-des-tirs-de-mortiers-d-artifice-contre-un-lycee-a-istres_8313219.html",
+   "summary": "Une personne interpellée dans les Bouches-du-Rhône après des tirs de mortiers d'artifice contre un lycée à Istres",
+   "image": "https://www.franceinfo.fr/pictures/xrWbOwmjsumczb2sa4ElirIM4cs/0x0:1200x675/432x243/filters:format(jpg)/2026/12/03/6b11b2ae3898a110328794.jpg",
    "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
+  },
+  {
+   "title": "\"Il n'assure pas une grossesse, mais évite des souffrances\" : des femmes racontent leur combat pour autoriser le DPI-A, ce test génétique d'embryons 5:00 article 5 minutes",
+   "link": "https://www.franceinfo.fr/societe/pma/il-n-assure-pas-une-grossesse-mais-evite-des-souffrances-des-femmes-racontent-leur-combat-pour-autoriser-le-dpi-a-ce-test-genetique-d-embryons_8284544.html",
+   "summary": "\"Il n'assure pas une grossesse, mais évite des souffrances\" : des femmes racontent leur combat pour autoriser le DPI-A, ce test génétique d'embryons",
+   "image": "https://www.franceinfo.fr/pictures/KZjSuQmlNPE7EbjOJYVkjSGPFtk/0x0:1080x1080/100x100/filters:format(jpg)/2026/12/01/6b0ebc5339e0c448148612.jpg",
+   "date": null,
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
+  },
+  {
+   "title": "Douze hommes soupçonnés d'avoir commandité des viols et agressions sexuelles de mineurs en direct ont été interpellés en France Ce coup de filet inédit est le fruit de plusieurs mois d'enquête coordonnée par l'Office mineurs de la police judiciaire, avec des moyens importants face à l'ampleur du dossier. Les suspects ont pu être identifiés grâce à une coopération internationale. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/pedocriminalite/douze-hommes-soupconnes-d-avoir-commandite-des-viols-et-agressions-sexuelles-de-mineurs-en-direct-ont-ete-interpelles-en-france_8313084.html",
+   "summary": "Douze hommes soupçonnés d'avoir commandité des viols et agressions sexuelles de mineurs en direct ont été interpellés en France",
+   "image": "https://www.franceinfo.fr/pictures/nND_puB3yhnoPOq4Wm5RXuIgTbg/0x79:1110x704/432x243/filters:format(jpg)/2026/12/03/6b11a5e7725a4903979004.jpg",
+   "date": null,
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
+  },
+  {
+   "title": "Des inégalités persistent \"à tous les étages\" entre les femmes et les hommes sur le marché du travail, selon l'Insee A l'école, les filles réussissent globalement mieux que les garçons et elles sortent du système scolaire plus diplômées. Pourtant, elles sont ensuite moins souvent en activité que les hommes, selon une étude publiée jeudi. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/des-inegalites-a-tous-les-etages-persistent-entre-les-femmes-et-les-hommes-sur-le-marche-du-travail-selon-l-insee_8313063.html",
+   "summary": "Des inégalités persistent \"à tous les étages\" entre les femmes et les hommes sur le marché du travail, selon l'Insee",
+   "image": "https://www.franceinfo.fr/pictures/v8H8lKBa4LkaO86E0eGdNoPRTVQ/0x329:8495x5107/432x243/filters:format(jpg)/2026/12/03/6b11a0afde6c7856249032.jpg",
+   "date": null,
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
+  },
+  {
+   "title": "Le Mucem de Marseille reporte son conseil d'administration et s'enfonce dans la crise Plusieurs administrateurs avaient annoncé suspendre leur participation depuis le retour contesté du président du musée, Pierre-Olivier Costa, qui demande à la ministre de la Culture de sortir de son silence. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/culture/arts-expos/mucem/le-mucem-de-marseille-reporte-son-conseil-d-administration-et-s-enfonce-dans-la-crise_8312895.html",
+   "summary": "Le Mucem de Marseille reporte son conseil d'administration et s'enfonce dans la crise",
+   "image": "https://www.franceinfo.fr/pictures/EqRVpFnmyWxiX69PJIsROgaljy0/0x0:3819x2148/432x243/filters:format(jpg)/2026/12/03/6b119642edee0820140327.jpg",
+   "date": null,
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
+  },
+  {
+   "title": "En Espagne, les prisons concentrent de plus en plus de personnes souffrant de troubles mentaux, 40 ans après la fermeture des asiles Conséquence de la fermeture des asiles, les prisons espagnoles accueillent aujourd’hui un nombre croissant de détenus atteints de troubles mentaux graves. Cela entraîne des défaillances systémiques dans les domaines des soins et de la justice, comme l'explique la radio-télévision publique espagnole dans cet article. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/espagne/en-espagne-les-prisons-concentrent-de-plus-en-plus-de-personnes-souffrant-de-troubles-mentaux-40-ans-apres-la-fermeture-des-asiles_8312766.html",
+   "summary": "En Espagne, les prisons concentrent de plus en plus de personnes souffrant de troubles mentaux, 40 ans après la fermeture des asiles",
+   "image": "https://www.franceinfo.fr/pictures/3OJi9TVfXyGPqgPk2udbPAifWjI/0x0:1914x1077/432x243/filters:format(jpg)/2026/12/03/6b1173d495ed4768327912.jpg",
+   "date": null,
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
+  },
+  {
+   "title": "La condamnation de Robert Ménard pour avoir refusé de marier un étranger sous OQTF divise l'Association des maires de France L'AMF, qui vient de reconduire à sa tête David Lisnard, candidat de droite à l'élection présidentielle, a exigé une modification de la loi pour ne plus obliger les maires à marier un étranger sous OQTF. Au grand dam de certains édiles socialistes. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/politique/la-condamnation-de-robert-menard-pour-avoir-refuse-de-marier-un-etranger-sous-oqtf-divise-l-association-des-maires-de-france_8312748.html",
+   "summary": "La condamnation de Robert Ménard pour avoir refusé de marier un étranger sous OQTF divise l'Association des maires de France",
+   "image": "https://www.franceinfo.fr/pictures/42h9keL4JeE6bcFavPQD-68w5JI/0x94:5025x2920/432x243/filters:format(jpg)/2026/12/03/6b116eadcdbd7363136799.jpg",
+   "date": null,
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
+  },
+  {
+   "title": "Le streamer Fugu présenté à la justice pour des soupçons de violences sur une ancienne compagne Il a été déféré mercredi en vue d'une composition pénale, une \"mesure alternative aux poursuites\" qui implique la reconnaissance de sa culpabilité par le mis en cause. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/violences-faites-aux-femmes/le-streamer-fugu-presente-a-la-justice-pour-des-violences-presumees-sur-une-ancienne-compagne_8312709.html",
+   "summary": "Le streamer Fugu présenté à la justice pour des soupçons de violences sur une ancienne compagne",
+   "image": "https://www.franceinfo.fr/pictures/QOPbOhWlpAkmz7GA8ZlG0q-W_A0/0x81:6720x3861/432x243/filters:format(jpg)/2026/12/03/6b116aeb28a0e797926365.jpg",
+   "date": null,
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
+  },
+  {
+   "title": "La haute-commissaire à l'Enfance appelle à \"suspendre\" la commercialisation des jouets dotés d'IA \"tant que leur innocuité n'est pas démontrée\" Ces jouets dotés d'intelligence artificielle peuvent interagir avec les enfants et tenir des conversations. Sarah El Haïry demande que la commercialisation de ces objets soit soumise à plusieurs conditions, notamment la désactivation facile du micro. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/la-haute-commissaire-a-l-enfance-appelle-a-suspendre-la-commercialisation-des-jouets-dotes-d-ia-tant-que-leur-innocuite-n-est-pas-demontree_8312700.html",
+   "summary": "La haute-commissaire à l'Enfance appelle à \"suspendre\" la commercialisation des jouets dotés d'IA \"tant que leur innocuité n'est pas démontrée\"",
+   "image": "https://www.franceinfo.fr/pictures/GHHXbslC8CwbbXpw6DUkC_nThfQ/0x312:6000x3687/432x243/filters:format(jpg)/2025/11/03/sarah-el-hairy-6908540025fb5758952555.jpg",
+   "date": null,
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
+  },
+  {
+   "title": "\"Vous n'êtes pas seules\" : Gisèle Pelicot inaugure à Avignon un banc rouge symbolisant la lutte contre les violences faites aux femmes L'initiative des bancs rouges \"rend hommage aux femmes victimes de violences et de féminicides\", selon le ministère chargé de l’égalité entre les femmes et les hommes et de la lutte contre les discriminations. Sur chacun de ces bancs figure le 3919, le numéro national destiné aux femmes victimes de violences. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/harcelement-sexuel/vous-n-etes-pas-seules-gisele-pelicot-inaugure-a-avignon-un-banc-rouge-symbolisant-la-lutte-contre-les-violences-faites-aux-femmes_8312568.html",
+   "summary": "\"Vous n'êtes pas seules\" : Gisèle Pelicot inaugure à Avignon un banc rouge symbolisant la lutte contre les violences faites aux femmes",
+   "image": "https://www.franceinfo.fr/pictures/ivr2_lS3-J_aCXW5BvtbE0aI9Xk/0x443:7757x4806/432x243/filters:format(jpg)/2026/12/03/6b1154a61c69e899051175.jpg",
+   "date": null,
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
+  },
+  {
+   "title": "Soumission chimique : le procès en appel de l’ex-sénateur Joël Guerriau se tiendra les 7 et 8 juin à Paris L'ancien élu de 68 ans a été condamné en première instance à quatre ans de prison, dont 18 mois ferme, pour avoir drogué la députée Sandrine Josso. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/faits-divers/soumission-chimique-le-proces-en-appel-de-l-ex-senateur-joel-guerriau-se-tiendra-les-7-et-8-juin-a-paris_8312433.html",
+   "summary": "Soumission chimique : le procès en appel de l’ex-sénateur Joël Guerriau se tiendra les 7 et 8 juin à Paris",
+   "image": "https://www.franceinfo.fr/pictures/wgJjlQs0ICUtO7tp6jrtgUf1DqY/0x53:1024x629/432x243/filters:format(jpg)/2026/01/27/000-93zp8y8-6978fa7f8d216500154439.jpg",
+   "date": null,
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
+  },
+  {
+   "title": ": Reportage \"J'appuie sur le bouton vert une fois sur deux\" : l'arrondi en caisse, un don non négligeable pour les associations Proposé au moment de payer ses achats, l'arrondi en caisse permet de donner quelques centimes à une association. Un dispositif qui représente environ 2% des dons collectés chaque année par certaines structures, alors que les dons moyens des Français sont en baisse. Aujourd'hui : Reportage 4:07 audio 4 minutes 7",
+   "link": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/reportage-j-appuie-sur-le-bouton-vert-une-fois-sur-deux-l-arrondi-en-caisse-un-don-non-negligeable-pour-les-associations_8289842.html",
+   "summary": "\"J'appuie sur le bouton vert une fois sur deux\" : l'arrondi en caisse, un don non négligeable pour les associations",
+   "image": "https://www.franceinfo.fr/pictures/5CxclWoHOTnaxHuVZOH7KovSTu4/0x369:3543x2362/432x243/filters:format(jpg)/2026/12/02/6b108a8c0c98e284246686.jpg",
+   "date": null,
+   "pubdate": "2026-12-04T04:28:03.575986+00:00"
   },
   {
    "title": ": Infographies Plus diplômés, mieux payés, mais plombés par l'immobilier… Découvrez comment la vie des trentenaires a changé en trente ans : Infographies 12:00 article 12 minutes",
@@ -130,102 +216,6 @@
    "pubdate": "2026-12-03T02:32:39.217486+00:00"
   },
   {
-   "title": "Pourquoi la population des Etats-Unis risque de baisser de manière exceptionnelle en 2026 ? Selon un rapport d'un centre de réflexion, la population américaine risque de connaître une diminution exceptionnelle en 2026, sous l'effet de la politique de Donald Trump en matière d'immigration. 2 décembre",
-   "link": "https://www.franceinfo.fr/monde/usa/pourquoi-la-population-des-etats-unis-risque-de-baisser-de-maniere-exceptionnelle-en-2026_8311353.html",
-   "summary": "Pourquoi la population des Etats-Unis risque de baisser de manière exceptionnelle en 2026 ?",
-   "image": "https://www.franceinfo.fr/pictures/OaPdbujIoE4-4E5dFmbw0SS3XMM/0x284:2738x1825/432x243/filters:format(jpg)/2026/12/02/6b1043dfac734892715694.jpg",
-   "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
-  },
-  {
-   "title": "Un prêtre mis en examen pour viol et agression sexuelle en Saône-et-Loire, la deuxième affaire en quelques jours dans le diocèse d’Autun Ce prêtre de 68 ans fait l'objet d'un placement sous contrôle judiciaire dans l'Aube depuis la fin octobre. Il a l'interdiction d’assurer les confessions, d’être accompagnant spirituel, de célébrer une messe et d’exercer le service de prédication. 2 décembre",
-   "link": "https://www.franceinfo.fr/faits-divers/un-pretre-mis-en-examen-pour-viol-et-agression-sexuelle-en-saone-et-loire-la-deuxieme-affaire-en-quelques-jours-dans-le-diocese-d-autun_8311470.html",
-   "summary": "Un prêtre mis en examen pour viol et agression sexuelle en Saône-et-Loire, la deuxième affaire en quelques jours dans le diocèse d’Autun",
-   "image": "https://www.franceinfo.fr/pictures/Ock8_OWmdv7qUyz6azAs9CQE5IA/0x224:4300x2643/432x243/filters:format(jpg)/2022/08/04/phpntFTUb.jpg",
-   "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
-  },
-  {
-   "title": "La baisse du nombre d'élèves est une occasion \"historique\" pour \"faire évoluer le système scolaire\", selon la Cour des comptes Parmi les pistes avancées figurent la revalorisation des enseignants et des AESH, la systématisation des regroupements pédagogiques et la révision du financement du privé. 2 décembre",
-   "link": "https://www.franceinfo.fr/societe/education/la-baisse-du-nombre-d-eleves-est-une-occasion-historique-pour-faire-evoluer-le-systeme-scolaire-selon-la-cour-des-comptes_8311410.html",
-   "summary": "La baisse du nombre d'élèves est une occasion \"historique\" pour \"faire évoluer le système scolaire\", selon la Cour des comptes",
-   "image": "https://www.franceinfo.fr/pictures/K70ykVGhZTqZBmzYBL7VOR4_GfY/432x243/filters:format(jpg)/2026/09/10/6aa2a0d7cf3d3845116379.jpg",
-   "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
-  },
-  {
-   "title": "Plus de 30 drones ukrainiens ont violé l'espace aérien estonien en 2026 Trente-neuf drones ukrainiens ont traversé l'espace aérien estonien depuis le début de l'année 2026, dont six se sont écrasés sur le territoire. Le ministre de la Défense Martin Herem écarte toutefois l'hypothèse d'une utilisation délibérée de l'espace aérien estonien par Kiev pour frapper la Russie, comme l'explique le média public estonien ERR dans cet article. 2 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/plus-de-30-drones-ukrainiens-ont-viole-l-espace-aerien-estonien-en-2026_8311269.html",
-   "summary": "Plus de 30 drones ukrainiens ont violé l'espace aérien estonien en 2026",
-   "image": "https://www.franceinfo.fr/pictures/83TZRTvycNAYu6tn9ayyL-JOKyc/0x0:1440x810/432x243/filters:format(jpg)/2026/12/02/6b1036a8d0407826291950.jpg",
-   "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
-  },
-  {
-   "title": "Les 14 sportifs français qui avaient été arrêtés au Chili après être entrés illégalement sur un site archéologique ont été libérés Les sportifs français ont dû remplir trois conditions pour être libérés, dont le paiement sous quinze jours d'une amende de 50 millions de pesos, soit 45 000 euros. 2 décembre",
-   "link": "https://www.franceinfo.fr/societe/justice/les-14-sportifs-francais-qui-avaient-ete-arretes-au-chili-apres-etre-entres-illegalement-sur-un-site-archeologique-ont-ete-liberes_8311260.html",
-   "summary": "Les 14 sportifs français qui avaient été arrêtés au Chili après être entrés illégalement sur un site archéologique ont été libérés",
-   "image": "https://www.franceinfo.fr/pictures/YdOmT4zvhzx0PecL77ywTKnfq18/0x369:3743x2474/432x243/filters:format(jpg)/2026/12/02/6b10368ed6a99264691429.jpg",
-   "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
-  },
-  {
-   "title": "Droit de vote à 16 ans : quels sont les pays qui ont déjà franchi le pas ? Alors que plusieurs organisations lycéennes et La France insoumise réclament un abaissement de l'âge du droit de vote en France, certains pays autorisent déjà les jeunes de 16 ans ou plus à se rendre aux urnes. 2 décembre",
-   "link": "https://www.franceinfo.fr/elections/droit-de-vote-a-16-ans-quels-sont-les-pays-qui-ont-deja-franchi-le-pas_8311110.html",
-   "summary": "Droit de vote à 16 ans : quels sont les pays qui ont déjà franchi le pas ?",
-   "image": "https://www.franceinfo.fr/pictures/0q53Tor5yAtk4jO6SV6n3PYp1G0/432x243/filters:format(jpg)/2026/09/25/6ab639a505798961010275.jpg",
-   "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
-  },
-  {
-   "title": "\"On a l'impression d'avoir vraiment une utilité au quotidien\" : le service civique en territoire rural séduit les jeunes À Caderousse, dans le Vaucluse, franceinfo a rencontré Pierre, 25 ans, et Louise, 23 ans. Tous deux font leur service civique dans une très petite ville, \"en dehors de la course que tout le monde vit dans la société\", la bonne échelle, selon eux, pour trouver du sens à leur engagement. 2 décembre",
-   "link": "https://www.franceinfo.fr/societe/service-civique-obligatoire/on-a-l-impression-d-avoir-vraiment-une-utilite-au-quotidien-le-service-civique-en-territoire-rural-seduit-les-jeunes_8311059.html",
-   "summary": "\"On a l'impression d'avoir vraiment une utilité au quotidien\" : le service civique en territoire rural séduit les jeunes",
-   "image": "https://www.franceinfo.fr/pictures/XCE5H4WEn3EjeBR_td59lrXqfgs/0x173:3223x1986/432x243/filters:format(jpg)/2026/12/02/6b101f1bf3e13641589593.jpg",
-   "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
-  },
-  {
-   "title": "Le pape Léon XIV dénonce les attaques \"racistes\" et \"antichrétiennes\" contre des lieux de culte en Cisjordanie occupée Dans la nuit de lundi à mardi, des assaillants ont incendié une église et le véhicule d'un prêtre, tenté de mettre le feu à un autre lieu de culte catholique et vandalisé un monastère dans le territoire palestinien occupé. 2 décembre",
-   "link": "https://www.franceinfo.fr/monde/palestine/le-pape-leon-xiv-denonce-les-attaques-racistes-et-antichretiennes-contre-des-lieux-de-cultes-en-cisjordanie-occupee_8311074.html",
-   "summary": "Le pape Léon XIV dénonce les attaques \"racistes\" et \"antichrétiennes\" contre des lieux de culte en Cisjordanie occupée",
-   "image": "https://www.franceinfo.fr/pictures/mlTeOQS0NcOE5r6qr5RLy6rld3E/0x0:3500x1968/432x243/filters:format(jpg)/2026/12/02/6b1015709ce88011452632.jpg",
-   "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
-  },
-  {
-   "title": "Surpopulation carcérale : le syndicat national des directeurs pénitentiaires évoque un \"système complètement saturé\" et dénonce des \"injonctions contradictoires\" \"On ne peut pas se poser la question de l'efficacité des prisons et de la surpopulation carcérale sans parler de probation, de l'ensemble des peines alternatives à l'incarcération\", explique Flavie Rault, secrétaire générale du SNDP-CFDT, mercredi sur franceinfo. 2 décembre",
-   "link": "https://www.franceinfo.fr/societe/prisons/surpopulation-carcerale-le-syndicat-national-des-directeurs-penitentiaires-evoque-un-systeme-completement-sature-et-denonce-des-injonctions-contradictoires_8311047.html",
-   "summary": "Surpopulation carcérale : le syndicat national des directeurs pénitentiaires évoque un \"système complètement saturé\" et dénonce des \"injonctions contradictoires\"",
-   "image": "https://www.franceinfo.fr/pictures/vf709SF8qaks3rKoOp9Tz1GWOzA/0x70:1200x745/432x243/filters:format(jpg)/2026/12/02/6b101303a98c3913417412.jpg",
-   "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
-  },
-  {
-   "title": "Les tablettes des élèves et des enseignants de la Région Sud Provence-Alpes-Côte d'Azur visées par une cyberattaque \"Cette fuite présumée est particulièrement préoccupante en raison de la présence potentielle de données personnelles concernant de nombreux élèves mineurs\", prévient le site FrenchBreaches, qui a révélé cette attaque. 2 décembre",
-   "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-tablettes-des-eleves-et-des-enseignants-de-la-region-sud-provence-alpes-cote-d-azur-visees-par-une-cyberattaque_8311017.html",
-   "summary": "Les tablettes des élèves et des enseignants de la Région Sud Provence-Alpes-Côte d'Azur visées par une cyberattaque",
-   "image": "https://www.franceinfo.fr/pictures/8tunbs22V9ddbVg2b7Tf-DdfQa0/0x307:5252x3262/432x243/filters:format(jpg)/2026/12/02/6b100ccb27261098244847.jpg",
-   "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
-  },
-  {
-   "title": "La liste de choses à ne plus faire après 40 ans, selon les jeunes Coréens De jeunes sud-Coréens, qui souffrent d’un conflit entre générations, font circuler des listes de produits que les quadras ou les quinquas devraient renoncer à utiliser, selon eux. Par exemple, porter un sweat à capuche. 2 décembre 2:32 audio 2 minutes 32",
-   "link": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/la-liste-de-choses-a-ne-plus-faire-apres-40-ans-selon-les-jeunes-coreens_8287403.html",
-   "summary": "La liste de choses à ne plus faire après 40 ans, selon les jeunes Coréens",
-   "image": "https://www.franceinfo.fr/pictures/jHUvkodI-wLkYy1kc5gdNxGxR3w/0x53:1024x629/432x243/filters:format(jpg)/2026/12/02/6b100988d3b5d614568864.jpg",
-   "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
-  },
-  {
-   "title": "Ecrits antisémites attribués à Jordan Bardella : le parquet de Paris ouvre une enquête pour faux et usage de faux après une plainte du président du RN Cette enquête est ouverte après le dépôt d'une plainte contre X le 10 novembre. Depuis, l'avocat de Jordan Bardella a déclaré envisager un complément de plainte visant directement Mediapart et \"Le Monde\", après la publication de nouveaux éléments par ces deux médias. 2 décembre",
-   "link": "https://www.franceinfo.fr/politique/jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-le-parquet-de-paris-ouvre-une-enquete-pour-faux-et-usage-de-faux-apres-une-plainte-du-president-du-rn_8310981.html",
-   "summary": "Ecrits antisémites attribués à Jordan Bardella : le parquet de Paris ouvre une enquête pour faux et usage de faux après une plainte du président du RN",
-   "image": "https://www.franceinfo.fr/pictures/uD68bca7K0nudYC6k-g5cyZLt64/0x0:3543x1992/432x243/filters:format(jpg)/2026/12/02/6b10016aebbf4991585185.jpg",
-   "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
-  },
-  {
    "title": "Nos jours heureux 5 contenus",
    "link": "https://www.franceinfo.fr/societe/nos-jours-heureux/",
    "summary": "",
@@ -240,14 +230,6 @@
    "image": "https://www.franceinfo.fr/pictures/gZwL6mlJ39yMRDzurzn4EQx_sgw/432x297/filters:format(jpg)/2025/05/27/illustration-aide-a-mourir-68357ca797624128014806.jpg",
    "date": null,
    "pubdate": "2026-12-02T02:51:53.641921+00:00"
-  },
-  {
-   "title": "De l'Espagne à l'Albanie en passant par la France, une jeunesse européenne unie par des causes communes descend dans la rue 9:00 article 9 minutes",
-   "link": "https://www.franceinfo.fr/monde/europe/de-l-espagne-a-l-albanie-en-passant-par-la-france-une-jeunesse-europeenne-unie-par-des-causes-communes-descend-dans-la-rue_8290049.html",
-   "summary": "De l'Espagne à l'Albanie en passant par la France, une jeunesse européenne unie par des causes communes descend dans la rue",
-   "image": "https://www.franceinfo.fr/pictures/HfyGcLM64b1Zmf-Qbz00_MsZ44g/437x0:1562x1125/100x100/filters:format(jpg)/2026/11/19/6afef8f20352c032597013.jpg",
-   "date": null,
-   "pubdate": "2026-11-29T07:37:48.974067+00:00"
   },
   {
    "title": "\"Ça fait pschitt !\" : pourquoi les accusations d'antisémitisme visant Jordan Bardella n'entament pas (encore) la popularité du RN 8:00 article 8 minutes",

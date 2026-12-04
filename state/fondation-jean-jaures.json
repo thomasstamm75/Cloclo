@@ -1,19 +1,27 @@
 {
  "etag": "",
- "last_modified": "Wed, 02 Dec 2026 20:21:23 GMT",
+ "last_modified": "Thu, 03 Dec 2026 16:34:55 GMT",
  "first_seen": {
   "https://www.jean-jaures.org/publication/la-presidentielle-comme-un-jeu-video/": "2026-11-25T11:00:00+00:00",
   "https://www.jean-jaures.org/publication/la-serbie-et-le-mouvement-etudiant-entre-promesse-de-refondation-democratique-et-epreuve-du-pouvoir/": "2026-11-26T11:00:00+00:00",
-  "https://www.jean-jaures.org/publication/je-doute-donc-je-suis-juriste-limpact-de-lintelligence-artificielle-sur-les-professions-juridiques/": "2026-11-25T11:00:00+00:00",
   "https://www.jean-jaures.org/publication/ni-peste-ni-cholera-la-tentation-de-labstention-des-francais-face-au-spectre-dun-duel-le-pen-melenchon/": "2026-11-27T11:00:00+00:00",
-  "https://www.jean-jaures.org/publication/ia-set-et-match-le-sport-a-lere-alghorithmique/": "2026-12-01T11:00:00+00:00",
-  "https://www.jean-jaures.org/publication/la-tripartition-francaise-au-dela-des-rapports-de-force-electoraux/": "2026-11-26T11:00:00+00:00"
+  "https://www.jean-jaures.org/publication/la-tripartition-francaise-au-dela-des-rapports-de-force-electoraux/": "2026-11-26T11:00:00+00:00",
+  "https://www.jean-jaures.org/publication/sommet-de-loif-entre-afrique-france-et-mekong/": "2026-12-03T11:00:00+00:00",
+  "https://www.jean-jaures.org/publication/ia-set-et-match-le-sport-a-lere-algorithmique/": "2026-12-01T11:00:00+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "IA, set et match ! Le sport à l’ère alghorithmique",
-   "link": "https://www.jean-jaures.org/publication/ia-set-et-match-le-sport-a-lere-alghorithmique/",
+   "title": "Sommet de l’OIF : entre Afrique, France et Mékong",
+   "link": "https://www.jean-jaures.org/publication/sommet-de-loif-entre-afrique-france-et-mekong/",
+   "summary": "",
+   "image": "",
+   "date": "2026-12-03T11:00:00+00:00",
+   "pubdate": "2026-12-03T11:00:00+00:00"
+  },
+  {
+   "title": "IA, set et match ! Le sport à l’ère algorithmique",
+   "link": "https://www.jean-jaures.org/publication/ia-set-et-match-le-sport-a-lere-algorithmique/",
    "summary": "",
    "image": "",
    "date": "2026-12-01T11:00:00+00:00",
@@ -46,14 +54,6 @@
   {
    "title": "La présidentielle, comme un jeu vidéo",
    "link": "https://www.jean-jaures.org/publication/la-presidentielle-comme-un-jeu-video/",
-   "summary": "",
-   "image": "",
-   "date": "2026-11-25T11:00:00+00:00",
-   "pubdate": "2026-11-25T11:00:00+00:00"
-  },
-  {
-   "title": "Je doute, donc je suis juriste ? L’impact de l’intelligence artificielle sur les professions juridiques",
-   "link": "https://www.jean-jaures.org/publication/je-doute-donc-je-suis-juriste-limpact-de-lintelligence-artificielle-sur-les-professions-juridiques/",
    "summary": "",
    "image": "",
    "date": "2026-11-25T11:00:00+00:00",
