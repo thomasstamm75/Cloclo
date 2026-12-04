@@ -1,8 +1,7 @@
 {
- "etag": "\"wruc12\"",
+ "etag": "\"14k83co\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/la-difficile-lutte-contre-le-non-recours-aux-aides-sociales-en-france-3253288": "2026-11-09T06:46:19.334333+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/chili-les-fonds-de-pension-perdent-9-milliards-d-euros-les-retraites-trinquent-3310796": "2026-11-10T14:59:00.725584+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/l-opep-ne-fait-plus-la-pluie-et-le-beau-temps-sur-le-cours-mondial-du-petrole-7311578": "2026-11-11T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-marche-des-paiements-champ-de-bataille-et-levier-de-souverainete-1045640": "2026-11-12T11:25:47.061626+00:00",
@@ -20,10 +19,19 @@
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/transport-maritime-la-guerre-fait-exploser-le-cout-du-commerce-mondial-3862708": "2026-11-30T13:55:04.313151+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-livret-a-a-t-il-perdu-la-preference-des-epargnants-francais-2925810": "2026-12-01T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-journal-de-l-eco-du-mercredi-02-decembre-2026-9905521": "2026-12-03T02:33:40.644858+00:00",
-  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/metaux-critiques-et-terres-rares-comment-reduire-notre-dependance-1228700": "2026-12-04T04:28:16.662966+00:00"
+  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/metaux-critiques-et-terres-rares-comment-reduire-notre-dependance-1228700": "2026-12-04T04:28:16.662966+00:00",
+  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/voitures-electriques-comment-le-chinois-byd-entend-conquerir-le-marche-europeen-9953336": "2026-12-04T14:58:39.740231+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "Voitures électriques : comment le chinois BYD entend conquérir le marché européen",
+   "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/voitures-electriques-comment-le-chinois-byd-entend-conquerir-le-marche-europeen-9953336",
+   "summary": "Le géant chinois de l’automobile BYD négocie le rachat de l’usine Ineos de Hambach, en Moselle. Face au durcissement des règles commerciales à Bruxelles, le constructeur a choisi la France pour produire au plus près de ses clients. Une nouvelle étape dans sa stratégie de conquête du marché européen.",
+   "image": "https://www.radiofrance.fr/pikapi/images/b32e866e-b65b-4fde-a0f3-69d05d37f25f/2048",
+   "date": null,
+   "pubdate": "2026-12-04T14:58:39.740231+00:00"
+  },
   {
    "title": "Métaux critiques et terres rares : comment réduire notre dépendance ?",
    "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/metaux-critiques-et-terres-rares-comment-reduire-notre-dependance-1228700",
@@ -167,14 +175,6 @@
    "image": "https://www.radiofrance.fr/pikapi/images/ac199a05-22d9-425d-b4a6-50f2ca502d70/2048",
    "date": null,
    "pubdate": "2026-11-10T14:59:00.725584+00:00"
-  },
-  {
-   "title": "La difficile lutte contre le non-recours aux aides sociales en France",
-   "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/la-difficile-lutte-contre-le-non-recours-aux-aides-sociales-en-france-3253288",
-   "summary": "Toutes les personnes éligibles aux aides sociales n'en font pas la demande. Le taux de non-recours atteint 30% à 40% en moyenne pour l’ensemble des prestations. Les causes sont multiples, ce qui rend le phénomène très compliqué à endiguer, malgré les efforts des pouvoirs publics.",
-   "image": "https://www.radiofrance.fr/pikapi/images/4a45dc27-a242-4d71-a3c4-b4cd5c9cae4c/2048",
-   "date": null,
-   "pubdate": "2026-11-09T06:46:19.334333+00:00"
   }
  ]
 }
