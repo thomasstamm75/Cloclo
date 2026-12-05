@@ -1,5 +1,5 @@
 {
- "etag": "\"32e51bbd1147fd46209f3dc56d7e4f49-gzip\"",
+ "etag": "\"e0128bee544bc7b505da17767caa3133-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-ca-facilite-grandement-le-travail-de-nos-soldats-les-robots-de-combat-ukrainiens-deviennent-incontournables-sur-le-front-et-permettent-de-reprendre-du-terrain-aux-russes_8284292.html": "2026-11-27T23:30:20.906398+00:00",
@@ -12,8 +12,6 @@
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-on-est-en-securite-nulle-part-a-kiev-le-sentiment-d-insecurite-s-accroit-parmi-la-population_8313132.html": "2026-12-04T04:28:08.078624+00:00",
   "https://www.franceinfo.fr/replay-magazine/france-2/nous-les-europeens/nous-les-europeens-brexit-promesses-fractures-et-desillusions_8312592.html": "2026-12-04T04:28:08.078624+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ambassade-d-allemagne-a-kiev-etait-elle-intentionnellement-visee-par-un-drone-russe_8312760.html": "2026-12-04T04:28:08.078624+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-berlin-convoque-l-ambassadeur-de-russie-en-allemagne-apres-une-attaque-de-drones-sur-son-ambassade-a-kiev_8312427.html": "2026-12-04T04:28:08.078624+00:00",
-  "https://www.franceinfo.fr/monde/russie/l-ukraine-a-lance-des-centaines-de-drones-vers-la-russie-apres-les-frappes-sanglantes-sur-kiev_8312262.html": "2026-12-04T04:28:08.078624+00:00",
   "https://www.franceinfo.fr/monde/russie/ce-que-l-on-sait-de-l-incendie-qui-a-fait-cinq-morts-sur-un-site-nucleaire-en-russie_8313993.html": "2026-12-04T14:58:30.998626+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-la-russie-estime-qu-une-participation-europeenne-aux-pourparlers-serait-problematique-compte-tenu-du-pretendu-appel-entre-macron-et-burnham_8314365.html": "2026-12-04T14:58:30.998626+00:00",
   "https://www.franceinfo.fr/replay-radio/histoire-du-jour/une-pretendue-conversation-entre-emmanuel-macron-et-andy-burnham-sur-l-ukraine-seme-la-zizanie-entre-paris-londres-et-moscou_8295878.html": "2026-12-04T14:58:30.998626+00:00",
@@ -22,21 +20,56 @@
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-moscou-relaie-une-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8315376.html": "2026-12-04T22:33:30.144157+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/russie-une-explosion-suivie-d-un-incendie-fait-cinq-morts-sur-un-site-nucleaire_8315328.html": "2026-12-04T22:33:30.144157+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/il-est-temps-que-les-europeens-participent-aux-pourparlers-sur-l-ukraine-declare-l-ambassadeur-francais-convoque-par-moscou_8315307.html": "2026-12-04T22:33:30.144157+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/russie-la-strategie-de-l-escalade_8314272.html": "2026-12-04T22:33:30.144157+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/on-a-retrace-l-itineraire-de-la-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8314863.html": "2026-12-04T22:33:30.144157+00:00",
   "https://www.franceinfo.fr/culture/musique/j-espere-que-tu-vas-bien-les-utilisateurs-de-spotify-recherchent-leurs-jumeaux-musicaux-ukrainiens-et-s-inquietent-pour-leur-securite_8314875.html": "2026-12-04T22:33:30.144157+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-europeens-vont-renforcer-les-sanctions-contre-la-flotte-fantome-russe_8314713.html": "2026-12-04T22:33:30.144157+00:00",
   "https://www.franceinfo.fr/replay-radio/les-experts-cinema/du-fioul-dans-les-arteres-belle-histoire-d-amour-dans-le-milieu-ereintant-du-transport-routier_8293202.html": "2026-12-05T07:57:39.620299+00:00",
   "https://www.franceinfo.fr/monde/europe/union-europeenne/apres-la-fermeture-des-frontieres-de-l-estonie-il-ne-reste-que-six-points-de-passages-terrestres-entre-l-union-europeenne-et-la-russie_8311152.html": "2026-12-05T07:57:39.620299+00:00",
-  "https://www.franceinfo.fr/environnement/crise-climatique/les-evenements-climatiques-de-l-ete-2026-ont-coute-pres-de-112-milliards-d-euros-a-l-economie-europeenne_8315349.html": "2026-12-05T07:57:39.620299+00:00"
+  "https://www.franceinfo.fr/environnement/crise-climatique/les-evenements-climatiques-de-l-ete-2026-ont-coute-pres-de-112-milliards-d-euros-a-l-economie-europeenne_8315349.html": "2026-12-05T07:57:39.620299+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-russe-s-ecrase-au-pied-d-un-sapin-de-noel-a-zaporijjia-en-ukraine_8316450.html": "2026-12-05T18:06:39.635694+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-font-au-moins-huit-morts-en-ukraine_8316234.html": "2026-12-05T18:06:39.635694+00:00",
+  "https://www.franceinfo.fr/monde/russie/la-france-va-baisser-de-50-le-nombre-de-visas-touristiques-octroyes-aux-ressortissants-russes_8316204.html": "2026-12-05T18:06:39.635694+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ue-affirme-que-les-attaques-russes-systematiques-contre-des-civils-ukrainiens-pourraient-constituer-des-crimes-de-guerre_8316087.html": "2026-12-05T18:06:39.635694+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "\"Du fioul dans les artères\" : belle histoire d'amour dans le milieu éreintant du transport routier Matteu Maestracci évoque cette semaine les films \"Du fioul dans les artères\" de Pierre Le Gall et \"Fatherland\" de Pawel Pawlikowski. Aujourd'hui 4:43 audio 4 minutes 43",
+   "title": "Un drone russe s'écrase au pied d'un sapin de Noël à Zaporijjia en Ukraine Un drone russe s'est écrasé au pied d'un sapin de Noël à Zaporijjia en Ukraine. Cinq personnes ont été bléssées. Aujourd'hui 0:25 vidéo 25 secondes",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-russe-s-ecrase-au-pied-d-un-sapin-de-noel-a-zaporijjia-en-ukraine_8316450.html",
+   "summary": "Un drone russe s'écrase au pied d'un sapin de Noël à Zaporijjia en Ukraine",
+   "image": "https://www.franceinfo.fr/pictures/1ZQeUJoeiiPV3irx4a_bMV-XYts/0x0:1080x1920/fit-in/432x297/filters:upscale():fill(blur):format(jpg)/2026/12/05/6b144f45a5f4b636794378.jpg",
+   "date": null,
+   "pubdate": "2026-12-05T18:06:39.635694+00:00"
+  },
+  {
+   "title": "Des frappes russes font au moins huit morts en Ukraine Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-font-au-moins-huit-morts-en-ukraine_8316234.html",
+   "summary": "Des frappes russes font au moins huit morts en Ukraine",
+   "image": "https://www.franceinfo.fr/pictures/lbxwvDtqllaH57VvqG0nTyKoJwk/0x346:6652x4088/432x243/filters:format(jpg)/2026/12/05/6b1444168df78699997914.jpg",
+   "date": null,
+   "pubdate": "2026-12-05T18:06:39.635694+00:00"
+  },
+  {
+   "title": "La France va baisser de 50% le nombre de visas touristiques octroyés aux ressortissants russes Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/russie/la-france-va-baisser-de-50-le-nombre-de-visas-touristiques-octroyes-aux-ressortissants-russes_8316204.html",
+   "summary": "La France va baisser de 50% le nombre de visas touristiques octroyés aux ressortissants russes",
+   "image": "https://www.franceinfo.fr/pictures/PDi1OmTtYrnHqrZ8HQzniL8u25c/0x0:8256x4644/432x243/filters:format(jpg)/2026/12/05/6b14151bc3c27896517727.jpg",
+   "date": null,
+   "pubdate": "2026-12-05T18:06:39.635694+00:00"
+  },
+  {
+   "title": "L'UE affirme que les attaques russes \"systématiques\" contre des civils ukrainiens pourraient constituer des \"crimes de guerre\" Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ue-affirme-que-les-attaques-russes-systematiques-contre-des-civils-ukrainiens-pourraient-constituer-des-crimes-de-guerre_8316087.html",
+   "summary": "L'UE affirme que les attaques russes \"systématiques\" contre des civils ukrainiens pourraient constituer des \"crimes de guerre\"",
+   "image": "https://www.franceinfo.fr/pictures/RyEw5Q9I79_AgK7pSeL__daGqZM/0x147:5558x3273/432x243/filters:format(jpg)/2026/12/05/6b13f5f33f4a7952457793.jpg",
+   "date": null,
+   "pubdate": "2026-12-05T18:06:39.635694+00:00"
+  },
+  {
+   "title": "\"Du fioul dans les artères\" : belle histoire d'amour dans le milieu éreintant du transport routier Aujourd'hui 4:43 audio 4 minutes 43",
    "link": "https://www.franceinfo.fr/replay-radio/les-experts-cinema/du-fioul-dans-les-arteres-belle-histoire-d-amour-dans-le-milieu-ereintant-du-transport-routier_8293202.html",
    "summary": "\"Du fioul dans les artères\" : belle histoire d'amour dans le milieu éreintant du transport routier",
-   "image": "https://www.franceinfo.fr/pictures/DhDUB5MnhxOrvT7GdWezgiEpBXk/109x0:1090x675/432x297/filters:format(jpg)/2026/12/03/6b113fc285897072007151.jpg",
+   "image": "https://www.franceinfo.fr/pictures/8Yxw84YfzOLLBRN-Iixh8aGbxZE/0x0:1200x675/432x243/filters:format(jpg)/2026/12/03/6b113fc285897072007151.jpg",
    "date": null,
    "pubdate": "2026-12-05T07:57:39.620299+00:00"
   },
@@ -81,15 +114,7 @@
    "pubdate": "2026-12-04T22:33:30.144157+00:00"
   },
   {
-   "title": "Russie, la stratégie de l'escalade 4 décembre 1:54 vidéo 1 minute 54",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/russie-la-strategie-de-l-escalade_8314272.html",
-   "summary": "",
-   "image": "https://www.franceinfo.fr/pictures/XCiuR2buCNzR40zEQjMvsn502iw/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/04/6b12a73c33321566825292.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T22:33:30.144157+00:00"
-  },
-  {
-   "title": "On a retracé l'itinéraire de la fausse conversation entre Emmanuel Macron et le Premier ministre britannique 4 décembre",
+   "title": "On a retracé l'itinéraire de la fausse conversation entre Emmanuel Macron et le Premier ministre britannique La diffusion d'une fausse conversation téléphonique entre Emmanuel Macron et le Premier ministre britannique Andy Burnham provoque de vives tensions diplomatiques entre Paris, Londres et Moscou. Selon les informations de franceinfo, il s'agit bien d'une opération d'ingérence numérique étrangère, probablement menée par des opérateurs russes. 4 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/on-a-retrace-l-itineraire-de-la-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8314863.html",
    "summary": "On a retracé l'itinéraire de la fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
    "image": "https://www.franceinfo.fr/pictures/JhiqJwKTNf7ftdIpuauRcwzM2E4/0x0:1200x675/432x243/filters:format(jpg)/2026/12/04/6b12e11128da5177645284.jpg",
@@ -97,7 +122,7 @@
    "pubdate": "2026-12-04T22:33:30.144157+00:00"
   },
   {
-   "title": "\"J'espère que tu vas bien\" : les utilisateurs de Spotify recherchent leurs \"jumeaux musicaux\" ukrainiens et s'inquiètent pour leur sécurité 4 décembre",
+   "title": "\"J'espère que tu vas bien\" : les utilisateurs de Spotify recherchent leurs \"jumeaux musicaux\" ukrainiens et s'inquiètent pour leur sécurité Le \"Wrapped 2026\" de la plateforme de streaming musical Spotify propose une nouvelle fonctionnalité, celle de découvrir son \"jumeau musical\". Dans cet article, le média public ukrainien Suspilne raconte comment Spotify a, par inadvertance, mis en relation des utilisateurs étrangers avec des auditeurs ukrainiens se trouvant dans des zones de conflit, suscitant des inquiétudes quant à leur sécurité alors que Kiev, Kharkiv et Dnipro subissent des bombardements russes. 4 décembre",
    "link": "https://www.franceinfo.fr/culture/musique/j-espere-que-tu-vas-bien-les-utilisateurs-de-spotify-recherchent-leurs-jumeaux-musicaux-ukrainiens-et-s-inquietent-pour-leur-securite_8314875.html",
    "summary": "\"J'espère que tu vas bien\" : les utilisateurs de Spotify recherchent leurs \"jumeaux musicaux\" ukrainiens et s'inquiètent pour leur sécurité",
    "image": "https://www.franceinfo.fr/pictures/wh99QzI4JtkEmP_7cxwp9JwBodI/0x94:1799x1105/432x243/filters:format(jpg)/2026/12/04/6b12d330ce2fa647705440.jpg",
@@ -105,7 +130,7 @@
    "pubdate": "2026-12-04T22:33:30.144157+00:00"
   },
   {
-   "title": "Les Européens vont renforcer les sanctions contre la \"flotte fantôme\" russe 4 décembre",
+   "title": "Les Européens vont renforcer les sanctions contre la \"flotte fantôme\" russe Grâce à des navires étrangers, Moscou réussit à contourner les embargos occidentaux sur l'achat de son pétrole. Et finance ainsi l'effort de guerre en Ukraine. 4 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-europeens-vont-renforcer-les-sanctions-contre-la-flotte-fantome-russe_8314713.html",
    "summary": "Les Européens vont renforcer les sanctions contre la \"flotte fantôme\" russe",
    "image": "https://www.franceinfo.fr/pictures/46cC_XVNFcfZsHWfxF14I2omCxU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/04/6b12d616909f9412474718.jpg",
@@ -153,9 +178,9 @@
    "pubdate": "2026-12-04T14:58:30.998626+00:00"
   },
   {
-   "title": "La France convoque à son tour le chargé d'affaires russe après les mesures de la Russie contre l'ambassadeur français Le Kremlin s'est ému jeudi de la diffusion d'une prétendue transcription d'un échange entre Emmanuel Macron et Andy Burnham. L'Elysée a qualifié le document de \"faux grossier\". 3 décembre",
+   "title": "La France dénonce comme un \"faux grossier\" la transcription d'un échange entre Emmanuel Macron et le Premier ministre britannique Andy Burnham commenté par la Russie Le Kremlin affirme que ce prétendu compte rendu d'une discussion, diffusé sur les réseaux sociaux, montre que les deux dirigeant \"planifient en substance une guerre nucléaire contre la Russie\". Moscou a convoqué l'ambassadeur français, et Paris fait de même avec le chargé d'affaires russe. 3 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/moscou-convoque-les-ambassadeurs-francais-et-britannique-apres-la-fuite-d-un-faux-document-selon-paris-et-londres_8313240.html",
-   "summary": "La France convoque à son tour le chargé d'affaires russe après les mesures de la Russie contre l'ambassadeur français",
+   "summary": "La France dénonce comme un \"faux grossier\" la transcription d'un échange entre Emmanuel Macron et le Premier ministre britannique Andy Burnham commenté par la Russie",
    "image": "https://www.franceinfo.fr/pictures/nwGKPITgu5DYoIhM42TYNx2quZE/0x58:3174x1843/432x243/filters:format(jpg)/2026/12/03/6b11bf9f7af43557437152.jpg",
    "date": null,
    "pubdate": "2026-12-04T04:28:08.078624+00:00"
@@ -181,22 +206,6 @@
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ambassade-d-allemagne-a-kiev-etait-elle-intentionnellement-visee-par-un-drone-russe_8312760.html",
    "summary": "L’ambassade d’Allemagne à Kiev était-elle intentionnellement visée par un drone russe ?",
    "image": "https://www.franceinfo.fr/pictures/3nnIJL8aeKgCEoxkK2u8DEjNlfg/0x312:6000x3687/432x243/filters:format(jpg)/2026/12/03/6b117489c7479760878926.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T04:28:08.078624+00:00"
-  },
-  {
-   "title": "Guerre en Ukraine : l'Allemagne va fournir davantage de missiles de défense aérienne à Kiev Le ministre de la Défense allemand, qui n'a pas précisé le nombre de missiles, a appelé, jeudi, les autres alliés de l'Ukraine à \"suivre l'exemple\" de Berlin. 3 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-berlin-convoque-l-ambassadeur-de-russie-en-allemagne-apres-une-attaque-de-drones-sur-son-ambassade-a-kiev_8312427.html",
-   "summary": "Guerre en Ukraine : l'Allemagne va fournir davantage de missiles de défense aérienne à Kiev",
-   "image": "https://www.franceinfo.fr/pictures/8sZVcSamgluq5Ypthah6m1ZuIxc/0x61:7869x4487/432x243/filters:format(jpg)/2026/12/03/6b11583f5a84f375579718.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T04:28:08.078624+00:00"
-  },
-  {
-   "title": "L'Ukraine a lancé des centaines de drones vers la Russie, au lendemain de frappes meurtrières sur Kiev Le ministère russe de la Défense a annoncé avoir abattu 918 drones ukrainiens dans la nuit au-dessus d'une vingtaine de ses régions et de la Crimée annexée. 3 décembre",
-   "link": "https://www.franceinfo.fr/monde/russie/l-ukraine-a-lance-des-centaines-de-drones-vers-la-russie-apres-les-frappes-sanglantes-sur-kiev_8312262.html",
-   "summary": "L'Ukraine a lancé des centaines de drones vers la Russie, au lendemain de frappes meurtrières sur Kiev",
-   "image": "https://www.franceinfo.fr/pictures/w3-fzHA_a0WSjPRp4-GBQJINRXk/0x405:6192x3888/432x243/filters:format(jpg)/2026/12/03/6b1119af7cfe3577010814.jpg",
    "date": null,
    "pubdate": "2026-12-04T04:28:08.078624+00:00"
   },

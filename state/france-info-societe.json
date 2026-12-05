@@ -1,47 +1,149 @@
 {
- "etag": "\"3a1493092b1b87d0545f261103d64a36-gzip\"",
+ "etag": "\"acd8cdc0f426500b0ea12547933c3b03-gzip\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/ca-fait-pschitt-pourquoi-les-accusations-d-antisemitisme-visant-jordan-bardella-n-entament-pas-encore-la-popularite-du-rn_8303220.html": "2026-11-28T07:57:43.779205+00:00",
   "https://www.franceinfo.fr/societe/nos-jours-heureux/": "2026-12-02T02:51:53.641921+00:00",
   "https://www.franceinfo.fr/societe/euthanasie/comprendre-les-debats-sur-la-fin-de-vie/": "2026-12-02T02:51:53.641921+00:00",
   "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/travail-et-handicap/infographie-plus-diplomes-mieux-payes-mais-plombes-par-l-immobilier-decouvrez-comment-la-vie-des-trentenaires-a-change-en-30-ans_8288429.html": "2026-12-03T02:32:39.217486+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-on-est-en-train-de-revolutionner-la-guerre-de-demain-la-france-developpe-son-programme-d-unite-robotique-autonome_8287412.html": "2026-12-03T02:32:39.217486+00:00",
   "https://www.franceinfo.fr/societe/pma/il-n-assure-pas-une-grossesse-mais-evite-des-souffrances-des-femmes-racontent-leur-combat-pour-autoriser-le-dpi-a-ce-test-genetique-d-embryons_8284544.html": "2026-12-04T04:28:03.575986+00:00",
-  "https://www.franceinfo.fr/monde/russie/ce-que-l-on-sait-de-l-incendie-qui-a-fait-cinq-morts-sur-un-site-nucleaire-en-russie_8313993.html": "2026-12-04T14:58:17.961964+00:00",
-  "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/lutter-contre-le-racisme-ca-se-fait-au-long-cours-avec-determination-avec-des-lois-martele-le-president-de-sos-racisme-apres-l-hommage-national-aux-victimes-de-l-attentat-des-yvelines_8314482.html": "2026-12-04T14:58:17.961964+00:00",
-  "https://www.franceinfo.fr/societe/mobilisation-des-pompiers/partout-en-france-la-securite-civile-au-niveau-national-est-a-bout-de-souffle-deplore-la-federation-autonome-des-sapeurs-pompiers-professionnels_8314395.html": "2026-12-04T14:58:17.961964+00:00",
-  "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/on-nous-a-enfermes-dans-un-investissement-qui-ne-vaut-rien-une-trentaine-de-clients-portent-plainte-contre-le-credit-mutuel-arkea_8313774.html": "2026-12-04T14:58:17.961964+00:00",
-  "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/a-singapour-les-autorites-lancent-une-application-de-rencontres-destinees-aux-fonctionnaires_8290988.html": "2026-12-04T14:58:17.961964+00:00",
-  "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/apres-la-ceremonie-aux-invalides-pour-les-victimes-de-l-attentat-dans-les-yvelines-arthur-denouveaux-regrette-un-hommage-national-sans-minute-de-silence-dans-les-ecoles_8314218.html": "2026-12-04T14:58:17.961964+00:00",
-  "https://www.franceinfo.fr/internet/intelligence-artificielle/immobilier-jusqu-ou-les-agences-peuvent-elles-utiliser-l-ia-pour-mettre-en-valeur-des-biens_8315436.html": "2026-12-04T22:33:24.626003+00:00",
-  "https://www.franceinfo.fr/societe/telethon/telethon-2026-patrick-fiori-offre-une-journee-inoubliable-gabin-un-enfant-atteint-d-une-maladie-neuromusculaire_8315442.html": "2026-12-04T22:33:24.626003+00:00",
-  "https://www.franceinfo.fr/societe/mobilisation-des-pompiers/en-greve-les-pompiers-expriment-leur-colere-on-demande-a-etre-proteges-encore-plus-avec-un-suivi-medical-adapte-explique-guillaume-civray-sapeur-pompier_8315409.html": "2026-12-04T22:33:24.626003+00:00",
   "https://www.franceinfo.fr/societe/harcelement-sexuel/un-enfant-suspecte-de-violences-sexuelles-sur-ses-camarades-dans-une-maternelle-en-alsace-une-enquete-ouverte_8315385.html": "2026-12-04T22:33:24.626003+00:00",
-  "https://www.franceinfo.fr/societe/justice/les-interdictions-ne-servent-a-rien-le-desespoir-des-habitants-de-saint-sulpice-sur-leze-en-haute-garonne-envahis-par-les-poids-lourds_8315382.html": "2026-12-04T22:33:24.626003+00:00",
-  "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-le-maire-ali-rabeh-deplore-la-presence-d-elus-du-rn_8315364.html": "2026-12-04T22:33:24.626003+00:00",
   "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison_8315325.html": "2026-12-04T22:33:24.626003+00:00",
   "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-franceinfo-trois-hommes-mis-en-examen-dans-l-enquete-sur-brixhub-un-moteur-de-recherche-illicite-qui-revend-des-donnees-personnelles-volees_8315079.html": "2026-12-04T22:33:24.626003+00:00",
   "https://www.franceinfo.fr/replay-radio/salut-l-info/podcast-les-cyberpirates-des-dons-pour-le-telethon-et-un-hommage-contre-le-racisme_8303823.html": "2026-12-04T22:33:24.626003+00:00",
-  "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/violences-dans-le-periscolaire-a-paris-281-animateurs-ont-ete-suspendus-depuis-debut-2026-dont-108-pour-suspicions-de-faits-sexuels_8314968.html": "2026-12-04T22:33:24.626003+00:00",
-  "https://www.franceinfo.fr/societe/mobilisation-des-pompiers/en-greve-jusqu-en-fevrier-les-pompiers-professionnels-manifestent-devant-les-prefectures_8314833.html": "2026-12-04T22:33:24.626003+00:00",
-  "https://www.franceinfo.fr/societe/le-canon-francais/le-banquet-du-canon-francais-continue-de-susciter-la-polemique_8315877.html": "2026-12-05T07:57:35.539914+00:00",
   "https://www.franceinfo.fr/societe/le-canon-francais/a-quelques-heures-d-un-nouveau-banquet-a-vannes-le-directeur-executif-du-canon-francais-souhaite-que-la-polemique-se-calme_8315874.html": "2026-12-05T07:57:35.539914+00:00",
-  "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/comment-la-mairie-de-paris-lutte-contre-les-violences-dans-le-periscolaire_8315856.html": "2026-12-05T07:57:35.539914+00:00",
-  "https://www.franceinfo.fr/societe/education/reportage-comment-ca-va-se-passer-plus-tard-pour-entrer-dans-une-ecole-au-salon-de-l-education-a-paris-la-reforme-de-parcoursup-preoccupe-les-futurs-etudiants_8315415.html": "2026-12-05T07:57:35.539914+00:00"
+  "https://www.franceinfo.fr/societe/education/reportage-comment-ca-va-se-passer-plus-tard-pour-entrer-dans-une-ecole-au-salon-de-l-education-a-paris-la-reforme-de-parcoursup-preoccupe-les-futurs-etudiants_8315415.html": "2026-12-05T07:57:35.539914+00:00",
+  "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/marine-et-d-atroces-bijoux_8293187.html": "2026-12-05T18:06:36.003686+00:00",
+  "https://www.franceinfo.fr/sports/foot/om/les-supporters-de-l-om-appellent-a-un-rassemblement-contre-le-racisme-avant-le-match-face-a-nice-dimanche_8316333.html": "2026-12-05T18:06:36.003686+00:00",
+  "https://www.franceinfo.fr/replay-radio/info-immobilier/credit-immobilier-avec-la-hausse-des-taux-comment-emprunter-avec-methode_8293148.html": "2026-12-05T18:06:36.003686+00:00",
+  "https://www.franceinfo.fr/societe/le-canon-francais/le-canon-francais-de-vannes-sous-haute-surveillance_8316324.html": "2026-12-05T18:06:36.003686+00:00",
+  "https://www.franceinfo.fr/societe/le-canon-francais/des-tensions-signalees-autour-du-canon-francais-a-vannes-trois-personnes-ont-ete-placees-en-garde-a-vue_8316246.html": "2026-12-05T18:06:36.003686+00:00",
+  "https://www.franceinfo.fr/replay-radio/les-debats-de-l-eco/france-2050-reindustrialisation-quel-combat-pour-l-emploi-des-jeunes_8293205.html": "2026-12-05T18:06:36.003686+00:00",
+  "https://www.franceinfo.fr/internet/drones/reportage-ils-nous-survolent-tout-le-temps-aux-etats-unis-les-drones-de-livraison-d-amazon-derangent-et-inquietent-les-habitants_8315919.html": "2026-12-05T18:06:36.003686+00:00",
+  "https://www.franceinfo.fr/societe/le-canon-francais/a-vannes-le-banquet-du-canon-francais-place-sous-haute-securite_8316168.html": "2026-12-05T18:06:36.003686+00:00",
+  "https://www.franceinfo.fr/societe/harcelement-sexuel/en-corse-du-sud-un-medecin-de-porto-vecchio-soupconne-d-agressions-sexuelles-sur-des-patientes-plusieurs-plaintes-deposees_8316144.html": "2026-12-05T18:06:36.003686+00:00",
+  "https://www.franceinfo.fr/societe/le-canon-francais/derriere-les-banquets-du-canon-francais-il-y-a-un-projet-politique-un-projet-d-extreme-droite-dit-le-senateur-ecologiste-yannick-jadot_8316081.html": "2026-12-05T18:06:36.003686+00:00",
+  "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-un-contexte-a-prendre-en-compte-au-salon-de-l-education-a-paris-les-blocus-des-universites-interrogent-les-futurs-etudiants_8293199.html": "2026-12-05T18:06:36.003686+00:00",
+  "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-de-trappes-apres-l-hommage-d-aujourd-hui-j-espere-que-chacun-d-entre-nous-fait-son-examen-de-conscience-reagit-nathalie-loiseau-porte-parole-d-edouard-philippe_8315319.html": "2026-12-05T18:06:36.003686+00:00",
+  "https://www.franceinfo.fr/elections/et-si-on-votait-des-16-ans_8314962.html": "2026-12-05T18:06:36.003686+00:00",
+  "https://www.franceinfo.fr/societe/enfance-et-adolescence/on-a-suivi-deux-ados-aux-restos-du-coeur_8315298.html": "2026-12-05T18:06:36.003686+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Le banquet du Canon français continue de susciter la polémique Une semaine après des incidents à Biarritz (Pyrénées-Atlantiques), le banquet du Canon français se déplace à Vannes (Morbihan), samedi 5 décembre, dans une ambiance toujours tendue. Un dispositif policier très important est mis en place pour encadrer les opposants. Aujourd'hui 1:29 vidéo 1 minute 29",
-   "link": "https://www.franceinfo.fr/societe/le-canon-francais/le-banquet-du-canon-francais-continue-de-susciter-la-polemique_8315877.html",
-   "summary": "Le banquet du Canon français continue de susciter la polémique",
-   "image": "https://www.franceinfo.fr/pictures/h5SHXSDjqPvp4_churl2moypzj8/157x0:1378x840/432x297/filters:format(jpg)/2026/12/05/6b13bd2bd3320841214815.jpg",
+   "title": "Marine et d'atroces bijoux Des rubis ? Des saphirs ? Des ecchymoses, en fait... Dans sa toute récente chanson \"Les Bijoux\", la chanteuse reprend et renverse une vieille métaphore qui, dans la culture populaire, a contribué à la banalisation des violences faites aux femmes. Aujourd'hui 4:30 audio 4 minutes 30",
+   "link": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/marine-et-d-atroces-bijoux_8293187.html",
+   "summary": "Des rubis ? Des saphirs ? Des ecchymoses, en fait... Dans sa toute récente chanson \"Les Bijoux\", la chanteuse reprend et renverse une vieille métaphore qui, dans la culture populaire, a contribué à la banalisation des violences faites aux femmes.",
+   "image": "https://www.franceinfo.fr/pictures/JFbnT6ugRATXh1Q0UHb83DPkA_k/16x0:1007x681/432x297/filters:format(jpg)/2026/12/04/6b12e3c10aff7074622441.jpg",
    "date": null,
-   "pubdate": "2026-12-05T07:57:35.539914+00:00"
+   "pubdate": "2026-12-05T18:06:36.003686+00:00"
   },
   {
-   "title": "À quelques heures d'un nouveau banquet, à Vannes, le directeur exécutif du Canon français \"souhaite que la polémique se calme\" Aujourd'hui",
+   "title": "Les supporters de l'OM appellent à un rassemblement contre le racisme avant le match face à Nice, dimanche Aujourd'hui",
+   "link": "https://www.franceinfo.fr/sports/foot/om/les-supporters-de-l-om-appellent-a-un-rassemblement-contre-le-racisme-avant-le-match-face-a-nice-dimanche_8316333.html",
+   "summary": "Les supporters de l'OM appellent à un rassemblement contre le racisme avant le match face à Nice, dimanche",
+   "image": "https://www.franceinfo.fr/pictures/U2X8_SyHkLlEWIURZpvsdGvlLug/0x128:4000x2378/432x243/filters:format(jpg)/2026/12/05/6b1433ce9421f194957502.jpg",
+   "date": null,
+   "pubdate": "2026-12-05T18:06:36.003686+00:00"
+  },
+  {
+   "title": "Crédit immobilier : avec la hausse des taux, comment emprunter avec méthode ? Aujourd'hui 2:30 audio 2 minutes 30",
+   "link": "https://www.franceinfo.fr/replay-radio/info-immobilier/credit-immobilier-avec-la-hausse-des-taux-comment-emprunter-avec-methode_8293148.html",
+   "summary": "Crédit immobilier : avec la hausse des taux, comment emprunter avec méthode ?",
+   "image": "https://www.franceinfo.fr/pictures/fRAbfGnbGsoojJ3zdFfGqS2jDeg/0x110:2121x1303/432x243/filters:format(jpg)/2026/12/04/6b12b0d861c27413456897.jpg",
+   "date": null,
+   "pubdate": "2026-12-05T18:06:36.003686+00:00"
+  },
+  {
+   "title": "Le Canon français de Vannes sous haute surveillance Aujourd'hui 0:50 vidéo 50 secondes",
+   "link": "https://www.franceinfo.fr/societe/le-canon-francais/le-canon-francais-de-vannes-sous-haute-surveillance_8316324.html",
+   "summary": "Le Canon français de Vannes sous haute surveillance",
+   "image": "https://www.franceinfo.fr/pictures/NVim788MQK_mO3K5wc_yBulxy_o/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/05/6b1434d919ca7789868324.jpg",
+   "date": null,
+   "pubdate": "2026-12-05T18:06:36.003686+00:00"
+  },
+  {
+   "title": "Des tensions autour du banquet du Canon français à Vannes, trois personnes ont été placées en garde à vue Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/le-canon-francais/des-tensions-signalees-autour-du-canon-francais-a-vannes-trois-personnes-ont-ete-placees-en-garde-a-vue_8316246.html",
+   "summary": "Des tensions autour du banquet du Canon français à Vannes, trois personnes ont été placées en garde à vue",
+   "image": "https://www.franceinfo.fr/pictures/Ssh0nto5tcL1eydQIJq4A7UGCw8/0x135:5392x3168/432x243/filters:format(jpg)/2026/12/05/6b1429cecc0f2485523535.jpg",
+   "date": null,
+   "pubdate": "2026-12-05T18:06:36.003686+00:00"
+  },
+  {
+   "title": "France 2050, réindustrialisation : quel combat pour l’emploi des jeunes ? Aujourd'hui 19:19 audio 19 minutes 19",
+   "link": "https://www.franceinfo.fr/replay-radio/les-debats-de-l-eco/france-2050-reindustrialisation-quel-combat-pour-l-emploi-des-jeunes_8293205.html",
+   "summary": "France 2050, réindustrialisation : quel combat pour l’emploi des jeunes ?",
+   "image": "https://www.franceinfo.fr/pictures/4_JFh1aOrsEvAza2JHVMckf97v0/0x0:4593x2590/432x243/filters:format(jpg)/2019/10/24/phpzBkU3O.jpg",
+   "date": null,
+   "pubdate": "2026-12-05T18:06:36.003686+00:00"
+  },
+  {
+   "title": ": Reportage \"Ils nous survolent tout le temps\" : aux États-Unis, les drones de livraison d’Amazon dérangent et inquiètent les habitants Aujourd'hui : Reportage",
+   "link": "https://www.franceinfo.fr/internet/drones/reportage-ils-nous-survolent-tout-le-temps-aux-etats-unis-les-drones-de-livraison-d-amazon-derangent-et-inquietent-les-habitants_8315919.html",
+   "summary": "\"Ils nous survolent tout le temps\" : aux États-Unis, les drones de livraison d’Amazon dérangent et inquiètent les habitants",
+   "image": "https://www.franceinfo.fr/pictures/zt_gTJHjeXSTCL7uQDVEWFQl8Og/0x382:4080x2677/432x243/filters:format(jpg)/2026/12/05/6b13ee872aec8085424600.jpg",
+   "date": null,
+   "pubdate": "2026-12-05T18:06:36.003686+00:00"
+  },
+  {
+   "title": "À Vannes, le banquet du Canon français placé sous haute sécurité Aujourd'hui 1:19 vidéo 1 minute 19",
+   "link": "https://www.franceinfo.fr/societe/le-canon-francais/a-vannes-le-banquet-du-canon-francais-place-sous-haute-securite_8316168.html",
+   "summary": "À Vannes, le banquet du Canon français placé sous haute sécurité",
+   "image": "https://www.franceinfo.fr/pictures/A3Rzzea6zMgy9-xEWYZfQJqVEQo/0x68:1360x833/432x243/filters:format(jpg)/2026/12/05/6b14056eb3105457259970.png",
+   "date": null,
+   "pubdate": "2026-12-05T18:06:36.003686+00:00"
+  },
+  {
+   "title": "En Corse-du-Sud, un médecin de Porto-Vecchio soupçonné d’agressions sexuelles sur des patientes, plusieurs plaintes déposées Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/harcelement-sexuel/en-corse-du-sud-un-medecin-de-porto-vecchio-soupconne-d-agressions-sexuelles-sur-des-patientes-plusieurs-plaintes-deposees_8316144.html",
+   "summary": "En Corse-du-Sud, un médecin de Porto-Vecchio soupçonné d’agressions sexuelles sur des patientes, plusieurs plaintes déposées",
+   "image": "https://www.franceinfo.fr/pictures/cIiClJ5O4xyk8kUlnUwOLnrYkvk/0x34:1799x1045/432x243/filters:format(jpg)/2026/12/05/6b13fcf6e691a051175210.jpg",
+   "date": null,
+   "pubdate": "2026-12-05T18:06:36.003686+00:00"
+  },
+  {
+   "title": "Derrière les banquets du Canon Français “il y a un projet politique, un projet d’extrême droite” dit le sénateur écologiste Yannick Jadot Aujourd'hui 1:47 vidéo 1 minute 47",
+   "link": "https://www.franceinfo.fr/societe/le-canon-francais/derriere-les-banquets-du-canon-francais-il-y-a-un-projet-politique-un-projet-d-extreme-droite-dit-le-senateur-ecologiste-yannick-jadot_8316081.html",
+   "summary": "Derrière les banquets du Canon Français “il y a un projet politique, un projet d’extrême droite” dit le sénateur écologiste Yannick Jadot",
+   "image": "https://www.franceinfo.fr/pictures/P3NOvMIy1yJUP5xV1BBjr1IlsH8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/05/6b13f0710d0db460383651.jpg",
+   "date": null,
+   "pubdate": "2026-12-05T18:06:36.003686+00:00"
+  },
+  {
+   "title": ": Reportage \"C'est un contexte à prendre en compte\" : au salon de l'Education à Paris, les blocus des universités interrogent les futurs étudiants : Reportage 4:18 audio 4 minutes 18",
+   "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-un-contexte-a-prendre-en-compte-au-salon-de-l-education-a-paris-les-blocus-des-universites-interrogent-les-futurs-etudiants_8293199.html",
+   "summary": "\"C'est un contexte à prendre en compte\" : au salon de l'Education à Paris, les blocus des universités interrogent les futurs étudiants",
+   "image": "https://www.franceinfo.fr/pictures/Dh7VmTJMEm_O7_WYac1zQHl0WEE/200x0:1400x1200/100x100/filters:format(jpg)/2026/12/04/6b1329f135fdf687306764.jpg",
+   "date": null,
+   "pubdate": "2026-12-05T18:06:36.003686+00:00"
+  },
+  {
+   "title": "Attentat de Trappes : \"Après l'hommage d'aujourd'hui, j'espère que chacun d'entre nous fait son examen de conscience\", réagit Nathalie Loiseau, porte-parole d'Édouard Philippe L'eurodéputée, porte-parole de la campagne d'Édouard Philippe, dénonce ce vendredi 4 décembre dans le \"Duel\" d'\"Avant le 20 Heures\" la \"haine qui tue\" et regrette \"un climat\" politique qui incite à la division. \"Le tueur de Trappes se revendiquait comme un soutien du RN et j'ai entendu juste après cet attentat des paroles irresponsables\" d'élus du Rassemblement national, souligne-t-elle. \"Les mots sont des armes\", estime son adversaire du jour, Éric Michoux, député UDR de Saône-et-Loire. 4 décembre 24:49 vidéo 24 minutes 49",
+   "link": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-de-trappes-apres-l-hommage-d-aujourd-hui-j-espere-que-chacun-d-entre-nous-fait-son-examen-de-conscience-reagit-nathalie-loiseau-porte-parole-d-edouard-philippe_8315319.html",
+   "summary": "Attentat de Trappes : \"Après l'hommage d'aujourd'hui, j'espère que chacun d'entre nous fait son examen de conscience\", réagit Nathalie Loiseau, porte-parole d'Édouard Philippe",
+   "image": "https://www.franceinfo.fr/pictures/YiAyqeaXFQfWRXRuTZorVIGA_YE/0x21:1089x634/432x243/filters:format(jpg)/2026/12/04/6b1311c88c541717504976.jpg",
+   "date": null,
+   "pubdate": "2026-12-05T18:06:36.003686+00:00"
+  },
+  {
+   "title": "Et si on votait dès 16 ans ? À quel âge devrait-on pouvoir glisser son premier bulletin dans l’urne ? Plusieurs candidats proposent de voter dès 16 ans. 4 décembre 2:11 vidéo 2 minutes 11",
+   "link": "https://www.franceinfo.fr/elections/et-si-on-votait-des-16-ans_8314962.html",
+   "summary": "À quel âge devrait-on pouvoir glisser son premier bulletin dans l’urne ? Plusieurs candidats proposent de voter dès 16 ans.",
+   "image": "https://www.franceinfo.fr/pictures/Ro2MNrntnLDxwZC_LjwTkbIO65w/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/04/6b12d9cbc043d392920433.jpg",
+   "date": null,
+   "pubdate": "2026-12-05T18:06:36.003686+00:00"
+  },
+  {
+   "title": "On a suivi deux ados aux Restos du coeur Avoir cours aux Restos du Cœur. À Fleury-les-Aubrais (Loiret), près d’Orléans, le site de l’association donne cours gratos à des collégiens. C’est notamment du Français car c’est pas leur langue maternelle et qu’ils n’ont pas les moyens pour les cours particulier. @thomas__vandamme vous emmène. #actu #association #college 4 décembre 2:48 vidéo 2 minutes 48",
+   "link": "https://www.franceinfo.fr/societe/enfance-et-adolescence/on-a-suivi-deux-ados-aux-restos-du-coeur_8315298.html",
+   "summary": "On a suivi deux ados aux Restos du coeur",
+   "image": "https://www.franceinfo.fr/pictures/PiWGwwdPvIJVTK4X2xDnGgFwz6c/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/04/6b1304f6ed4f9907257575.jpg",
+   "date": null,
+   "pubdate": "2026-12-05T18:06:36.003686+00:00"
+  },
+  {
+   "title": "À quelques heures d'un nouveau banquet, à Vannes, le directeur exécutif du Canon français \"souhaite que la polémique se calme\" Une semaine après les incidents qui ont émaillé la tenue d'un banquet du Canon français à Biarritz, un nouveau \"repas festif\" est organisé samedi à Vannes. Un important dispositif policier est déployé. Aujourd'hui",
    "link": "https://www.franceinfo.fr/societe/le-canon-francais/a-quelques-heures-d-un-nouveau-banquet-a-vannes-le-directeur-executif-du-canon-francais-souhaite-que-la-polemique-se-calme_8315874.html",
    "summary": "À quelques heures d'un nouveau banquet, à Vannes, le directeur exécutif du Canon français \"souhaite que la polémique se calme\"",
    "image": "https://www.franceinfo.fr/pictures/XCjSF7LUgRIuq2fz4AJamxFGqmw/0x0:1800x1012/432x243/filters:format(jpg)/2026/12/05/6b13bad806771492133701.jpg",
@@ -49,68 +151,12 @@
    "pubdate": "2026-12-05T07:57:35.539914+00:00"
   },
   {
-   "title": "Comment la mairie de Paris lutte contre les violences dans le périscolaire Aujourd'hui 1:32 vidéo 1 minute 32",
-   "link": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/comment-la-mairie-de-paris-lutte-contre-les-violences-dans-le-periscolaire_8315856.html",
-   "summary": "Comment la mairie de Paris lutte contre les violences dans le périscolaire",
-   "image": "https://www.franceinfo.fr/pictures/pMog8GVnZFtMtqvMIgxpqjU6QaY/38x0:1497x821/432x243/filters:format(jpg)/2026/12/05/6b13b6bf2d137047333921.jpg",
-   "date": null,
-   "pubdate": "2026-12-05T07:57:35.539914+00:00"
-  },
-  {
-   "title": ": Reportage \"Comment ça va se passer plus tard pour entrer dans une école ?\" : au salon de l'Education à Paris, la réforme de Parcoursup préoccupe les futurs étudiants Aujourd'hui : Reportage",
+   "title": ": Reportage \"Comment ça va se passer plus tard pour entrer dans une école ?\" : au salon de l'Education à Paris, la réforme de Parcoursup préoccupe les futurs étudiants Pour répondre aux revendications des lycéens, le gouvernement a promis de faire évoluer Parcoursup à partir de l'année scolaire 2027-2028. Aujourd'hui : Reportage",
    "link": "https://www.franceinfo.fr/societe/education/reportage-comment-ca-va-se-passer-plus-tard-pour-entrer-dans-une-ecole-au-salon-de-l-education-a-paris-la-reforme-de-parcoursup-preoccupe-les-futurs-etudiants_8315415.html",
    "summary": "\"Comment ça va se passer plus tard pour entrer dans une école ?\" : au salon de l'Education à Paris, la réforme de Parcoursup préoccupe les futurs étudiants",
    "image": "https://www.franceinfo.fr/pictures/jnF6uS0IXDSM1_GjNNWVJkfRTJ0/0x150:1600x1050/432x243/filters:format(jpg)/2026/12/04/6b1331922a38d409238170.jpg",
    "date": null,
    "pubdate": "2026-12-05T07:57:35.539914+00:00"
-  },
-  {
-   "title": "Immobilier : jusqu'où les agences peuvent-elles utiliser l'IA pour mettre en valeur des biens ? 4 décembre 3:16 vidéo 3 minutes 16",
-   "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/immobilier-jusqu-ou-les-agences-peuvent-elles-utiliser-l-ia-pour-mettre-en-valeur-des-biens_8315436.html",
-   "summary": "Immobilier : jusqu'où les agences peuvent-elles utiliser l'IA pour mettre en valeur des biens ?",
-   "image": "https://www.franceinfo.fr/pictures/fcN9MrKXk1rYLvZQC5_UIkPBSzw/15x0:1165x647/432x243/filters:format(jpg)/2026/12/04/6b13387195fca565380430.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T22:33:24.626003+00:00"
-  },
-  {
-   "title": "Téléthon 2026 : Patrick Fiori offre une journée inoubliable Gabin, un enfant atteint d'une maladie neuromusculaire 4 décembre 2:27 vidéo 2 minutes 27",
-   "link": "https://www.franceinfo.fr/societe/telethon/telethon-2026-patrick-fiori-offre-une-journee-inoubliable-gabin-un-enfant-atteint-d-une-maladie-neuromusculaire_8315442.html",
-   "summary": "Téléthon 2026 : Patrick Fiori offre une journée inoubliable Gabin, un enfant atteint d'une maladie neuromusculaire",
-   "image": "https://www.franceinfo.fr/pictures/yJWHQ0x5Mar2MJih02msbNR65Tk/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/04/6b1336952967d994471479.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T22:33:24.626003+00:00"
-  },
-  {
-   "title": "En grève, les pompiers expriment leur colère : \"On demande à être protégés encore plus, avec un suivi médical adapté\", explique Guillaume Civray, sapeur-pompier 4 décembre 1:53 vidéo 1 minute 53",
-   "link": "https://www.franceinfo.fr/societe/mobilisation-des-pompiers/en-greve-les-pompiers-expriment-leur-colere-on-demande-a-etre-proteges-encore-plus-avec-un-suivi-medical-adapte-explique-guillaume-civray-sapeur-pompier_8315409.html",
-   "summary": "En grève, les pompiers expriment leur colère : \"On demande à être protégés encore plus, avec un suivi médical adapté\", explique Guillaume Civray, sapeur-pompier",
-   "image": "https://www.franceinfo.fr/pictures/6oWDdyd1pwAn9_2F4lzty3fMMr8/50x0:1298x702/432x243/filters:format(jpg)/2026/12/04/6b133068d99cd901662495.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T22:33:24.626003+00:00"
-  },
-  {
-   "title": "Un enfant suspecté de violences sexuelles sur ses camarades dans une maternelle en Alsace, une enquête ouverte 4 décembre",
-   "link": "https://www.franceinfo.fr/societe/harcelement-sexuel/un-enfant-suspecte-de-violences-sexuelles-sur-ses-camarades-dans-une-maternelle-en-alsace-une-enquete-ouverte_8315385.html",
-   "summary": "Un enfant suspecté de violences sexuelles sur ses camarades dans une maternelle en Alsace, une enquête ouverte",
-   "image": "https://www.franceinfo.fr/pictures/fmL35FqKUzBxjTW9tu0-QUODpG4/0x0:7483x4209/432x243/filters:format(jpg)/2026/12/04/6b132c0383558244319783.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T22:33:24.626003+00:00"
-  },
-  {
-   "title": "\"Les interdictions ne servent à rien\" : le désespoir des habitants de Saint-Sulpice-sur-Lèze, en Haute-Garonne, envahis par les poids lourds 4 décembre 2:30 vidéo 2 minutes 30",
-   "link": "https://www.franceinfo.fr/societe/justice/les-interdictions-ne-servent-a-rien-le-desespoir-des-habitants-de-saint-sulpice-sur-leze-en-haute-garonne-envahis-par-les-poids-lourds_8315382.html",
-   "summary": "\"Les interdictions ne servent à rien\" : le désespoir des habitants de Saint-Sulpice-sur-Lèze, en Haute-Garonne, envahis par les poids lourds",
-   "image": "https://www.franceinfo.fr/pictures/9bf1wEpBWFKdyUIOrdbYZWQsTgM/8x0:1178x658/432x243/filters:format(jpg)/2026/12/04/6b1328299ec50545108277.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T22:33:24.626003+00:00"
-  },
-  {
-   "title": "Hommage national aux victimes de l'attentat raciste de Trappes : le maire Ali Rabeh déplore la présence d'élus du RN 4 décembre 2:16 vidéo 2 minutes 16",
-   "link": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-le-maire-ali-rabeh-deplore-la-presence-d-elus-du-rn_8315364.html",
-   "summary": "Hommage national aux victimes de l'attentat raciste de Trappes : le maire Ali Rabeh déplore la présence d'élus du RN",
-   "image": "https://www.franceinfo.fr/pictures/TE_uDMI0BhW7gPiulb7eenivxww/0x35:1031x615/432x243/filters:format(jpg)/2026/12/04/6b131e653ef28955287923.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T22:33:24.626003+00:00"
   },
   {
    "title": "John Bolton, ex-conseiller de Donald Trump devenu son adversaire, condamné à six mois de prison L'ancien conseiller de Donald Trump avait, en juin, plaidé coupable d'un chef d'accusation de rétention de documents relevant de la défense nationale, dans le cadre d'un accord avec l'accusation prévoyant une peine maximale de cinq ans de prison. 4 décembre",
@@ -135,70 +181,6 @@
    "image": "https://www.franceinfo.fr/pictures/3SW1GADo87jOBKyc5fX6ScNqleo/0x1:1594x898/432x243/filters:format(jpg)/2026/12/04/6b1291bfcce22182174843.jpg",
    "date": null,
    "pubdate": "2026-12-04T22:33:24.626003+00:00"
-  },
-  {
-   "title": "Violences dans le périscolaire à Paris : 281 animateurs ont été suspendus depuis début 2026, dont 108 pour suspicions de faits sexuels Le précédent bilan, à la fin août, faisait état de 195 suspensions, dont 74 pour violences sexuelles, a rappelé, lors d'une conférence de presse, le maire de la capitale. 4 décembre",
-   "link": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/violences-dans-le-periscolaire-a-paris-281-animateurs-ont-ete-suspendus-depuis-debut-2026-dont-108-pour-suspicions-de-faits-sexuels_8314968.html",
-   "summary": "Violences dans le périscolaire à Paris : 281 animateurs ont été suspendus depuis début 2026, dont 108 pour suspicions de faits sexuels",
-   "image": "https://www.franceinfo.fr/pictures/ZSfdyPS7cT6I0kBAJSvnWIqf_8A/0x175:5464x3248/432x243/filters:format(jpg)/2026/12/04/6b12df9196ebb432178216.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T22:33:24.626003+00:00"
-  },
-  {
-   "title": "En grève jusqu'en février, les pompiers professionnels manifestent devant les préfectures Ils réclament des améliorations de leurs conditions de travail et davantage de moyens, notamment un financement pérenne des services départementaux d'incendie et de secours (Sdis). 4 décembre",
-   "link": "https://www.franceinfo.fr/societe/mobilisation-des-pompiers/en-greve-jusqu-en-fevrier-les-pompiers-professionnels-manifestent-devant-les-prefectures_8314833.html",
-   "summary": "En grève jusqu'en février, les pompiers professionnels manifestent devant les préfectures",
-   "image": "https://www.franceinfo.fr/pictures/IZx5zxwrCN-HWRQEOzPUFhtJV9E/0x601:5780x3853/432x243/filters:format(jpg)/2026/12/04/6b12dad7245a9097328759.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T22:33:24.626003+00:00"
-  },
-  {
-   "title": "Ce que l'on sait de l'incendie qui a fait cinq morts sur un site nucléaire en Russie Volodymyr Zelensky affirme que l'armée ukrainienne a visé \"d'importantes installations dans la région de Nijni Novgorod\" au cours de la nuit, sans nommer le site touché par une explosion. 4 décembre",
-   "link": "https://www.franceinfo.fr/monde/russie/ce-que-l-on-sait-de-l-incendie-qui-a-fait-cinq-morts-sur-un-site-nucleaire-en-russie_8313993.html",
-   "summary": "Ce que l'on sait de l'incendie qui a fait cinq morts sur un site nucléaire en Russie",
-   "image": "https://www.franceinfo.fr/pictures/p7NBqRGNSSc9KZHbD05Bt_Y8qwk/0x0:5555x3124/432x243/filters:format(jpg)/2026/12/04/6b129a487d3ec841994158.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T14:58:17.961964+00:00"
-  },
-  {
-   "title": "\"Lutter contre le racisme, ça se fait au long cours, avec détermination, avec des lois\", martèle le président de SOS Racisme, après l'hommage national aux victimes de l'attentat des Yvelines \"Il n'y a pas d'unité nationale possible avec l'extrême droite dans la lutte contre le racisme puisqu'ils en sont un des grands instruments\", avance Dominique Sopo, vendredi sur franceinfo. 4 décembre",
-   "link": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/lutter-contre-le-racisme-ca-se-fait-au-long-cours-avec-determination-avec-des-lois-martele-le-president-de-sos-racisme-apres-l-hommage-national-aux-victimes-de-l-attentat-des-yvelines_8314482.html",
-   "summary": "\"Lutter contre le racisme, ça se fait au long cours, avec détermination, avec des lois\", martèle le président de SOS Racisme, après l'hommage national aux victimes de l'attentat des Yvelines",
-   "image": "https://www.franceinfo.fr/pictures/ZCcnVLRlQk_6TWLH1X1N47DxxK8/49x51:1199x698/432x243/filters:format(jpg)/2026/12/04/6b12be89eaf93457410054.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T14:58:17.961964+00:00"
-  },
-  {
-   "title": "\"Partout en France, la sécurité civile au niveau national est à bout de souffle\", déplore la Fédération autonome des sapeurs-pompiers professionnels \"Nous souhaitions mener une action symbolique en France devant les préfectures qui sont en lien avec l'État\", explique Grégory Vercoutre, secrétaire général adjoint de la Fédération autonome des sapeurs-pompiers professionnels, vendredi sur franceinfo, alors que ces derniers sont en grève. 4 décembre",
-   "link": "https://www.franceinfo.fr/societe/mobilisation-des-pompiers/partout-en-france-la-securite-civile-au-niveau-national-est-a-bout-de-souffle-deplore-la-federation-autonome-des-sapeurs-pompiers-professionnels_8314395.html",
-   "summary": "\"Partout en France, la sécurité civile au niveau national est à bout de souffle\", déplore la Fédération autonome des sapeurs-pompiers professionnels",
-   "image": "https://www.franceinfo.fr/pictures/1Q2AmpWbPemA9HtIzQdhwuRsveI/0x539:7482x4747/432x243/filters:format(jpg)/2026/12/04/6b12b88f6a47d582392477.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T14:58:17.961964+00:00"
-  },
-  {
-   "title": "\"On nous a enfermés dans un investissement qui ne vaut rien\" : une trentaine de clients portent plainte contre le Crédit Mutuel Arkéa Ils dénoncent une \"escroquerie\" et des \"pratiques commerciales trompeuses\" devant le tribunal judiciaire de Paris. Ils reprochent un manque total de transparence et d'accompagnement de la banque ayant entraîné des pertes individuelles de dizaines, voire de centaines de milliers d'euros. 4 décembre 4:46 audio 4 minutes 46",
-   "link": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/on-nous-a-enfermes-dans-un-investissement-qui-ne-vaut-rien-une-trentaine-de-clients-portent-plainte-contre-le-credit-mutuel-arkea_8313774.html",
-   "summary": "\"On nous a enfermés dans un investissement qui ne vaut rien\" : une trentaine de clients portent plainte contre le Crédit Mutuel Arkéa",
-   "image": "https://www.franceinfo.fr/pictures/chKxky-Kfu85_JmXT7NjCcemHig/0x218:4288x2630/432x243/filters:format(jpg)/2026/12/04/6b12a5efe8224743277204.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T14:58:17.961964+00:00"
-  },
-  {
-   "title": "À Singapour, les autorités lancent une application de rencontres destinées aux fonctionnaires Est-ce à l’État d’intervenir pour aider les célibataires à trouver un ou une partenaire ? À Singapour, la réponse est oui. Face à une baisse inquiétante de la natalité, le gouvernement vient de lancer une application de rencontres pour ses fonctionnaires. 4 décembre 2:30 audio 2 minutes 30",
-   "link": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/a-singapour-les-autorites-lancent-une-application-de-rencontres-destinees-aux-fonctionnaires_8290988.html",
-   "summary": "À Singapour, les autorités lancent une application de rencontres destinées aux fonctionnaires",
-   "image": "https://www.franceinfo.fr/pictures/ip7NplIH-iPe23CAdQaBuSFC-G0/0x224:4308x2647/432x243/filters:format(jpg)/2026/12/04/6b129a8a7f52c884073436.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T14:58:17.961964+00:00"
-  },
-  {
-   "title": "Après la cérémonie aux Invalides pour les victimes de l'attentat dans les Yvelines, Arthur Dénouveaux regrette \"un hommage national sans minute de silence dans les écoles\" L'ancien président de l’association \"Life for Paris\" rappelle que \"le principe d'un hommage national, c'est que toute la nation s'arrête\". 4 décembre",
-   "link": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/apres-la-ceremonie-aux-invalides-pour-les-victimes-de-l-attentat-dans-les-yvelines-arthur-denouveaux-regrette-un-hommage-national-sans-minute-de-silence-dans-les-ecoles_8314218.html",
-   "summary": "Après la cérémonie aux Invalides pour les victimes de l'attentat dans les Yvelines, Arthur Dénouveaux regrette \"un hommage national sans minute de silence dans les écoles\"",
-   "image": "https://www.franceinfo.fr/pictures/CoRZT3_3W91H3sFE76xwmFdbaIE/0x599:5752x3835/432x243/filters:format(jpg)/2026/12/04/6b12a392c3268141336458.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T14:58:17.961964+00:00"
   },
   {
    "title": "\"Il n'assure pas une grossesse, mais évite des souffrances\" : des femmes racontent leur combat pour autoriser le DPI-A, ce test génétique d'embryons 5:00 article 5 minutes",
@@ -241,12 +223,12 @@
    "pubdate": "2026-12-02T02:51:53.641921+00:00"
   },
   {
-   "title": "\"Ça fait pschitt !\" : pourquoi les accusations d'antisémitisme visant Jordan Bardella n'entament pas (encore) la popularité du RN 8:00 article 8 minutes",
-   "link": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/ca-fait-pschitt-pourquoi-les-accusations-d-antisemitisme-visant-jordan-bardella-n-entament-pas-encore-la-popularite-du-rn_8303220.html",
-   "summary": "\"Ça fait pschitt !\" : pourquoi les accusations d'antisémitisme visant Jordan Bardella n'entament pas (encore) la popularité du RN",
-   "image": "https://www.franceinfo.fr/pictures/UgaY2Yt9WucYI7rNE68KRRhZFt8/973x0:3842x2869/100x100/filters:format(jpg)/2026/11/27/6b099bcb88bc5740060301.jpg",
-   "date": null,
-   "pubdate": "2026-11-28T07:57:43.779205+00:00"
+   "title": "Un enfant suspecté de violences sexuelles sur ses camarades dans une maternelle en Alsace, une enquête ouverte Une première plainte a été déposée le 26 septembre 2026 à la gendarmerie de Sausheim, pour des faits remontant à juin 2024, alors que le garçon mis en cause était scolarisé en petite section de maternelle, ont déclaré des parents d'élèves. 4 décembre",
+   "link": "https://www.franceinfo.fr/societe/harcelement-sexuel/un-enfant-suspecte-de-violences-sexuelles-sur-ses-camarades-dans-une-maternelle-en-alsace-une-enquete-ouverte_8315385.html",
+   "summary": "Un enfant suspecté de violences sexuelles sur ses camarades dans une maternelle en Alsace, une enquête ouverte",
+   "image": "https://www.franceinfo.fr/pictures/fmL35FqKUzBxjTW9tu0-QUODpG4/0x0:7483x4209/432x243/filters:format(jpg)/2026/12/04/6b132c0383558244319783.jpg",
+   "date": "2026-09-26T11:00:00+00:00",
+   "pubdate": "2026-09-26T11:00:00+00:00"
   }
  ]
 }
