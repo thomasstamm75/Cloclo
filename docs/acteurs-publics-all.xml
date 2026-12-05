@@ -5,8 +5,15 @@
     <link>https://acteurspublics.fr/</link>
     <description>Flux fabriqué par Cloclo à partir de https://acteurspublics.fr/</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 04 Dec 2026 22:33:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:57:27 +0000</lastBuildDate>
     <atom:link href="https://thomasstamm75.github.io/Cloclo/acteurs-publics-all.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Du 3 au 4 décembre 2026 Les journées Achat et Logistique du Resah</title>
+      <link>https://acteurspublics.fr/evenement/les-journees-achat-et-logistique-du-resah/</link>
+      <guid isPermaLink="true">https://acteurspublics.fr/evenement/les-journees-achat-et-logistique-du-resah/</guid>
+      <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Les journées Achat et Logistique du Resah&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Du 24 au 26 novembre 2026 Acteurs publics TV au Salon des Maires 2026 – Espace UNCCAS Acteurs publics Solutions X UNCCAS</title>
       <link>https://acteurspublics.fr/evenement/acteurs-publics-tv-au-salon-des-maires-2026-espace-uncass/</link>
@@ -27,13 +34,6 @@
       <guid isPermaLink="true">https://acteurspublics.fr/evenement/reussir-les-grands-projets-numeriques-de-letat-les-cles-dune-transformation-maitrisee/</guid>
       <pubDate>Tue, 17 Nov 2026 11:00:00 +0000</pubDate>
       <description>&lt;p&gt;Réussir les grands projets numériques de l’État : les clés d’une transformation maîtrisée&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>17 novembre 2026 L’Afterwork Acteurs publics Solutions du 17 novembre 2026</title>
-      <link>https://acteurspublics.fr/evenement/lafterwork-acteurs-publics-solutions-du-17-novembre-2026/</link>
-      <guid isPermaLink="true">https://acteurspublics.fr/evenement/lafterwork-acteurs-publics-solutions-du-17-novembre-2026/</guid>
-      <pubDate>Tue, 17 Nov 2026 11:00:00 +0000</pubDate>
-      <description>&lt;p&gt;L’Afterwork Acteurs publics Solutions du 17 novembre 2026&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
