@@ -1,8 +1,7 @@
 {
- "etag": "\"17fj1zs\"",
+ "etag": "\"1tarec7\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/chili-les-fonds-de-pension-perdent-9-milliards-d-euros-les-retraites-trinquent-3310796": "2026-11-10T14:59:00.725584+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/l-opep-ne-fait-plus-la-pluie-et-le-beau-temps-sur-le-cours-mondial-du-petrole-7311578": "2026-11-11T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-marche-des-paiements-champ-de-bataille-et-levier-de-souverainete-1045640": "2026-11-12T11:25:47.061626+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-groupe-ubs-menace-de-quitter-la-suisse-face-au-durcissement-des-regles-bancaires-7619418": "2026-11-13T11:09:00.958139+00:00",
@@ -20,10 +19,19 @@
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-livret-a-a-t-il-perdu-la-preference-des-epargnants-francais-2925810": "2026-12-01T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-journal-de-l-eco-du-mercredi-02-decembre-2026-9905521": "2026-12-03T02:33:40.644858+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/metaux-critiques-et-terres-rares-comment-reduire-notre-dependance-1228700": "2026-12-04T04:28:16.662966+00:00",
-  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/voitures-electriques-comment-le-chinois-byd-entend-conquerir-le-marche-europeen-9953336": "2026-12-04T14:58:39.740231+00:00"
+  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/voitures-electriques-comment-le-chinois-byd-entend-conquerir-le-marche-europeen-9953336": "2026-12-04T14:58:39.740231+00:00",
+  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/aides-a-l-apprentissage-pourquoi-si-peu-de-controles-8847795": "2026-12-07T11:00:00+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "Aides à l'apprentissage : pourquoi si peu de contrôles ?",
+   "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/aides-a-l-apprentissage-pourquoi-si-peu-de-controles-8847795",
+   "summary": "Dans un rapport présenté fin novembre, la Cour des Comptes a pointé l'ampleur des risques de fraudes et d'abus aux aides à l'apprentissage, qui ont explosé depuis 2018, sous l'impulsion d'Emmanuel Macron.",
+   "image": "https://www.radiofrance.fr/pikapi/images/f5ff4443-3a1e-4358-b16b-4562df34ce1c/2048",
+   "date": "2026-12-07T11:00:00+00:00",
+   "pubdate": "2026-12-07T11:00:00+00:00"
+  },
   {
    "title": "Voitures électriques : comment le chinois BYD entend conquérir le marché européen",
    "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/voitures-electriques-comment-le-chinois-byd-entend-conquerir-le-marche-europeen-9953336",
@@ -167,14 +175,6 @@
    "image": "https://www.radiofrance.fr/pikapi/images/561914df-0c33-4c82-a56f-0ff9e8988d5e/2048",
    "date": "2026-11-11T11:00:00+00:00",
    "pubdate": "2026-11-11T11:00:00+00:00"
-  },
-  {
-   "title": "Chili : les fonds de pension perdent 9 milliards d’euros, les retraités trinquent",
-   "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/chili-les-fonds-de-pension-perdent-9-milliards-d-euros-les-retraites-trinquent-3310796",
-   "summary": "Au Chili, les fonds de pension privés ont perdu 9 milliards d’euros en neuf mois. En cause, des paris financiers risqués qui ont tourné au fiasco. Plus de deux millions de personnes sont touchées, notamment les retraités et les travailleurs en fin de carrière. Une enquête a été ouverte.",
-   "image": "https://www.radiofrance.fr/pikapi/images/ac199a05-22d9-425d-b4a6-50f2ca502d70/2048",
-   "date": null,
-   "pubdate": "2026-11-10T14:59:00.725584+00:00"
   }
  ]
 }

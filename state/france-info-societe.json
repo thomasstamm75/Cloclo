@@ -1,45 +1,176 @@
 {
- "etag": "\"72c793c902c849d58b7893aca453117f-gzip\"",
+ "etag": "\"1d981ab4288dd7aa2a2ab4af62cb9d03-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/societe/nos-jours-heureux/": "2026-12-02T02:51:53.641921+00:00",
   "https://www.franceinfo.fr/societe/euthanasie/comprendre-les-debats-sur-la-fin-de-vie/": "2026-12-02T02:51:53.641921+00:00",
   "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/travail-et-handicap/infographie-plus-diplomes-mieux-payes-mais-plombes-par-l-immobilier-decouvrez-comment-la-vie-des-trentenaires-a-change-en-30-ans_8288429.html": "2026-12-03T02:32:39.217486+00:00",
-  "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-on-est-en-train-de-revolutionner-la-guerre-de-demain-la-france-developpe-son-programme-d-unite-robotique-autonome_8287412.html": "2026-12-03T02:32:39.217486+00:00",
   "https://www.franceinfo.fr/societe/pma/il-n-assure-pas-une-grossesse-mais-evite-des-souffrances-des-femmes-racontent-leur-combat-pour-autoriser-le-dpi-a-ce-test-genetique-d-embryons_8284544.html": "2026-12-04T04:28:03.575986+00:00",
-  "https://www.franceinfo.fr/societe/le-canon-francais/a-quelques-heures-d-un-nouveau-banquet-a-vannes-le-directeur-executif-du-canon-francais-souhaite-que-la-polemique-se-calme_8315874.html": "2026-12-05T07:57:35.539914+00:00",
-  "https://www.franceinfo.fr/societe/education/reportage-comment-ca-va-se-passer-plus-tard-pour-entrer-dans-une-ecole-au-salon-de-l-education-a-paris-la-reforme-de-parcoursup-preoccupe-les-futurs-etudiants_8315415.html": "2026-12-05T07:57:35.539914+00:00",
   "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/marine-et-d-atroces-bijoux_8293187.html": "2026-12-05T18:06:36.003686+00:00",
   "https://www.franceinfo.fr/sports/foot/om/les-supporters-de-l-om-appellent-a-un-rassemblement-contre-le-racisme-avant-le-match-face-a-nice-dimanche_8316333.html": "2026-12-05T18:06:36.003686+00:00",
-  "https://www.franceinfo.fr/replay-radio/info-immobilier/credit-immobilier-avec-la-hausse-des-taux-comment-emprunter-avec-methode_8293148.html": "2026-12-05T18:06:36.003686+00:00",
-  "https://www.franceinfo.fr/societe/le-canon-francais/des-tensions-signalees-autour-du-canon-francais-a-vannes-trois-personnes-ont-ete-placees-en-garde-a-vue_8316246.html": "2026-12-05T18:06:36.003686+00:00",
-  "https://www.franceinfo.fr/replay-radio/les-debats-de-l-eco/france-2050-reindustrialisation-quel-combat-pour-l-emploi-des-jeunes_8293205.html": "2026-12-05T18:06:36.003686+00:00",
-  "https://www.franceinfo.fr/internet/drones/reportage-ils-nous-survolent-tout-le-temps-aux-etats-unis-les-drones-de-livraison-d-amazon-derangent-et-inquietent-les-habitants_8315919.html": "2026-12-05T18:06:36.003686+00:00",
-  "https://www.franceinfo.fr/societe/harcelement-sexuel/en-corse-du-sud-un-medecin-de-porto-vecchio-soupconne-d-agressions-sexuelles-sur-des-patientes-plusieurs-plaintes-deposees_8316144.html": "2026-12-05T18:06:36.003686+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-un-contexte-a-prendre-en-compte-au-salon-de-l-education-a-paris-les-blocus-des-universites-interrogent-les-futurs-etudiants_8293199.html": "2026-12-05T18:06:36.003686+00:00",
-  "https://www.franceinfo.fr/economie/transports/poids-lourds-le-cauchemar-des-habitants_8316567.html": "2026-12-06T00:11:44.698948+00:00",
-  "https://www.franceinfo.fr/societe/drogue/drogues-quand-les-laveries-de-la-metropole-lilloise-blanchissent-l-argent-des-dealers_8316531.html": "2026-12-06T00:11:44.698948+00:00",
   "https://www.franceinfo.fr/societe/le-canon-francais/reportage-on-a-montre-qu-on-savait-faire-la-fete-en-bretagne-les-opposants-au-canon-francais-ont-manifeste-dans-le-calme-a-vannes_8316375.html": "2026-12-06T00:11:44.698948+00:00",
-  "https://www.franceinfo.fr/societe/le-canon-francais/a-vannes-le-banquet-du-canon-francais-a-encore-divise_8316822.html": "2026-12-06T07:43:50.831479+00:00",
   "https://www.franceinfo.fr/societe/telethon/le-telethon-2026-s-est-acheve-avec-83-8-millions-d-euros-de-promesses-de-dons-en-legere-hausse-par-rapport-a-l-annee-derniere_8316816.html": "2026-12-06T07:43:50.831479+00:00",
-  "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/gaz-lacrymogene-le-contenu-d-une-grenade-devoile_8315151.html": "2026-12-06T07:43:50.831479+00:00",
   "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html": "2026-12-06T17:57:56.020465+00:00",
   "https://www.franceinfo.fr/societe/racisme/a-lyon-le-prefet-saisit-la-justice-pour-une-banderole-xenophobe-deployee-par-le-collectif-d-extreme-droite-nemesis_8316921.html": "2026-12-06T17:57:56.020465+00:00",
-  "https://www.franceinfo.fr/culture/le-verlan-est-il-devenu-un-langage-de-boomer_8315046.html": "2026-12-06T17:57:56.020465+00:00",
-  "https://www.franceinfo.fr/societe/drogue/des-laveries-blanchissent-l-argent-des-dealers_8317536.html": "2026-12-07T00:20:05.105940+00:00"
+  "https://www.franceinfo.fr/sports/foot/ligue-1/propos-racistes-au-velodrome-l-om-porte-plainte-la-ligue-de-football-professionnel-va-ouvrir-une-procedure-disciplinaire_8318301.html": "2026-12-07T13:42:32.428016+00:00",
+  "https://www.franceinfo.fr/societe/justice/francis-heaulme/mort-de-francis-heaulme-quels-sont-les-11-meurtres-pour-lesquels-le-tueur-en-serie-avait-ete-condamne_8318046.html": "2026-12-07T13:42:32.428016+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html": "2026-12-07T13:42:32.428016+00:00",
+  "https://www.franceinfo.fr/faits-divers/mort-de-francis-heaulme-un-sentiment-de-gachis-pour-la-fille-d-une-victime_8318211.html": "2026-12-07T13:42:32.428016+00:00",
+  "https://www.franceinfo.fr/societe/justice/francis-heaulme/interview-mort-de-francis-heaulme-il-etait-incapable-de-se-souvenir-de-ce-qu-il-avait-pu-commettre-detaille-l-un-des-avocats-du-tueur-en-serie_8318205.html": "2026-12-07T13:42:32.428016+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-je-viens-chercher-un-peu-d-aide-avec-les-cours-perturbes-ces-jeunes-sont-contraints-d-avoir-recours-au-soutien-scolaire_8317812.html": "2026-12-07T13:42:32.428016+00:00",
+  "https://www.franceinfo.fr/replay-radio/l-il-de-constance/netflix-condamne-en-italie-pour-s-etre-moque-de-l-anatomie-du-david_8295323.html": "2026-12-07T13:42:32.428016+00:00",
+  "https://www.franceinfo.fr/replay-jt/france-2/8-heures/mobilisation-des-lyceens-des-annonces-du-premier-ministre-face-a-la-crise_8317980.html": "2026-12-07T13:42:32.428016+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/mouvement-des-lyceens-francois-xavier-bellamy-vice-president-du-parti-lr-demande-une-sanction-concrete-contre-la-petite-minorite-qui-bloque_8317917.html": "2026-12-07T13:42:32.428016+00:00",
+  "https://www.franceinfo.fr/faits-divers/le-tueur-en-serie-francis-heaulme-condamne-pour-11-homicides-est-mort-a-l-age-de-67-ans_8317869.html": "2026-12-07T13:42:32.428016+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/ai-je-sacrifie-mes-enfants-en-les-mettant-dans-le-public-dans-les-lycees-bloques-le-grand-desarroi-des-parents-d-eleves_8312322.html": "2026-12-07T13:42:32.428016+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/places-supplementaires-emplois-du-temps-le-gouvernement-devoile-de-nouvelles-mesures-pour-sortir-de-la-crise-lyceenne_8317755.html": "2026-12-07T13:42:32.428016+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-syndicat-etudiant-la-fage-espere-une-reponse-concrete-avant-les-annonces-du-gouvernement_8317848.html": "2026-12-07T13:42:32.428016+00:00",
+  "https://www.franceinfo.fr/faits-divers/justice-proces/un-couple-devant-les-assises-de-la-vienne-pour-avoir-battu-a-mort-leur-fils-de-4-ans-en-2023_8317521.html": "2026-12-07T13:42:32.428016+00:00",
+  "https://www.franceinfo.fr/societe/racisme/l-om-et-l-ogc-nice-condamnent-des-propos-racistes-d-un-membre-du-club-nicois_8317641.html": "2026-12-07T13:42:32.428016+00:00",
+  "https://www.franceinfo.fr/economie/pouvoir-achat/logement/info-franceinfo-habiter-pres-d-un-college-public-repute-coute-en-moyenne-12-plus-cher-au-m2_8199326.html": "2026-12-07T13:42:32.428016+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/avant-les-nouvelles-annonces-de-sebastien-lecornu-qu-ont-obtenu-les-lyceens-depuis-le-debut-de-leur-mobilisation_8316315.html": "2026-12-07T13:42:32.428016+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Des laveries blanchissent l'argent des dealers Après la saisie de 75 kg de cocaïne au port de Dunkerque, dix personnes ont été interpellées, dont plusieurs dockers. Le gérant de quatre laveries de la métropole lilloise est soupçonné d’avoir blanchi l’argent du trafic dans ses commerces. Aujourd'hui 1:37 vidéo 1 minute 37",
-   "link": "https://www.franceinfo.fr/societe/drogue/des-laveries-blanchissent-l-argent-des-dealers_8317536.html",
-   "summary": "Des laveries blanchissent l'argent des dealers",
-   "image": "https://www.franceinfo.fr/pictures/U30Ft_YZWLLiZSiAZyQPpLBe1fg/0x0:1080x1920/fit-in/432x297/filters:upscale():fill(blur):format(jpg)/2026/12/06/6b15dc8b6f527472361946.jpg",
+   "title": "Propos racistes au Vélodrome : l'OM porte plainte, la Ligue de football professionnel va ouvrir une procédure disciplinaire Deux membres de la délégation de l'OGC Nice, présents au stade Vélodrome dimanche soir, ont tenus des \"propos à caractère manifestement raciste\" dans une vidéo qui circule sur les réseaux sociaux. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/sports/foot/ligue-1/propos-racistes-au-velodrome-l-om-porte-plainte-la-ligue-de-football-professionnel-va-ouvrir-une-procedure-disciplinaire_8318301.html",
+   "summary": "Propos racistes au Vélodrome : l'OM porte plainte, la Ligue de football professionnel va ouvrir une procédure disciplinaire",
+   "image": "https://www.franceinfo.fr/pictures/Dx5rIsvJWCnSCVobga1Cy3RbrUc/0x0:5537x3807/432x297/filters:format(jpg)/2026/12/07/6b16a33c441a1128585394.jpg",
    "date": null,
-   "pubdate": "2026-12-07T00:20:05.105940+00:00"
+   "pubdate": "2026-12-07T13:42:32.428016+00:00"
   },
   {
-   "title": "Paris va donner le nom de Malik Oussekine à une avenue de la capitale, 40 ans après la mort de l'étudiant tué par la police Aujourd'hui",
+   "title": "Mort de Francis Heaulme : quels sont les 11 meurtres pour lesquels le tueur en série avait été condamné ? Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/justice/francis-heaulme/mort-de-francis-heaulme-quels-sont-les-11-meurtres-pour-lesquels-le-tueur-en-serie-avait-ete-condamne_8318046.html",
+   "summary": "Mort de Francis Heaulme : quels sont les 11 meurtres pour lesquels le tueur en série avait été condamné ?",
+   "image": "https://www.franceinfo.fr/pictures/av5ZFFESzQmOWaNdzUUgtro-CRw/0x0:4300x2418/432x243/filters:format(jpg)/2026/12/07/6b168841a790e466048218.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+  },
+  {
+   "title": "• Direct Mobilisation de la jeunesse : Sébastien Lecornu présente de nouvelles mesures pour les lycéens et les étudiants Aujourd'hui • Direct",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html",
+   "summary": "Mobilisation de la jeunesse : Sébastien Lecornu présente de nouvelles mesures pour les lycéens et les étudiants",
+   "image": "https://www.franceinfo.fr/pictures/_5gXRRTC0zYUUYLnUDR1K70ucNc/0x0:1200x675/432x243/filters:format(jpg)/2026/12/07/6b169681556c8068590116.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+  },
+  {
+   "title": "Mort de Francis Heaulme : \"Un sentiment de gâchis\", pour la fille de Jean-Joseph Clément, agriculteur tué en 1989 dans le Vaucluse Aujourd'hui",
+   "link": "https://www.franceinfo.fr/faits-divers/mort-de-francis-heaulme-un-sentiment-de-gachis-pour-la-fille-d-une-victime_8318211.html",
+   "summary": "Mort de Francis Heaulme : \"Un sentiment de gâchis\", pour la fille de Jean-Joseph Clément, agriculteur tué en 1989 dans le Vaucluse",
+   "image": "https://www.franceinfo.fr/pictures/9g9SKNHWkNcFWfBOpp0zkJm6DMk/0x24:2048x1176/432x243/filters:format(jpg)/2026/12/07/6b16944078751916531287.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+  },
+  {
+   "title": ": Interview Mort de Francis Heaulme : \"Il était incapable de se souvenir de ce qu'il avait pu commettre\", détaille l'un des avocats du tueur en série Aujourd'hui : Interview",
+   "link": "https://www.franceinfo.fr/societe/justice/francis-heaulme/interview-mort-de-francis-heaulme-il-etait-incapable-de-se-souvenir-de-ce-qu-il-avait-pu-commettre-detaille-l-un-des-avocats-du-tueur-en-serie_8318205.html",
+   "summary": "Mort de Francis Heaulme : \"Il était incapable de se souvenir de ce qu'il avait pu commettre\", détaille l'un des avocats du tueur en série",
+   "image": "https://www.franceinfo.fr/pictures/yLeERIHTrpkPG8eBFWNFh8uy8Sc/432x243/filters:format(jpg)/2026/12/07/6b168db3349dc175381078.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+  },
+  {
+   "title": ": Reportage \"Je viens chercher un peu d'aide\" : les ateliers de soutien scolaire plébiscités par les lycéens dont les établissements sont perturbés Aujourd'hui : Reportage",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-je-viens-chercher-un-peu-d-aide-avec-les-cours-perturbes-ces-jeunes-sont-contraints-d-avoir-recours-au-soutien-scolaire_8317812.html",
+   "summary": "\"Je viens chercher un peu d'aide\" : les ateliers de soutien scolaire plébiscités par les lycéens dont les établissements sont perturbés",
+   "image": "https://www.franceinfo.fr/pictures/2praApB7p0d04eqPazIaLNsgkvo/0x110:2121x1303/432x243/filters:format(jpg)/2026/12/07/6b16598765076786668767.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+  },
+  {
+   "title": "Netflix condamné en Italie pour s'être moqué de l'anatomie du David Aujourd'hui 2:56 audio 2 minutes 56",
+   "link": "https://www.franceinfo.fr/replay-radio/l-il-de-constance/netflix-condamne-en-italie-pour-s-etre-moque-de-l-anatomie-du-david_8295323.html",
+   "summary": "Netflix condamné en Italie pour s'être moqué de l'anatomie du David",
+   "image": "https://www.franceinfo.fr/pictures/X6CGXXLFVsCwUqEclYCXMDsIGak/0x0:4000x2250/432x243/filters:format(jpg)/2022/05/27/phpO41Dgn.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+  },
+  {
+   "title": "Mobilisation des lycéens : des annonces du Premier ministre face à la crise ? Aujourd'hui 1:14 vidéo 1 minute 14",
+   "link": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/mobilisation-des-lyceens-des-annonces-du-premier-ministre-face-a-la-crise_8317980.html",
+   "summary": "Mobilisation des lycéens : des annonces du Premier ministre face à la crise ?",
+   "image": "https://www.franceinfo.fr/pictures/Qzqe6smkBE6O-AvNsDIDp22fD8o/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/07/6b1673a3edcbf477605452.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+  },
+  {
+   "title": "Mouvement des lycéens : François-Xavier Bellamy, vice-président du parti LR, demande une \"sanction concrète\" contre \"la petite minorité qui bloque\" Aujourd'hui 8:10 vidéo 8 minutes 10",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/mouvement-des-lyceens-francois-xavier-bellamy-vice-president-du-parti-lr-demande-une-sanction-concrete-contre-la-petite-minorite-qui-bloque_8317917.html",
+   "summary": "Mouvement des lycéens : François-Xavier Bellamy, vice-président du parti LR, demande une \"sanction concrète\" contre \"la petite minorité qui bloque\"",
+   "image": "https://www.franceinfo.fr/pictures/sF_Za2_6SRDbE4BDzCp2a7auXLc/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/07/6b166b8261042713703816.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+  },
+  {
+   "title": "Le tueur en série Francis Heaulme, condamné pour 11 homicides, est mort à l'âge de 67 ans Aujourd'hui",
+   "link": "https://www.franceinfo.fr/faits-divers/le-tueur-en-serie-francis-heaulme-condamne-pour-11-homicides-est-mort-a-l-age-de-67-ans_8317869.html",
+   "summary": "Le tueur en série Francis Heaulme, condamné pour 11 homicides, est mort à l'âge de 67 ans",
+   "image": "https://www.franceinfo.fr/pictures/q-jgr9ZdWEdtNGwMYC-njB1tlfs/0x329:2048x1481/432x243/filters:format(jpg)/2026/12/07/6b16667a15e3e564788227.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+  },
+  {
+   "title": "\"Ai-je sacrifié mes enfants en les mettant dans le public ?\" : dans les lycées bloqués, le grand désarroi des parents d'élèves 7:00 article 7 minutes",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/ai-je-sacrifie-mes-enfants-en-les-mettant-dans-le-public-dans-les-lycees-bloques-le-grand-desarroi-des-parents-d-eleves_8312322.html",
+   "summary": "\"Ai-je sacrifié mes enfants en les mettant dans le public ?\" : dans les lycées bloqués, le grand désarroi des parents d'élèves",
+   "image": "https://www.franceinfo.fr/pictures/JI-GMAyzgEbcvYPlIAwn3yLzLn4/420x0:1500x1080/100x100/filters:format(jpg)/2026/12/04/6b12e4af7bffc432260121.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+  },
+  {
+   "title": "Places supplémentaires, emplois du temps... Quelles \"annonces importantes\" va faire Sébastien Lecornu cet après-midi pour sortir de la crise lycéenne et étudiante ? Après de premières annonces mi-octobre, le Premier ministre détaille lundi son plan pour tenter de mettre un terme aux mobilisations lycéennes. Franceinfo a pu consulter un document de travail. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/places-supplementaires-emplois-du-temps-le-gouvernement-devoile-de-nouvelles-mesures-pour-sortir-de-la-crise-lyceenne_8317755.html",
+   "summary": "Places supplémentaires, emplois du temps... Quelles \"annonces importantes\" va faire Sébastien Lecornu cet après-midi pour sortir de la crise lycéenne et étudiante ?",
+   "image": "https://www.franceinfo.fr/pictures/BUt6P4eCmxbrgVGqTt77EQNpWhs/0x241:4121x2560/432x243/filters:format(jpg)/2026/11/25/6b06fcf2154c8315584596.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+  },
+  {
+   "title": "Le syndicat étudiant la Fage espère \"une réponse concrète\", avant les annonces du gouvernement Le gouvernement envisage la création à l'université d'environ 60 000 nouvelles places au total sur les trois prochaines années, selon un document de travail consulté par France Inter. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-syndicat-etudiant-la-fage-espere-une-reponse-concrete-avant-les-annonces-du-gouvernement_8317848.html",
+   "summary": "Le syndicat étudiant la Fage espère \"une réponse concrète\", avant les annonces du gouvernement",
+   "image": "https://www.franceinfo.fr/pictures/a_bbp0G1fASLqiYdwfTo5I3Vbdk/0x0:8001x4500/432x243/filters:format(jpg)/2026/11/11/6af42c0218382005022065.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+  },
+  {
+   "title": "\"Elle a déversé son mal-être sur lui\" : un couple devant les assises de la Vienne pour avoir battu à mort leur fils de 4 ans en 2023 Au moment de sa mort, en juin 2023, le petit garçon venait de rejoindre sa famille après avoir été placé bébé à l'aide sociale à l'enfance, elle aussi mise en cause dans ce procès. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/faits-divers/justice-proces/un-couple-devant-les-assises-de-la-vienne-pour-avoir-battu-a-mort-leur-fils-de-4-ans-en-2023_8317521.html",
+   "summary": "\"Elle a déversé son mal-être sur lui\" : un couple devant les assises de la Vienne pour avoir battu à mort leur fils de 4 ans en 2023",
+   "image": "https://www.franceinfo.fr/pictures/cREHMfi4bmsnDLSASzsehXUiOjs/0x384:2048x1536/432x243/filters:format(jpg)/2026/12/06/6b15d53244211978098657.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+  },
+  {
+   "title": "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l'OGC Nice, tenir des propos tels que \"ça pue\" ou \"ça sent le sarrasin\" avant le match qui a opposé les deux équipes, dimanche au stade Vélodrome à Marseille. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/racisme/l-om-et-l-ogc-nice-condamnent-des-propos-racistes-d-un-membre-du-club-nicois_8317641.html",
+   "summary": "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois",
+   "image": "https://www.franceinfo.fr/pictures/UFG-0kgS2vqi1wFCYAm4KDhiaXk/0x0:4708x2648/432x243/filters:format(jpg)/2026/12/07/6b16405068983267523337.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+  },
+  {
+   "title": ": Info franceinfo Habiter près d'un collège public réputé coûte en moyenne 12% plus cher au m2 C'est l'un des enseignements d'une étude réalisée par SeLoger en décembre dans les 11 plus grandes villes de France. Aujourd'hui : Info franceinfo",
+   "link": "https://www.franceinfo.fr/economie/pouvoir-achat/logement/info-franceinfo-habiter-pres-d-un-college-public-repute-coute-en-moyenne-12-plus-cher-au-m2_8199326.html",
+   "summary": "Habiter près d'un collège public réputé coûte en moyenne 12% plus cher au m2",
+   "image": "https://www.franceinfo.fr/pictures/McW38LNQu-UeniJMzFAUd98QMrM/0x307:5286x3280/432x243/filters:format(jpg)/2026/12/01/6b0e5c1e0d97d067626633.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+  },
+  {
+   "title": "Avant les nouvelles annonces de Sébastien Lecornu, qu'ont obtenu les lycéens depuis le début de leur mobilisation ? Le gouvernement avait déjà présenté, le 26 octobre, une première série de mesures, promettant la fin de Parcoursup dès 2028 et la création de 15 000 places dans l'enseignement supérieur. Sans pleinement convaincre les syndicats lycéens et étudiants, ni faire cesser la mobilisation. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/avant-les-nouvelles-annonces-de-sebastien-lecornu-qu-ont-obtenu-les-lyceens-depuis-le-debut-de-leur-mobilisation_8316315.html",
+   "summary": "Avant les nouvelles annonces de Sébastien Lecornu, qu'ont obtenu les lycéens depuis le début de leur mobilisation ?",
+   "image": "https://www.franceinfo.fr/pictures/5lmKoE_P4XB3XpqSTjIMOTYGuY4/0x26:4956x2814/432x243/filters:format(jpg)/2026/12/06/6b15272b893e0795030527.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+  },
+  {
+   "title": "Paris va donner le nom de Malik Oussekine à une avenue de la capitale, 40 ans après la mort de l'étudiant tué par la police La municipalité va rebaptiser l'avenue Lamoricière, qui porte le nom d'une figure de la colonisation française de l'Algérie. Elle l'annonce alors qu'elle commémore, dimanche, la mémoire de cet étudiant français d'origine algérienne battu à mort par la police en marge de manifestations. 6 décembre",
    "link": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html",
    "summary": "Paris va donner le nom de Malik Oussekine à une avenue de la capitale, 40 ans après la mort de l'étudiant tué par la police",
    "image": "https://www.franceinfo.fr/pictures/ddu1HjySAo4KL97y7huOx_zHAe4/0x379:3637x2425/432x243/filters:format(jpg)/2026/12/06/6b15334b72e83625817336.jpg",
@@ -47,7 +178,7 @@
    "pubdate": "2026-12-06T17:57:56.020465+00:00"
   },
   {
-   "title": "Le préfet du Rhône va saisir la justice pour xénophobie au sujet d'une banderole déployée par le collectif d'extrême droite Némésis à Lyon Aujourd'hui",
+   "title": "Le préfet du Rhône va saisir la justice pour xénophobie au sujet d'une banderole déployée par le collectif d'extrême droite Némésis à Lyon Cette bannière ciblant les \"violeurs étrangers\" a été suspendue quelques secondes, samedi, sur la façade d'un immeuble du centre-ville de Lyon, en face de la mairie, en pleine Fête des Lumières. 6 décembre",
    "link": "https://www.franceinfo.fr/societe/racisme/a-lyon-le-prefet-saisit-la-justice-pour-une-banderole-xenophobe-deployee-par-le-collectif-d-extreme-droite-nemesis_8316921.html",
    "summary": "Le préfet du Rhône va saisir la justice pour xénophobie au sujet d'une banderole déployée par le collectif d'extrême droite Némésis à Lyon",
    "image": "https://www.franceinfo.fr/pictures/yBq2qmaP0VunVdNY7Rc79wMwioA/0x298:3500x2267/432x243/filters:format(jpg)/2026/12/06/6b152a677c375939434093.jpg",
@@ -55,23 +186,7 @@
    "pubdate": "2026-12-06T17:57:56.020465+00:00"
   },
   {
-   "title": "Le verlan est-il devenu un langage de boomer ? Aujourd'hui 2:59 vidéo 2 minutes 59",
-   "link": "https://www.franceinfo.fr/culture/le-verlan-est-il-devenu-un-langage-de-boomer_8315046.html",
-   "summary": "Le verlan est-il devenu un langage de boomer ?",
-   "image": "https://www.franceinfo.fr/pictures/Y2bBnXLVcSn8typhYGZbhObkh9c/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/04/6b12e2931503f941905014.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T17:57:56.020465+00:00"
-  },
-  {
-   "title": "À Vannes, le banquet du Canon français a encore divisé Aujourd'hui 1:26 vidéo 1 minute 26",
-   "link": "https://www.franceinfo.fr/societe/le-canon-francais/a-vannes-le-banquet-du-canon-francais-a-encore-divise_8316822.html",
-   "summary": "À Vannes, le banquet du Canon français a encore divisé",
-   "image": "https://www.franceinfo.fr/pictures/4VR47EwlOLlWWBDF7OO5DKOpQEA/20x0:1516x842/432x243/filters:format(jpg)/2026/12/06/6b150521bd428411220635.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T07:43:50.831479+00:00"
-  },
-  {
-   "title": "Le Téléthon 2026 s'est achevé avec 83,8 millions d'euros de promesses de dons, en légère hausse par rapport à l'année dernière Aujourd'hui",
+   "title": "Le Téléthon 2026 s'est achevé avec 83,8 millions d'euros de promesses de dons, en légère hausse par rapport à l'année dernière C'est en 2006 que le compteur avait atteint son record, avec plus de 106 millions d'euros collectés. 6 décembre",
    "link": "https://www.franceinfo.fr/societe/telethon/le-telethon-2026-s-est-acheve-avec-83-8-millions-d-euros-de-promesses-de-dons-en-legere-hausse-par-rapport-a-l-annee-derniere_8316816.html",
    "summary": "Le Téléthon 2026 s'est achevé avec 83,8 millions d'euros de promesses de dons, en légère hausse par rapport à l'année dernière",
    "image": "https://www.franceinfo.fr/pictures/RUoVNDdWfu_eW_dlE2cqCmScD7s/0x75:6016x3459/432x243/filters:format(jpg)/2026/12/06/6b14fd6e53a8a841888206.jpg",
@@ -79,31 +194,7 @@
    "pubdate": "2026-12-06T07:43:50.831479+00:00"
   },
   {
-   "title": "Gaz lacrymogène : le contenu d'une grenade dévoilé Aujourd'hui 2:10 vidéo 2 minutes 10",
-   "link": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/gaz-lacrymogene-le-contenu-d-une-grenade-devoile_8315151.html",
-   "summary": "Gaz lacrymogène : le contenu d'une grenade dévoilé",
-   "image": "https://www.franceinfo.fr/pictures/XgLGug6a54za1hDWOyta64GV2yw/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/04/6b12ec7d5c1ab359017205.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T07:43:50.831479+00:00"
-  },
-  {
-   "title": "Poids lourds : le cauchemar des habitants 5 décembre 2:32 vidéo 2 minutes 32",
-   "link": "https://www.franceinfo.fr/economie/transports/poids-lourds-le-cauchemar-des-habitants_8316567.html",
-   "summary": "Poids lourds : le cauchemar des habitants",
-   "image": "https://www.franceinfo.fr/pictures/8141ltBhGBNRsRqAua4ed-q6jkk/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/05/6b147e6ed7440124228135.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T00:11:44.698948+00:00"
-  },
-  {
-   "title": "Drogues : quand les laveries de la métropole lilloise blanchissent l'argent des dealers 5 décembre 1:36 vidéo 1 minute 36",
-   "link": "https://www.franceinfo.fr/societe/drogue/drogues-quand-les-laveries-de-la-metropole-lilloise-blanchissent-l-argent-des-dealers_8316531.html",
-   "summary": "Drogues : quand les laveries de la métropole lilloise blanchissent l'argent des dealers",
-   "image": "https://www.franceinfo.fr/pictures/MnAxDJili33d7LFWErvdVGdV7ms/0x74:1198x747/432x243/filters:format(jpg)/2026/12/05/6b146b163daec675069456.png",
-   "date": null,
-   "pubdate": "2026-12-06T00:11:44.698948+00:00"
-  },
-  {
-   "title": ": Reportage \"On a montré qu'on savait faire la fête en Bretagne\" : les opposants au Canon français ont manifesté dans le calme à Vannes 5 décembre : Reportage",
+   "title": ": Reportage \"On a montré qu'on savait faire la fête en Bretagne\" : les opposants au Canon français ont manifesté dans le calme à Vannes Une \"fête des solidarités\" était organisée par des partis de gauche, des syndicats et des associations pour dénoncer la tenue du banquet, dont le milliardaire ultraconservateur Pierre-Édouard Stérin est actionnaire, et à qui ils reprochent d'être un cheval de Troie des idées d'extrême droite. 5 décembre : Reportage",
    "link": "https://www.franceinfo.fr/societe/le-canon-francais/reportage-on-a-montre-qu-on-savait-faire-la-fete-en-bretagne-les-opposants-au-canon-francais-ont-manifeste-dans-le-calme-a-vannes_8316375.html",
    "summary": "\"On a montré qu'on savait faire la fête en Bretagne\" : les opposants au Canon français ont manifesté dans le calme à Vannes",
    "image": "https://www.franceinfo.fr/pictures/7S95-LzIzrtX9St6-QyIwbm4TI8/0x0:1200x675/432x243/filters:format(jpg)/2026/12/05/6b1454954c334218437303.jpg",
@@ -135,62 +226,6 @@
    "pubdate": "2026-12-05T18:06:36.003686+00:00"
   },
   {
-   "title": "Crédit immobilier : avec la hausse des taux, comment emprunter avec méthode ? En ce début du mois de décembre, les taux de crédit remontent. Pour les emprunteurs, est-ce le moment de se lancer dans une acquisition ? 5 décembre 2:49 audio 2 minutes 49",
-   "link": "https://www.franceinfo.fr/replay-radio/info-immobilier/credit-immobilier-avec-la-hausse-des-taux-comment-emprunter-avec-methode_8293148.html",
-   "summary": "Crédit immobilier : avec la hausse des taux, comment emprunter avec méthode ?",
-   "image": "https://www.franceinfo.fr/pictures/fRAbfGnbGsoojJ3zdFfGqS2jDeg/0x110:2121x1303/432x243/filters:format(jpg)/2026/12/04/6b12b0d861c27413456897.jpg",
-   "date": null,
-   "pubdate": "2026-12-05T18:06:36.003686+00:00"
-  },
-  {
-   "title": "Des tensions autour du banquet du Canon français à Vannes, trois personnes ont été placées en garde à vue Dès la fin de matinée, les forces de l'ordre ont utilisé un canon à eau et des grenades lacrymogènes avant de charger pour repousser un groupe de manifestants venus dénoncer la tenue de cet événement, organisé par une entreprise dont le milliardaire ultraconservateur Pierre-Edouard Stérin est actionnaire. 5 décembre",
-   "link": "https://www.franceinfo.fr/societe/le-canon-francais/des-tensions-signalees-autour-du-canon-francais-a-vannes-trois-personnes-ont-ete-placees-en-garde-a-vue_8316246.html",
-   "summary": "Des tensions autour du banquet du Canon français à Vannes, trois personnes ont été placées en garde à vue",
-   "image": "https://www.franceinfo.fr/pictures/Ssh0nto5tcL1eydQIJq4A7UGCw8/0x135:5392x3168/432x243/filters:format(jpg)/2026/12/05/6b1429cecc0f2485523535.jpg",
-   "date": null,
-   "pubdate": "2026-12-05T18:06:36.003686+00:00"
-  },
-  {
-   "title": "France 2050, réindustrialisation : quel combat pour l’emploi des jeunes ? Tous les samedis, deux économistes débattent des sujets qui marquent l’actualité économique et sociale. 5 décembre 19:19 audio 19 minutes 19",
-   "link": "https://www.franceinfo.fr/replay-radio/les-debats-de-l-eco/france-2050-reindustrialisation-quel-combat-pour-l-emploi-des-jeunes_8293205.html",
-   "summary": "France 2050, réindustrialisation : quel combat pour l’emploi des jeunes ?",
-   "image": "https://www.franceinfo.fr/pictures/4_JFh1aOrsEvAza2JHVMckf97v0/0x0:4593x2590/432x243/filters:format(jpg)/2019/10/24/phpzBkU3O.jpg",
-   "date": null,
-   "pubdate": "2026-12-05T18:06:36.003686+00:00"
-  },
-  {
-   "title": ": Reportage \"Ils nous survolent tout le temps\" : aux États-Unis, les drones de livraison d’Amazon dérangent et inquiètent les habitants Déployés dans plusieurs villes américaines, ces drones livrent des colis jusqu’à deux kilos dans un rayon d’une dizaine de kilomètres. Mais leur présence au-dessus des habitations suscite des inquiétudes chez les riverains, notamment sur le bruit et le respect de leur vie privée. 5 décembre : Reportage",
-   "link": "https://www.franceinfo.fr/internet/drones/reportage-ils-nous-survolent-tout-le-temps-aux-etats-unis-les-drones-de-livraison-d-amazon-derangent-et-inquietent-les-habitants_8315919.html",
-   "summary": "\"Ils nous survolent tout le temps\" : aux États-Unis, les drones de livraison d’Amazon dérangent et inquiètent les habitants",
-   "image": "https://www.franceinfo.fr/pictures/zt_gTJHjeXSTCL7uQDVEWFQl8Og/0x382:4080x2677/432x243/filters:format(jpg)/2026/12/05/6b13ee872aec8085424600.jpg",
-   "date": null,
-   "pubdate": "2026-12-05T18:06:36.003686+00:00"
-  },
-  {
-   "title": "En Corse-du-Sud, un médecin de Porto-Vecchio soupçonné d’agressions sexuelles sur des patientes, plusieurs plaintes déposées L'association Femmes et enfants de Corse dit avoir recueilli plusieurs dizaines de témoignages à l'encontre du praticien, qui a également exercé sur le continent. 5 décembre",
-   "link": "https://www.franceinfo.fr/societe/harcelement-sexuel/en-corse-du-sud-un-medecin-de-porto-vecchio-soupconne-d-agressions-sexuelles-sur-des-patientes-plusieurs-plaintes-deposees_8316144.html",
-   "summary": "En Corse-du-Sud, un médecin de Porto-Vecchio soupçonné d’agressions sexuelles sur des patientes, plusieurs plaintes déposées",
-   "image": "https://www.franceinfo.fr/pictures/cIiClJ5O4xyk8kUlnUwOLnrYkvk/0x34:1799x1045/432x243/filters:format(jpg)/2026/12/05/6b13fcf6e691a051175210.jpg",
-   "date": null,
-   "pubdate": "2026-12-05T18:06:36.003686+00:00"
-  },
-  {
-   "title": "À quelques heures d'un nouveau banquet, à Vannes, le directeur exécutif du Canon français \"souhaite que la polémique se calme\" Une semaine après les incidents qui ont émaillé la tenue d'un banquet du Canon français à Biarritz, un nouveau \"repas festif\" est organisé samedi à Vannes. Un important dispositif policier est déployé. 5 décembre",
-   "link": "https://www.franceinfo.fr/societe/le-canon-francais/a-quelques-heures-d-un-nouveau-banquet-a-vannes-le-directeur-executif-du-canon-francais-souhaite-que-la-polemique-se-calme_8315874.html",
-   "summary": "À quelques heures d'un nouveau banquet, à Vannes, le directeur exécutif du Canon français \"souhaite que la polémique se calme\"",
-   "image": "https://www.franceinfo.fr/pictures/XCjSF7LUgRIuq2fz4AJamxFGqmw/0x0:1800x1012/432x243/filters:format(jpg)/2026/12/05/6b13bad806771492133701.jpg",
-   "date": null,
-   "pubdate": "2026-12-05T07:57:35.539914+00:00"
-  },
-  {
-   "title": ": Reportage \"Comment ça va se passer plus tard pour entrer dans une école ?\" : au salon de l'Education à Paris, la réforme de Parcoursup préoccupe les futurs étudiants Pour répondre aux revendications des lycéens, le gouvernement a promis de faire évoluer Parcoursup à partir de l'année scolaire 2027-2028. 5 décembre : Reportage",
-   "link": "https://www.franceinfo.fr/societe/education/reportage-comment-ca-va-se-passer-plus-tard-pour-entrer-dans-une-ecole-au-salon-de-l-education-a-paris-la-reforme-de-parcoursup-preoccupe-les-futurs-etudiants_8315415.html",
-   "summary": "\"Comment ça va se passer plus tard pour entrer dans une école ?\" : au salon de l'Education à Paris, la réforme de Parcoursup préoccupe les futurs étudiants",
-   "image": "https://www.franceinfo.fr/pictures/jnF6uS0IXDSM1_GjNNWVJkfRTJ0/0x150:1600x1050/432x243/filters:format(jpg)/2026/12/04/6b1331922a38d409238170.jpg",
-   "date": null,
-   "pubdate": "2026-12-05T07:57:35.539914+00:00"
-  },
-  {
    "title": "\"Il n'assure pas une grossesse, mais évite des souffrances\" : des femmes racontent leur combat pour autoriser le DPI-A, ce test génétique d'embryons 5:00 article 5 minutes",
    "link": "https://www.franceinfo.fr/societe/pma/il-n-assure-pas-une-grossesse-mais-evite-des-souffrances-des-femmes-racontent-leur-combat-pour-autoriser-le-dpi-a-ce-test-genetique-d-embryons_8284544.html",
    "summary": "\"Il n'assure pas une grossesse, mais évite des souffrances\" : des femmes racontent leur combat pour autoriser le DPI-A, ce test génétique d'embryons",
@@ -203,14 +238,6 @@
    "link": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/travail-et-handicap/infographie-plus-diplomes-mieux-payes-mais-plombes-par-l-immobilier-decouvrez-comment-la-vie-des-trentenaires-a-change-en-30-ans_8288429.html",
    "summary": "Plus diplômés, mieux payés, mais plombés par l'immobilier… Découvrez comment la vie des trentenaires a changé en trente ans",
    "image": "https://www.franceinfo.fr/pictures/Ra8lOet_JRz6yVBTLyMj_HHgLCM/350x0:1250x900/100x100/filters:format(jpg)/2026/11/27/6b098ca7baa02755982464.jpg",
-   "date": null,
-   "pubdate": "2026-12-03T02:32:39.217486+00:00"
-  },
-  {
-   "title": ": Reportage \"On est en train de révolutionner la guerre de demain\" : la France développe son programme d'unité robotique autonome : Reportage 4:32 audio 4 minutes 32",
-   "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-on-est-en-train-de-revolutionner-la-guerre-de-demain-la-france-developpe-son-programme-d-unite-robotique-autonome_8287412.html",
-   "summary": "\"On est en train de révolutionner la guerre de demain\" : la France développe son programme d'unité robotique autonome",
-   "image": "https://www.franceinfo.fr/pictures/W_x-Eqy8OXq6iHAgyx8-QQy7_b4/500x0:2508x2008/100x100/filters:format(jpg)/2026/12/01/6b0f2f6a290ae892179765.jpg",
    "date": null,
    "pubdate": "2026-12-03T02:32:39.217486+00:00"
   },

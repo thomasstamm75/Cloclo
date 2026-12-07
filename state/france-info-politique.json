@@ -1,79 +1,222 @@
 {
- "etag": "\"5e6cccf4f7e3c176d52b7adf1d7f508a-gzip\"",
+ "etag": "\"db39ef64fe5f371686c3452b3610147d-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/politique/david-lisnard/direct-david-lisnard-les-secrets-d-une-percee-eclair-regardez-le-documentaire-de-franceinfo-consacre-aux-coulisses-de-l-entree-en-campagne-presidentielle-du-maire-de-cannes_8301420.html": "2026-11-27T23:30:19.605463+00:00",
   "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/ca-fait-pschitt-pourquoi-les-accusations-d-antisemitisme-visant-jordan-bardella-n-entament-pas-encore-la-popularite-du-rn_8303220.html": "2026-11-28T07:57:47.465181+00:00",
   "https://www.franceinfo.fr/politique/francois-hollande/direct-francois-hollande-re-lui-president-regardez-le-documentaire-de-franceinfo-consacre-a-l-ex-chef-de-l-etat-qui-maintient-le-suspense-sur-ses-ambitions-pour-2027_8312727.html": "2026-12-04T22:33:28.235304+00:00",
-  "https://www.franceinfo.fr/elections/il-faut-s-ouvrir-sans-se-denaturer-au-havre-les-partisans-de-jean-luc-melenchon-esperent-que-le-ralliement-s-imposera-largement-a-gauche-avant-la-presidentielle_8316252.html": "2026-12-05T18:06:38.291124+00:00",
-  "https://www.franceinfo.fr/politique/parlement-francais/assemblee-nationale/vote-de-confiance-obligatoire-proportionnelle-integrale-suppression-du-49-3-yael-braun-pivet-presente-un-projet-de-reforme-institutionnelle-pour-un-big-bang-democratique_8316486.html": "2026-12-06T00:11:47.562663+00:00",
-  "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-cible-par-des-slogans-hostiles-et-des-jets-d-ufs-lors-d-un-deplacement-a-amiens_8316459.html": "2026-12-06T00:11:47.562663+00:00",
-  "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/le-gouvernement-propose-de-retirer-du-projet-de-loi-sur-le-logement-social-le-droit-de-veto-des-maires_8316852.html": "2026-12-06T07:43:53.689427+00:00",
-  "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html": "2026-12-06T07:43:53.689427+00:00",
-  "https://www.franceinfo.fr/elections/temoignages-un-grand-moment-de-mobilisation-les-jeunes-insoumis-determines-a-profiter-de-noel-pour-tenter-de-convaincre-leur-famille-de-voter-melenchon_8316552.html": "2026-12-06T07:43:53.689427+00:00",
-  "https://www.franceinfo.fr/elections/chacun-pourra-y-dire-ce-qu-il-propose-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre_8316834.html": "2026-12-06T07:43:53.689427+00:00",
-  "https://www.franceinfo.fr/politique/front-national/soutien-a-l-ukraine-union-des-droites-politique-migratoire-marine-le-pen-chez-giorgia-meloni-pour-tenter-de-minimiser-leurs-divergences_8316525.html": "2026-12-06T07:43:53.689427+00:00",
-  "https://www.franceinfo.fr/politique/marine-le-pen/derriere-la-rencontre-entre-marine-le-pen-et-giorgia-meloni-a-rome-un-rapprochement-strategique-malgre-des-divergences-politiques_8313996.html": "2026-12-06T07:43:53.689427+00:00",
-  "https://www.franceinfo.fr/elections/la-campagne-ne-prend-pas-ca-rame-raphael-glucksmann-peut-il-vraiment-compter-sur-ses-allies-du-ps-dans-sa-course-a-l-elysee_8313099.html": "2026-12-06T07:43:53.689427+00:00",
   "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html": "2026-12-06T17:57:58.267187+00:00",
-  "https://www.franceinfo.fr/elections/j-y-serai-fabien-roussel-confirme-qu-il-maintient-sa-candidature_8317389.html": "2026-12-06T17:57:58.267187+00:00",
-  "https://www.franceinfo.fr/elections/raphael-glucksmann-notre-ennemi-c-est-le-capitalisme-algorithmique_8317380.html": "2026-12-06T17:57:58.267187+00:00",
-  "https://www.franceinfo.fr/politique/raphael-glucksmann/video-s-il-est-elu-raphael-glucksmann-promet-l-instauration-de-la-proportionnelle-avant-de-dissoudre-l-assemblee-nationale_8317320.html": "2026-12-06T17:57:58.267187+00:00",
-  "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html": "2026-12-06T17:57:58.267187+00:00",
-  "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html": "2026-12-06T17:57:58.267187+00:00",
-  "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-le-depute-raphael-arnault-doit-demissionner-assure-le-porte-parole-du-gouvernement_8317083.html": "2026-12-06T17:57:58.267187+00:00",
-  "https://www.franceinfo.fr/societe/racisme/a-lyon-le-prefet-saisit-la-justice-pour-une-banderole-xenophobe-deployee-par-le-collectif-d-extreme-droite-nemesis_8316921.html": "2026-12-06T17:57:58.267187+00:00",
-  "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/campagne-de-marine-le-pen-climat-politique-rapprochement-strategique-avec-giorgia-meloni-le-8h30-franceinfo-d-andrea-kotarac_8272823.html": "2026-12-06T17:57:58.267187+00:00",
-  "https://www.franceinfo.fr/elections/presidentielle-2027-deux-deputes-macronistes-annoncent-soutenir-david-lisnard-plutot-que-gabriel-attal-le-president-de-leur-groupe_8316876.html": "2026-12-06T17:57:58.267187+00:00",
-  "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-dimanche-06-decembre-2026_8285768.html": "2026-12-06T17:57:58.267187+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-le-soutien-de-la-france-a-kiev-fait-debat-a-l-approche-de-la-presidentielle_8317512.html": "2026-12-07T00:20:07.414609+00:00",
-  "https://www.franceinfo.fr/politique/raphael-glucksmann/presidentielle-raphael-glucksmann-reunit-12-000-personnes-a-paris-pour-tenter-de-relancer-sa-campagne_8317482.html": "2026-12-07T00:20:07.414609+00:00",
   "https://www.franceinfo.fr/politique/francois-bayrou/desordre-et-destruction-francois-bayrou-attaque-frontalement-le-programme-de-david-lisnard_8317467.html": "2026-12-07T00:20:07.414609+00:00",
-  "https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/rencontre-entre-marine-le-pen-et-giorgia-meloni-nous-n-attendons-pas-que-nos-partenaires-soient-des-clones-commente-la-vice-presidente-du-rn-edwige-diaz_8317437.html": "2026-12-07T00:20:07.414609+00:00",
-  "https://www.franceinfo.fr/environnement/crise-climatique/apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-adapter-la-france-au-rechauffement-climatique_8317314.html": "2026-12-07T00:20:07.414609+00:00",
-  "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-les-parrainages-je-n-en-donne-a-personne-les-maires-au-centre-de-la-chasse-aux-500-signatures-pour-les-candidats-a-l-election-presidentielle_8278493.html": "2026-12-07T00:20:07.414609+00:00"
+  "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-les-parrainages-je-n-en-donne-a-personne-les-maires-au-centre-de-la-chasse-aux-500-signatures-pour-les-candidats-a-l-election-presidentielle_8278493.html": "2026-12-07T00:20:07.414609+00:00",
+  "https://www.franceinfo.fr/monde/europe/allemagne/l-afd-va-tenter-d-exercer-une-influence-sur-les-contenus-qu-on-presente-la-culture-se-mobilise-face-au-risque-d-une-majorite-d-extreme-droite-en-saxe-anhalt_8317878.html": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/elections/interview-beaucoup-de-choses-vont-encore-se-passer-face-a-jean-luc-melenchon-raphael-glucksmann-peut-il-encore-inverser-la-tendance_8318070.html": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/elections/presidentielle-2027-jean-luc-melenchon-veut-briser-les-grands-groupes-s-il-est-elu-et-qualifie-cnews-de-scandale-public_8318349.html": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/faits-divers/apres-son-agression-a-clichy-la-garenne-l-elue-julie-martinez-a-pu-sortir-de-l-hopital-mais-reste-arretee-jusqu-au-terme-de-sa-grossesse_8318331.html": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/elections/les-drama-queen-c-est-bon-quoi-marine-le-pen-qualifie-de-grotesque-la-polemique-qui-a-suivi-ses-propos-visant-mediapart_8318295.html": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/elections/edito-presidentielle-2027-tous-gaullistes-ou-presque_8318316.html": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/elections/mathilde-panot-raphael-glucksmann-doit-arreter-de-penser-que-detester-melenchon-est-un-programme_8318253.html": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/meeting-de-raphael-glucksmann-c-est-une-demonstration-de-reussite-estime-olivier-rouquan-politologue_8318163.html": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/replay-radio/histoire-du-jour/un-plan-a-50-milliards-d-euros-pour-se-preparer-a-des-etes-a-4-degres-en-france_8295875.html": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/marine-le-pen-veut-s-allier-a-giorgia-meloni-pour-constituer-une-minorite-de-blocage-en-europe_8317803.html": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/culture/patrimoine/incendie-de-notre-dame-de-paris/reouverture/emmanuel-macron-a-inaugure-les-six-vitraux-controverses-de-la-cathedrale-notre-dame_8318094.html": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-raphael-arnault-n-a-rien-a-se-reprocher-il-ne-demissionnera-pas-soutient-la-cheffe-des-deputes-insoumis-mathilde-panot_8317986.html": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/elections/je-n-ai-pas-l-intention-d-aller-quemander-un-poste-natacha-polony-exclut-tout-ralliement-a-un-gouvernement-rn_8317899.html": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/sebastien-lecornu-mise-sur-un-49-3-negocie-pour-faire-adopter-le-budget-2027-et-eviter-la-censure_8295329.html": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/presidentielle-mort-de-quentin-deranque-liberte-de-la-presse-le-8h30-franceinfo-de-mathilde-panot_8295311.html": "2026-12-07T11:00:00+00:00",
+  "https://www.franceinfo.fr/elections/mettre-un-signe-egal-entre-l-extreme-droite-et-la-gauche-de-rupture-est-une-faute-morale-et-politique-denonce-mathilde-panot-apres-les-propos-de-raphael-glucksmann_8317926.html": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/politique/raphael-glucksmann/raphael-glucksmann-coupe-l-herbe-sous-le-pied-de-francois-hollande-estime-une-politologue_8317779.html": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/places-supplementaires-emplois-du-temps-le-gouvernement-devoile-de-nouvelles-mesures-pour-sortir-de-la-crise-lyceenne_8317755.html": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html": "2026-12-07T13:42:34.677951+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/avant-les-nouvelles-annonces-de-sebastien-lecornu-qu-ont-obtenu-les-lyceens-depuis-le-debut-de-leur-mobilisation_8316315.html": "2026-12-07T13:42:34.677951+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Guerre en Ukraine : le soutien de la France à Kiev fait débat à l'approche de la présidentielle À Gallargues-le-Montueux, dans le Gard, le soutien de la France à l'Ukraine divise les habitants à l'approche de la présidentielle. Entre solidarité avec les Ukrainiens, inquiétudes sur le pouvoir d'achat et crainte d'une escalade militaire, les avis divergent sur les milliards d'euros engagés. Aujourd'hui 4:29 vidéo 4 minutes 29",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-le-soutien-de-la-france-a-kiev-fait-debat-a-l-approche-de-la-presidentielle_8317512.html",
-   "summary": "Guerre en Ukraine : le soutien de la France à Kiev fait débat à l'approche de la présidentielle",
-   "image": "https://www.franceinfo.fr/pictures/Zs55bBQgIz0vgaf5YJs_2GMboaY/174x0:1745x1080/432x297/filters:format(jpg)/2026/12/06/6b15d2f2b992c025608212.jpg",
+   "title": "\"L'AfD va tenter d'exercer une influence sur les contenus qu'on présente\" : la culture se mobilise face au risque d'une majorité d'extrême droite en Saxe-Anhalt Le parti d'extrême droite, risque de devenir majoritaire au parlement régional de ce Land. Après les différentes déclarations de membres de l'AfD, le milieu de la culture sait que leur majorité au parlement entraînera des coupes budgétaires importantes. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/allemagne/l-afd-va-tenter-d-exercer-une-influence-sur-les-contenus-qu-on-presente-la-culture-se-mobilise-face-au-risque-d-une-majorite-d-extreme-droite-en-saxe-anhalt_8317878.html",
+   "summary": "\"L'AfD va tenter d'exercer une influence sur les contenus qu'on présente\" : la culture se mobilise face au risque d'une majorité d'extrême droite en Saxe-Anhalt",
+   "image": "https://www.franceinfo.fr/pictures/e8gbtmZgLXz0nGWmN_YgF2THADY/15x0:1008x683/432x297/filters:format(jpg)/2026/12/07/6b166f53d7317032972937.jpg",
    "date": null,
-   "pubdate": "2026-12-07T00:20:07.414609+00:00"
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
   },
   {
-   "title": "Présidentielle : Raphaël Glucksmann réunit 12 000 personnes à Paris pour tenter de relancer sa campagne Aujourd'hui 1:48 vidéo 1 minute 48",
-   "link": "https://www.franceinfo.fr/politique/raphael-glucksmann/presidentielle-raphael-glucksmann-reunit-12-000-personnes-a-paris-pour-tenter-de-relancer-sa-campagne_8317482.html",
-   "summary": "Présidentielle : Raphaël Glucksmann réunit 12 000 personnes à Paris pour tenter de relancer sa campagne",
-   "image": "https://www.franceinfo.fr/pictures/Qas5xYtuf1YxRMKWtll3qoqEjM8/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/06/6b15bfbb4bda2722581464.jpg",
+   "title": ": Interview \"Beaucoup de choses vont encore se passer\" : face à Jean-Luc Mélenchon, Raphaël Glucksmann peut-il encore inverser la tendance ? Aujourd'hui : Interview",
+   "link": "https://www.franceinfo.fr/elections/interview-beaucoup-de-choses-vont-encore-se-passer-face-a-jean-luc-melenchon-raphael-glucksmann-peut-il-encore-inverser-la-tendance_8318070.html",
+   "summary": "\"Beaucoup de choses vont encore se passer\" : face à Jean-Luc Mélenchon, Raphaël Glucksmann peut-il encore inverser la tendance ?",
+   "image": "https://www.franceinfo.fr/pictures/DVz9-WEgDtpMUS-nGZNo-Fc16q4/0x53:1024x629/432x243/filters:format(jpg)/2026/12/07/6b169e7adb210322320701.jpg",
    "date": null,
-   "pubdate": "2026-12-07T00:20:07.414609+00:00"
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
   },
   {
-   "title": "\"Désordre\" et \"destruction\" : François Bayrou attaque frontalement le programme de David Lisnard Aujourd'hui",
-   "link": "https://www.franceinfo.fr/politique/francois-bayrou/desordre-et-destruction-francois-bayrou-attaque-frontalement-le-programme-de-david-lisnard_8317467.html",
-   "summary": "\"Désordre\" et \"destruction\" : François Bayrou attaque frontalement le programme de David Lisnard",
-   "image": "https://www.franceinfo.fr/pictures/qGPN9FYfPfGj5PrGcFLo3HjniTA/0x312:6000x3687/432x243/filters:format(jpg)/2026/12/06/6b15beefdce9a632748861.jpg",
+   "title": "Jean-Luc Mélenchon, s'il est élu à la présidentielle, veut \"briser\" les grands groupes et qualifie CNews de \"scandale public\" Aujourd'hui",
+   "link": "https://www.franceinfo.fr/elections/presidentielle-2027-jean-luc-melenchon-veut-briser-les-grands-groupes-s-il-est-elu-et-qualifie-cnews-de-scandale-public_8318349.html",
+   "summary": "Jean-Luc Mélenchon, s'il est élu à la présidentielle, veut \"briser\" les grands groupes et qualifie CNews de \"scandale public\"",
+   "image": "https://www.franceinfo.fr/pictures/M8EQhF3KQO0QPdenwTleP77IiJw/0x14:1200x689/432x243/filters:format(jpg)/2026/12/07/6b16aae491a0c204383141.jpg",
    "date": null,
-   "pubdate": "2026-12-07T00:20:07.414609+00:00"
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
   },
   {
-   "title": "Rencontre entre Marine Le Pen et Giorgia Meloni : \"nous n'attendons pas que nos partenaires soient des clones\", commente la vice-présidente du RN, Edwige Diaz Aujourd'hui 46:54 vidéo 46 minutes 54",
-   "link": "https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/rencontre-entre-marine-le-pen-et-giorgia-meloni-nous-n-attendons-pas-que-nos-partenaires-soient-des-clones-commente-la-vice-presidente-du-rn-edwige-diaz_8317437.html",
-   "summary": "Rencontre entre Marine Le Pen et Giorgia Meloni : \"nous n'attendons pas que nos partenaires soient des clones\", commente la vice-présidente du RN, Edwige Diaz",
-   "image": "https://www.franceinfo.fr/pictures/Eqj1IxuANvzPqY4UC_D2P40k-PU/0x78:1194x749/432x243/filters:format(jpg)/2026/12/06/6b15ab6027a66419080077.png",
+   "title": "Après son agression à Clichy-la-Garenne, l'élue Julie Martinez a pu sortir de l'hôpital mais reste arrêtée jusqu'au terme de sa grossesse Aujourd'hui",
+   "link": "https://www.franceinfo.fr/faits-divers/apres-son-agression-a-clichy-la-garenne-l-elue-julie-martinez-a-pu-sortir-de-l-hopital-mais-reste-arretee-jusqu-au-terme-de-sa-grossesse_8318331.html",
+   "summary": "Après son agression à Clichy-la-Garenne, l'élue Julie Martinez a pu sortir de l'hôpital mais reste arrêtée jusqu'au terme de sa grossesse",
+   "image": "https://www.franceinfo.fr/pictures/LhX0Oz75VlPN7Bf-iCMl8-vscqw/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/07/6b16a6e483515550914863.jpg",
    "date": null,
-   "pubdate": "2026-12-07T00:20:07.414609+00:00"
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
   },
   {
-   "title": "Après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros pour adapter la France au scénario d'un réchauffement climatique de plus de 4°C Aujourd'hui",
-   "link": "https://www.franceinfo.fr/environnement/crise-climatique/apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-adapter-la-france-au-rechauffement-climatique_8317314.html",
-   "summary": "Après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros pour adapter la France au scénario d'un réchauffement climatique de plus de 4°C",
-   "image": "https://www.franceinfo.fr/pictures/OLb0CMmGkS1-B7RPnxiZasNrRv0/0x75:7627x4366/432x243/filters:format(jpg)/2026/12/06/6b15985b5271b756505358.jpg",
+   "title": "\"Les drama queen, c'est bon quoi !\" : Marine Le Pen qualifie de \"grotesque\" la polémique qui a suivi ses propos visant Mediapart Aujourd'hui 1:04 vidéo 1 minute 4",
+   "link": "https://www.franceinfo.fr/elections/les-drama-queen-c-est-bon-quoi-marine-le-pen-qualifie-de-grotesque-la-polemique-qui-a-suivi-ses-propos-visant-mediapart_8318295.html",
+   "summary": "\"Les drama queen, c'est bon quoi !\" : Marine Le Pen qualifie de \"grotesque\" la polémique qui a suivi ses propos visant Mediapart",
+   "image": "https://www.franceinfo.fr/pictures/VPdgciP0DEY_Hr_kJhkOME95SAk/0x126:1200x801/432x243/filters:format(jpg)/2026/12/07/6b16a19ec42d8104258716.jpg",
    "date": null,
-   "pubdate": "2026-12-07T00:20:07.414609+00:00"
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
+  },
+  {
+   "title": ": Édito Présidentielle 2027 : tous gaullistes, ou presque Aujourd'hui : Édito 2:02 vidéo 2 minutes 2",
+   "link": "https://www.franceinfo.fr/elections/edito-presidentielle-2027-tous-gaullistes-ou-presque_8318316.html",
+   "summary": "Présidentielle 2027 : tous gaullistes, ou presque",
+   "image": "https://www.franceinfo.fr/pictures/7Wi_OYulGIRpOo4tYsVX0_Zl6KU/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/07/6b16a0d6ee417464655450.png",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
+  },
+  {
+   "title": "• Direct Mobilisation de la jeunesse : Sébastien Lecornu présente de nouvelles mesures pour les lycéens et les étudiants Aujourd'hui • Direct",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html",
+   "summary": "Mobilisation de la jeunesse : Sébastien Lecornu présente de nouvelles mesures pour les lycéens et les étudiants",
+   "image": "https://www.franceinfo.fr/pictures/_5gXRRTC0zYUUYLnUDR1K70ucNc/0x0:1200x675/432x243/filters:format(jpg)/2026/12/07/6b169681556c8068590116.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
+  },
+  {
+   "title": "Mathilde Panot : \"Raphaël Glucksmann doit arrêter de penser que détester Mélenchon est un programme\" Aujourd'hui 1:15 vidéo 1 minute 15",
+   "link": "https://www.franceinfo.fr/elections/mathilde-panot-raphael-glucksmann-doit-arreter-de-penser-que-detester-melenchon-est-un-programme_8318253.html",
+   "summary": "Mathilde Panot : \"Raphaël Glucksmann doit arrêter de penser que détester Mélenchon est un programme\"",
+   "image": "https://www.franceinfo.fr/pictures/hZagsToQDLSAX-kP96Cn2pUsP5M/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/07/6b1698022583b863694551.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
+  },
+  {
+   "title": "Meeting de Raphaël Glucksmann : \"C'est une démonstration de réussite\", estime Olivier Rouquan, politologue Aujourd'hui 11:02 vidéo 11 minutes 2",
+   "link": "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/meeting-de-raphael-glucksmann-c-est-une-demonstration-de-reussite-estime-olivier-rouquan-politologue_8318163.html",
+   "summary": "Meeting de Raphaël Glucksmann : \"C'est une démonstration de réussite\", estime Olivier Rouquan, politologue",
+   "image": "https://www.franceinfo.fr/pictures/eRa5I3k7S0atm3E-phX2WUZwutg/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/07/6b1690368255d713015336.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
+  },
+  {
+   "title": "Un plan à 50 milliards d'euros pour se préparer à des étés à + 4 degrés en France Aujourd'hui 3:41 audio 3 minutes 41",
+   "link": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/un-plan-a-50-milliards-d-euros-pour-se-preparer-a-des-etes-a-4-degres-en-france_8295875.html",
+   "summary": "Un plan à 50 milliards d'euros pour se préparer à des étés à + 4 degrés en France",
+   "image": "https://www.franceinfo.fr/pictures/COAV8zUAgvTS8aebN-_QWiINlgk/0x0:8192x4608/432x243/filters:format(jpg)/2026/12/07/6b16913459436669379182.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
+  },
+  {
+   "title": "Soupçons de financement libyen : tout comprendre à l'affaire 29 contenus",
+   "link": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/",
+   "summary": "Soupçons de financement libyen : tout comprendre à l'affaire",
+   "image": "https://www.franceinfo.fr/pictures/v8aRR1aSuiF4ZIj9DIPv2bzZJf8/432x297/filters:format(jpg)/2025/10/22/sarkozymontage-68f8fa8dd58da459326159.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
+  },
+  {
+   "title": "Tout comprendre au procès des assistants parlementaires FN 20 contenus",
+   "link": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/",
+   "summary": "Tout comprendre au procès des assistants parlementaires FN",
+   "image": "https://www.franceinfo.fr/pictures/iHJ4ZCCHTABB8-X6GO7CrL-9zcI/432x297/filters:format(jpg)/2026/01/28/marine-le-pen-a-son-proces-en-appel-697a50d594f91234092099.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
+  },
+  {
+   "title": "Marine Le Pen veut s'allier à Giorgia Meloni pour constituer une \"minorité de blocage\" en Europe Longtemps en froid, les deux dirigeantes se sont retrouvées en Italie malgré des divergences persistantes, notamment sur le soutien à l'Ukraine. Un rapprochement qui pourrait marquer un tournant dans les équilibres politiques au sein de l'Union européenne. Aujourd'hui 4:37 audio 4 minutes 37",
+   "link": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/marine-le-pen-veut-s-allier-a-giorgia-meloni-pour-constituer-une-minorite-de-blocage-en-europe_8317803.html",
+   "summary": "Marine Le Pen veut s'allier à Giorgia Meloni pour constituer une \"minorité de blocage\" en Europe",
+   "image": "https://www.franceinfo.fr/pictures/djYjwXv7CkZPG20n1sqDTuOVQok/0x62:1200x737/432x243/filters:format(jpg)/2026/12/07/6b167c967a9be482459241.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
+  },
+  {
+   "title": "Emmanuel Macron a inauguré les six vitraux controversés de la cathédrale Notre-Dame Plusieurs associations de défense du patrimoine se sont insurgées contre ce projet, faisant valoir que les vitraux remplacés n'avaient pas été détruits dans l'incendie. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/culture/patrimoine/incendie-de-notre-dame-de-paris/reouverture/emmanuel-macron-a-inaugure-les-six-vitraux-controverses-de-la-cathedrale-notre-dame_8318094.html",
+   "summary": "Emmanuel Macron a inauguré les six vitraux controversés de la cathédrale Notre-Dame",
+   "image": "https://www.franceinfo.fr/pictures/31EYeo0yaVQsCFmdHXiEIH1LZMk/0x452:7704x4786/432x243/filters:format(jpg)/2026/12/07/6b1683919fba0524832211.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
+  },
+  {
+   "title": "Mort de Quentin Deranque : \"Raphaël Arnault n'a rien à se reprocher, il ne démissionnera pas\", soutient la cheffe des députés insoumis Mathilde Panot Les appels à la démission du député se multiplient, après un article du \"Figaro\" sur des messages échangés entre Raphaël Arnault et des militants antifascistes mis en cause dans l'enquête sur la mort du militant d'extrême droite Quentin Deranque. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-raphael-arnault-n-a-rien-a-se-reprocher-il-ne-demissionnera-pas-soutient-la-cheffe-des-deputes-insoumis-mathilde-panot_8317986.html",
+   "summary": "Mort de Quentin Deranque : \"Raphaël Arnault n'a rien à se reprocher, il ne démissionnera pas\", soutient la cheffe des députés insoumis Mathilde Panot",
+   "image": "https://www.franceinfo.fr/pictures/_NYCfYPSuSvBmfP0H9-oZCXY_ks/26x0:935x511/432x243/filters:format(jpg)/2026/12/07/6b1673a21be79300199744.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
+  },
+  {
+   "title": "\"Je n'ai pas l'intention d'aller quémander un poste\" : Natacha Polony exclut tout ralliement à un gouvernement RN Interrogée sur un éventuel duel entre Jean-Luc Mélenchon (LFI) et Marine Le Pen au second tour, la candidate a refusé de se prononcer sur ce \"choix du pire\", assurant qu'elle serait \"au second tour\". Aujourd'hui",
+   "link": "https://www.franceinfo.fr/elections/je-n-ai-pas-l-intention-d-aller-quemander-un-poste-natacha-polony-exclut-tout-ralliement-a-un-gouvernement-rn_8317899.html",
+   "summary": "\"Je n'ai pas l'intention d'aller quémander un poste\" : Natacha Polony exclut tout ralliement à un gouvernement RN",
+   "image": "https://www.franceinfo.fr/pictures/N2ZBv_7GOjyzJv7urJ7sVXfjjyo/0x0:5400x3037/432x243/filters:format(jpg)/2026/12/07/6b1672a24548e038642333.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
+  },
+  {
+   "title": "Sébastien Lecornu mise sur un 49.3 négocié pour faire adopter le budget 2027 et éviter la censure Sébastien Lecornu entend intégrer au budget plusieurs mesures issues des discussions avec les groupes politiques, notamment en faveur de la jeunesse. Aujourd'hui 2:45 audio 2 minutes 45",
+   "link": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/sebastien-lecornu-mise-sur-un-49-3-negocie-pour-faire-adopter-le-budget-2027-et-eviter-la-censure_8295329.html",
+   "summary": "Sébastien Lecornu mise sur un 49.3 négocié pour faire adopter le budget 2027 et éviter la censure",
+   "image": "https://www.franceinfo.fr/pictures/L-hzOdys7pUXpTlze4w0fJPia-c/0x62:1200x737/432x243/filters:format(jpg)/2026/12/07/6b1664058237a720875592.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
+  },
+  {
+   "title": "Mettre \"un signe égal entre l'extrême droite et la gauche de rupture\" est \"une faute morale et politique\", dénonce Mathilde Panot après les propos de Raphaël Glucksmann Le candidat à la présidentielle a affirmé, dimanche, à Paris refuser un \"second tour suicidaire\" entre Marine Le Pen et Jean-Luc Mélenchon à l'élection présidentielle. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/elections/mettre-un-signe-egal-entre-l-extreme-droite-et-la-gauche-de-rupture-est-une-faute-morale-et-politique-denonce-mathilde-panot-apres-les-propos-de-raphael-glucksmann_8317926.html",
+   "summary": "Mettre \"un signe égal entre l'extrême droite et la gauche de rupture\" est \"une faute morale et politique\", dénonce Mathilde Panot après les propos de Raphaël Glucksmann",
+   "image": "https://www.franceinfo.fr/pictures/CeXEKMJA1Apgwoldbca6CtQHcCI/88x0:888x450/432x243/filters:format(jpg)/2026/12/07/6b1668f8565d9005828995.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
+  },
+  {
+   "title": "Raphaël Glucksmann \"coupe l'herbe sous le pied\" de François Hollande, estime une politologue Après son premier grand meeting à la Villette, Raphaël Glucksmann peut-il relancer sa campagne, convaincre au-delà du Parti socialiste et s'imposer à gauche ? Virginie Martin, politiste et professeure à Kedge Business School, décrypte les enjeux de cette mobilisation. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/politique/raphael-glucksmann/raphael-glucksmann-coupe-l-herbe-sous-le-pied-de-francois-hollande-estime-une-politologue_8317779.html",
+   "summary": "Raphaël Glucksmann \"coupe l'herbe sous le pied\" de François Hollande, estime une politologue",
+   "image": "https://www.franceinfo.fr/pictures/xRJUnnPKgnaAfxhiuBLtPhQMg5E/0x0:1200x675/432x243/filters:format(jpg)/2026/12/07/6b1653bb3dc1f382454167.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
+  },
+  {
+   "title": "Places supplémentaires, emplois du temps... Quelles \"annonces importantes\" va faire Sébastien Lecornu pour sortir de la crise lycéenne et étudiante ? Après de premières annonces mi-octobre, le Premier ministre détaille lundi son plan pour tenter de mettre un terme aux mobilisations lycéennes. Franceinfo a pu consulter un document de travail. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/places-supplementaires-emplois-du-temps-le-gouvernement-devoile-de-nouvelles-mesures-pour-sortir-de-la-crise-lyceenne_8317755.html",
+   "summary": "Places supplémentaires, emplois du temps... Quelles \"annonces importantes\" va faire Sébastien Lecornu pour sortir de la crise lycéenne et étudiante ?",
+   "image": "https://www.franceinfo.fr/pictures/u1cDLtcPW4LURLRLh1lUxT296XE/0x207:4000x2457/432x243/filters:format(jpg)/2026/12/07/6b164e1f37280933428617.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
+  },
+  {
+   "title": "• Direct Présidentielle 2027 : \"La presse se déchaînera contre moi, c'est certain\", assure Jean-Luc Mélenchon, qui propose de créer \"un vrai conseil de déontologie\" Le candidat de LFI était interrogé lundi, à l'instar d'autres prétendants à l'Elysée, par l'Association de la presse présidentielle sur sa conception de la liberté des journalistes et du pluralisme dans les médias. Aujourd'hui • Direct",
+   "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html",
+   "summary": "Présidentielle 2027 : \"La presse se déchaînera contre moi, c'est certain\", assure Jean-Luc Mélenchon, qui propose de créer \"un vrai conseil de déontologie\"",
+   "image": "https://www.franceinfo.fr/pictures/NGXxkQLJVRbYHEUQuJ5hNCGuI7c/0x0:1200x675/432x243/filters:format(jpg)/2026/12/07/6b16a86cd41f9080314666.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
+  },
+  {
+   "title": "Avant les nouvelles annonces de Sébastien Lecornu, qu'ont obtenu les lycéens depuis le début de leur mobilisation ? Le gouvernement avait déjà présenté, le 26 octobre, une première série de mesures, promettant la fin de Parcoursup dès 2028 et la création de 15 000 places dans l'enseignement supérieur. Sans pleinement convaincre les syndicats lycéens et étudiants, ni faire cesser la mobilisation. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/avant-les-nouvelles-annonces-de-sebastien-lecornu-qu-ont-obtenu-les-lyceens-depuis-le-debut-de-leur-mobilisation_8316315.html",
+   "summary": "Avant les nouvelles annonces de Sébastien Lecornu, qu'ont obtenu les lycéens depuis le début de leur mobilisation ?",
+   "image": "https://www.franceinfo.fr/pictures/5lmKoE_P4XB3XpqSTjIMOTYGuY4/0x26:4956x2814/432x243/filters:format(jpg)/2026/12/06/6b15272b893e0795030527.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T13:42:34.677951+00:00"
+  },
+  {
+   "title": "Présidentielle, mort de Quentin Deranque, liberté de la presse... Le \"8h30 franceinfo\" de Mathilde Panot Mathilde Panot, présidente du groupe La France insoumise à l'Assemblée nationale, est l'invitée du \"8h30 franceinfo\" le 7 décembre 2026 sur franceinfo. Aujourd'hui 24:21 audio 24 minutes 21",
+   "link": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/presidentielle-mort-de-quentin-deranque-liberte-de-la-presse-le-8h30-franceinfo-de-mathilde-panot_8295311.html",
+   "summary": "Présidentielle, mort de Quentin Deranque, liberté de la presse... Le \"8h30 franceinfo\" de Mathilde Panot",
+   "image": "https://www.franceinfo.fr/pictures/HrUygwI_wcDQ343reY8lu8Mtr3M/158x0:1146x555/432x243/filters:format(jpg)/2026/12/07/6b166c13e3660923367759.jpg",
+   "date": "2026-12-07T11:00:00+00:00",
+   "pubdate": "2026-12-07T11:00:00+00:00"
   },
   {
    "title": ": Reportage \"Les parrainages, je n'en donne à personne\" : les maires au centre de la chasse aux 500 signatures pour les candidats à l'élection présidentielle : Reportage 4:41 audio 4 minutes 41",
@@ -84,172 +227,20 @@
    "pubdate": "2026-12-07T00:20:07.414609+00:00"
   },
   {
-   "title": ": Reportage Pour son premier grand meeting à Paris, Raphaël Glucksmann \"donne de l'énergie\" à ses soutiens et espère lancer sa campagne présidentielle Aujourd'hui : Reportage",
+   "title": "\"Désordre\" et \"destruction\" : François Bayrou attaque frontalement le programme de David Lisnard L'ancien Premier ministre estime que le candidat Nouvelle Energie ne pourra pas \"l'emporter\" à la présidentielle. \"Le fond de ce que je pense est que la France ne se laissera pas entraîner dans ce qu'ils appellent l'ultralibéralisme\", a-t-il déclaré dimanche sur BFMTV. 6 décembre",
+   "link": "https://www.franceinfo.fr/politique/francois-bayrou/desordre-et-destruction-francois-bayrou-attaque-frontalement-le-programme-de-david-lisnard_8317467.html",
+   "summary": "\"Désordre\" et \"destruction\" : François Bayrou attaque frontalement le programme de David Lisnard",
+   "image": "https://www.franceinfo.fr/pictures/vK_y8lnhbz8FGBx3mOfzT010Jb8/0x432:6000x3807/432x243/filters:format(jpg)/2026/12/06/6b15beefdce9a632748861.jpg",
+   "date": null,
+   "pubdate": "2026-12-07T00:20:07.414609+00:00"
+  },
+  {
+   "title": ": Reportage Pour son premier grand meeting à Paris, Raphaël Glucksmann \"donne de l'énergie\" à ses soutiens et espère lancer sa campagne présidentielle Le candidat Place publique et du Parti socialiste a réuni, selon sa campagne, 12 000 personnes à La Villette, dimanche. Dans la salle, des militants convaincus par son positionnement, mais qui voulaient le voir \"convaincant sur scène\" pour croire à une embellie dans les sondages. 6 décembre : Reportage",
    "link": "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html",
    "summary": "Pour son premier grand meeting à Paris, Raphaël Glucksmann \"donne de l'énergie\" à ses soutiens et espère lancer sa campagne présidentielle",
    "image": "https://www.franceinfo.fr/pictures/T-QYyaGzsxBv9ao-IAj594Jmj0U/0x0:2726x1533/432x243/filters:format(jpg)/2026/12/06/6b158dfccea93068491863.jpg",
    "date": null,
    "pubdate": "2026-12-06T17:57:58.267187+00:00"
-  },
-  {
-   "title": "\"J'y serai\" : Fabien Roussel confirme qu'il maintient sa candidature Aujourd'hui 1:33 vidéo 1 minute 33",
-   "link": "https://www.franceinfo.fr/elections/j-y-serai-fabien-roussel-confirme-qu-il-maintient-sa-candidature_8317389.html",
-   "summary": "\"J'y serai\" : Fabien Roussel confirme qu'il maintient sa candidature",
-   "image": "https://www.franceinfo.fr/pictures/FAlgj1FW-J-6g6iOmwBNnx0N_Dg/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/06/6b1597e5e3748622254599.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T17:57:58.267187+00:00"
-  },
-  {
-   "title": "Raphaël Glucksmann : \"Notre ennemi, c'est le capitalisme algorithmique\" Aujourd'hui 1:42 vidéo 1 minute 42",
-   "link": "https://www.franceinfo.fr/elections/raphael-glucksmann-notre-ennemi-c-est-le-capitalisme-algorithmique_8317380.html",
-   "summary": "Raphaël Glucksmann : \"Notre ennemi, c'est le capitalisme algorithmique\"",
-   "image": "https://www.franceinfo.fr/pictures/KVMn9ya3Ru8Q9klmoBW5iG8-5Wk/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/06/6b159762a3b6e399536804.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T17:57:58.267187+00:00"
-  },
-  {
-   "title": ": Vidéo Raphaël Glucksmann promet, s'il est élu, de voter la proportionnelle aux législatives avant de dissoudre l'Assemblée nationale Aujourd'hui : Vidéo 1:21 vidéo 1 minute 21",
-   "link": "https://www.franceinfo.fr/politique/raphael-glucksmann/video-s-il-est-elu-raphael-glucksmann-promet-l-instauration-de-la-proportionnelle-avant-de-dissoudre-l-assemblee-nationale_8317320.html",
-   "summary": "Raphaël Glucksmann promet, s'il est élu, de voter la proportionnelle aux législatives avant de dissoudre l'Assemblée nationale",
-   "image": "https://www.franceinfo.fr/pictures/Blw-lcWQHeeQjIYpwS48g9VmQhg/1673x775:5000x2646/432x243/filters:format(jpg)/2026/12/06/6b158ffe35822232357449.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T17:57:58.267187+00:00"
-  },
-  {
-   "title": "Marine Le Pen, qui a rencontré Giorgia Meloni à Rome, promet une \"alliance\" avec l'Italie et l'Espagne pour \"une grande réforme politique\" de l'Union européenne Aujourd'hui",
-   "link": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html",
-   "summary": "Marine Le Pen, qui a rencontré Giorgia Meloni à Rome, promet une \"alliance\" avec l'Italie et l'Espagne pour \"une grande réforme politique\" de l'Union européenne",
-   "image": "https://www.franceinfo.fr/pictures/zNnZavcCyTvIzyaL4-v6W_SGeMw/0x0:4034x2269/432x243/filters:format(jpg)/2026/12/06/6b158c386e11e011793735.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T17:57:58.267187+00:00"
-  },
-  {
-   "title": "\"Débattons, on a du commun\", répond Edouard Philippe à la proposition d'un débat des candidats de la droite et du centre Dimanche, 187 parlementaires ont réclamé l'organisation d'un débat entre les quatre candidats de la droite et du centre d'ici la mi-janvier. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html",
-   "summary": "\"Débattons, on a du commun\", répond Edouard Philippe à la proposition d'un débat des candidats de la droite et du centre",
-   "image": "https://www.franceinfo.fr/pictures/3E9rUX3SSg0yf2VK2zyuSoVm_K8/93x0:1919x1027/432x243/filters:format(jpg)/2026/12/06/6b156540f1dac381804298.png",
-   "date": null,
-   "pubdate": "2026-12-06T17:57:58.267187+00:00"
-  },
-  {
-   "title": "Mort de Quentin Deranque : le député LFI Raphaël Arnault doit démissionner, estime le porte-parole du gouvernement Mathieu Lefèvre juge également que La France insoumise devrait \"désavouer\" et \"exclure\" son député, après un article du \"Figaro\" sur des messages échangés entre ce dernier et des militants antifascistes mis en cause dans l'enquête sur la mort du militant d'extrême droite. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-le-depute-raphael-arnault-doit-demissionner-assure-le-porte-parole-du-gouvernement_8317083.html",
-   "summary": "Mort de Quentin Deranque : le député LFI Raphaël Arnault doit démissionner, estime le porte-parole du gouvernement",
-   "image": "https://www.franceinfo.fr/pictures/DN0_P5i2rHhlKdVDla9LCCxBZNY/0x0:4818x2710/432x243/filters:format(jpg)/2026/12/06/6b154b7599ae4953037126.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T17:57:58.267187+00:00"
-  },
-  {
-   "title": "Le préfet du Rhône va saisir la justice pour xénophobie au sujet d'une banderole déployée par le collectif d'extrême droite Némésis à Lyon Cette bannière ciblant les \"violeurs étrangers\" a été suspendue quelques secondes, samedi, sur la façade d'un immeuble du centre-ville de Lyon, en face de la mairie, en pleine Fête des Lumières. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/societe/racisme/a-lyon-le-prefet-saisit-la-justice-pour-une-banderole-xenophobe-deployee-par-le-collectif-d-extreme-droite-nemesis_8316921.html",
-   "summary": "Le préfet du Rhône va saisir la justice pour xénophobie au sujet d'une banderole déployée par le collectif d'extrême droite Némésis à Lyon",
-   "image": "https://www.franceinfo.fr/pictures/yBq2qmaP0VunVdNY7Rc79wMwioA/0x298:3500x2267/432x243/filters:format(jpg)/2026/12/06/6b152a677c375939434093.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T17:57:58.267187+00:00"
-  },
-  {
-   "title": "Campagne de Marine Le Pen, climat politique, rapprochement stratégique avec Giorgia Meloni... Le \"8h30 franceinfo\" d'Andréa Kotarac Le porte-parole de la campagne présidentielle de Marine Le Pen était l'invité de franceinfo dimanche. Il répondait aux questions de Camille Girerd et Benjamin Recouvreur. Aujourd'hui 19:26 audio 19 minutes 26",
-   "link": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/campagne-de-marine-le-pen-climat-politique-rapprochement-strategique-avec-giorgia-meloni-le-8h30-franceinfo-d-andrea-kotarac_8272823.html",
-   "summary": "Campagne de Marine Le Pen, climat politique, rapprochement stratégique avec Giorgia Meloni... Le \"8h30 franceinfo\" d'Andréa Kotarac",
-   "image": "https://www.franceinfo.fr/pictures/Cwv_SiJJv9R3vxoNZV7vGAhEraM/18x0:1581x879/432x243/filters:format(jpg)/2026/12/06/6b1528f9ad829751765378.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T17:57:58.267187+00:00"
-  },
-  {
-   "title": "Deux députés macronistes annoncent soutenir la candidature à la présidentielle de David Lisnard plutôt que celle de Gabriel Attal, président de leur groupe à l'Assemblée L'ancien ministre Guillaume Kasbarian et le député néo-calédonien David Metzdorf annoncent, dans deux interviews, qu'ils vont soutenir le candidat de Nouvelle Energie plutôt que celui de leur famille politique. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/elections/presidentielle-2027-deux-deputes-macronistes-annoncent-soutenir-david-lisnard-plutot-que-gabriel-attal-le-president-de-leur-groupe_8316876.html",
-   "summary": "Deux députés macronistes annoncent soutenir la candidature à la présidentielle de David Lisnard plutôt que celle de Gabriel Attal, président de leur groupe à l'Assemblée",
-   "image": "https://www.franceinfo.fr/pictures/Vw8fADhpEoHeqxPzpsro_2DuUCo/0x0:1672x940/432x243/filters:format(jpg)/2026/12/06/6b1521a43ba39181140941.png",
-   "date": null,
-   "pubdate": "2026-12-06T17:57:58.267187+00:00"
-  },
-  {
-   "title": "Présidentielle 2027 : \"Je suis favorable à une primaire\" de la droite et du centre, annonce Marlène Schiappa Invitée politique de \"La Matinale\" du dimanche 6 décembre sur franceinfo, Marlène Schiappa, conseillère de Paris, est revenue sur une éventuelle primaire entre les candidats de la droite et du centre. Elle entend même élargir le spectre jusqu'à Raphaël Glucksmann. Aujourd'hui 10:23 vidéo 10 minutes 23",
-   "link": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-dimanche-06-decembre-2026_8285768.html",
-   "summary": "Présidentielle 2027 : \"Je suis favorable à une primaire\" de la droite et du centre, annonce Marlène Schiappa",
-   "image": "https://www.franceinfo.fr/pictures/FZH2VP0YYC3Uj3gtKjEnWNoWAA4/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/06/6b1556f116b1e834832469.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T17:57:58.267187+00:00"
-  },
-  {
-   "title": "Le gouvernement propose de retirer sa mesure donnant un droit de veto aux maires sur l'attribution des logements sociaux pour faire adopter un projet de loi Le ministre du Logement, Vincent Jeanbrun, souhaite que son texte, dans une impasse, soit adopté \"avant fin janvier\", et dit avoir proposé cette suppression dans un \"esprit de compromis\". Aujourd'hui",
-   "link": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/le-gouvernement-propose-de-retirer-du-projet-de-loi-sur-le-logement-social-le-droit-de-veto-des-maires_8316852.html",
-   "summary": "Le gouvernement propose de retirer sa mesure donnant un droit de veto aux maires sur l'attribution des logements sociaux pour faire adopter un projet de loi",
-   "image": "https://www.franceinfo.fr/pictures/iwFaUcepWALNt8qII4m-xUERzGY/0x0:4000x2250/432x243/filters:format(jpg)/2026/12/06/6b150ca4a8cd6192086679.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T07:43:53.689427+00:00"
-  },
-  {
-   "title": "Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony \"C'est beaucoup pour une candidature lancée le 14 octobre\", a-t-elle estimé dimanche sur le plateau de BFMTV, analysant ces soutiens comme une conséquence du \"vide absolu de l'offre politique\". Aujourd'hui",
-   "link": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html",
-   "summary": "Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
-   "image": "https://www.franceinfo.fr/pictures/UggaMEA6b0IpiHph6Z7DuXDCF3I/0x225:4300x2643/432x243/filters:format(jpg)/2026/12/06/6b15a29a146fd290370311.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T07:43:53.689427+00:00"
-  },
-  {
-   "title": ": Témoignages \"Un grand moment de mobilisation\" : les jeunes insoumis déterminés à profiter de Noël pour tenter de convaincre leur famille de voter Mélenchon Lors de son meeting au Havre samedi, le candidat de La France insoumise a demandé à ses soutiens de se mettre \"en état d'alerte électorale\" avant Noël. Aujourd'hui : Témoignages",
-   "link": "https://www.franceinfo.fr/elections/temoignages-un-grand-moment-de-mobilisation-les-jeunes-insoumis-determines-a-profiter-de-noel-pour-tenter-de-convaincre-leur-famille-de-voter-melenchon_8316552.html",
-   "summary": "\"Un grand moment de mobilisation\" : les jeunes insoumis déterminés à profiter de Noël pour tenter de convaincre leur famille de voter Mélenchon",
-   "image": "https://www.franceinfo.fr/pictures/E5R9IP9ASXOY4yamZvULCEH4OC0/0x313:8084x4860/432x243/filters:format(jpg)/2026/12/05/6b147dab1cac5927480187.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T07:43:53.689427+00:00"
-  },
-  {
-   "title": "\"Chacun pourra y dire ce qu'il propose\" : 187 parlementaires appellent les candidats de la droite et du centre à débattre devant eux \"Le temps d'une soirée, des parlementaires de chacun de nos groupes poseront leurs questions aux candidats, selon des règles identiques pour tous, sur les grands sujets qui engagent l'avenir du pays\", proposent ces élus de l'Assemblée nationale et du Sénat. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/elections/chacun-pourra-y-dire-ce-qu-il-propose-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre_8316834.html",
-   "summary": "\"Chacun pourra y dire ce qu'il propose\" : 187 parlementaires appellent les candidats de la droite et du centre à débattre devant eux",
-   "image": "https://www.franceinfo.fr/pictures/saJFJHt1XsPth-G7Uc-bvt1PHmc/0x0:4409x2480/432x243/filters:format(jpg)/2026/12/06/6b1505dc4ef40413438276.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T07:43:53.689427+00:00"
-  },
-  {
-   "title": "Soutien à l'Ukraine, union des droites, politique migratoire... Marine Le Pen chez Giorgia Meloni, pour tenter de minimiser leurs divergences La candidate RN à la présidentielle se rend à Rome dimanche, pour un déjeuner et la fête du parti Fratelli d'Italia. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/politique/front-national/soutien-a-l-ukraine-union-des-droites-politique-migratoire-marine-le-pen-chez-giorgia-meloni-pour-tenter-de-minimiser-leurs-divergences_8316525.html",
-   "summary": "Soutien à l'Ukraine, union des droites, politique migratoire... Marine Le Pen chez Giorgia Meloni, pour tenter de minimiser leurs divergences",
-   "image": "https://www.franceinfo.fr/pictures/G0NGXTvzmp_jWrH_638opy5Hl30/0x208:4582x2785/432x243/filters:format(jpg)/2026/12/05/6b146f905be14318535585.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T07:43:53.689427+00:00"
-  },
-  {
-   "title": "Derrière la rencontre entre Marine Le Pen et Giorgia Meloni à Rome, un rapprochement stratégique malgré des divergences politiques Après des années de relations plutôt distantes, les deux figures d'extrême droite s'affichent à nouveau ensemble, dimanche, lors d'un événement organisé par le parti de la dirigeante italienne. Elles entendent mettre en scène leurs convergences sur l'Europe et l'immigration, à l'approche des élections de 2027 dans les deux pays. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/politique/marine-le-pen/derriere-la-rencontre-entre-marine-le-pen-et-giorgia-meloni-a-rome-un-rapprochement-strategique-malgre-des-divergences-politiques_8313996.html",
-   "summary": "Derrière la rencontre entre Marine Le Pen et Giorgia Meloni à Rome, un rapprochement stratégique malgré des divergences politiques",
-   "image": "https://www.franceinfo.fr/pictures/n_hL3ivBq2-3u538QNILgL3nHK0/0x0:3072x1728/432x243/filters:format(jpg)/2026/12/04/6b128b3f474cd502873010.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T07:43:53.689427+00:00"
-  },
-  {
-   "title": "\"La campagne ne prend pas, ça rame\" : Raphaël Glucksmann peut-il vraiment compter sur ses alliés du PS dans sa course à l'Elysée ? Vainqueur de la primaire en octobre, l'eurodéputé de Place publique, en meeting à Paris dimanche, est officiellement soutenu par les socialistes dans son aventure présidentielle. Un retard à l'allumage est venu perturber cet attelage, alors que François Hollande reste en embuscade. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/elections/la-campagne-ne-prend-pas-ca-rame-raphael-glucksmann-peut-il-vraiment-compter-sur-ses-allies-du-ps-dans-sa-course-a-l-elysee_8313099.html",
-   "summary": "\"La campagne ne prend pas, ça rame\" : Raphaël Glucksmann peut-il vraiment compter sur ses alliés du PS dans sa course à l'Elysée ?",
-   "image": "https://www.franceinfo.fr/pictures/Xxr2zMdNShjGMew7gmqURx5sgSU/0x0:5976x3361/432x243/filters:format(jpg)/2026/12/03/6b11a4b41d66d315166889.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T07:43:53.689427+00:00"
-  },
-  {
-   "title": "Vote de confiance obligatoire, proportionnelle intégrale, suppression du 49.3... Yaël Braun-Pivet présente un projet de réforme institutionnelle pour un \"big bang démocratique\" \"Ce sont les leçons que je tire d'une décennie passée à l'Assemblée\", explique auprès du quotidien \"Ouest-France\" la présidente de l'Assemblée nationale, qui veut \"améliorer la pratique d'un pouvoir à bout de souffle\". 5 décembre",
-   "link": "https://www.franceinfo.fr/politique/parlement-francais/assemblee-nationale/vote-de-confiance-obligatoire-proportionnelle-integrale-suppression-du-49-3-yael-braun-pivet-presente-un-projet-de-reforme-institutionnelle-pour-un-big-bang-democratique_8316486.html",
-   "summary": "Vote de confiance obligatoire, proportionnelle intégrale, suppression du 49.3... Yaël Braun-Pivet présente un projet de réforme institutionnelle pour un \"big bang démocratique\"",
-   "image": "https://www.franceinfo.fr/pictures/RD9SvqgAxhZhfsKW1oFevFJZmkk/0x315:6048x3717/432x243/filters:format(jpg)/2026/12/05/6b1461a81695a744784756.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T00:11:47.562663+00:00"
-  },
-  {
-   "title": "Eric Zemmour ciblé par des slogans hostiles et des jets d'œufs lors d'un déplacement à Amiens Trois personnes ont été interpellées, alors que le candidat d'extrême droite à la présidentielle a été contraint d'écourter sa visite et de se réfugier dans la cathédrale Notre-Dame d'Amiens. 5 décembre",
-   "link": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-cible-par-des-slogans-hostiles-et-des-jets-d-ufs-lors-d-un-deplacement-a-amiens_8316459.html",
-   "summary": "Eric Zemmour ciblé par des slogans hostiles et des jets d'œufs lors d'un déplacement à Amiens",
-   "image": "https://www.franceinfo.fr/pictures/cUgsuDWfTyUeF58an1jAgxisQ2A/0x252:5184x3168/432x243/filters:format(jpg)/2026/12/05/6b14552fb96c2968209747.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T00:11:47.562663+00:00"
-  },
-  {
-   "title": "\"Il faut s'ouvrir sans se dénaturer\" : au Havre, les partisans de Jean-Luc Mélenchon espèrent que le ralliement s'imposera largement à gauche avant la présidentielle Après avoir reçu le soutien des députés communistes et du parti Génération.s, La France insoumise a conclu un protocole d'accord avec Les Ecologistes. De premiers mouvements qui en appellent d'autres d'ici au premier tour, veulent croire les soutiens du candidat LFI rencontrés à son meeting samedi. 5 décembre",
-   "link": "https://www.franceinfo.fr/elections/il-faut-s-ouvrir-sans-se-denaturer-au-havre-les-partisans-de-jean-luc-melenchon-esperent-que-le-ralliement-s-imposera-largement-a-gauche-avant-la-presidentielle_8316252.html",
-   "summary": "\"Il faut s'ouvrir sans se dénaturer\" : au Havre, les partisans de Jean-Luc Mélenchon espèrent que le ralliement s'imposera largement à gauche avant la présidentielle",
-   "image": "https://www.franceinfo.fr/pictures/zSyof6-S6BBy0hLlZgRQby5jYdo/0x0:5600x3150/432x243/filters:format(jpg)/2026/12/05/6b142a83bf2a2993867886.jpg",
-   "date": null,
-   "pubdate": "2026-12-05T18:06:38.291124+00:00"
   },
   {
    "title": ": Replay \"François Hollande, (re)lui président ?\" : regardez le documentaire de franceinfo consacré à l'ex-chef de l'Etat, qui maintient le suspense sur ses ambitions pour 2027 : Replay 25:00 vidéo 25 minutes",

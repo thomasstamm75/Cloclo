@@ -2,15 +2,39 @@
  "etag": "",
  "last_modified": "",
  "first_seen": {
-  "https://www.europe1.fr/emissions/ledito-eco/retraite-par-capitalisation-on-en-parle-enfin-en-france-1248271": "2026-12-01T08:12:00+00:00",
-  "https://www.lesechos.fr/patrimoine/placement/fonds-en-euros-de-lassurance-vie-quel-poids-pour-la-dette-francaise-dans-vos-placements-2265206": "2026-11-30T10:09:00+00:00",
   "https://www.lesechos.fr/idees-debats/editos-analyses/milliardaires-et-ultrariches-ou-est-passee-la-rationalite-des-chiffres-2266065": "2026-12-03T16:41:00+00:00",
   "https://www.bfmtv.com/replay-emissions/le-grand-direct-de-julien-arnaud/video-emission-du-3-decembre-2026_VN-202612030503.html": "2026-12-03T11:39:00+00:00",
-  "https://www.europe1.fr/emissions/ledito-eco/encore-un-effort-1249982": "2026-12-03T08:36:00+00:00",
-  "https://www.cnews.fr/emission/2026-12-03/la-matinale-emission-du-03122026-1965549": "2026-12-03T07:30:00+00:00"
+  "https://www.nouvelobs.com/politique/20261206.OBS154407/exclusif-le-classement-des-intellectuels-qui-influencent-le-plus-les-politiques.html": "2026-12-06T08:47:00+00:00",
+  "https://www.capital.fr/economie-politique/csg-tva-fonctionnaires-les-34-propositions-des-patrons-de-croissanceplus-pour-2027-1532431": "2026-12-05T11:42:00+00:00",
+  "https://www.ifrap.org/lifrap-dans-les-medias/nos-assurances-vie-face-la-dette-francaise": "2026-12-04T09:38:00+00:00",
+  "https://www.lopinion.fr/economie/119-milliards-deconomies-100-000-fonctionnaires-en-moins-par-an-le-programme-liberal-de-croissanceplus-pour-2027": "2026-12-03T16:34:00+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "Le classement des intellectuels qui influencent le plus les politiques",
+   "link": "https://www.nouvelobs.com/politique/20261206.OBS154407/exclusif-le-classement-des-intellectuels-qui-influencent-le-plus-les-politiques.html",
+   "summary": "",
+   "image": "",
+   "date": "2026-12-06T08:47:00+00:00",
+   "pubdate": "2026-12-06T08:47:00+00:00"
+  },
+  {
+   "title": "CSG, TVA, fonctionnaires : les 34 propositions des patrons de CroissancePlus pour 2027",
+   "link": "https://www.capital.fr/economie-politique/csg-tva-fonctionnaires-les-34-propositions-des-patrons-de-croissanceplus-pour-2027-1532431",
+   "summary": "",
+   "image": "https://www.ifrap.org/sites/default/files/styles/100x/public/images/2023-10/capital.jpg?itok=NAVpztHz",
+   "date": "2026-12-05T11:42:00+00:00",
+   "pubdate": "2026-12-05T11:42:00+00:00"
+  },
+  {
+   "title": "Nos assurances-vie face à la dette française",
+   "link": "https://www.ifrap.org/lifrap-dans-les-medias/nos-assurances-vie-face-la-dette-francaise",
+   "summary": "",
+   "image": "https://www.ifrap.org/sites/default/files/styles/100x/public/images/import/les_echos_92_0.jpg?itok=t6vocV2V",
+   "date": "2026-12-04T09:38:00+00:00",
+   "pubdate": "2026-12-04T09:38:00+00:00"
+  },
   {
    "title": "Milliardaires et ultrariches : où est passée la rationalité des chiffres ?",
    "link": "https://www.lesechos.fr/idees-debats/editos-analyses/milliardaires-et-ultrariches-ou-est-passee-la-rationalite-des-chiffres-2266065",
@@ -20,44 +44,20 @@
    "pubdate": "2026-12-03T16:41:00+00:00"
   },
   {
+   "title": "119 milliards d'économies, 100 000 fonctionnaires en moins par an : le programme libéral de CroissancePlus pour 2027",
+   "link": "https://www.lopinion.fr/economie/119-milliards-deconomies-100-000-fonctionnaires-en-moins-par-an-le-programme-liberal-de-croissanceplus-pour-2027",
+   "summary": "",
+   "image": "https://www.ifrap.org/sites/default/files/styles/100x/public/images/2023-10/lopinion.png?itok=Sk7om9V9",
+   "date": "2026-12-03T16:34:00+00:00",
+   "pubdate": "2026-12-03T16:34:00+00:00"
+  },
+  {
    "title": "Vie chère, inflation : les Français à bout de souffle",
    "link": "https://www.bfmtv.com/replay-emissions/le-grand-direct-de-julien-arnaud/video-emission-du-3-decembre-2026_VN-202612030503.html",
    "summary": "",
    "image": "https://www.ifrap.org/sites/default/files/styles/100x/public/images/2024-02/bfm_logo.png?itok=H-GCw7a5",
    "date": "2026-12-03T11:39:00+00:00",
    "pubdate": "2026-12-03T11:39:00+00:00"
-  },
-  {
-   "title": "Encore un effort...",
-   "link": "https://www.europe1.fr/emissions/ledito-eco/encore-un-effort-1249982",
-   "summary": "",
-   "image": "https://www.ifrap.org/sites/default/files/styles/100x/public/images/import/logo_europe1_6.jpg?itok=6FMdFcfZ",
-   "date": "2026-12-03T08:36:00+00:00",
-   "pubdate": "2026-12-03T08:36:00+00:00"
-  },
-  {
-   "title": "2027 : 6 milliards d'économies en plus, c'est possible !",
-   "link": "https://www.cnews.fr/emission/2026-12-03/la-matinale-emission-du-03122026-1965549",
-   "summary": "",
-   "image": "https://www.ifrap.org/sites/default/files/styles/100x/public/images/2025-01/images_nl_29.png?itok=gFuWqP5h",
-   "date": "2026-12-03T07:30:00+00:00",
-   "pubdate": "2026-12-03T07:30:00+00:00"
-  },
-  {
-   "title": "Retraite par capitalisation : On en parle enfin en France",
-   "link": "https://www.europe1.fr/emissions/ledito-eco/retraite-par-capitalisation-on-en-parle-enfin-en-france-1248271",
-   "summary": "",
-   "image": "https://www.ifrap.org/sites/default/files/styles/100x/public/images/import/logo_europe1_6.jpg?itok=6FMdFcfZ",
-   "date": "2026-12-01T08:12:00+00:00",
-   "pubdate": "2026-12-01T08:12:00+00:00"
-  },
-  {
-   "title": "Fonds en euros de l'assurance-vie : quel poids pour la dette française dans vos placements ?",
-   "link": "https://www.lesechos.fr/patrimoine/placement/fonds-en-euros-de-lassurance-vie-quel-poids-pour-la-dette-francaise-dans-vos-placements-2265206",
-   "summary": "",
-   "image": "https://www.ifrap.org/sites/default/files/styles/100x/public/images/import/les_echos_92_0.jpg?itok=t6vocV2V",
-   "date": "2026-11-30T10:09:00+00:00",
-   "pubdate": "2026-11-30T10:09:00+00:00"
   }
  ]
 }

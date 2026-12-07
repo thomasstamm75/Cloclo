@@ -1,13 +1,13 @@
 {
  "etag": "",
- "last_modified": "Sun, 06 Dec 2026 21:40:10 GMT",
+ "last_modified": "Mon, 07 Dec 2026 12:59:43 GMT",
  "first_seen": {
-  "https://www.jean-jaures.org/publication/la-serbie-et-le-mouvement-etudiant-entre-promesse-de-refondation-democratique-et-epreuve-du-pouvoir/": "2026-11-26T11:00:00+00:00",
   "https://www.jean-jaures.org/publication/ni-peste-ni-cholera-la-tentation-de-labstention-des-francais-face-au-spectre-dun-duel-le-pen-melenchon/": "2026-11-27T11:00:00+00:00",
   "https://www.jean-jaures.org/publication/la-tripartition-francaise-au-dela-des-rapports-de-force-electoraux/": "2026-11-26T11:00:00+00:00",
   "https://www.jean-jaures.org/publication/sommet-de-loif-entre-afrique-france-et-mekong/": "2026-12-03T11:00:00+00:00",
   "https://www.jean-jaures.org/publication/ia-set-et-match-le-sport-a-lere-algorithmique/": "2026-12-01T11:00:00+00:00",
-  "https://www.jean-jaures.org/publication/le-calendrier-de-la-fin-dannee-2026-2/": "2026-12-04T11:00:00+00:00"
+  "https://www.jean-jaures.org/publication/le-calendrier-de-la-fin-dannee-2026-2/": "2026-12-04T11:00:00+00:00",
+  "https://www.jean-jaures.org/publication/quelle-contribution-francaise-a-la-defense-de-leurope/": "2026-12-02T11:00:00+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
@@ -28,6 +28,14 @@
    "pubdate": "2026-12-03T11:00:00+00:00"
   },
   {
+   "title": "Quelle contribution française à la défense de l’Europe ?",
+   "link": "https://www.jean-jaures.org/publication/quelle-contribution-francaise-a-la-defense-de-leurope/",
+   "summary": "",
+   "image": "",
+   "date": "2026-12-02T11:00:00+00:00",
+   "pubdate": "2026-12-02T11:00:00+00:00"
+  },
+  {
    "title": "IA, set et match ! Le sport à l’ère algorithmique",
    "link": "https://www.jean-jaures.org/publication/ia-set-et-match-le-sport-a-lere-algorithmique/",
    "summary": "",
@@ -46,14 +54,6 @@
   {
    "title": "La tripartition française, au-delà des rapports de force électoraux",
    "link": "https://www.jean-jaures.org/publication/la-tripartition-francaise-au-dela-des-rapports-de-force-electoraux/",
-   "summary": "",
-   "image": "",
-   "date": "2026-11-26T11:00:00+00:00",
-   "pubdate": "2026-11-26T11:00:00+00:00"
-  },
-  {
-   "title": "La Serbie et le mouvement étudiant : entre promesse de refondation démocratique et épreuve du pouvoir",
-   "link": "https://www.jean-jaures.org/publication/la-serbie-et-le-mouvement-etudiant-entre-promesse-de-refondation-democratique-et-epreuve-du-pouvoir/",
    "summary": "",
    "image": "",
    "date": "2026-11-26T11:00:00+00:00",
