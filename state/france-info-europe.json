@@ -1,47 +1,119 @@
 {
- "etag": "\"c354c326b70e28db9278401501e41432-gzip\"",
+ "etag": "\"e93916a4294fae9db8e028bff68e8b28-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-ca-facilite-grandement-le-travail-de-nos-soldats-les-robots-de-combat-ukrainiens-deviennent-incontournables-sur-le-front-et-permettent-de-reprendre-du-terrain-aux-russes_8284292.html": "2026-11-27T23:30:20.906398+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-couper-le-robinet-de-petrole-russe-en-mission-avec-les-oiseaux-de-madyar-la-brigade-de-dronistes-ukrainiens-la-plus-pourchassee-par-les-russes_8255023.html": "2026-11-27T23:30:20.906398+00:00",
   "https://www.franceinfo.fr/monde/europe/de-l-espagne-a-l-albanie-en-passant-par-la-france-une-jeunesse-europeenne-unie-par-des-causes-communes-descend-dans-la-rue_8290049.html": "2026-12-02T02:51:58.531973+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/temoignages-j-ai-vraiment-cru-que-j-allais-y-rester-le-recit-de-soldats-ukrainiens-qui-ont-survecu-a-l-enfer-de-la-guerre-souterraine_8277137.html": "2026-12-03T02:32:43.228376+00:00",
-  "https://www.franceinfo.fr/monde/russie/ce-que-l-on-sait-de-l-incendie-qui-a-fait-cinq-morts-sur-un-site-nucleaire-en-russie_8313993.html": "2026-12-04T14:58:30.998626+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/il-est-temps-que-les-europeens-participent-aux-pourparlers-sur-l-ukraine-declare-l-ambassadeur-francais-convoque-par-moscou_8315307.html": "2026-12-04T22:33:30.144157+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/on-a-retrace-l-itineraire-de-la-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8314863.html": "2026-12-04T22:33:30.144157+00:00",
-  "https://www.franceinfo.fr/culture/musique/j-espere-que-tu-vas-bien-les-utilisateurs-de-spotify-recherchent-leurs-jumeaux-musicaux-ukrainiens-et-s-inquietent-pour-leur-securite_8314875.html": "2026-12-04T22:33:30.144157+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-europeens-vont-renforcer-les-sanctions-contre-la-flotte-fantome-russe_8314713.html": "2026-12-04T22:33:30.144157+00:00",
   "https://www.franceinfo.fr/replay-radio/les-experts-cinema/du-fioul-dans-les-arteres-belle-histoire-d-amour-dans-le-milieu-ereintant-du-transport-routier_8293202.html": "2026-12-05T07:57:39.620299+00:00",
   "https://www.franceinfo.fr/monde/europe/union-europeenne/apres-la-fermeture-des-frontieres-de-l-estonie-il-ne-reste-que-six-points-de-passages-terrestres-entre-l-union-europeenne-et-la-russie_8311152.html": "2026-12-05T07:57:39.620299+00:00",
-  "https://www.franceinfo.fr/environnement/crise-climatique/les-evenements-climatiques-de-l-ete-2026-ont-coute-pres-de-112-milliards-d-euros-a-l-economie-europeenne_8315349.html": "2026-12-05T07:57:39.620299+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-font-au-moins-huit-morts-en-ukraine_8316234.html": "2026-12-05T18:06:39.635694+00:00",
   "https://www.franceinfo.fr/monde/russie/la-france-va-baisser-de-50-le-nombre-de-visas-touristiques-octroyes-aux-ressortissants-russes_8316204.html": "2026-12-05T18:06:39.635694+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ue-affirme-que-les-attaques-russes-systematiques-contre-des-civils-ukrainiens-pourraient-constituer-des-crimes-de-guerre_8316087.html": "2026-12-05T18:06:39.635694+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-russe-pres-d-un-sapin-de-noel_8316579.html": "2026-12-06T00:11:48.716890+00:00",
-  "https://www.franceinfo.fr/monde/russie/jean-noel-barrot-durcit-le-ton-face-a-moscou_8316849.html": "2026-12-06T07:43:55.155784+00:00",
   "https://www.franceinfo.fr/politique/front-national/soutien-a-l-ukraine-union-des-droites-politique-migratoire-marine-le-pen-chez-giorgia-meloni-pour-tenter-de-minimiser-leurs-divergences_8316525.html": "2026-12-06T07:43:55.155784+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vos-questions-sur-l-effort-de-guerre-de-la-france/": "2026-12-06T07:43:55.155784+00:00",
   "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/la-mediterranee-nouveau-front-pour-la-guerre-en-ukraine_8272832.html": "2026-12-06T17:57:59.520836+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-annonce-etre-au-royaume-uni-pour-renforcer-la-cooperation-avec-londres_8317251.html": "2026-12-06T17:57:59.520836+00:00",
   "https://www.franceinfo.fr/economie/greve/la-greve-des-remorqueurs-est-reconduite-dans-les-ports-francais-des-navires-commerciaux-toujours-bloques_8316426.html": "2026-12-06T17:57:59.520836+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-le-soutien-de-la-france-a-kiev-fait-debat-a-l-approche-de-la-presidentielle_8317512.html": "2026-12-07T00:20:08.987709+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-front-stabilise-pas-de-raisons-de-faire-de-concessions-a-la-russie-selon-le-chef-de-l-armee_8317440.html": "2026-12-07T00:20:08.987709+00:00",
   "https://www.franceinfo.fr/monde/europe/allemagne/l-afd-va-tenter-d-exercer-une-influence-sur-les-contenus-qu-on-presente-la-culture-se-mobilise-face-au-risque-d-une-majorite-d-extreme-droite-en-saxe-anhalt_8317878.html": "2026-12-07T13:42:36.352474+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-la-position-de-la-russie-n-a-jamais-ete-aussi-faible-depuis-des-annees-affirme-volodymyr-zelensky_8318256.html": "2026-12-07T13:42:36.352474+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-la-russie-n-etant-pas-en-situation-de-gagner-et-n-ayant-pas-fait-le-choix-de-negocier-il-faut-s-attendre-a-une-escalade-estime-la-ministre-deleguee-aux-armees_8317896.html": "2026-12-07T13:42:36.352474+00:00"
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-la-russie-n-etant-pas-en-situation-de-gagner-et-n-ayant-pas-fait-le-choix-de-negocier-il-faut-s-attendre-a-une-escalade-estime-la-ministre-deleguee-aux-armees_8317896.html": "2026-12-07T13:42:36.352474+00:00",
+  "https://www.franceinfo.fr/monde/russie/les-espions-russes-se-sentent-en-securite-a-vienne-la-capitale-autrichienne-est-elle-un-nid-d-espions-uvrant-pour-moscou_8319057.html": "2026-12-08T04:27:29.251607+00:00",
+  "https://www.franceinfo.fr/monde/europe/union-europeenne/avancee-de-l-enquete-sur-le-drone-charge-d-explosif-a-leipzig-espionnage-industriel-a-toulouse-l-ampleur-de-la-guerre-hybride-menee-par-moscou-en-europe_8319045.html": "2026-12-08T04:27:29.251607+00:00",
+  "https://www.franceinfo.fr/faits-divers/elle-avait-les-memes-vetements-la-meme-corpulence-comment-une-detenue-belge-a-t-elle-pu-s-evader-en-se-faisant-passer-pour-sa-fille_8319021.html": "2026-12-08T04:27:29.251607+00:00",
+  "https://www.franceinfo.fr/faits-divers/en-belgique-une-psychiatre-s-evade-de-prison-en-se-faisant-passer-pour-sa-propre-fille_8318997.html": "2026-12-08T04:27:29.251607+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-se-dit-inquiet-d-une-possible-victoire-de-marine-le-pen-a-la-presidentielle-francaise_8318946.html": "2026-12-08T04:27:29.251607+00:00",
+  "https://www.franceinfo.fr/faits-divers/une-mere-s-evade-de-prison-en-se-faisant-passer-pour-sa-fille_8318961.html": "2026-12-08T04:27:29.251607+00:00",
+  "https://www.franceinfo.fr/monde/europe/les-quatre-changements-auxquels-s-attendre-maintenant-que-l-espagne-est-passee-a-droite_8318421.html": "2026-12-08T04:27:29.251607+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/temoignage-la-derniere-fois-que-je-l-ai-vue-c-etait-en-decembre-2021-diana-fomenko-veut-etre-la-voix-de-sa-s-ur-detenue-en-secret-en-russie_8318388.html": "2026-12-08T04:27:29.251607+00:00",
+  "https://www.franceinfo.fr/monde/europe/belgique/une-detenue-s-evade-d-une-prison-belge-en-se-faisant-passer-pour-sa-fille_8318412.html": "2026-12-08T04:27:29.251607+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "\"L'AfD va tenter d'exercer une influence sur les contenus qu'on présente\" : la culture se mobilise face au risque d'une majorité d'extrême droite en Saxe-Anhalt Le parti d'extrême droite, risque de devenir majoritaire au parlement régional de ce Land. Après les différentes déclarations de membres de l'AfD, le milieu de la culture sait que leur majorité au parlement entraînera des coupes budgétaires importantes. Aujourd'hui",
+   "title": "\"Les espions russes se sentent en sécurité à Vienne\" : la capitale autrichienne est-elle un nid d'espions œuvrant pour Moscou ? À Vienne, en Autriche, où siègent plusieurs organisations internationales, que captent les antennes installées sur les toits de bâtiments diplomatiques russes ? Les autorités locales soupçonnent Moscou d’intercepter des communications. Aujourd'hui 2:38 vidéo 2 minutes 38",
+   "link": "https://www.franceinfo.fr/monde/russie/les-espions-russes-se-sentent-en-securite-a-vienne-la-capitale-autrichienne-est-elle-un-nid-d-espions-uvrant-pour-moscou_8319057.html",
+   "summary": "\"Les espions russes se sentent en sécurité à Vienne\" : la capitale autrichienne est-elle un nid d'espions œuvrant pour Moscou ?",
+   "image": "https://www.franceinfo.fr/pictures/gkaZanlUOY_vZFHCoTjGFe_Z9a0/108x0:843x505/432x297/filters:format(jpg)/2026/12/08/6b173d1882a4d549277556.jpg",
+   "date": null,
+   "pubdate": "2026-12-08T04:27:29.251607+00:00"
+  },
+  {
+   "title": "Avancée de l'enquête sur le drone chargé d'explosif à Leipzig, espionnage industriel à Toulouse… L'ampleur de la guerre hybride menée par Moscou en Europe 7 décembre 4:12 vidéo 4 minutes 12",
+   "link": "https://www.franceinfo.fr/monde/europe/union-europeenne/avancee-de-l-enquete-sur-le-drone-charge-d-explosif-a-leipzig-espionnage-industriel-a-toulouse-l-ampleur-de-la-guerre-hybride-menee-par-moscou-en-europe_8319045.html",
+   "summary": "Avancée de l'enquête sur le drone chargé d'explosif à Leipzig, espionnage industriel à Toulouse… L'ampleur de la guerre hybride menée par Moscou en Europe",
+   "image": "https://www.franceinfo.fr/pictures/zUbXooEB8Ub02Yomx3XREDHbgro/179x0:1270x614/432x243/filters:format(jpg)/2026/12/07/6b173746b8128148604269.jpg",
+   "date": null,
+   "pubdate": "2026-12-08T04:27:29.251607+00:00"
+  },
+  {
+   "title": "\"Elle avait les mêmes vêtements, la même corpulence\" : comment une détenue belge a-t-elle pu s'évader en se faisant passer pour sa fille ? 7 décembre 1:56 vidéo 1 minute 56",
+   "link": "https://www.franceinfo.fr/faits-divers/elle-avait-les-memes-vetements-la-meme-corpulence-comment-une-detenue-belge-a-t-elle-pu-s-evader-en-se-faisant-passer-pour-sa-fille_8319021.html",
+   "summary": "\"Elle avait les mêmes vêtements, la même corpulence\" : comment une détenue belge a-t-elle pu s'évader en se faisant passer pour sa fille ?",
+   "image": "https://www.franceinfo.fr/pictures/VrYCzXOlnO2vhL5VJG3xGczqp-g/0x161:809x617/432x243/filters:format(jpg)/2026/12/07/6b172de775d90915352829.jpg",
+   "date": null,
+   "pubdate": "2026-12-08T04:27:29.251607+00:00"
+  },
+  {
+   "title": "En Belgique, une psychiatre s’évade de prison en se faisant passer pour sa propre fille. 7 décembre 1:27 vidéo 1 minute 27",
+   "link": "https://www.franceinfo.fr/faits-divers/en-belgique-une-psychiatre-s-evade-de-prison-en-se-faisant-passer-pour-sa-propre-fille_8318997.html",
+   "summary": "En Belgique, une psychiatre s’évade de prison en se faisant passer pour sa propre fille.",
+   "image": "https://www.franceinfo.fr/pictures/emZ-VplrRkfwHVI150pHuJqQ9NI/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/07/6b17252103326837099185.png",
+   "date": null,
+   "pubdate": "2026-12-08T04:27:29.251607+00:00"
+  },
+  {
+   "title": "Volodymyr Zelensky se dit \"inquiet\" d'une possible victoire de Marine Le Pen à la présidentielle française 7 décembre",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-se-dit-inquiet-d-une-possible-victoire-de-marine-le-pen-a-la-presidentielle-francaise_8318946.html",
+   "summary": "Volodymyr Zelensky se dit \"inquiet\" d'une possible victoire de Marine Le Pen à la présidentielle française",
+   "image": "https://www.franceinfo.fr/pictures/tRpMEVYq9dMZjEADznFiVZ84afw/0x67:1200x742/432x243/filters:format(jpg)/2026/12/07/6b171a9f83ad6687776565.jpg",
+   "date": null,
+   "pubdate": "2026-12-08T04:27:29.251607+00:00"
+  },
+  {
+   "title": "Une mère s'évade de prison en se faisant passer pour sa fille 7 décembre 1:59 vidéo 1 minute 59",
+   "link": "https://www.franceinfo.fr/faits-divers/une-mere-s-evade-de-prison-en-se-faisant-passer-pour-sa-fille_8318961.html",
+   "summary": "Une mère s'évade de prison en se faisant passer pour sa fille",
+   "image": "https://www.franceinfo.fr/pictures/eHZWrgUNINNSHX_u6C3FAaPk3Gw/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/07/6b171cc60dd3d417397355.jpg",
+   "date": null,
+   "pubdate": "2026-12-08T04:27:29.251607+00:00"
+  },
+  {
+   "title": "Les quatre changements auxquels s'attendre maintenant que l'Espagne est passée à droite 7 décembre",
+   "link": "https://www.franceinfo.fr/monde/europe/les-quatre-changements-auxquels-s-attendre-maintenant-que-l-espagne-est-passee-a-droite_8318421.html",
+   "summary": "Les quatre changements auxquels s'attendre maintenant que l'Espagne est passée à droite",
+   "image": "https://www.franceinfo.fr/pictures/rWSJd0URyjmea5U3vPLgqtkzUlc/0x127:1200x802/432x243/filters:format(jpg)/2026/12/07/6b16b9bfd130f683096882.jpg",
+   "date": null,
+   "pubdate": "2026-12-08T04:27:29.251607+00:00"
+  },
+  {
+   "title": ": Témoignage \"La dernière fois que je l'ai vue, c'était en décembre 2021\" : Diana Fomenko veut être \"la voix\" de sa sœur, détenue en secret en Russie 7 décembre : Témoignage",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/temoignage-la-derniere-fois-que-je-l-ai-vue-c-etait-en-decembre-2021-diana-fomenko-veut-etre-la-voix-de-sa-s-ur-detenue-en-secret-en-russie_8318388.html",
+   "summary": "\"La dernière fois que je l'ai vue, c'était en décembre 2021\" : Diana Fomenko veut être \"la voix\" de sa sœur, détenue en secret en Russie",
+   "image": "https://www.franceinfo.fr/pictures/Lcb3QpIm_LCLVeDe5-8mAWpn1RE/0x382:4080x2677/432x243/filters:format(jpg)/2026/12/07/6b16b54a97cf7905469064.jpg",
+   "date": null,
+   "pubdate": "2026-12-08T04:27:29.251607+00:00"
+  },
+  {
+   "title": "Une détenue s'évade d'une prison belge en se faisant passer pour sa fille 7 décembre",
+   "link": "https://www.franceinfo.fr/monde/europe/belgique/une-detenue-s-evade-d-une-prison-belge-en-se-faisant-passer-pour-sa-fille_8318412.html",
+   "summary": "Une détenue s'évade d'une prison belge en se faisant passer pour sa fille",
+   "image": "https://www.franceinfo.fr/pictures/EnzWbHNtR-leISlFkEPMfEevQ6U/0x223:4300x2641/432x243/filters:format(jpg)/2026/12/07/6b16b86c57824999581499.jpg",
+   "date": null,
+   "pubdate": "2026-12-08T04:27:29.251607+00:00"
+  },
+  {
+   "title": "\"L'AfD va tenter d'exercer une influence sur les contenus qu'on présente\" : la culture se mobilise face au risque d'une majorité d'extrême droite en Saxe-Anhalt 7 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/allemagne/l-afd-va-tenter-d-exercer-une-influence-sur-les-contenus-qu-on-presente-la-culture-se-mobilise-face-au-risque-d-une-majorite-d-extreme-droite-en-saxe-anhalt_8317878.html",
    "summary": "\"L'AfD va tenter d'exercer une influence sur les contenus qu'on présente\" : la culture se mobilise face au risque d'une majorité d'extrême droite en Saxe-Anhalt",
-   "image": "https://www.franceinfo.fr/pictures/e8gbtmZgLXz0nGWmN_YgF2THADY/15x0:1008x683/432x297/filters:format(jpg)/2026/12/07/6b166f53d7317032972937.jpg",
+   "image": "https://www.franceinfo.fr/pictures/hhnYDbOwodfJUZrWlpdltyt_uwI/0x53:1024x629/432x243/filters:format(jpg)/2026/12/07/6b166f53d7317032972937.jpg",
    "date": null,
    "pubdate": "2026-12-07T13:42:36.352474+00:00"
   },
   {
-   "title": "Guerre en Ukraine : \"La position de la Russie n'a jamais été aussi faible depuis des années\", affirme Volodymyr Zelensky Aujourd'hui",
+   "title": "Guerre en Ukraine : \"La position de la Russie n'a jamais été aussi faible depuis des années\", affirme Volodymyr Zelensky \"Notre puissance sur la ligne de front (...) donne du poids à notre diplomatie\", a estimé lundi le dirigeant ukrainien. 7 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-la-position-de-la-russie-n-a-jamais-ete-aussi-faible-depuis-des-annees-affirme-volodymyr-zelensky_8318256.html",
    "summary": "Guerre en Ukraine : \"La position de la Russie n'a jamais été aussi faible depuis des années\", affirme Volodymyr Zelensky",
    "image": "https://www.franceinfo.fr/pictures/-cktvYJopJGpseRZhksgb4vBRyE/0x0:4422x2487/432x243/filters:format(jpg)/2026/12/07/6b16996b9aedb002262673.jpg",
@@ -49,7 +121,7 @@
    "pubdate": "2026-12-07T13:42:36.352474+00:00"
   },
   {
-   "title": "Guerre en Ukraine : \"La Russie n'étant pas en situation de gagner et n'ayant pas fait le choix de négocier, il faut s'attendre à une escalade\", estime la ministre déléguée aux Armées Aujourd'hui",
+   "title": "Guerre en Ukraine : \"La Russie n'étant pas en situation de gagner et n'ayant pas fait le choix de négocier, il faut s'attendre à une escalade\", estime la ministre déléguée aux Armées Sur France Inter lundi, la ministre Alice Rufo affirme s'attendre à un renforcement des attaques russes \"dans les prochaines semaines et les prochains mois\" contre les civils ukrainiens. 7 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-la-russie-n-etant-pas-en-situation-de-gagner-et-n-ayant-pas-fait-le-choix-de-negocier-il-faut-s-attendre-a-une-escalade-estime-la-ministre-deleguee-aux-armees_8317896.html",
    "summary": "Guerre en Ukraine : \"La Russie n'étant pas en situation de gagner et n'ayant pas fait le choix de négocier, il faut s'attendre à une escalade\", estime la ministre déléguée aux Armées",
    "image": "https://www.franceinfo.fr/pictures/0IpaLRKpalrtMHQsEUIGZ-9pFkM/0x86:1612x993/432x243/filters:format(jpg)/2026/06/15/6a2f9be7c11ce374379446.jpg",
@@ -57,15 +129,7 @@
    "pubdate": "2026-12-07T13:42:36.352474+00:00"
   },
   {
-   "title": "Guerre en Ukraine : le soutien de la France à Kiev fait débat à l'approche de la présidentielle 6 décembre 4:29 vidéo 4 minutes 29",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-le-soutien-de-la-france-a-kiev-fait-debat-a-l-approche-de-la-presidentielle_8317512.html",
-   "summary": "Guerre en Ukraine : le soutien de la France à Kiev fait débat à l'approche de la présidentielle",
-   "image": "https://www.franceinfo.fr/pictures/0VQ8BcDZl7t_u2Go9sXT64FKCcU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/06/6b15d2f2b992c025608212.jpg",
-   "date": null,
-   "pubdate": "2026-12-07T00:20:08.987709+00:00"
-  },
-  {
-   "title": "En Ukraine, le front \"stabilisé\", pas de raisons de faire de \"concessions\" à la Russie, selon le chef de l'armée 6 décembre",
+   "title": "En Ukraine, le front \"stabilisé\", pas de raisons de faire de \"concessions\" à la Russie, selon le chef de l'armée L'offensive russe dans l'est de l'Ukraine connaît un sérieux ralentissement depuis plusieurs mois et les forces de Kiev sont même parvenues à reprendre du terrain dans certains secteurs. 6 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-front-stabilise-pas-de-raisons-de-faire-de-concessions-a-la-russie-selon-le-chef-de-l-armee_8317440.html",
    "summary": "En Ukraine, le front \"stabilisé\", pas de raisons de faire de \"concessions\" à la Russie, selon le chef de l'armée",
    "image": "https://www.franceinfo.fr/pictures/3ZSkcXyWNt-STTDMAEyurzQob08/0x410:7872x4838/432x243/filters:format(jpg)/2026/12/06/6b15ae91de095253687789.jpg",
@@ -73,7 +137,7 @@
    "pubdate": "2026-12-07T00:20:08.987709+00:00"
   },
   {
-   "title": "La Méditerranée, nouveau front pour la guerre en Ukraine ? 6 décembre 2:53 audio 2 minutes 53",
+   "title": "La Méditerranée, nouveau front pour la guerre en Ukraine ? Une corvette russe coulée dans le port de Benghazi, des avions de transport détruits dans le désert, un méthanier endommagé... À des milliers de kilomètres de la mer Noire, la Méditerranée est-elle devenue le nouveau théâtre de la guerre entre l’Ukraine et la Russie ? 6 décembre 2:53 audio 2 minutes 53",
    "link": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/la-mediterranee-nouveau-front-pour-la-guerre-en-ukraine_8272832.html",
    "summary": "La Méditerranée, nouveau front pour la guerre en Ukraine ?",
    "image": "https://www.franceinfo.fr/pictures/nHJZqMLPk3KDIrPJ0WQCyhLaiI8/0x53:1200x728/432x243/filters:format(jpg)/2026/12/05/6b142f9e6dc68117759903.jpg",
@@ -81,7 +145,7 @@
    "pubdate": "2026-12-06T17:57:59.520836+00:00"
   },
   {
-   "title": "Volodymyr Zelensky annonce être au Royaume-Uni pour \"renforcer la coopération\" avec Londres 6 décembre",
+   "title": "Volodymyr Zelensky annonce être au Royaume-Uni pour \"renforcer la coopération\" avec Londres Sa visite intervient alors que l'Ukraine fait face à un manque criant de moyens de défense antiaérienne pour faire face aux frappes russes quotidiennes. 6 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-annonce-etre-au-royaume-uni-pour-renforcer-la-cooperation-avec-londres_8317251.html",
    "summary": "Volodymyr Zelensky annonce être au Royaume-Uni pour \"renforcer la coopération\" avec Londres",
    "image": "https://www.franceinfo.fr/pictures/2HNf_5fGAaRJ_PiQfchV4ektJ_U/0x392:7521x4623/432x243/filters:format(jpg)/2026/12/06/6b1583362c99e251893324.jpg",
@@ -97,22 +161,6 @@
    "pubdate": "2026-12-06T17:57:59.520836+00:00"
   },
   {
-   "title": "Jean-Noël Barrot durcit le ton face à Moscou 6 décembre 1:00 vidéo 1 minute",
-   "link": "https://www.franceinfo.fr/monde/russie/jean-noel-barrot-durcit-le-ton-face-a-moscou_8316849.html",
-   "summary": "Jean-Noël Barrot durcit le ton face à Moscou",
-   "image": "https://www.franceinfo.fr/pictures/Ik5yr6onih1R2XjRClVgz-6AuNw/72x0:1183x625/432x243/filters:format(jpg)/2026/12/06/6b150e298fcdd802205071.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T07:43:55.155784+00:00"
-  },
-  {
-   "title": "Soutien à l'Ukraine, union des droites, politique migratoire... Marine Le Pen chez Giorgia Meloni, pour tenter de minimiser leurs divergences 6 décembre",
-   "link": "https://www.franceinfo.fr/politique/front-national/soutien-a-l-ukraine-union-des-droites-politique-migratoire-marine-le-pen-chez-giorgia-meloni-pour-tenter-de-minimiser-leurs-divergences_8316525.html",
-   "summary": "Soutien à l'Ukraine, union des droites, politique migratoire... Marine Le Pen chez Giorgia Meloni, pour tenter de minimiser leurs divergences",
-   "image": "https://www.franceinfo.fr/pictures/G0NGXTvzmp_jWrH_638opy5Hl30/0x208:4582x2785/432x243/filters:format(jpg)/2026/12/05/6b146f905be14318535585.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T07:43:55.155784+00:00"
-  },
-  {
    "title": "Vos questions sur l'effort de guerre de la France 6 contenus",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vos-questions-sur-l-effort-de-guerre-de-la-france/",
    "summary": "Vos questions sur l'effort de guerre de la France",
@@ -121,12 +169,12 @@
    "pubdate": "2026-12-06T07:43:55.155784+00:00"
   },
   {
-   "title": "Une frappe russe près d'un sapin de Noël 5 décembre 1:36 vidéo 1 minute 36",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-russe-pres-d-un-sapin-de-noel_8316579.html",
-   "summary": "Une frappe russe près d'un sapin de Noël",
-   "image": "https://www.franceinfo.fr/pictures/dXoWN9lPTJIbyihYHK0uK8X71h8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/05/6b148136cd10b897653133.jpg",
+   "title": "Soutien à l'Ukraine, union des droites, politique migratoire... Marine Le Pen chez Giorgia Meloni, pour tenter de minimiser leurs divergences La candidate RN à la présidentielle se rend à Rome dimanche, pour un déjeuner et la fête du parti Fratelli d'Italia. 6 décembre",
+   "link": "https://www.franceinfo.fr/politique/front-national/soutien-a-l-ukraine-union-des-droites-politique-migratoire-marine-le-pen-chez-giorgia-meloni-pour-tenter-de-minimiser-leurs-divergences_8316525.html",
+   "summary": "Soutien à l'Ukraine, union des droites, politique migratoire... Marine Le Pen chez Giorgia Meloni, pour tenter de minimiser leurs divergences",
+   "image": "https://www.franceinfo.fr/pictures/G0NGXTvzmp_jWrH_638opy5Hl30/0x208:4582x2785/432x243/filters:format(jpg)/2026/12/05/6b146f905be14318535585.jpg",
    "date": null,
-   "pubdate": "2026-12-06T00:11:48.716890+00:00"
+   "pubdate": "2026-12-06T07:43:55.155784+00:00"
   },
   {
    "title": "Des frappes russes font au moins huit morts en Ukraine Le président ukrainien Volodymyr Zelensky a évoqué des frappes effectuées à l'aide de drones et de missiles qui ont visé plusieurs régions d'Ukraine. 5 décembre",
@@ -167,54 +215,6 @@
    "image": "https://www.franceinfo.fr/pictures/HfRmaNNZ8MneLHTUC3blVomyKSs/0x428:8192x5036/432x243/filters:format(jpg)/2026/12/02/6b104701984a3328527005.jpg",
    "date": null,
    "pubdate": "2026-12-05T07:57:39.620299+00:00"
-  },
-  {
-   "title": "Les événements climatiques de l'été 2026 ont coûté près de 112 milliards d'euros à l'économie européenne Ce sont les estimations publiées dans la revue \"Nature\". Ce coût pourrait s'élever à plus de 304 milliards d'euros par an d'ici 2030, en raison de la baisse de l'activité économique et de l'inflation sur les prix à la consommation. 5 décembre",
-   "link": "https://www.franceinfo.fr/environnement/crise-climatique/les-evenements-climatiques-de-l-ete-2026-ont-coute-pres-de-112-milliards-d-euros-a-l-economie-europeenne_8315349.html",
-   "summary": "Les événements climatiques de l'été 2026 ont coûté près de 112 milliards d'euros à l'économie européenne",
-   "image": "https://www.franceinfo.fr/pictures/R9UGnioHLKnvFNKEljEvJxX8g1E/0x247:4752x2920/432x243/filters:format(jpg)/2026/09/03/6a99631f325ea885858558.jpg",
-   "date": null,
-   "pubdate": "2026-12-05T07:57:39.620299+00:00"
-  },
-  {
-   "title": "\"Il est temps que les Européens participent\" aux pourparlers sur l'Ukraine, déclare l'ambassadeur français convoqué par Moscou Le diplomate français a été convoqué après la diffusion d'un prétendu échange entre le président français Emmanuel Macron et le Premier ministre britannique, Andy Burnham, qualifié de \"faux\" par Paris et Londres. 4 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/il-est-temps-que-les-europeens-participent-aux-pourparlers-sur-l-ukraine-declare-l-ambassadeur-francais-convoque-par-moscou_8315307.html",
-   "summary": "\"Il est temps que les Européens participent\" aux pourparlers sur l'Ukraine, déclare l'ambassadeur français convoqué par Moscou",
-   "image": "https://www.franceinfo.fr/pictures/oOr7PrfkMxUT1HTE305uTtlux5I/0x0:1200x675/432x243/filters:format(jpg)/2026/12/04/6b130c28d8910276156896.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T22:33:30.144157+00:00"
-  },
-  {
-   "title": "On a retracé l'itinéraire de la fausse conversation entre Emmanuel Macron et le Premier ministre britannique La diffusion d'une fausse conversation téléphonique entre Emmanuel Macron et le Premier ministre britannique Andy Burnham provoque de vives tensions diplomatiques entre Paris, Londres et Moscou. Selon les informations de franceinfo, il s'agit bien d'une opération d'ingérence numérique étrangère, probablement menée par des opérateurs russes. 4 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/on-a-retrace-l-itineraire-de-la-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8314863.html",
-   "summary": "On a retracé l'itinéraire de la fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
-   "image": "https://www.franceinfo.fr/pictures/JhiqJwKTNf7ftdIpuauRcwzM2E4/0x0:1200x675/432x243/filters:format(jpg)/2026/12/04/6b12e11128da5177645284.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T22:33:30.144157+00:00"
-  },
-  {
-   "title": "\"J'espère que tu vas bien\" : les utilisateurs de Spotify recherchent leurs \"jumeaux musicaux\" ukrainiens et s'inquiètent pour leur sécurité Le \"Wrapped 2026\" de la plateforme de streaming musical Spotify propose une nouvelle fonctionnalité, celle de découvrir son \"jumeau musical\". Dans cet article, le média public ukrainien Suspilne raconte comment Spotify a, par inadvertance, mis en relation des utilisateurs étrangers avec des auditeurs ukrainiens se trouvant dans des zones de conflit, suscitant des inquiétudes quant à leur sécurité alors que Kiev, Kharkiv et Dnipro subissent des bombardements russes. 4 décembre",
-   "link": "https://www.franceinfo.fr/culture/musique/j-espere-que-tu-vas-bien-les-utilisateurs-de-spotify-recherchent-leurs-jumeaux-musicaux-ukrainiens-et-s-inquietent-pour-leur-securite_8314875.html",
-   "summary": "\"J'espère que tu vas bien\" : les utilisateurs de Spotify recherchent leurs \"jumeaux musicaux\" ukrainiens et s'inquiètent pour leur sécurité",
-   "image": "https://www.franceinfo.fr/pictures/wh99QzI4JtkEmP_7cxwp9JwBodI/0x94:1799x1105/432x243/filters:format(jpg)/2026/12/04/6b12d330ce2fa647705440.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T22:33:30.144157+00:00"
-  },
-  {
-   "title": "Les Européens vont renforcer les sanctions contre la \"flotte fantôme\" russe Grâce à des navires étrangers, Moscou réussit à contourner les embargos occidentaux sur l'achat de son pétrole. Et finance ainsi l'effort de guerre en Ukraine. 4 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-europeens-vont-renforcer-les-sanctions-contre-la-flotte-fantome-russe_8314713.html",
-   "summary": "Les Européens vont renforcer les sanctions contre la \"flotte fantôme\" russe",
-   "image": "https://www.franceinfo.fr/pictures/46cC_XVNFcfZsHWfxF14I2omCxU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/04/6b12d616909f9412474718.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T22:33:30.144157+00:00"
-  },
-  {
-   "title": "Ce que l'on sait de l'incendie qui a fait cinq morts sur un site nucléaire en Russie Volodymyr Zelensky affirme que l'armée ukrainienne a visé \"d'importantes installations dans la région de Nijni Novgorod\" au cours de la nuit, sans nommer le site touché par une explosion. 4 décembre",
-   "link": "https://www.franceinfo.fr/monde/russie/ce-que-l-on-sait-de-l-incendie-qui-a-fait-cinq-morts-sur-un-site-nucleaire-en-russie_8313993.html",
-   "summary": "Ce que l'on sait de l'incendie qui a fait cinq morts sur un site nucléaire en Russie",
-   "image": "https://www.franceinfo.fr/pictures/p7NBqRGNSSc9KZHbD05Bt_Y8qwk/0x0:5555x3124/432x243/filters:format(jpg)/2026/12/04/6b129a487d3ec841994158.jpg",
-   "date": null,
-   "pubdate": "2026-12-04T14:58:30.998626+00:00"
   },
   {
    "title": ": Témoignages \"J'ai vraiment cru que j'allais y rester\" : le récit de soldats ukrainiens qui ont survécu à l'enfer de la guerre souterraine : Témoignages 4:53 audio 4 minutes 53",

@@ -1,117 +1,175 @@
 {
- "etag": "\"1d981ab4288dd7aa2a2ab4af62cb9d03-gzip\"",
+ "etag": "\"d14cb0b8b2bce5fc60342ec0d2eb3400-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/societe/nos-jours-heureux/": "2026-12-02T02:51:53.641921+00:00",
   "https://www.franceinfo.fr/societe/euthanasie/comprendre-les-debats-sur-la-fin-de-vie/": "2026-12-02T02:51:53.641921+00:00",
   "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/travail-et-handicap/infographie-plus-diplomes-mieux-payes-mais-plombes-par-l-immobilier-decouvrez-comment-la-vie-des-trentenaires-a-change-en-30-ans_8288429.html": "2026-12-03T02:32:39.217486+00:00",
   "https://www.franceinfo.fr/societe/pma/il-n-assure-pas-une-grossesse-mais-evite-des-souffrances-des-femmes-racontent-leur-combat-pour-autoriser-le-dpi-a-ce-test-genetique-d-embryons_8284544.html": "2026-12-04T04:28:03.575986+00:00",
-  "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/marine-et-d-atroces-bijoux_8293187.html": "2026-12-05T18:06:36.003686+00:00",
-  "https://www.franceinfo.fr/sports/foot/om/les-supporters-de-l-om-appellent-a-un-rassemblement-contre-le-racisme-avant-le-match-face-a-nice-dimanche_8316333.html": "2026-12-05T18:06:36.003686+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-un-contexte-a-prendre-en-compte-au-salon-de-l-education-a-paris-les-blocus-des-universites-interrogent-les-futurs-etudiants_8293199.html": "2026-12-05T18:06:36.003686+00:00",
-  "https://www.franceinfo.fr/societe/le-canon-francais/reportage-on-a-montre-qu-on-savait-faire-la-fete-en-bretagne-les-opposants-au-canon-francais-ont-manifeste-dans-le-calme-a-vannes_8316375.html": "2026-12-06T00:11:44.698948+00:00",
-  "https://www.franceinfo.fr/societe/telethon/le-telethon-2026-s-est-acheve-avec-83-8-millions-d-euros-de-promesses-de-dons-en-legere-hausse-par-rapport-a-l-annee-derniere_8316816.html": "2026-12-06T07:43:50.831479+00:00",
-  "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html": "2026-12-06T17:57:56.020465+00:00",
-  "https://www.franceinfo.fr/societe/racisme/a-lyon-le-prefet-saisit-la-justice-pour-une-banderole-xenophobe-deployee-par-le-collectif-d-extreme-droite-nemesis_8316921.html": "2026-12-06T17:57:56.020465+00:00",
   "https://www.franceinfo.fr/sports/foot/ligue-1/propos-racistes-au-velodrome-l-om-porte-plainte-la-ligue-de-football-professionnel-va-ouvrir-une-procedure-disciplinaire_8318301.html": "2026-12-07T13:42:32.428016+00:00",
   "https://www.franceinfo.fr/societe/justice/francis-heaulme/mort-de-francis-heaulme-quels-sont-les-11-meurtres-pour-lesquels-le-tueur-en-serie-avait-ete-condamne_8318046.html": "2026-12-07T13:42:32.428016+00:00",
   "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html": "2026-12-07T13:42:32.428016+00:00",
   "https://www.franceinfo.fr/faits-divers/mort-de-francis-heaulme-un-sentiment-de-gachis-pour-la-fille-d-une-victime_8318211.html": "2026-12-07T13:42:32.428016+00:00",
   "https://www.franceinfo.fr/societe/justice/francis-heaulme/interview-mort-de-francis-heaulme-il-etait-incapable-de-se-souvenir-de-ce-qu-il-avait-pu-commettre-detaille-l-un-des-avocats-du-tueur-en-serie_8318205.html": "2026-12-07T13:42:32.428016+00:00",
-  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-je-viens-chercher-un-peu-d-aide-avec-les-cours-perturbes-ces-jeunes-sont-contraints-d-avoir-recours-au-soutien-scolaire_8317812.html": "2026-12-07T13:42:32.428016+00:00",
-  "https://www.franceinfo.fr/replay-radio/l-il-de-constance/netflix-condamne-en-italie-pour-s-etre-moque-de-l-anatomie-du-david_8295323.html": "2026-12-07T13:42:32.428016+00:00",
-  "https://www.franceinfo.fr/replay-jt/france-2/8-heures/mobilisation-des-lyceens-des-annonces-du-premier-ministre-face-a-la-crise_8317980.html": "2026-12-07T13:42:32.428016+00:00",
-  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/mouvement-des-lyceens-francois-xavier-bellamy-vice-president-du-parti-lr-demande-une-sanction-concrete-contre-la-petite-minorite-qui-bloque_8317917.html": "2026-12-07T13:42:32.428016+00:00",
-  "https://www.franceinfo.fr/faits-divers/le-tueur-en-serie-francis-heaulme-condamne-pour-11-homicides-est-mort-a-l-age-de-67-ans_8317869.html": "2026-12-07T13:42:32.428016+00:00",
   "https://www.franceinfo.fr/societe/education/blocage-des-lycees/ai-je-sacrifie-mes-enfants-en-les-mettant-dans-le-public-dans-les-lycees-bloques-le-grand-desarroi-des-parents-d-eleves_8312322.html": "2026-12-07T13:42:32.428016+00:00",
-  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/places-supplementaires-emplois-du-temps-le-gouvernement-devoile-de-nouvelles-mesures-pour-sortir-de-la-crise-lyceenne_8317755.html": "2026-12-07T13:42:32.428016+00:00",
-  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-syndicat-etudiant-la-fage-espere-une-reponse-concrete-avant-les-annonces-du-gouvernement_8317848.html": "2026-12-07T13:42:32.428016+00:00",
-  "https://www.franceinfo.fr/faits-divers/justice-proces/un-couple-devant-les-assises-de-la-vienne-pour-avoir-battu-a-mort-leur-fils-de-4-ans-en-2023_8317521.html": "2026-12-07T13:42:32.428016+00:00",
-  "https://www.franceinfo.fr/societe/racisme/l-om-et-l-ogc-nice-condamnent-des-propos-racistes-d-un-membre-du-club-nicois_8317641.html": "2026-12-07T13:42:32.428016+00:00",
-  "https://www.franceinfo.fr/economie/pouvoir-achat/logement/info-franceinfo-habiter-pres-d-un-college-public-repute-coute-en-moyenne-12-plus-cher-au-m2_8199326.html": "2026-12-07T13:42:32.428016+00:00",
-  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/avant-les-nouvelles-annonces-de-sebastien-lecornu-qu-ont-obtenu-les-lyceens-depuis-le-debut-de-leur-mobilisation_8316315.html": "2026-12-07T13:42:32.428016+00:00"
+  "https://www.franceinfo.fr/faits-divers/elle-avait-les-memes-vetements-la-meme-corpulence-comment-une-detenue-belge-a-t-elle-pu-s-evader-en-se-faisant-passer-pour-sa-fille_8319021.html": "2026-12-08T04:27:24.284574+00:00",
+  "https://www.franceinfo.fr/societe/education/l-universite-de-lille-en-grave-deficit-budgetaire-les-syndicats-appellent-a-la-greve-jeudi_8318943.html": "2026-12-08T04:27:24.284574+00:00",
+  "https://www.franceinfo.fr/faits-divers/une-mere-s-evade-de-prison-en-se-faisant-passer-pour-sa-fille_8318961.html": "2026-12-08T04:27:24.284574+00:00",
+  "https://www.franceinfo.fr/societe/justice/francis-heaulme/le-tueur-en-serie-francis-heaulme-est-decede-a-l-age-de-67-ans_8318940.html": "2026-12-08T04:27:24.284574+00:00",
+  "https://www.franceinfo.fr/societe/racisme/l-om-porte-plainte-apres-des-propos-racistes-tenus-par-deux-hommes-avant-le-match-marseille-nice_8318931.html": "2026-12-08T04:27:24.284574+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/sebastien-lecornu-annonce-une-serie-de-mesures-pour-repondre-a-la-mobilisation-dans-les-lycees-et-les-universites_8318916.html": "2026-12-08T04:27:24.284574+00:00",
+  "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/etudiants-et-budget-sebastien-lecornu-va-t-il-eteindre-les-crises-les-informes-du-lundi-7-decembre-2026_8296575.html": "2026-12-07T11:00:00+00:00",
+  "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/etudiants-et-budget-sebastien-lecornu-va-t-il-eteindre-les-crises-les-informes-du-lundi-7-decembre-2026_8295350.html": "2026-12-07T11:00:00+00:00",
+  "https://www.franceinfo.fr/societe/harcelement-sexuel/le-professeur-de-philosophie-accuse-d-agressions-sexuelles-sur-trois-etudiantes-en-dordogne-condamne-a-neuf-mois-de-prison-avec-sursis_8318844.html": "2026-12-08T04:27:24.284574+00:00",
+  "https://www.franceinfo.fr/l-actu-pour-les-jeunes/les-syndicats-lyceens-reagissent-apres-les-annonces-du-gouvernement_8318808.html": "2026-12-08T04:27:24.284574+00:00",
+  "https://www.franceinfo.fr/economie/la-redistribution-a-evite-a-4-millions-de-personnes-de-vivre-dans-la-pauvrete-en-2024-en-france-hexagonale_8318736.html": "2026-12-08T04:27:24.284574+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/places-dans-l-enseignement-superieur-revalorisation-des-bourses-emplois-du-temps-alleges-ce-qu-il-faut-retenir-de-la-nouvelle-reponse-du-gouvernement-aux-revendications-des-lyceens_8318031.html": "2026-12-08T04:27:24.284574+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/la-peep-association-de-parents-d-eleves-estime-que-les-annonces-du-gouvernement-vont-dans-le-bon-sens_8318574.html": "2026-12-08T04:27:24.284574+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/des-annonces-encourageantes-mais-insuffisantes-juge-l-union-etudiante-apres-la-conference-de-presse-de-sebastien-lecornu_8318550.html": "2026-12-08T04:27:24.284574+00:00",
+  "https://www.franceinfo.fr/societe/justice/francis-heaulme/la-justice-n-a-pas-fait-son-travail-apres-la-mort-de-francis-heaulme-le-meurtre-de-jean-joseph-clement-restera-sans-reponse-penale_8318430.html": "2026-12-08T04:27:24.284574+00:00",
+  "https://www.franceinfo.fr/faits-divers/le-regard-glacant-fixe-vide-un-photographe-raconte-sa-rencontre-avec-francis-heaulme_8318394.html": "2026-12-08T04:27:24.284574+00:00",
+  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/l-universite-de-brest-dans-le-finistere-victime-d-une-cyberattaque-les-donnees-de-plus-de-30-000-etudiants-et-personnels-divulguees_8318493.html": "2026-12-08T04:27:24.284574+00:00",
+  "https://www.franceinfo.fr/monde/europe/belgique/une-detenue-s-evade-d-une-prison-belge-en-se-faisant-passer-pour-sa-fille_8318412.html": "2026-12-08T04:27:24.284574+00:00",
+  "https://www.franceinfo.fr/faits-divers/mort-de-francis-heaulme-qu-est-ce-que-le-syndrome-de-klinefelter-dont-etait-atteint-le-tueur-en-serie_8318022.html": "2026-12-08T04:27:24.284574+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Propos racistes au Vélodrome : l'OM porte plainte, la Ligue de football professionnel va ouvrir une procédure disciplinaire Deux membres de la délégation de l'OGC Nice, présents au stade Vélodrome dimanche soir, ont tenus des \"propos à caractère manifestement raciste\" dans une vidéo qui circule sur les réseaux sociaux. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/sports/foot/ligue-1/propos-racistes-au-velodrome-l-om-porte-plainte-la-ligue-de-football-professionnel-va-ouvrir-une-procedure-disciplinaire_8318301.html",
-   "summary": "Propos racistes au Vélodrome : l'OM porte plainte, la Ligue de football professionnel va ouvrir une procédure disciplinaire",
-   "image": "https://www.franceinfo.fr/pictures/Dx5rIsvJWCnSCVobga1Cy3RbrUc/0x0:5537x3807/432x297/filters:format(jpg)/2026/12/07/6b16a33c441a1128585394.jpg",
+   "title": "\"Elle avait les mêmes vêtements, la même corpulence\" : comment une détenue belge a-t-elle pu s'évader en se faisant passer pour sa fille ? Une adolescente de 15 ans est venue rendre visite à sa mère en prison en Belgique. Mais c’est finalement la mère qui est ressortie à sa place. Jessica Lancini s’est évadée dimanche 6 décembre de la prison de Haren, à Bruxelles. Condamnée à 30 ans de réclusion pour l’assassinat de son ex-mari, elle est toujours recherchée lundi soir. 7 décembre 1:56 vidéo 1 minute 56",
+   "link": "https://www.franceinfo.fr/faits-divers/elle-avait-les-memes-vetements-la-meme-corpulence-comment-une-detenue-belge-a-t-elle-pu-s-evader-en-se-faisant-passer-pour-sa-fille_8319021.html",
+   "summary": "\"Elle avait les mêmes vêtements, la même corpulence\" : comment une détenue belge a-t-elle pu s'évader en se faisant passer pour sa fille ?",
+   "image": "https://www.franceinfo.fr/pictures/GeSzt0OIOjRXu6Uuvnoiba8Ugsc/0x111:809x667/432x297/filters:format(jpg)/2026/12/07/6b172de775d90915352829.jpg",
    "date": null,
-   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+   "pubdate": "2026-12-08T04:27:24.284574+00:00"
   },
   {
-   "title": "Mort de Francis Heaulme : quels sont les 11 meurtres pour lesquels le tueur en série avait été condamné ? Aujourd'hui",
-   "link": "https://www.franceinfo.fr/societe/justice/francis-heaulme/mort-de-francis-heaulme-quels-sont-les-11-meurtres-pour-lesquels-le-tueur-en-serie-avait-ete-condamne_8318046.html",
-   "summary": "Mort de Francis Heaulme : quels sont les 11 meurtres pour lesquels le tueur en série avait été condamné ?",
-   "image": "https://www.franceinfo.fr/pictures/av5ZFFESzQmOWaNdzUUgtro-CRw/0x0:4300x2418/432x243/filters:format(jpg)/2026/12/07/6b168841a790e466048218.jpg",
+   "title": "L'université de Lille en grave déficit budgétaire, les syndicats appellent à la grève jeudi 7 décembre",
+   "link": "https://www.franceinfo.fr/societe/education/l-universite-de-lille-en-grave-deficit-budgetaire-les-syndicats-appellent-a-la-greve-jeudi_8318943.html",
+   "summary": "L'université de Lille en grave déficit budgétaire, les syndicats appellent à la grève jeudi",
+   "image": "https://www.franceinfo.fr/pictures/D4mkc-5qazPCqzy5L-73qvA65N4/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/07/6b171db182b8b728587107.jpg",
    "date": null,
-   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+   "pubdate": "2026-12-08T04:27:24.284574+00:00"
   },
   {
-   "title": "• Direct Mobilisation de la jeunesse : Sébastien Lecornu présente de nouvelles mesures pour les lycéens et les étudiants Aujourd'hui • Direct",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html",
-   "summary": "Mobilisation de la jeunesse : Sébastien Lecornu présente de nouvelles mesures pour les lycéens et les étudiants",
-   "image": "https://www.franceinfo.fr/pictures/_5gXRRTC0zYUUYLnUDR1K70ucNc/0x0:1200x675/432x243/filters:format(jpg)/2026/12/07/6b169681556c8068590116.jpg",
+   "title": "Une mère s'évade de prison en se faisant passer pour sa fille 7 décembre 1:59 vidéo 1 minute 59",
+   "link": "https://www.franceinfo.fr/faits-divers/une-mere-s-evade-de-prison-en-se-faisant-passer-pour-sa-fille_8318961.html",
+   "summary": "Une mère s'évade de prison en se faisant passer pour sa fille",
+   "image": "https://www.franceinfo.fr/pictures/eHZWrgUNINNSHX_u6C3FAaPk3Gw/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/07/6b171cc60dd3d417397355.jpg",
    "date": null,
-   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+   "pubdate": "2026-12-08T04:27:24.284574+00:00"
   },
   {
-   "title": "Mort de Francis Heaulme : \"Un sentiment de gâchis\", pour la fille de Jean-Joseph Clément, agriculteur tué en 1989 dans le Vaucluse Aujourd'hui",
-   "link": "https://www.franceinfo.fr/faits-divers/mort-de-francis-heaulme-un-sentiment-de-gachis-pour-la-fille-d-une-victime_8318211.html",
-   "summary": "Mort de Francis Heaulme : \"Un sentiment de gâchis\", pour la fille de Jean-Joseph Clément, agriculteur tué en 1989 dans le Vaucluse",
-   "image": "https://www.franceinfo.fr/pictures/9g9SKNHWkNcFWfBOpp0zkJm6DMk/0x24:2048x1176/432x243/filters:format(jpg)/2026/12/07/6b16944078751916531287.jpg",
+   "title": "Le tueur en série Francis Heaulme est décédé à l'âge de 67 ans 7 décembre 1:58 vidéo 1 minute 58",
+   "link": "https://www.franceinfo.fr/societe/justice/francis-heaulme/le-tueur-en-serie-francis-heaulme-est-decede-a-l-age-de-67-ans_8318940.html",
+   "summary": "Le tueur en série Francis Heaulme est décédé à l'âge de 67 ans",
+   "image": "https://www.franceinfo.fr/pictures/9cRR42PLhQVQYra6KkkmfJ7Xcmo/14x0:1426x794/432x243/filters:format(jpg)/2026/12/07/6b171b36ea30d821266592.jpg",
    "date": null,
-   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+   "pubdate": "2026-12-08T04:27:24.284574+00:00"
   },
   {
-   "title": ": Interview Mort de Francis Heaulme : \"Il était incapable de se souvenir de ce qu'il avait pu commettre\", détaille l'un des avocats du tueur en série Aujourd'hui : Interview",
-   "link": "https://www.franceinfo.fr/societe/justice/francis-heaulme/interview-mort-de-francis-heaulme-il-etait-incapable-de-se-souvenir-de-ce-qu-il-avait-pu-commettre-detaille-l-un-des-avocats-du-tueur-en-serie_8318205.html",
-   "summary": "Mort de Francis Heaulme : \"Il était incapable de se souvenir de ce qu'il avait pu commettre\", détaille l'un des avocats du tueur en série",
-   "image": "https://www.franceinfo.fr/pictures/yLeERIHTrpkPG8eBFWNFh8uy8Sc/432x243/filters:format(jpg)/2026/12/07/6b168db3349dc175381078.jpg",
+   "title": "L'OM porte plainte après des propos racistes tenus par deux hommes avant le match Marseille-Nice 7 décembre 1:47 vidéo 1 minute 47",
+   "link": "https://www.franceinfo.fr/societe/racisme/l-om-porte-plainte-apres-des-propos-racistes-tenus-par-deux-hommes-avant-le-match-marseille-nice_8318931.html",
+   "summary": "L'OM porte plainte après des propos racistes tenus par deux hommes avant le match Marseille-Nice",
+   "image": "https://www.franceinfo.fr/pictures/HXCN6v3ZzzcOEjcYBMgSqkNtzME/0x22:947x554/432x243/filters:format(jpg)/2026/12/07/6b17187a5e81a760285402.jpg",
    "date": null,
-   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+   "pubdate": "2026-12-08T04:27:24.284574+00:00"
   },
   {
-   "title": ": Reportage \"Je viens chercher un peu d'aide\" : les ateliers de soutien scolaire plébiscités par les lycéens dont les établissements sont perturbés Aujourd'hui : Reportage",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-je-viens-chercher-un-peu-d-aide-avec-les-cours-perturbes-ces-jeunes-sont-contraints-d-avoir-recours-au-soutien-scolaire_8317812.html",
-   "summary": "\"Je viens chercher un peu d'aide\" : les ateliers de soutien scolaire plébiscités par les lycéens dont les établissements sont perturbés",
-   "image": "https://www.franceinfo.fr/pictures/2praApB7p0d04eqPazIaLNsgkvo/0x110:2121x1303/432x243/filters:format(jpg)/2026/12/07/6b16598765076786668767.jpg",
+   "title": "Sébastien Lecornu annonce une série de mesures pour répondre à la mobilisation dans les lycées et les universités 7 décembre 1:42 vidéo 1 minute 42",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/sebastien-lecornu-annonce-une-serie-de-mesures-pour-repondre-a-la-mobilisation-dans-les-lycees-et-les-universites_8318916.html",
+   "summary": "Sébastien Lecornu annonce une série de mesures pour répondre à la mobilisation dans les lycées et les universités",
+   "image": "https://www.franceinfo.fr/pictures/i0afXiE2Qr4TnOON9mxPsH8xjB8/0x38:1046x627/432x243/filters:format(jpg)/2026/12/07/6b171417cf94f415787618.jpg",
    "date": null,
-   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+   "pubdate": "2026-12-08T04:27:24.284574+00:00"
   },
   {
-   "title": "Netflix condamné en Italie pour s'être moqué de l'anatomie du David Aujourd'hui 2:56 audio 2 minutes 56",
-   "link": "https://www.franceinfo.fr/replay-radio/l-il-de-constance/netflix-condamne-en-italie-pour-s-etre-moque-de-l-anatomie-du-david_8295323.html",
-   "summary": "Netflix condamné en Italie pour s'être moqué de l'anatomie du David",
-   "image": "https://www.franceinfo.fr/pictures/X6CGXXLFVsCwUqEclYCXMDsIGak/0x0:4000x2250/432x243/filters:format(jpg)/2022/05/27/phpO41Dgn.jpg",
+   "title": "Le professeur de philosophie accusé d'agressions sexuelles sur trois étudiantes en Dordogne condamné à neuf mois de prison avec sursis 7 décembre",
+   "link": "https://www.franceinfo.fr/societe/harcelement-sexuel/le-professeur-de-philosophie-accuse-d-agressions-sexuelles-sur-trois-etudiantes-en-dordogne-condamne-a-neuf-mois-de-prison-avec-sursis_8318844.html",
+   "summary": "Le professeur de philosophie accusé d'agressions sexuelles sur trois étudiantes en Dordogne condamné à neuf mois de prison avec sursis",
+   "image": "https://www.franceinfo.fr/pictures/Ar2c7fY0S6Cj-6TWej8xhnvO6cM/0x87:1024x663/432x243/filters:format(jpg)/2026/12/07/6b1703296fc89304171864.jpg",
    "date": null,
-   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+   "pubdate": "2026-12-08T04:27:24.284574+00:00"
   },
   {
-   "title": "Mobilisation des lycéens : des annonces du Premier ministre face à la crise ? Aujourd'hui 1:14 vidéo 1 minute 14",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/mobilisation-des-lyceens-des-annonces-du-premier-ministre-face-a-la-crise_8317980.html",
-   "summary": "Mobilisation des lycéens : des annonces du Premier ministre face à la crise ?",
-   "image": "https://www.franceinfo.fr/pictures/Qzqe6smkBE6O-AvNsDIDp22fD8o/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/07/6b1673a3edcbf477605452.jpg",
+   "title": "Les syndicats lycéens réagissent après les annonces du gouvernement 7 décembre 1:03 vidéo 1 minute 3",
+   "link": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/les-syndicats-lyceens-reagissent-apres-les-annonces-du-gouvernement_8318808.html",
+   "summary": "Les syndicats lycéens réagissent après les annonces du gouvernement",
+   "image": "https://www.franceinfo.fr/pictures/1qRSX8bzkyfx4isuss_UtOAw-30/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/07/6b16f4fe6cee0819206940.png",
    "date": null,
-   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+   "pubdate": "2026-12-08T04:27:24.284574+00:00"
   },
   {
-   "title": "Mouvement des lycéens : François-Xavier Bellamy, vice-président du parti LR, demande une \"sanction concrète\" contre \"la petite minorité qui bloque\" Aujourd'hui 8:10 vidéo 8 minutes 10",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/mouvement-des-lyceens-francois-xavier-bellamy-vice-president-du-parti-lr-demande-une-sanction-concrete-contre-la-petite-minorite-qui-bloque_8317917.html",
-   "summary": "Mouvement des lycéens : François-Xavier Bellamy, vice-président du parti LR, demande une \"sanction concrète\" contre \"la petite minorité qui bloque\"",
-   "image": "https://www.franceinfo.fr/pictures/sF_Za2_6SRDbE4BDzCp2a7auXLc/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/07/6b166b8261042713703816.jpg",
+   "title": "La redistribution des richesses par les aides sociales et la fiscalité a évité à 4 millions de personnes d'être sous le seuil de pauvreté en 2024 Selon une étude de la Direction de la recherche, des études, de l'évaluation et des statistiques (Drees) à paraître mardi, le taux de pauvreté en France hexagonale n'aurait pas atteint 15,4% de la population, mais 21,7% sans ces mesures. 7 décembre",
+   "link": "https://www.franceinfo.fr/economie/la-redistribution-a-evite-a-4-millions-de-personnes-de-vivre-dans-la-pauvrete-en-2024-en-france-hexagonale_8318736.html",
+   "summary": "La redistribution des richesses par les aides sociales et la fiscalité a évité à 4 millions de personnes d'être sous le seuil de pauvreté en 2024",
+   "image": "https://www.franceinfo.fr/pictures/8uof2qfCWTWbJj1OtyOX2o2DsoU/0x590:3421x2515/432x243/filters:format(jpg)/2026/12/07/6b16edcf01af3722889134.jpg",
    "date": null,
-   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+   "pubdate": "2026-12-08T04:27:24.284574+00:00"
   },
   {
-   "title": "Le tueur en série Francis Heaulme, condamné pour 11 homicides, est mort à l'âge de 67 ans Aujourd'hui",
-   "link": "https://www.franceinfo.fr/faits-divers/le-tueur-en-serie-francis-heaulme-condamne-pour-11-homicides-est-mort-a-l-age-de-67-ans_8317869.html",
-   "summary": "Le tueur en série Francis Heaulme, condamné pour 11 homicides, est mort à l'âge de 67 ans",
-   "image": "https://www.franceinfo.fr/pictures/q-jgr9ZdWEdtNGwMYC-njB1tlfs/0x329:2048x1481/432x243/filters:format(jpg)/2026/12/07/6b16667a15e3e564788227.jpg",
+   "title": "Places dans l'enseignement supérieur, revalorisation des bourses, emplois du temps allégés… Ce qu'il faut retenir de la nouvelle réponse du gouvernement aux revendications des lycéens Parmi les mesures annoncées, le gouvernement a notamment mis en avant la création de 60 000 places dans l'enseignement supérieur à la rentrée 2028. 7 décembre",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/places-dans-l-enseignement-superieur-revalorisation-des-bourses-emplois-du-temps-alleges-ce-qu-il-faut-retenir-de-la-nouvelle-reponse-du-gouvernement-aux-revendications-des-lyceens_8318031.html",
+   "summary": "Places dans l'enseignement supérieur, revalorisation des bourses, emplois du temps allégés… Ce qu'il faut retenir de la nouvelle réponse du gouvernement aux revendications des lycéens",
+   "image": "https://www.franceinfo.fr/pictures/P_1qR4uo-2_ve0Am-718pR-ouPg/0x0:1200x675/432x243/filters:format(jpg)/2026/12/07/6b16dcc3a3bf8210445985.jpg",
    "date": null,
-   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+   "pubdate": "2026-12-08T04:27:24.284574+00:00"
+  },
+  {
+   "title": "La Peep, association de parents d'élèves, estime que les annonces du gouvernement vont \"dans le bon sens\" \"Les promesses qui sont faites sont des promesses qui excèdent de beaucoup l'espérance de vie du gouvernement\", nuance Emmanuel Garot, président de la fédération des parents d'élèves de l'enseignement public, lundi sur franceinfo. Le Premier ministre a fait des annonces un peu plus tôt sur les lycéens et les étudiants. 7 décembre",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/la-peep-association-de-parents-d-eleves-estime-que-les-annonces-du-gouvernement-vont-dans-le-bon-sens_8318574.html",
+   "summary": "La Peep, association de parents d'élèves, estime que les annonces du gouvernement vont \"dans le bon sens\"",
+   "image": "https://www.franceinfo.fr/pictures/51OK8Tq1k-N17jVPInLu6KNXvMY/0x78:1200x753/432x243/filters:format(jpg)/2026/12/07/6b16d9733a7bc216141113.jpg",
+   "date": null,
+   "pubdate": "2026-12-08T04:27:24.284574+00:00"
+  },
+  {
+   "title": "\"Des annonces encourageantes\" mais \"insuffisantes\", juge l'Union étudiante après la conférence de presse de Sébastien Lecornu \"La mobilisation doit continuer à exister\", défend Sabrine Kharbach, porte-parole de l'Union étudiante, lundi sur franceinfo, alors que le syndicat étudiant la Fage appelle de son côté à mettre fin à la mobilisation. 7 décembre",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/des-annonces-encourageantes-mais-insuffisantes-juge-l-union-etudiante-apres-la-conference-de-presse-de-sebastien-lecornu_8318550.html",
+   "summary": "\"Des annonces encourageantes\" mais \"insuffisantes\", juge l'Union étudiante après la conférence de presse de Sébastien Lecornu",
+   "image": "https://www.franceinfo.fr/pictures/Ycr8N5t5FvDGhpqWyrxKDgaT2yI/0x0:1200x675/432x243/filters:format(jpg)/2026/12/07/6b16d482ce940238088941.jpg",
+   "date": null,
+   "pubdate": "2026-12-08T04:27:24.284574+00:00"
+  },
+  {
+   "title": ": Témoignage \"La justice n'a pas fait son travail\" : après la mort de Francis Heaulme, le meurtre de Jean-Joseph Clément restera sans réponse pénale, regrette sa fille Le \"routard du crime\", Francis Heaulme, est mort lundi à 67 ans en détention, avant d'avoir pu comparaître pour un douzième meurtre dont il était accusé, celui de Jean-Joseph Clément, commis en 1989 dans le Vaucluse. 7 décembre : Témoignage",
+   "link": "https://www.franceinfo.fr/societe/justice/francis-heaulme/la-justice-n-a-pas-fait-son-travail-apres-la-mort-de-francis-heaulme-le-meurtre-de-jean-joseph-clement-restera-sans-reponse-penale_8318430.html",
+   "summary": "\"La justice n'a pas fait son travail\" : après la mort de Francis Heaulme, le meurtre de Jean-Joseph Clément restera sans réponse pénale, regrette sa fille",
+   "image": "https://www.franceinfo.fr/pictures/dZbwjWkokvH-F4_WHIcxoc_fQOY/0x250:4800x2950/432x243/filters:format(jpg)/2026/12/07/6b16be73a96f7520383516.jpg",
+   "date": null,
+   "pubdate": "2026-12-08T04:27:24.284574+00:00"
+  },
+  {
+   "title": "\"Le regard glaçant, fixe, vide\" : un photographe raconte sa rencontre avec Francis Heaulme Alexandre Marchi est le seul à avoir pu photographier en studio le tueur en série Francis Heaulme avant un procès à Nancy. Après la mort du criminel, il se remémore cette rencontre inoubliable. 7 décembre",
+   "link": "https://www.franceinfo.fr/faits-divers/le-regard-glacant-fixe-vide-un-photographe-raconte-sa-rencontre-avec-francis-heaulme_8318394.html",
+   "summary": "\"Le regard glaçant, fixe, vide\" : un photographe raconte sa rencontre avec Francis Heaulme",
+   "image": "https://www.franceinfo.fr/pictures/E624c158A44It5MUcTE3Z57mIGI/0x119:2387x1461/432x243/filters:format(jpg)/2026/12/07/6b16c3daad655167987781.jpg",
+   "date": null,
+   "pubdate": "2026-12-08T04:27:24.284574+00:00"
+  },
+  {
+   "title": "L'université de Brest, dans le Finistère, victime d'une cyberattaque, les données de plus de 30 000 étudiants et personnels divulguées \"Aucun mot de passe, numéro de téléphone, renseignement bancaire ou adresse postale n'est compromis\", a précisé l'université, lundi, dans un message envoyé aux étudiants et au personnel. 7 décembre",
+   "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/l-universite-de-brest-dans-le-finistere-victime-d-une-cyberattaque-les-donnees-de-plus-de-30-000-etudiants-et-personnels-divulguees_8318493.html",
+   "summary": "L'université de Brest, dans le Finistère, victime d'une cyberattaque, les données de plus de 30 000 étudiants et personnels divulguées",
+   "image": "https://www.franceinfo.fr/pictures/D7FkCFqUleXIuKamstMpLYKCP04/0x0:1200x675/432x243/filters:format(jpg)/2026/12/07/6b16c9443532a101883391.jpeg",
+   "date": null,
+   "pubdate": "2026-12-08T04:27:24.284574+00:00"
+  },
+  {
+   "title": "Une détenue s'évade d'une prison belge en se faisant passer pour sa fille \"Au moment où on a constaté le changement de personne, c'était trop tard, la porte de sortie était déjà ouverte\", a relaté une porte-parole de l'Administration pénitentiaire. 7 décembre",
+   "link": "https://www.franceinfo.fr/monde/europe/belgique/une-detenue-s-evade-d-une-prison-belge-en-se-faisant-passer-pour-sa-fille_8318412.html",
+   "summary": "Une détenue s'évade d'une prison belge en se faisant passer pour sa fille",
+   "image": "https://www.franceinfo.fr/pictures/EnzWbHNtR-leISlFkEPMfEevQ6U/0x223:4300x2641/432x243/filters:format(jpg)/2026/12/07/6b16b86c57824999581499.jpg",
+   "date": null,
+   "pubdate": "2026-12-08T04:27:24.284574+00:00"
+  },
+  {
+   "title": "Mort de Francis Heaulme : qu'est-ce que le syndrome de Klinefelter dont était atteint le tueur en série ? Francis Heaulme, condamné pour onze homicides commis entre 1984 et 1992, est mort ce lundi en détention à l'âge de 67 ans. Porteur du syndrome de Klinefelter, une anomalie chromosomique, il présentait une morphologie singulière. 7 décembre",
+   "link": "https://www.franceinfo.fr/faits-divers/mort-de-francis-heaulme-qu-est-ce-que-le-syndrome-de-klinefelter-dont-etait-atteint-le-tueur-en-serie_8318022.html",
+   "summary": "Mort de Francis Heaulme : qu'est-ce que le syndrome de Klinefelter dont était atteint le tueur en série ?",
+   "image": "https://www.franceinfo.fr/pictures/khQ-VyJ6q5jQB-ydCoPxNabihmo/0x70:1432x876/432x243/filters:format(jpg)/2017/12/29/phpHBTuq1_1.jpg",
+   "date": null,
+   "pubdate": "2026-12-08T04:27:24.284574+00:00"
   },
   {
    "title": "\"Ai-je sacrifié mes enfants en les mettant dans le public ?\" : dans les lycées bloqués, le grand désarroi des parents d'élèves 7:00 article 7 minutes",
@@ -122,106 +180,66 @@
    "pubdate": "2026-12-07T13:42:32.428016+00:00"
   },
   {
-   "title": "Places supplémentaires, emplois du temps... Quelles \"annonces importantes\" va faire Sébastien Lecornu cet après-midi pour sortir de la crise lycéenne et étudiante ? Après de premières annonces mi-octobre, le Premier ministre détaille lundi son plan pour tenter de mettre un terme aux mobilisations lycéennes. Franceinfo a pu consulter un document de travail. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/places-supplementaires-emplois-du-temps-le-gouvernement-devoile-de-nouvelles-mesures-pour-sortir-de-la-crise-lyceenne_8317755.html",
-   "summary": "Places supplémentaires, emplois du temps... Quelles \"annonces importantes\" va faire Sébastien Lecornu cet après-midi pour sortir de la crise lycéenne et étudiante ?",
-   "image": "https://www.franceinfo.fr/pictures/BUt6P4eCmxbrgVGqTt77EQNpWhs/0x241:4121x2560/432x243/filters:format(jpg)/2026/11/25/6b06fcf2154c8315584596.jpg",
+   "title": "Propos racistes au Vélodrome : l'OM porte plainte, la Ligue de football professionnel va ouvrir une procédure disciplinaire Deux membres de la délégation de l'OGC Nice, présents au stade Vélodrome dimanche soir, ont tenus des \"propos à caractère manifestement raciste\" dans une vidéo qui circule sur les réseaux sociaux. 7 décembre",
+   "link": "https://www.franceinfo.fr/sports/foot/ligue-1/propos-racistes-au-velodrome-l-om-porte-plainte-la-ligue-de-football-professionnel-va-ouvrir-une-procedure-disciplinaire_8318301.html",
+   "summary": "Propos racistes au Vélodrome : l'OM porte plainte, la Ligue de football professionnel va ouvrir une procédure disciplinaire",
+   "image": "https://www.franceinfo.fr/pictures/s91ma49RYTgB5VN2UWoNLKXc7NA/0x594:5711x3807/432x243/filters:format(jpg)/2026/12/07/6b16a33c441a1128585394.jpg",
    "date": null,
    "pubdate": "2026-12-07T13:42:32.428016+00:00"
   },
   {
-   "title": "Le syndicat étudiant la Fage espère \"une réponse concrète\", avant les annonces du gouvernement Le gouvernement envisage la création à l'université d'environ 60 000 nouvelles places au total sur les trois prochaines années, selon un document de travail consulté par France Inter. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-syndicat-etudiant-la-fage-espere-une-reponse-concrete-avant-les-annonces-du-gouvernement_8317848.html",
-   "summary": "Le syndicat étudiant la Fage espère \"une réponse concrète\", avant les annonces du gouvernement",
-   "image": "https://www.franceinfo.fr/pictures/a_bbp0G1fASLqiYdwfTo5I3Vbdk/0x0:8001x4500/432x243/filters:format(jpg)/2026/11/11/6af42c0218382005022065.jpg",
+   "title": "Mort de Francis Heaulme : quels sont les 11 meurtres pour lesquels le tueur en série avait été condamné ? Arrêté en janvier 1992 en Alsace, le \"routard du crime\" est mort lundi, alors qu'il purgeait ses peines de prison. Il avait été reconnu coupable d'une dizaine d'homicides commis entre 1984 et 1992. 7 décembre",
+   "link": "https://www.franceinfo.fr/societe/justice/francis-heaulme/mort-de-francis-heaulme-quels-sont-les-11-meurtres-pour-lesquels-le-tueur-en-serie-avait-ete-condamne_8318046.html",
+   "summary": "Mort de Francis Heaulme : quels sont les 11 meurtres pour lesquels le tueur en série avait été condamné ?",
+   "image": "https://www.franceinfo.fr/pictures/av5ZFFESzQmOWaNdzUUgtro-CRw/0x0:4300x2418/432x243/filters:format(jpg)/2026/12/07/6b168841a790e466048218.jpg",
    "date": null,
    "pubdate": "2026-12-07T13:42:32.428016+00:00"
   },
   {
-   "title": "\"Elle a déversé son mal-être sur lui\" : un couple devant les assises de la Vienne pour avoir battu à mort leur fils de 4 ans en 2023 Au moment de sa mort, en juin 2023, le petit garçon venait de rejoindre sa famille après avoir été placé bébé à l'aide sociale à l'enfance, elle aussi mise en cause dans ce procès. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/faits-divers/justice-proces/un-couple-devant-les-assises-de-la-vienne-pour-avoir-battu-a-mort-leur-fils-de-4-ans-en-2023_8317521.html",
-   "summary": "\"Elle a déversé son mal-être sur lui\" : un couple devant les assises de la Vienne pour avoir battu à mort leur fils de 4 ans en 2023",
-   "image": "https://www.franceinfo.fr/pictures/cREHMfi4bmsnDLSASzsehXUiOjs/0x384:2048x1536/432x243/filters:format(jpg)/2026/12/06/6b15d53244211978098657.jpg",
+   "title": "Annonces pour les lycéens et étudiants : la Fage appelle à mettre fin à la mobilisation, contrairement à l'Unef et l'Union étudiante Le gouvernement a détaillé plusieurs nouvelles mesures pour répondre à la mobilisation dans les lycées et les universités, sans que cela ne satisfasse l'ensemble des organisations étudiantes. 7 décembre",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html",
+   "summary": "Annonces pour les lycéens et étudiants : la Fage appelle à mettre fin à la mobilisation, contrairement à l'Unef et l'Union étudiante",
+   "image": "https://www.franceinfo.fr/pictures/-p_V55MEMRE1AufiNrlUvJR99wE/0x0:7951x4472/432x243/filters:format(jpg)/2026/12/07/6b16d75b8ae9a048756227.jpg",
    "date": null,
    "pubdate": "2026-12-07T13:42:32.428016+00:00"
   },
   {
-   "title": "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l'OGC Nice, tenir des propos tels que \"ça pue\" ou \"ça sent le sarrasin\" avant le match qui a opposé les deux équipes, dimanche au stade Vélodrome à Marseille. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/societe/racisme/l-om-et-l-ogc-nice-condamnent-des-propos-racistes-d-un-membre-du-club-nicois_8317641.html",
-   "summary": "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois",
-   "image": "https://www.franceinfo.fr/pictures/UFG-0kgS2vqi1wFCYAm4KDhiaXk/0x0:4708x2648/432x243/filters:format(jpg)/2026/12/07/6b16405068983267523337.jpg",
+   "title": "Mort de Francis Heaulme : \"Un sentiment de gâchis\", pour la fille de Jean-Joseph Clément, agriculteur tué en 1989 dans le Vaucluse Jean-Joseph Clément avait été retrouvé le crâne fracassé par une pierre en août 1989 dans la commune de Bédarrides. Sa fille déplore, selon son avocat, de \"ne pas pouvoir faire juger l'homme qui a tué son père\". 7 décembre",
+   "link": "https://www.franceinfo.fr/faits-divers/mort-de-francis-heaulme-un-sentiment-de-gachis-pour-la-fille-d-une-victime_8318211.html",
+   "summary": "Mort de Francis Heaulme : \"Un sentiment de gâchis\", pour la fille de Jean-Joseph Clément, agriculteur tué en 1989 dans le Vaucluse",
+   "image": "https://www.franceinfo.fr/pictures/9g9SKNHWkNcFWfBOpp0zkJm6DMk/0x24:2048x1176/432x243/filters:format(jpg)/2026/12/07/6b16944078751916531287.jpg",
    "date": null,
    "pubdate": "2026-12-07T13:42:32.428016+00:00"
   },
   {
-   "title": ": Info franceinfo Habiter près d'un collège public réputé coûte en moyenne 12% plus cher au m2 C'est l'un des enseignements d'une étude réalisée par SeLoger en décembre dans les 11 plus grandes villes de France. Aujourd'hui : Info franceinfo",
-   "link": "https://www.franceinfo.fr/economie/pouvoir-achat/logement/info-franceinfo-habiter-pres-d-un-college-public-repute-coute-en-moyenne-12-plus-cher-au-m2_8199326.html",
-   "summary": "Habiter près d'un collège public réputé coûte en moyenne 12% plus cher au m2",
-   "image": "https://www.franceinfo.fr/pictures/McW38LNQu-UeniJMzFAUd98QMrM/0x307:5286x3280/432x243/filters:format(jpg)/2026/12/01/6b0e5c1e0d97d067626633.jpg",
+   "title": ": Interview Mort de Francis Heaulme : \"Il était incapable de se souvenir de ce qu'il avait pu commettre\", détaille l'un des avocats du tueur en série Le \"routard du crime\", tristement célèbre pour ses meurtres commis au hasard de ses vagabondages, avait été condamné pour onze homicides commis entre 1984 et 1992, date à laquelle il avait été incarcéré. 7 décembre : Interview",
+   "link": "https://www.franceinfo.fr/societe/justice/francis-heaulme/interview-mort-de-francis-heaulme-il-etait-incapable-de-se-souvenir-de-ce-qu-il-avait-pu-commettre-detaille-l-un-des-avocats-du-tueur-en-serie_8318205.html",
+   "summary": "Mort de Francis Heaulme : \"Il était incapable de se souvenir de ce qu'il avait pu commettre\", détaille l'un des avocats du tueur en série",
+   "image": "https://www.franceinfo.fr/pictures/yLeERIHTrpkPG8eBFWNFh8uy8Sc/432x243/filters:format(jpg)/2026/12/07/6b168db3349dc175381078.jpg",
    "date": null,
    "pubdate": "2026-12-07T13:42:32.428016+00:00"
   },
   {
-   "title": "Avant les nouvelles annonces de Sébastien Lecornu, qu'ont obtenu les lycéens depuis le début de leur mobilisation ? Le gouvernement avait déjà présenté, le 26 octobre, une première série de mesures, promettant la fin de Parcoursup dès 2028 et la création de 15 000 places dans l'enseignement supérieur. Sans pleinement convaincre les syndicats lycéens et étudiants, ni faire cesser la mobilisation. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/avant-les-nouvelles-annonces-de-sebastien-lecornu-qu-ont-obtenu-les-lyceens-depuis-le-debut-de-leur-mobilisation_8316315.html",
-   "summary": "Avant les nouvelles annonces de Sébastien Lecornu, qu'ont obtenu les lycéens depuis le début de leur mobilisation ?",
-   "image": "https://www.franceinfo.fr/pictures/5lmKoE_P4XB3XpqSTjIMOTYGuY4/0x26:4956x2814/432x243/filters:format(jpg)/2026/12/06/6b15272b893e0795030527.jpg",
-   "date": null,
-   "pubdate": "2026-12-07T13:42:32.428016+00:00"
+   "title": "Étudiants et budget, Sébastien Lecornu va-t-il éteindre les crises ? Les informes du lundi 7 décembre 2026 7 décembre 27:41 audio 27 minutes 41",
+   "link": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/etudiants-et-budget-sebastien-lecornu-va-t-il-eteindre-les-crises-les-informes-du-lundi-7-decembre-2026_8296575.html",
+   "summary": "Étudiants et budget, Sébastien Lecornu va-t-il éteindre les crises ? Les informes du lundi 7 décembre 2026",
+   "image": "https://www.franceinfo.fr/pictures/vgDLP5w7HcNHeUJPpwEtWvPlk_s/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/07/6b17015bb3b00840510271.png",
+   "date": "2026-12-07T11:00:00+00:00",
+   "pubdate": "2026-12-07T11:00:00+00:00"
   },
   {
-   "title": "Paris va donner le nom de Malik Oussekine à une avenue de la capitale, 40 ans après la mort de l'étudiant tué par la police La municipalité va rebaptiser l'avenue Lamoricière, qui porte le nom d'une figure de la colonisation française de l'Algérie. Elle l'annonce alors qu'elle commémore, dimanche, la mémoire de cet étudiant français d'origine algérienne battu à mort par la police en marge de manifestations. 6 décembre",
-   "link": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html",
-   "summary": "Paris va donner le nom de Malik Oussekine à une avenue de la capitale, 40 ans après la mort de l'étudiant tué par la police",
-   "image": "https://www.franceinfo.fr/pictures/ddu1HjySAo4KL97y7huOx_zHAe4/0x379:3637x2425/432x243/filters:format(jpg)/2026/12/06/6b15334b72e83625817336.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T17:57:56.020465+00:00"
-  },
-  {
-   "title": "Le préfet du Rhône va saisir la justice pour xénophobie au sujet d'une banderole déployée par le collectif d'extrême droite Némésis à Lyon Cette bannière ciblant les \"violeurs étrangers\" a été suspendue quelques secondes, samedi, sur la façade d'un immeuble du centre-ville de Lyon, en face de la mairie, en pleine Fête des Lumières. 6 décembre",
-   "link": "https://www.franceinfo.fr/societe/racisme/a-lyon-le-prefet-saisit-la-justice-pour-une-banderole-xenophobe-deployee-par-le-collectif-d-extreme-droite-nemesis_8316921.html",
-   "summary": "Le préfet du Rhône va saisir la justice pour xénophobie au sujet d'une banderole déployée par le collectif d'extrême droite Némésis à Lyon",
-   "image": "https://www.franceinfo.fr/pictures/yBq2qmaP0VunVdNY7Rc79wMwioA/0x298:3500x2267/432x243/filters:format(jpg)/2026/12/06/6b152a677c375939434093.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T17:57:56.020465+00:00"
-  },
-  {
-   "title": "Le Téléthon 2026 s'est achevé avec 83,8 millions d'euros de promesses de dons, en légère hausse par rapport à l'année dernière C'est en 2006 que le compteur avait atteint son record, avec plus de 106 millions d'euros collectés. 6 décembre",
-   "link": "https://www.franceinfo.fr/societe/telethon/le-telethon-2026-s-est-acheve-avec-83-8-millions-d-euros-de-promesses-de-dons-en-legere-hausse-par-rapport-a-l-annee-derniere_8316816.html",
-   "summary": "Le Téléthon 2026 s'est achevé avec 83,8 millions d'euros de promesses de dons, en légère hausse par rapport à l'année dernière",
-   "image": "https://www.franceinfo.fr/pictures/RUoVNDdWfu_eW_dlE2cqCmScD7s/0x75:6016x3459/432x243/filters:format(jpg)/2026/12/06/6b14fd6e53a8a841888206.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T07:43:50.831479+00:00"
-  },
-  {
-   "title": ": Reportage \"On a montré qu'on savait faire la fête en Bretagne\" : les opposants au Canon français ont manifesté dans le calme à Vannes Une \"fête des solidarités\" était organisée par des partis de gauche, des syndicats et des associations pour dénoncer la tenue du banquet, dont le milliardaire ultraconservateur Pierre-Édouard Stérin est actionnaire, et à qui ils reprochent d'être un cheval de Troie des idées d'extrême droite. 5 décembre : Reportage",
-   "link": "https://www.franceinfo.fr/societe/le-canon-francais/reportage-on-a-montre-qu-on-savait-faire-la-fete-en-bretagne-les-opposants-au-canon-francais-ont-manifeste-dans-le-calme-a-vannes_8316375.html",
-   "summary": "\"On a montré qu'on savait faire la fête en Bretagne\" : les opposants au Canon français ont manifesté dans le calme à Vannes",
-   "image": "https://www.franceinfo.fr/pictures/7S95-LzIzrtX9St6-QyIwbm4TI8/0x0:1200x675/432x243/filters:format(jpg)/2026/12/05/6b1454954c334218437303.jpg",
-   "date": null,
-   "pubdate": "2026-12-06T00:11:44.698948+00:00"
+   "title": "Étudiants et budget, Sébastien Lecornu va-t-il éteindre les crises ? Les informes du lundi 7 décembre 2026 7 décembre 24:45 audio 24 minutes 45",
+   "link": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/etudiants-et-budget-sebastien-lecornu-va-t-il-eteindre-les-crises-les-informes-du-lundi-7-decembre-2026_8295350.html",
+   "summary": "Étudiants et budget, Sébastien Lecornu va-t-il éteindre les crises ? Les informes du lundi 7 décembre 2026",
+   "image": "https://www.franceinfo.fr/pictures/WOk7jsSIpczl-BYfZQQ4xA8HmRs/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/07/6b170182900b4097809518.png",
+   "date": "2026-12-07T11:00:00+00:00",
+   "pubdate": "2026-12-07T11:00:00+00:00"
   },
   {
    "title": ": Reportage \"C'est un contexte à prendre en compte\" : au salon de l'Education à Paris, les blocus des universités interrogent les futurs étudiants : Reportage 4:18 audio 4 minutes 18",
    "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-un-contexte-a-prendre-en-compte-au-salon-de-l-education-a-paris-les-blocus-des-universites-interrogent-les-futurs-etudiants_8293199.html",
    "summary": "\"C'est un contexte à prendre en compte\" : au salon de l'Education à Paris, les blocus des universités interrogent les futurs étudiants",
    "image": "https://www.franceinfo.fr/pictures/Dh7VmTJMEm_O7_WYac1zQHl0WEE/200x0:1400x1200/100x100/filters:format(jpg)/2026/12/04/6b1329f135fdf687306764.jpg",
-   "date": null,
-   "pubdate": "2026-12-05T18:06:36.003686+00:00"
-  },
-  {
-   "title": "Marine et d'atroces bijoux Des rubis ? Des saphirs ? Des ecchymoses, en fait... Dans sa toute récente chanson \"Les Bijoux\", la chanteuse reprend et renverse une vieille métaphore qui, dans la culture populaire, a contribué à la banalisation des violences faites aux femmes. 5 décembre 6:19 audio 6 minutes 19",
-   "link": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/marine-et-d-atroces-bijoux_8293187.html",
-   "summary": "Des rubis ? Des saphirs ? Des ecchymoses, en fait... Dans sa toute récente chanson \"Les Bijoux\", la chanteuse reprend et renverse une vieille métaphore qui, dans la culture populaire, a contribué à la banalisation des violences faites aux femmes.",
-   "image": "https://www.franceinfo.fr/pictures/4nPeRXfPLaf7GwYfq49TH_a_Va0/0x52:1024x628/432x243/filters:format(jpg)/2026/12/04/6b12e3c10aff7074622441.jpg",
-   "date": null,
-   "pubdate": "2026-12-05T18:06:36.003686+00:00"
-  },
-  {
-   "title": "Les supporters de l'OM appellent à un rassemblement contre le racisme avant le match face à Nice, dimanche \"Montrons la plus belle image que peut offrir Marseille : une ville cosmopolite, unie et solidaire\", écrivent les groupes de supporters dans un communiqué, dix jours après OM-Levski Sofia marqué par des saluts nazis et des cris racistes de supporters bulgares et des violences en tribunes. 5 décembre",
-   "link": "https://www.franceinfo.fr/sports/foot/om/les-supporters-de-l-om-appellent-a-un-rassemblement-contre-le-racisme-avant-le-match-face-a-nice-dimanche_8316333.html",
-   "summary": "Les supporters de l'OM appellent à un rassemblement contre le racisme avant le match face à Nice, dimanche",
-   "image": "https://www.franceinfo.fr/pictures/U2X8_SyHkLlEWIURZpvsdGvlLug/0x128:4000x2378/432x243/filters:format(jpg)/2026/12/05/6b1433ce9421f194957502.jpg",
    "date": null,
    "pubdate": "2026-12-05T18:06:36.003686+00:00"
   },
