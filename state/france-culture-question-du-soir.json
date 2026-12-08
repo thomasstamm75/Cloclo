@@ -1,8 +1,7 @@
 {
- "etag": "\"23ihxc\"",
+ "etag": "\"nppgv7\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/secheresse-comment-repartir-l-eau-en-france-4438144": "2026-11-11T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/la-candidature-de-teddy-riner-est-elle-le-symptome-d-un-malaise-politique-1887264": "2026-11-12T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/marine-le-pen-est-elle-legalement-eligible-8027256": "2026-11-13T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/la-primaire-de-la-droite-et-du-centre-sert-elle-a-trouver-un-candidat-ou-des-idees-4618075": "2026-11-16T19:40:39.736805+00:00",
@@ -19,10 +18,19 @@
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/generation-maintenant-est-ce-que-c-etait-mieux-avant-5838848": "2026-12-02T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/qu-est-ce-qu-une-bonne-fin-en-politique-8201190": "2026-12-04T04:28:18.186415+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/l-etat-en-fait-il-assez-dans-la-lutte-contre-le-racisme-6414314": "2026-12-04T11:00:00+00:00",
-  "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/meetings-de-jean-luc-melenchon-et-raphael-glucksmann-les-gauches-sont-elles-irreconciliables-2673759": "2026-12-07T11:00:00+00:00"
+  "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/meetings-de-jean-luc-melenchon-et-raphael-glucksmann-les-gauches-sont-elles-irreconciliables-2673759": "2026-12-07T11:00:00+00:00",
+  "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/peut-on-faire-campagne-contre-les-medias-6675207": "2026-12-08T18:42:07.663731+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "Peut-on faire campagne contre les médias ?",
+   "link": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/peut-on-faire-campagne-contre-les-medias-6675207",
+   "summary": "À l’approche de la présidentielle, la défiance envers les médias s’impose comme un axe central du débat politique. De Jean-Luc Mélenchon à Marine Le Pen, les attaques se multiplient. Les médias ont-ils réellement le pouvoir qu’on leur prête, et peut-on gagner en les désignant comme adversaires ?",
+   "image": "https://www.radiofrance.fr/pikapi/images/37521f0e-8bd0-4723-a11c-ec9c854f11ef/2048",
+   "date": null,
+   "pubdate": "2026-12-08T18:42:07.663731+00:00"
+  },
   {
    "title": "Les gauches sont-elles plus irréconciliables que jamais ?",
    "link": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/meetings-de-jean-luc-melenchon-et-raphael-glucksmann-les-gauches-sont-elles-irreconciliables-2673759",
@@ -158,14 +166,6 @@
    "image": "https://www.radiofrance.fr/pikapi/images/9f66c342-0d53-4862-a567-230a783922b2/2048",
    "date": "2026-11-12T11:00:00+00:00",
    "pubdate": "2026-11-12T11:00:00+00:00"
-  },
-  {
-   "title": "Sécheresse : comment répartir l’eau en France ?",
-   "link": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/secheresse-comment-repartir-l-eau-en-france-4438144",
-   "summary": "Nous sommes en novembre, il pleut peut-être chez vous, mais cela ne suffira pas. La Bretagne elle-même n’est plus à l’abri. Partout, la fin de la canicule n'a pas signé la fin de la sécheresse : les nappes peinent à se recharger.",
-   "image": "https://www.radiofrance.fr/pikapi/images/e7660bbb-5654-4137-87a5-3c9b7432e339/2048",
-   "date": "2026-11-11T11:00:00+00:00",
-   "pubdate": "2026-11-11T11:00:00+00:00"
   }
  ]
 }

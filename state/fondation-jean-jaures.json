@@ -1,63 +1,45 @@
 {
  "etag": "",
- "last_modified": "Mon, 07 Dec 2026 20:38:22 GMT",
+ "last_modified": "Tue, 08 Dec 2026 17:38:58 GMT",
  "first_seen": {
-  "https://www.jean-jaures.org/publication/ni-peste-ni-cholera-la-tentation-de-labstention-des-francais-face-au-spectre-dun-duel-le-pen-melenchon/": "2026-11-27T11:00:00+00:00",
-  "https://www.jean-jaures.org/publication/la-tripartition-francaise-au-dela-des-rapports-de-force-electoraux/": "2026-11-26T11:00:00+00:00",
-  "https://www.jean-jaures.org/publication/sommet-de-loif-entre-afrique-france-et-mekong/": "2026-12-03T11:00:00+00:00",
-  "https://www.jean-jaures.org/publication/ia-set-et-match-le-sport-a-lere-algorithmique/": "2026-12-01T11:00:00+00:00",
-  "https://www.jean-jaures.org/publication/le-calendrier-de-la-fin-dannee-2026-2/": "2026-12-04T11:00:00+00:00",
-  "https://www.jean-jaures.org/publication/quelle-contribution-francaise-a-la-defense-de-leurope/": "2026-12-02T11:00:00+00:00"
+  "https://www.jean-jaures.org/publication/penser-le-monde-qui-vient-la-fenetre-doverton-positive/": "2026-12-08T11:00:00+00:00",
+  "https://www.jean-jaures.org/publication/vivre-en-cooperation-une-solution-face-a-lhyper-capitalisme/": "2026-12-08T18:42:09.432395+00:00",
+  "https://www.jean-jaures.org/publication/les-jeunes-et-lentreprise-les-grands-enseignements-de-la-cinquieme-vague-du-barometre-fondation-jean-jaures-macif/": "2026-11-25T11:00:00+00:00",
+  "https://www.jean-jaures.org/publication/pour-une-politique-de-securite-ecologique-proteger-les-francais-preparer-lavenir-dans-un-monde-instable/": "2026-11-23T11:00:00+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Le calendrier de la fin d’année 2026",
-   "link": "https://www.jean-jaures.org/publication/le-calendrier-de-la-fin-dannee-2026-2/",
+   "title": "Vivre en coopération. Une solution face à l’hyper-capitalisme",
+   "link": "https://www.jean-jaures.org/publication/vivre-en-cooperation-une-solution-face-a-lhyper-capitalisme/",
    "summary": "",
    "image": "",
-   "date": "2026-12-04T11:00:00+00:00",
-   "pubdate": "2026-12-04T11:00:00+00:00"
+   "date": null,
+   "pubdate": "2026-12-08T18:42:09.432395+00:00"
   },
   {
-   "title": "Sommet de l’OIF : entre Afrique, France et Mékong",
-   "link": "https://www.jean-jaures.org/publication/sommet-de-loif-entre-afrique-france-et-mekong/",
+   "title": "Penser le monde qui vient : la fenêtre d’Overton positive",
+   "link": "https://www.jean-jaures.org/publication/penser-le-monde-qui-vient-la-fenetre-doverton-positive/",
    "summary": "",
    "image": "",
-   "date": "2026-12-03T11:00:00+00:00",
-   "pubdate": "2026-12-03T11:00:00+00:00"
+   "date": "2026-12-08T11:00:00+00:00",
+   "pubdate": "2026-12-08T11:00:00+00:00"
   },
   {
-   "title": "Quelle contribution française à la défense de l’Europe ?",
-   "link": "https://www.jean-jaures.org/publication/quelle-contribution-francaise-a-la-defense-de-leurope/",
+   "title": "Les jeunes et l’entreprise. Les grands enseignements de la cinquième vague du baromètre Fondation Jean-Jaurès/Macif",
+   "link": "https://www.jean-jaures.org/publication/les-jeunes-et-lentreprise-les-grands-enseignements-de-la-cinquieme-vague-du-barometre-fondation-jean-jaures-macif/",
    "summary": "",
    "image": "",
-   "date": "2026-12-02T11:00:00+00:00",
-   "pubdate": "2026-12-02T11:00:00+00:00"
+   "date": "2026-11-25T11:00:00+00:00",
+   "pubdate": "2026-11-25T11:00:00+00:00"
   },
   {
-   "title": "IA, set et match ! Le sport à l’ère algorithmique",
-   "link": "https://www.jean-jaures.org/publication/ia-set-et-match-le-sport-a-lere-algorithmique/",
+   "title": "Pour une politique de sécurité écologique. Protéger les Français, préparer l’avenir dans un monde instable",
+   "link": "https://www.jean-jaures.org/publication/pour-une-politique-de-securite-ecologique-proteger-les-francais-preparer-lavenir-dans-un-monde-instable/",
    "summary": "",
    "image": "",
-   "date": "2026-12-01T11:00:00+00:00",
-   "pubdate": "2026-12-01T11:00:00+00:00"
-  },
-  {
-   "title": "« Ni peste ni choléra »… La tentation de l’abstention des Français face au spectre d’un duel Le Pen-Mélenchon",
-   "link": "https://www.jean-jaures.org/publication/ni-peste-ni-cholera-la-tentation-de-labstention-des-francais-face-au-spectre-dun-duel-le-pen-melenchon/",
-   "summary": "",
-   "image": "",
-   "date": "2026-11-27T11:00:00+00:00",
-   "pubdate": "2026-11-27T11:00:00+00:00"
-  },
-  {
-   "title": "La tripartition française, au-delà des rapports de force électoraux",
-   "link": "https://www.jean-jaures.org/publication/la-tripartition-francaise-au-dela-des-rapports-de-force-electoraux/",
-   "summary": "",
-   "image": "",
-   "date": "2026-11-26T11:00:00+00:00",
-   "pubdate": "2026-11-26T11:00:00+00:00"
+   "date": "2026-11-23T11:00:00+00:00",
+   "pubdate": "2026-11-23T11:00:00+00:00"
   }
  ]
 }
