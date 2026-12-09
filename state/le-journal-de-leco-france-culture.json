@@ -1,8 +1,7 @@
 {
- "etag": "\"wctq91\"",
+ "etag": "\"way2dc\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-marche-des-paiements-champ-de-bataille-et-levier-de-souverainete-1045640": "2026-11-12T11:25:47.061626+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-groupe-ubs-menace-de-quitter-la-suisse-face-au-durcissement-des-regles-bancaires-7619418": "2026-11-13T11:09:00.958139+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/la-crise-d-ormuz-a-t-elle-relance-l-exploration-petroliere-a-travers-le-monde-2712121": "2026-11-16T06:43:06.612025+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/guerre-des-puces-la-chine-peut-elle-se-passer-de-nvidia-2157143": "2026-11-17T16:09:19.487338+00:00",
@@ -20,10 +19,19 @@
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/metaux-critiques-et-terres-rares-comment-reduire-notre-dependance-1228700": "2026-12-04T04:28:16.662966+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/voitures-electriques-comment-le-chinois-byd-entend-conquerir-le-marche-europeen-9953336": "2026-12-04T14:58:39.740231+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/aides-a-l-apprentissage-pourquoi-si-peu-de-controles-8847795": "2026-12-07T11:00:00+00:00",
-  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/les-ordonnances-travail-dix-ans-apres-quel-bilan-pour-le-dialogue-social-et-les-salaries-9451952": "2026-12-08T18:42:06.441539+00:00"
+  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/les-ordonnances-travail-dix-ans-apres-quel-bilan-pour-le-dialogue-social-et-les-salaries-9451952": "2026-12-08T18:42:06.441539+00:00",
+  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/l-intelligence-artificielle-le-mythe-de-la-souverainete-europeenne-5714693": "2026-12-09T21:14:57.954728+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "Intelligence artificielle : le mythe de la souveraineté européenne",
+   "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/l-intelligence-artificielle-le-mythe-de-la-souverainete-europeenne-5714693",
+   "summary": "Les inquiétudes concernant la dépendance excessive de l’Europe vis-à-vis des États-Unis et de la Chine n’ont cessé de croître au cours de la dernière décennie. Et les politiques d'en appeler à la souveraineté. Est-ce encore possible pour l'IA ? L' Intelligence Artificielle entre mythe et réalité.",
+   "image": "https://www.radiofrance.fr/pikapi/images/97ca4125-b944-4482-a72f-c4ca3864bfcc/2048",
+   "date": null,
+   "pubdate": "2026-12-09T21:14:57.954728+00:00"
+  },
   {
    "title": "Les ordonnances travail, dix ans après : quel bilan pour le dialogue social et les salariés ?",
    "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/les-ordonnances-travail-dix-ans-apres-quel-bilan-pour-le-dialogue-social-et-les-salaries-9451952",
@@ -167,14 +175,6 @@
    "image": "https://www.radiofrance.fr/pikapi/images/1920c2e1-531e-4b67-83ec-8fda2edbeb59/2048",
    "date": null,
    "pubdate": "2026-11-13T11:09:00.958139+00:00"
-  },
-  {
-   "title": "Le marché des paiements, champ de bataille et levier de souveraineté",
-   "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-marche-des-paiements-champ-de-bataille-et-levier-de-souverainete-1045640",
-   "summary": "Dans le secteur des paiements se joue ce qui pourrait paraître n'être qu'une bataille de logos, sur les cartes bancaires, en ligne et dans les magasins. Bataille entre Visa et Mastercard, d'un côté, et le réseau français CB - pour Cartes Bancaires - géré par un groupement de banques, de l'autre.",
-   "image": "https://www.radiofrance.fr/pikapi/images/dab88bf6-531c-4af7-9265-5f15141d933a/2048",
-   "date": null,
-   "pubdate": "2026-11-12T11:25:47.061626+00:00"
   }
  ]
 }
