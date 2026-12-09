@@ -1,45 +1,63 @@
 {
  "etag": "",
- "last_modified": "Tue, 08 Dec 2026 17:38:58 GMT",
+ "last_modified": "Wed, 09 Dec 2026 05:51:24 GMT",
  "first_seen": {
-  "https://www.jean-jaures.org/publication/penser-le-monde-qui-vient-la-fenetre-doverton-positive/": "2026-12-08T11:00:00+00:00",
-  "https://www.jean-jaures.org/publication/vivre-en-cooperation-une-solution-face-a-lhyper-capitalisme/": "2026-12-08T18:42:09.432395+00:00",
-  "https://www.jean-jaures.org/publication/les-jeunes-et-lentreprise-les-grands-enseignements-de-la-cinquieme-vague-du-barometre-fondation-jean-jaures-macif/": "2026-11-25T11:00:00+00:00",
-  "https://www.jean-jaures.org/publication/pour-une-politique-de-securite-ecologique-proteger-les-francais-preparer-lavenir-dans-un-monde-instable/": "2026-11-23T11:00:00+00:00"
+  "https://www.jean-jaures.org/publication/shadow-ai-ces-outils-dia-que-lentreprise-na-jamais-choisis/": "2026-12-09T11:00:00+00:00",
+  "https://www.jean-jaures.org/publication/gen-z-dafrique-le-cas-kenyan/": "2026-12-08T11:00:00+00:00",
+  "https://www.jean-jaures.org/publication/en-finir-avec-eugene-poubelle-la-place-du-dechet-a-paris-en-2050/": "2026-12-07T11:00:00+00:00",
+  "https://www.jean-jaures.org/publication/le-calendrier-de-la-fin-dannee-2026-2/": "2026-12-04T11:00:00+00:00",
+  "https://www.jean-jaures.org/publication/la-candidature-de-raphael-glucksmann-genese-et-horizon-dune-tentative-de-reorientation-doctrinale-de-la-gauche/": "2026-12-03T11:00:00+00:00",
+  "https://www.jean-jaures.org/publication/sommet-de-loif-entre-afrique-france-et-mekong/": "2026-12-03T11:00:00+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Vivre en coopération. Une solution face à l’hyper-capitalisme",
-   "link": "https://www.jean-jaures.org/publication/vivre-en-cooperation-une-solution-face-a-lhyper-capitalisme/",
+   "title": "Shadow AI : ces outils d’IA que l’entreprise n’a jamais choisis",
+   "link": "https://www.jean-jaures.org/publication/shadow-ai-ces-outils-dia-que-lentreprise-na-jamais-choisis/",
    "summary": "",
    "image": "",
-   "date": null,
-   "pubdate": "2026-12-08T18:42:09.432395+00:00"
+   "date": "2026-12-09T11:00:00+00:00",
+   "pubdate": "2026-12-09T11:00:00+00:00"
   },
   {
-   "title": "Penser le monde qui vient : la fenêtre d’Overton positive",
-   "link": "https://www.jean-jaures.org/publication/penser-le-monde-qui-vient-la-fenetre-doverton-positive/",
+   "title": "« Gen Z » d’Afrique : le cas kenyan",
+   "link": "https://www.jean-jaures.org/publication/gen-z-dafrique-le-cas-kenyan/",
    "summary": "",
    "image": "",
    "date": "2026-12-08T11:00:00+00:00",
    "pubdate": "2026-12-08T11:00:00+00:00"
   },
   {
-   "title": "Les jeunes et l’entreprise. Les grands enseignements de la cinquième vague du baromètre Fondation Jean-Jaurès/Macif",
-   "link": "https://www.jean-jaures.org/publication/les-jeunes-et-lentreprise-les-grands-enseignements-de-la-cinquieme-vague-du-barometre-fondation-jean-jaures-macif/",
+   "title": "En finir avec Eugène Poubelle. La place du déchet à Paris en 2050",
+   "link": "https://www.jean-jaures.org/publication/en-finir-avec-eugene-poubelle-la-place-du-dechet-a-paris-en-2050/",
    "summary": "",
    "image": "",
-   "date": "2026-11-25T11:00:00+00:00",
-   "pubdate": "2026-11-25T11:00:00+00:00"
+   "date": "2026-12-07T11:00:00+00:00",
+   "pubdate": "2026-12-07T11:00:00+00:00"
   },
   {
-   "title": "Pour une politique de sécurité écologique. Protéger les Français, préparer l’avenir dans un monde instable",
-   "link": "https://www.jean-jaures.org/publication/pour-une-politique-de-securite-ecologique-proteger-les-francais-preparer-lavenir-dans-un-monde-instable/",
+   "title": "Le calendrier de la fin d’année 2026",
+   "link": "https://www.jean-jaures.org/publication/le-calendrier-de-la-fin-dannee-2026-2/",
    "summary": "",
    "image": "",
-   "date": "2026-11-23T11:00:00+00:00",
-   "pubdate": "2026-11-23T11:00:00+00:00"
+   "date": "2026-12-04T11:00:00+00:00",
+   "pubdate": "2026-12-04T11:00:00+00:00"
+  },
+  {
+   "title": "La candidature de Raphaël Glucksmann : genèse et horizon d’une tentative de réorientation doctrinale de la gauche",
+   "link": "https://www.jean-jaures.org/publication/la-candidature-de-raphael-glucksmann-genese-et-horizon-dune-tentative-de-reorientation-doctrinale-de-la-gauche/",
+   "summary": "",
+   "image": "",
+   "date": "2026-12-03T11:00:00+00:00",
+   "pubdate": "2026-12-03T11:00:00+00:00"
+  },
+  {
+   "title": "Sommet de l’OIF : entre Afrique, France et Mékong",
+   "link": "https://www.jean-jaures.org/publication/sommet-de-loif-entre-afrique-france-et-mekong/",
+   "summary": "",
+   "image": "",
+   "date": "2026-12-03T11:00:00+00:00",
+   "pubdate": "2026-12-03T11:00:00+00:00"
   }
  ]
 }
