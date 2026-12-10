@@ -1,8 +1,7 @@
 {
- "etag": "\"way2dc\"",
+ "etag": "W/\"1juag24\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-groupe-ubs-menace-de-quitter-la-suisse-face-au-durcissement-des-regles-bancaires-7619418": "2026-11-13T11:09:00.958139+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/la-crise-d-ormuz-a-t-elle-relance-l-exploration-petroliere-a-travers-le-monde-2712121": "2026-11-16T06:43:06.612025+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/guerre-des-puces-la-chine-peut-elle-se-passer-de-nvidia-2157143": "2026-11-17T16:09:19.487338+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-journal-de-l-eco-du-mercredi-18-novembre-2026-5186070": "2026-11-18T11:52:13.962103+00:00",
@@ -20,10 +19,19 @@
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/voitures-electriques-comment-le-chinois-byd-entend-conquerir-le-marche-europeen-9953336": "2026-12-04T14:58:39.740231+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/aides-a-l-apprentissage-pourquoi-si-peu-de-controles-8847795": "2026-12-07T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/les-ordonnances-travail-dix-ans-apres-quel-bilan-pour-le-dialogue-social-et-les-salaries-9451952": "2026-12-08T18:42:06.441539+00:00",
-  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/l-intelligence-artificielle-le-mythe-de-la-souverainete-europeenne-5714693": "2026-12-09T21:14:57.954728+00:00"
+  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/l-intelligence-artificielle-le-mythe-de-la-souverainete-europeenne-5714693": "2026-12-09T21:14:57.954728+00:00",
+  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/fiscalite-mondiale-a-nairobi-les-pays-du-sud-veulent-reecrire-les-regles-9916377": "2026-12-10T09:47:06.431620+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "Fiscalité mondiale : à Nairobi, les pays du Sud veulent réécrire les règles",
+   "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/fiscalite-mondiale-a-nairobi-les-pays-du-sud-veulent-reecrire-les-regles-9916377",
+   "summary": "Le sixième cycle de négociations d'une convention-cadre de l'ONU sur la coopération fiscale internationale s'achève ce jeudi à Nairobi. Porté par les pays africains, le projet vise à lutter contre l'évasion fiscale et à mieux répartir les recettes en faveur du Sud.",
+   "image": "https://www.radiofrance.fr/pikapi/images/328869b9-8155-4d4d-b116-bb421b1316a0/2048",
+   "date": null,
+   "pubdate": "2026-12-10T09:47:06.431620+00:00"
+  },
   {
    "title": "Intelligence artificielle : le mythe de la souveraineté européenne",
    "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/l-intelligence-artificielle-le-mythe-de-la-souverainete-europeenne-5714693",
@@ -167,14 +175,6 @@
    "image": "https://www.radiofrance.fr/pikapi/images/8ff5f0e7-abd8-4829-99f9-42ca993c022e/2048",
    "date": null,
    "pubdate": "2026-11-16T06:43:06.612025+00:00"
-  },
-  {
-   "title": "Le groupe UBS menace de quitter la Suisse face au durcissement des règles bancaires",
-   "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-groupe-ubs-menace-de-quitter-la-suisse-face-au-durcissement-des-regles-bancaires-7619418",
-   "summary": "Depuis le naufrage de Crédit Suisse, Berne veut imposer à UBS des exigences accrues en fonds propres. La première banque du pays dénonce des règles trop contraignantes et brandit la menace d’un départ à l’étranger, notamment vers les États-Unis. Une pression sur les autorités suisses.",
-   "image": "https://www.radiofrance.fr/pikapi/images/1920c2e1-531e-4b67-83ec-8fda2edbeb59/2048",
-   "date": null,
-   "pubdate": "2026-11-13T11:09:00.958139+00:00"
   }
  ]
 }
