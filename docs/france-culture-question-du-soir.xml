@@ -5,8 +5,15 @@
     <link>https://www.radiofrance.fr/franceculture/podcasts/le-temps-du-debat</link>
     <description>Flux fabriqué par Cloclo à partir de https://www.radiofrance.fr/franceculture/podcasts/le-temps-du-debat</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 11 Dec 2026 05:56:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:40:31 +0000</lastBuildDate>
     <atom:link href="https://thomasstamm75.github.io/Cloclo/france-culture-question-du-soir.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>L'IA militaire peut-elle être morale ?</title>
+      <link>https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/l-ia-militaire-a-t-elle-des-limites-ethiques-6928162</link>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/l-ia-militaire-a-t-elle-des-limites-ethiques-6928162</guid>
+      <pubDate>Fri, 11 Dec 2026 23:40:31 +0000</pubDate>
+      <description>&lt;img src="https://www.radiofrance.fr/pikapi/images/00ecbed4-df45-45c7-8359-88912b93fd74/2048" alt=""/&gt;&lt;p&gt;Robots tueurs, armes autonomes, logiciels de défense : l’intelligence artificielle transforme la guerre. Alors qu’Emmanuel Macron appelle l’Europe à investir dans l’IA militaire, quels risques et quelles opportunités cette révolution soulève-t-elle ? La guerre de demain se fera-t-elle sans soldats ?&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Peut-il exister une GPA éthique ?</title>
       <link>https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/peut-il-exister-une-gpa-ethique-6784322</link>
@@ -125,13 +132,6 @@
       <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/trump-poutine-xi-a-shenzhen-le-nouveau-yalta-3676239</guid>
       <pubDate>Wed, 18 Nov 2026 20:38:40 +0000</pubDate>
       <description>&lt;img src="https://www.radiofrance.fr/pikapi/images/d03c1344-965b-4d50-beb9-f17dc4ff7619/2048" alt=""/&gt;&lt;p&gt;À Shenzhen, la rencontre inédite entre Donald Trump, Vladimir Poutine et Xi Jinping ravive le spectre d’un partage du monde entre grandes puissances. Ce sommet révèle-t-il un nouvel ordre international ou les limites des ambitions impériales, alors que l’Europe peine à faire entendre sa voix ?&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>La primaire de la droite et du centre sert-elle à trouver un candidat ou des idées ?</title>
-      <link>https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/la-primaire-de-la-droite-et-du-centre-sert-elle-a-trouver-un-candidat-ou-des-idees-4618075</link>
-      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/la-primaire-de-la-droite-et-du-centre-sert-elle-a-trouver-un-candidat-ou-des-idees-4618075</guid>
-      <pubDate>Mon, 16 Nov 2026 19:40:39 +0000</pubDate>
-      <description>&lt;img src="https://www.radiofrance.fr/pikapi/images/58890df9-eb8b-4f07-a65f-717623d738b4/2048" alt=""/&gt;&lt;p&gt;Alors que se dessinent les contours d'une primaire de la droite et du centre, les candidats veulent à tout prix éviter un second tour qui opposerait Marine Le Pen à Jean-Luc Mélenchon : l'occasion de se pencher sur les enjeux de fond et de stratégie politique soulevés par cette primaire.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

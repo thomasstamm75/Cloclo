@@ -1,8 +1,7 @@
 {
- "etag": "\"mivtkg\"",
+ "etag": "\"pcj9ub\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/la-crise-d-ormuz-a-t-elle-relance-l-exploration-petroliere-a-travers-le-monde-2712121": "2026-11-16T06:43:06.612025+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/guerre-des-puces-la-chine-peut-elle-se-passer-de-nvidia-2157143": "2026-11-17T16:09:19.487338+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-journal-de-l-eco-du-mercredi-18-novembre-2026-5186070": "2026-11-18T11:52:13.962103+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/la-rue-belge-se-mobilise-contre-la-vie-chere-4886214": "2026-11-19T11:00:00+00:00",
@@ -20,10 +19,19 @@
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/aides-a-l-apprentissage-pourquoi-si-peu-de-controles-8847795": "2026-12-07T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/les-ordonnances-travail-dix-ans-apres-quel-bilan-pour-le-dialogue-social-et-les-salaries-9451952": "2026-12-08T18:42:06.441539+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/l-intelligence-artificielle-le-mythe-de-la-souverainete-europeenne-5714693": "2026-12-09T21:14:57.954728+00:00",
-  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/fiscalite-mondiale-a-nairobi-les-pays-du-sud-veulent-reecrire-les-regles-9916377": "2026-12-10T09:47:06.431620+00:00"
+  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/fiscalite-mondiale-a-nairobi-les-pays-du-sud-veulent-reecrire-les-regles-9916377": "2026-12-10T09:47:06.431620+00:00",
+  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/quel-est-le-poids-economique-des-associations-9842890": "2026-12-11T23:40:29.630384+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "Quel est le poids économique des associations ?",
+   "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/quel-est-le-poids-economique-des-associations-9842890",
+   "summary": "Baisse des financements publics, recul des dons, hausse des charges : le monde associatif est fragilisé. Contraintes de repenser leur modèle économique, les associations risquent de perdre leur vocation d’intérêt général. Décryptage avec Timothée Duverger, chercheur au Centre Émile Durkheim.",
+   "image": "https://www.radiofrance.fr/pikapi/images/ecb960c7-813a-413d-9b5c-2452f65071c6/2048",
+   "date": null,
+   "pubdate": "2026-12-11T23:40:29.630384+00:00"
+  },
   {
    "title": "Fiscalité mondiale : à Nairobi, les pays du Sud veulent réécrire les règles",
    "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/fiscalite-mondiale-a-nairobi-les-pays-du-sud-veulent-reecrire-les-regles-9916377",
@@ -167,14 +175,6 @@
    "image": "https://www.radiofrance.fr/pikapi/images/52b5ad73-05ab-43b7-b600-aeb10eaf752f/2048",
    "date": null,
    "pubdate": "2026-11-17T16:09:19.487338+00:00"
-  },
-  {
-   "title": "La crise d'Ormuz a-t-elle relancé l'exploration pétrolière à travers le monde ?",
-   "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/la-crise-d-ormuz-a-t-elle-relance-l-exploration-petroliere-a-travers-le-monde-2712121",
-   "summary": "Alors que depuis début mars le monde est confronté à des tensions très fortes sur l'approvisionnement en pétrole et sur les prix des carburants, de nombreux pays annoncent lancer des campagnes de prospection pour trouver de nouveaux gisements pétroliers.",
-   "image": "https://www.radiofrance.fr/pikapi/images/8ff5f0e7-abd8-4829-99f9-42ca993c022e/2048",
-   "date": null,
-   "pubdate": "2026-11-16T06:43:06.612025+00:00"
   }
  ]
 }

@@ -1,8 +1,7 @@
 {
- "etag": "\"1iq940p\"",
+ "etag": "\"1hrxd0g\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/la-primaire-de-la-droite-et-du-centre-sert-elle-a-trouver-un-candidat-ou-des-idees-4618075": "2026-11-16T19:40:39.736805+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/trump-poutine-xi-a-shenzhen-le-nouveau-yalta-3676239": "2026-11-18T20:38:40.515878+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/cop-31-le-multilateralisme-est-il-mort-8910641": "2026-11-19T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/la-liberte-associative-est-elle-menacee-7367372": "2026-11-20T11:00:00+00:00",
@@ -19,10 +18,19 @@
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/meetings-de-jean-luc-melenchon-et-raphael-glucksmann-les-gauches-sont-elles-irreconciliables-2673759": "2026-12-07T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/peut-on-faire-campagne-contre-les-medias-6675207": "2026-12-08T18:42:07.663731+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/israel-une-nouvelle-ere-2264849": "2026-12-09T11:00:00+00:00",
-  "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/peut-il-exister-une-gpa-ethique-6784322": "2026-12-10T11:00:00+00:00"
+  "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/peut-il-exister-une-gpa-ethique-6784322": "2026-12-10T11:00:00+00:00",
+  "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/l-ia-militaire-a-t-elle-des-limites-ethiques-6928162": "2026-12-11T23:40:31.044401+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "L'IA militaire peut-elle être morale ?",
+   "link": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/l-ia-militaire-a-t-elle-des-limites-ethiques-6928162",
+   "summary": "Robots tueurs, armes autonomes, logiciels de défense : l’intelligence artificielle transforme la guerre. Alors qu’Emmanuel Macron appelle l’Europe à investir dans l’IA militaire, quels risques et quelles opportunités cette révolution soulève-t-elle ? La guerre de demain se fera-t-elle sans soldats ?",
+   "image": "https://www.radiofrance.fr/pikapi/images/00ecbed4-df45-45c7-8359-88912b93fd74/2048",
+   "date": null,
+   "pubdate": "2026-12-11T23:40:31.044401+00:00"
+  },
   {
    "title": "Peut-il exister une GPA éthique ?",
    "link": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/peut-il-exister-une-gpa-ethique-6784322",
@@ -158,14 +166,6 @@
    "image": "https://www.radiofrance.fr/pikapi/images/d03c1344-965b-4d50-beb9-f17dc4ff7619/2048",
    "date": null,
    "pubdate": "2026-11-18T20:38:40.515878+00:00"
-  },
-  {
-   "title": "La primaire de la droite et du centre sert-elle à trouver un candidat ou des idées ?",
-   "link": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/la-primaire-de-la-droite-et-du-centre-sert-elle-a-trouver-un-candidat-ou-des-idees-4618075",
-   "summary": "Alors que se dessinent les contours d'une primaire de la droite et du centre, les candidats veulent à tout prix éviter un second tour qui opposerait Marine Le Pen à Jean-Luc Mélenchon : l'occasion de se pencher sur les enjeux de fond et de stratégie politique soulevés par cette primaire.",
-   "image": "https://www.radiofrance.fr/pikapi/images/58890df9-eb8b-4f07-a65f-717623d738b4/2048",
-   "date": null,
-   "pubdate": "2026-11-16T19:40:39.736805+00:00"
   }
  ]
 }

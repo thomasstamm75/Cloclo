@@ -1,9 +1,8 @@
 {
- "etag": "W/\"1796921181\"",
- "last_modified": "Thu, 10 Dec 2026 16:46:21 GMT",
+ "etag": "W/\"1797025729\"",
+ "last_modified": "Fri, 11 Dec 2026 21:48:49 GMT",
  "first_seen": {
   "https://www.ccomptes.fr/fr/publications/les-entrepots-de-donnees-de-sante-hospitaliers-edsh": "2026-11-27T11:00:00+00:00",
-  "https://www.ccomptes.fr/fr/publications/les-marches-interministeriels-de-formation-des-agents-de-letat-un-usage-recentrer": "2026-11-26T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/le-conservatoire-national-superieur-dart-dramatique": "2026-11-30T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/note-thematique-les-moyens-de-la-politique-de-defense": "2026-12-01T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/groupement-de-cooperation-sanitaire-gcs-logistique-de-lorne": "2026-12-01T11:00:00+00:00",
@@ -11,10 +10,19 @@
   "https://www.ccomptes.fr/fr/publications/note-thematique-lenseignement-scolaire": "2026-12-02T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/note-thematique-la-politique-en-faveur-de-la-recherche-et-de-linnovation": "2026-12-02T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/le-livret-de-developpement-durable-et-solidaire": "2026-12-04T11:00:00+00:00",
-  "https://www.ccomptes.fr/fr/publications/la-situation-financiere-de-luniversite-de-lille": "2026-12-08T11:00:00+00:00"
+  "https://www.ccomptes.fr/fr/publications/la-situation-financiere-de-luniversite-de-lille": "2026-12-08T11:00:00+00:00",
+  "https://www.ccomptes.fr/fr/publications/etablissement-dhebergement-pour-personnes-agees-dependantes-ehpad-les-jardins-1": "2026-12-11T11:00:00+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "Établissement d’hébergement pour personnes âgées dépendantes (Ehpad) « Les jardins d’Iroise de Mansle » (Charente)",
+   "link": "https://www.ccomptes.fr/fr/publications/etablissement-dhebergement-pour-personnes-agees-dependantes-ehpad-les-jardins-1",
+   "summary": "La procureure générale près la Cour des comptes avait renvoyé devant la chambre du contentieux le dirigeant de l’actionnaire unique de la société gérant la SARL « Les jardins d’Iroise de Mansle » qui exploitait l’Ehpad privé à but lucratif du même nom. Elle estimait qu’il avait notamment c...",
+   "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2024-07/balance-182x98.jpg?itok=LL1Wvw-F",
+   "date": "2026-12-11T11:00:00+00:00",
+   "pubdate": "2026-12-11T11:00:00+00:00"
+  },
   {
    "title": "La situation financière de l’université de Lille",
    "link": "https://www.ccomptes.fr/fr/publications/la-situation-financiere-de-luniversite-de-lille",
@@ -86,14 +94,6 @@
    "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2026-11/Entrepots-donnees-sante-hospitaliers-182x98.jpg?itok=oCIEnlvY",
    "date": "2026-11-27T11:00:00+00:00",
    "pubdate": "2026-11-27T11:00:00+00:00"
-  },
-  {
-   "title": "Les marchés interministériels de formation des agents de l’État : un usage à recentrer",
-   "link": "https://www.ccomptes.fr/fr/publications/les-marches-interministeriels-de-formation-des-agents-de-letat-un-usage-recentrer",
-   "summary": "La formation des agents de l'État, dont le budget a augmenté de 70 % entre 2018 et 2025, s’appuie sur une stratégie visant la mutualisation entre ministères des moyens mis en œuvre pour les domaines communs et transverses. Dans ce cadre, le recours aux marchés interministériels a été, de facto, priv...",
-   "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2023-09/formation-continue-enseignants-182x98.jpg?itok=tTA6Dsw5",
-   "date": "2026-11-26T11:00:00+00:00",
-   "pubdate": "2026-11-26T11:00:00+00:00"
   }
  ]
 }
