@@ -1,13 +1,11 @@
 {
- "etag": "\"b377c409f0c2eee6d1d73bfc3fe9d567-gzip\"",
+ "etag": "\"f504b12cf1dd3431591874225b1311d8-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-ca-facilite-grandement-le-travail-de-nos-soldats-les-robots-de-combat-ukrainiens-deviennent-incontournables-sur-le-front-et-permettent-de-reprendre-du-terrain-aux-russes_8284292.html": "2026-11-27T23:30:20.906398+00:00",
   "https://www.franceinfo.fr/monde/europe/de-l-espagne-a-l-albanie-en-passant-par-la-france-une-jeunesse-europeenne-unie-par-des-causes-communes-descend-dans-la-rue_8290049.html": "2026-12-02T02:51:58.531973+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/temoignages-j-ai-vraiment-cru-que-j-allais-y-rester-le-recit-de-soldats-ukrainiens-qui-ont-survecu-a-l-enfer-de-la-guerre-souterraine_8277137.html": "2026-12-03T02:32:43.228376+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vos-questions-sur-l-effort-de-guerre-de-la-france/": "2026-12-06T07:43:55.155784+00:00",
-  "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/netanyahou-detrone-l-extreme-droite-a-la-tete-d-un-land-allemand-aide-a-l-ukraine-le-8h30-franceinfo-de-jean-yves-le-drian_8300526.html": "2026-12-10T11:00:00+00:00",
-  "https://www.franceinfo.fr/replay-radio/histoire-du-jour/la-haine-c-est-deja-un-pied-a-auschwitz-ginette-kolinka-rescapee-des-camps-et-infatigable-passeuse-de-memoire-est-morte-a-101-ans_8319909.html": "2026-12-10T09:46:58.457999+00:00",
   "https://www.franceinfo.fr/monde/comment-la-france-a-livre-a-l-azerbaidjan-un-repenti-des-services-de-renseignement-du-pays_8324532.html": "2026-12-11T05:56:48.156967+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-pont-touche-dans-des-frappes-russes-en-cours-sur-la-capitale-ukrainienne-annonce-le-maire-de-kiev_8324241.html": "2026-12-11T05:56:48.156967+00:00",
   "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/guerre-du-futur-l-avertissement-de-macron-les-informes-du-jeudi-10-decembre-2026_8300553.html": "2026-12-10T11:00:00+00:00",
@@ -17,33 +15,92 @@
   "https://www.franceinfo.fr/sante/drogue-addictions/cigarette-electronique/vers-de-nouvelles-taxes-sur-les-cigarettes-electroniques-et-les-produits-a-base-de-nicotine_8323584.html": "2026-12-11T05:56:48.156967+00:00",
   "https://www.franceinfo.fr/monde/europe/migrants/crise-des-migrants-a-ceuta/la-police-espagnole-soupconne-l-implication-d-une-partie-du-gouvernement-marocain-dans-la-crise-migratoire-de-ceuta_8323563.html": "2026-12-11T05:56:48.156967+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html": "2026-12-11T05:56:48.156967+00:00",
-  "https://www.franceinfo.fr/monde/russie/vladimir-poutine/vladimir-poutine-se-dit-pret-a-retablir-des-relations-pleines-et-entieres-avec-la-france-apres-la-presidentielle-de-2027_8323536.html": "2026-12-11T05:56:48.156967+00:00",
   "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/l-estonie-un-pays-a-la-pointe-de-la-cybersecurite-dans-tous-les-aspects-du-quotidien_8325933.html": "2026-12-11T23:40:20.640223+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/frappe-meurtriere-sur-un-bus-en-ukraine_8325885.html": "2026-12-11T23:40:20.640223+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-sur-des-transports-publics-font-25-morts-en-ukraine_8325831.html": "2026-12-11T23:40:20.640223+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html": "2026-12-11T23:40:20.640223+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-la-peur-au-quotidien_8325411.html": "2026-12-11T23:40:20.640223+00:00",
   "https://www.franceinfo.fr/monde/europe/union-europeenne/les-pays-de-l-ue-ciblent-les-athletes-russes-dans-de-nouvelles-sanctions_8325567.html": "2026-12-11T23:40:20.640223+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/attenta-terroriste-au-c-ur-de-kiev_8325375.html": "2026-12-11T23:40:20.640223+00:00",
-  "https://www.franceinfo.fr/monde/europe/belgique/l-idee-est-de-faire-contribuer-tous-les-usagers-de-la-route-a-l-entretien-de-notre-reseau-en-belgique-rouler-deviendra-bientot-payant_8325345.html": "2026-12-11T23:40:20.640223+00:00",
   "https://www.franceinfo.fr/sante/l-union-europeenne-va-taxer-le-vapotage-au-nom-de-la-sante-publique_8325297.html": "2026-12-11T23:40:20.640223+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-20-morts-dans-une-frappe-russe-sur-un-bus-dans-le-sud-de-l-ukraine_8325324.html": "2026-12-11T23:40:20.640223+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-suicides-se-multiplient-parmi-les-troupes-russes-envoyees-en-ukraine_8325084.html": "2026-12-11T23:40:20.640223+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/cinq-personnes-sont-mortes-dans-une-frappe-russe-sur-un-taxi-collectif-dans-le-sud-de-l-ukraine_8325111.html": "2026-12-11T23:40:20.640223+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-quatre-morts-dans-des-frappes-russes-sur-plusieurs-villes-ukrainiennes-volodymyr-zelensky-estime-que-la-russie-ne-s-interesse-qu-a-la-poursuite-des-tueries_8324655.html": "2026-12-11T23:40:20.640223+00:00"
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-quatre-morts-dans-des-frappes-russes-sur-plusieurs-villes-ukrainiennes-volodymyr-zelensky-estime-que-la-russie-ne-s-interesse-qu-a-la-poursuite-des-tueries_8324655.html": "2026-12-11T23:40:20.640223+00:00",
+  "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html": "2026-12-12T14:53:20.081767+00:00",
+  "https://www.franceinfo.fr/monde/europe/maisons-eventrees-secours-et-hopitaux-debordes-elan-de-solidarite-internationale-la-serbie-sous-le-choc-apres-l-explosion-pres-de-belgrade_8326695.html": "2026-12-12T14:53:20.081767+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-mi-chemin-entre-flight-simulator-et-call-of-duty-un-jeu-video-pour-sauver-kiev_8325294.html": "2026-12-12T14:53:20.081767+00:00",
+  "https://www.franceinfo.fr/replay-jt/france-2/13-heures/plusieurs-morts-et-plus-de-1-000-blesses-apres-l-explosion-d-une-usine-en-serbie_8326632.html": "2026-12-12T14:53:20.081767+00:00",
+  "https://www.franceinfo.fr/monde/europe/en-images-les-photos-et-videos-impressionnantes-de-l-explosion-dans-une-usine-d-armement-en-serbie-qui-a-fait-au-moins-1-000-blesses_8326482.html": "2026-12-12T14:53:20.081767+00:00",
+  "https://www.franceinfo.fr/monde/europe/allemagne/plus-elabores-plus-efficaces-et-donc-de-plus-en-plus-couteux-en-allemagne-les-tres-chers-dispositifs-de-securite-des-marches-de-noel_8326410.html": "2026-12-12T14:53:20.081767+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/nouvelles-frappes-meurtrieres-en-ukraine-un-bus-vise_8326383.html": "2026-12-12T14:53:20.081767+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "L'Estonie, un pays à la pointe de la cybersécurité dans tous les aspects du quotidien Pays frontalier de la Russie, l'Estonie continue de soutenir Kiev. Le pays, qui appartient à l'Otan, craint d'être un jour attaqué à son tour par Moscou et se prépare. Il est notamment en pointe dans un domaine : la protection contre les cyberattaques. Aujourd'hui 4:10 vidéo 4 minutes 10",
+   "title": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise Le conservateur flamand avait déjà tenté de démissionner début novembre, face à l'impossibilité de trouver un accord sur le budget avec les cinq partis de sa coalition. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html",
+   "summary": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
+   "image": "https://www.franceinfo.fr/pictures/HAogGxvBRNs12mEBfMSpZvaFkog/32x0:1024x682/432x297/filters:format(jpg)/2026/12/12/6b1d595cb6c5b572154097.jpg",
+   "date": null,
+   "pubdate": "2026-12-12T14:53:20.081767+00:00"
+  },
+  {
+   "title": "Maisons éventrées, secours et hôpitaux débordés, élan de solidarité internationale... La Serbie sous le choc après l'explosion près de Belgrade Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/maisons-eventrees-secours-et-hopitaux-debordes-elan-de-solidarite-internationale-la-serbie-sous-le-choc-apres-l-explosion-pres-de-belgrade_8326695.html",
+   "summary": "Maisons éventrées, secours et hôpitaux débordés, élan de solidarité internationale... La Serbie sous le choc après l'explosion près de Belgrade",
+   "image": "https://www.franceinfo.fr/pictures/_ygAQ_TWDx_ELF303x1L0_pvX60/0x0:1895x1066/432x243/filters:format(jpg)/2026/12/12/6b1d556465b36617864157.jpg",
+   "date": null,
+   "pubdate": "2026-12-12T14:53:20.081767+00:00"
+  },
+  {
+   "title": "À mi-chemin entre \"Flight Simulator\" et \"Call of Duty\", un jeu vidéo pour \"sauver\" Kiev Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-mi-chemin-entre-flight-simulator-et-call-of-duty-un-jeu-video-pour-sauver-kiev_8325294.html",
+   "summary": "À mi-chemin entre \"Flight Simulator\" et \"Call of Duty\", un jeu vidéo pour \"sauver\" Kiev",
+   "image": "https://www.franceinfo.fr/pictures/4CBO8_2ooW-tj44HIdxH_YNy2_I/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/11/6b1c3837a21a7163528772.jpg",
+   "date": null,
+   "pubdate": "2026-12-12T14:53:20.081767+00:00"
+  },
+  {
+   "title": "Plusieurs morts et plus de 1 000 blessés après l'explosion d'une usine en Serbie Aujourd'hui 1:54 vidéo 1 minute 54",
+   "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/plusieurs-morts-et-plus-de-1-000-blesses-apres-l-explosion-d-une-usine-en-serbie_8326632.html",
+   "summary": "Plusieurs morts et plus de 1 000 blessés après l'explosion d'une usine en Serbie",
+   "image": "https://www.franceinfo.fr/pictures/OxoZIBo1WKzbMQvxVBJMG3YRy7A/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/12/6b1d3eec8941e530033798.jpg",
+   "date": null,
+   "pubdate": "2026-12-12T14:53:20.081767+00:00"
+  },
+  {
+   "title": ": En images Les photos et vidéos impressionnantes de l'explosion meurtrière dans une usine d'armement en Serbie Aujourd'hui : En images",
+   "link": "https://www.franceinfo.fr/monde/europe/en-images-les-photos-et-videos-impressionnantes-de-l-explosion-dans-une-usine-d-armement-en-serbie-qui-a-fait-au-moins-1-000-blesses_8326482.html",
+   "summary": "Les photos et vidéos impressionnantes de l'explosion meurtrière dans une usine d'armement en Serbie",
+   "image": "https://www.franceinfo.fr/pictures/cQhDRhO8S6pTfVY8RuSkDFD-rLg/0x126:1200x801/432x243/filters:format(jpg)/2026/12/12/6b1d2fbbe425f801913532.jpg",
+   "date": null,
+   "pubdate": "2026-12-12T14:53:20.081767+00:00"
+  },
+  {
+   "title": "\"Plus élaborés, plus efficaces et donc de plus en plus coûteux\" : en Allemagne, les très chers dispositifs de sécurité des marchés de Noël Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/allemagne/plus-elabores-plus-efficaces-et-donc-de-plus-en-plus-couteux-en-allemagne-les-tres-chers-dispositifs-de-securite-des-marches-de-noel_8326410.html",
+   "summary": "\"Plus élaborés, plus efficaces et donc de plus en plus coûteux\" : en Allemagne, les très chers dispositifs de sécurité des marchés de Noël",
+   "image": "https://www.franceinfo.fr/pictures/sjdKTw4PzXI_g91AC8Ie4spNKN8/0x53:1024x629/432x243/filters:format(jpg)/2026/12/12/6b1d15dbc1908839246926.jpg",
+   "date": null,
+   "pubdate": "2026-12-12T14:53:20.081767+00:00"
+  },
+  {
+   "title": "Nouvelles frappes meurtrières en Ukraine: un bus visé Aujourd'hui 1:47 vidéo 1 minute 47",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/nouvelles-frappes-meurtrieres-en-ukraine-un-bus-vise_8326383.html",
+   "summary": "Nouvelles frappes meurtrières en Ukraine: un bus visé",
+   "image": "https://www.franceinfo.fr/pictures/hNM7DOmIFpvrld07qIyh0yDNuw4/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/12/6b1d0069ec310115250457.jpg",
+   "date": null,
+   "pubdate": "2026-12-12T14:53:20.081767+00:00"
+  },
+  {
+   "title": "L'Estonie, un pays à la pointe de la cybersécurité dans tous les aspects du quotidien 11 décembre 4:10 vidéo 4 minutes 10",
    "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/l-estonie-un-pays-a-la-pointe-de-la-cybersecurite-dans-tous-les-aspects-du-quotidien_8325933.html",
    "summary": "L'Estonie, un pays à la pointe de la cybersécurité dans tous les aspects du quotidien",
-   "image": "https://www.franceinfo.fr/pictures/pddJpgMv4nKSsGGFWL2rrIqXyoU/106x0:1188x744/432x297/filters:format(jpg)/2026/12/11/6b1c6ad2ed3e1633183785.jpg",
+   "image": "https://www.franceinfo.fr/pictures/R3HIOR4Tvx2DA-y91agSmMGgFJo/0x7:1295x736/432x243/filters:format(jpg)/2026/12/11/6b1c6ad2ed3e1633183785.jpg",
    "date": null,
    "pubdate": "2026-12-11T23:40:20.640223+00:00"
   },
   {
-   "title": "Frappe meurtrière sur un bus en Ukraine Aujourd'hui 1:52 vidéo 1 minute 52",
+   "title": "Frappe meurtrière sur un bus en Ukraine 11 décembre 1:52 vidéo 1 minute 52",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/frappe-meurtriere-sur-un-bus-en-ukraine_8325885.html",
    "summary": "",
    "image": "https://www.franceinfo.fr/pictures/179PCuHjHuTWBvoGzWiNrxXJOps/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/11/6b1c586c0c387904006804.jpg",
@@ -51,7 +108,7 @@
    "pubdate": "2026-12-11T23:40:20.640223+00:00"
   },
   {
-   "title": "Des frappes russes sur des transports publics font 25 morts en Ukraine Aujourd'hui 1:49 vidéo 1 minute 49",
+   "title": "Des frappes russes sur des transports publics font 25 morts en Ukraine 11 décembre 1:49 vidéo 1 minute 49",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-sur-des-transports-publics-font-25-morts-en-ukraine_8325831.html",
    "summary": "Des frappes russes sur des transports publics font 25 morts en Ukraine",
    "image": "https://www.franceinfo.fr/pictures/1LfRMt2pFaJMV_9ZSOMCYRzQgXw/0x65:1304x798/432x243/filters:format(jpg)/2026/12/11/6b1c4acf17ba5770910279.png",
@@ -59,7 +116,7 @@
    "pubdate": "2026-12-11T23:40:20.640223+00:00"
   },
   {
-   "title": "Volodymyr Zelensky soutient le projet de cessez-le-feu pour les fêtes de fin d'année proposé par les Etats-Unis et accepté par la Russie Aujourd'hui",
+   "title": "Volodymyr Zelensky soutient le projet de cessez-le-feu pour les fêtes de fin d'année proposé par les Etats-Unis et accepté par la Russie Le président américain Donald Trump a assuré en début de soirée que Vladimir Poutine avait accepté une trêve le 31 décembre et le 1er janvier, et une autre les 6 et 7 janvier, dates du Noël orthodoxe. Une autre trêve autour du 25 décembre est aussi envisagée. 11 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html",
    "summary": "Volodymyr Zelensky soutient le projet de cessez-le-feu pour les fêtes de fin d'année proposé par les Etats-Unis et accepté par la Russie",
    "image": "https://www.franceinfo.fr/pictures/PY0zF7lADQLTVlnQzWohhbK16a8/0x0:1200x675/432x243/filters:format(jpg)/2026/12/11/6b1c46e61396c785350795.jpg",
@@ -67,15 +124,7 @@
    "pubdate": "2026-12-11T23:40:20.640223+00:00"
   },
   {
-   "title": "Kiev, la peur au quotidien Aujourd'hui 2:48 vidéo 2 minutes 48",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-la-peur-au-quotidien_8325411.html",
-   "summary": "",
-   "image": "https://www.franceinfo.fr/pictures/AnYly2KHCxCQpRy_MbtSDZS9xiQ/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/11/6b1c10673d7a3530418430.jpg",
-   "date": null,
-   "pubdate": "2026-12-11T23:40:20.640223+00:00"
-  },
-  {
-   "title": "Les pays de l'UE adoptent de nouvelles sanctions contre la Russie, qui ciblent notamment les athlètes russes Aujourd'hui",
+   "title": "Les pays de l'UE adoptent de nouvelles sanctions contre la Russie, qui ciblent notamment les athlètes russes Les pays européens imposent aussi des restrictions à la participation de la Russie à des événements sportifs et culturels. Ils ont aussi prorogé toutes leurs sanctions économiques contre Moscou de 36 mois. 11 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/union-europeenne/les-pays-de-l-ue-ciblent-les-athletes-russes-dans-de-nouvelles-sanctions_8325567.html",
    "summary": "Les pays de l'UE adoptent de nouvelles sanctions contre la Russie, qui ciblent notamment les athlètes russes",
    "image": "https://www.franceinfo.fr/pictures/TGhjT_pNlcjooIZKygFtaDe5YY8/0x0:3625x2039/432x243/filters:format(jpg)/2026/12/11/6b1c260f76807609269453.jpg",
@@ -83,23 +132,7 @@
    "pubdate": "2026-12-11T23:40:20.640223+00:00"
   },
   {
-   "title": "Attentat terroriste au cœur de Kiev Aujourd'hui 1:07 vidéo 1 minute 7",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/attenta-terroriste-au-c-ur-de-kiev_8325375.html",
-   "summary": "",
-   "image": "https://www.franceinfo.fr/pictures/vY6W1Y97WAPnA4Ah1Uy9bUsPRMU/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/11/6b1c0bdac7e62133550661.png",
-   "date": null,
-   "pubdate": "2026-12-11T23:40:20.640223+00:00"
-  },
-  {
-   "title": "\"L'idée est de faire contribuer tous les usagers de la route à l'entretien de notre réseau\" : en Belgique, rouler deviendra bientôt payant Aujourd'hui 2:16 vidéo 2 minutes 16",
-   "link": "https://www.franceinfo.fr/monde/europe/belgique/l-idee-est-de-faire-contribuer-tous-les-usagers-de-la-route-a-l-entretien-de-notre-reseau-en-belgique-rouler-deviendra-bientot-payant_8325345.html",
-   "summary": "\"L'idée est de faire contribuer tous les usagers de la route à l'entretien de notre réseau\" : en Belgique, rouler deviendra bientôt payant",
-   "image": "https://www.franceinfo.fr/pictures/ZjUkIinFOnW_hNwgRIqszh1Iv24/0x52:1652x981/432x243/filters:format(jpg)/2026/12/11/6b1c0b19143fd187132342.png",
-   "date": null,
-   "pubdate": "2026-12-11T23:40:20.640223+00:00"
-  },
-  {
-   "title": "L'Union européenne va taxer davantage le vapotage au nom de la santé publique Aujourd'hui",
+   "title": "L'Union européenne va taxer davantage le vapotage au nom de la santé publique La vapotage ou les sachets de nicotine à usage oral, qui ciblent souvent les jeunes, échappaient jusqu'ici aux taux de taxation minimale appliqués dans tous les pays de l'UE sur les cigarettes, cigares et autres tabacs à rouler. 11 décembre",
    "link": "https://www.franceinfo.fr/sante/l-union-europeenne-va-taxer-le-vapotage-au-nom-de-la-sante-publique_8325297.html",
    "summary": "L'Union européenne va taxer davantage le vapotage au nom de la santé publique",
    "image": "https://www.franceinfo.fr/pictures/s4EbDZt9elGn7SloIX5KjJtQsuo/0x254:4928x3026/432x243/filters:format(jpg)/2026/12/11/6b1c020ca82bf678814611.jpg",
@@ -107,7 +140,7 @@
    "pubdate": "2026-12-11T23:40:20.640223+00:00"
   },
   {
-   "title": "Une frappe russe sur un bus dans le sud de l'Ukraine fait moins 20 morts, 5 personnes tués dans une attaque contre un taxi collectif Aujourd'hui",
+   "title": "Une frappe russe sur un bus dans le sud de l'Ukraine fait moins 20 morts, 5 personnes tués dans une attaque contre un taxi collectif Le gouverneur de la région de Zaporijjia a dénoncé \"une frappe cruelle, purement terroriste, contre la population civile\" après l'attaque qui a visé un bus municipal, et a aussi fait onze blessés. 11 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-20-morts-dans-une-frappe-russe-sur-un-bus-dans-le-sud-de-l-ukraine_8325324.html",
    "summary": "Une frappe russe sur un bus dans le sud de l'Ukraine fait moins 20 morts, 5 personnes tués dans une attaque contre un taxi collectif",
    "image": "https://www.franceinfo.fr/pictures/XQdRLpnYHrBIJIpjT7s7ik2zSNU/0x224:4300x2642/432x243/filters:format(jpg)/2026/12/11/6b1c08541fd02431542426.jpg",
@@ -115,7 +148,7 @@
    "pubdate": "2026-12-11T23:40:20.640223+00:00"
   },
   {
-   "title": "Les suicides se multiplient parmi les troupes russes envoyées en Ukraine Plus de 1 000 militaires russes se sont suicidés depuis le début de l’invasion à grande échelle de l’Ukraine, en février 2022. Un phénomène dissimulé par les autorités, que révèlent deux quotidiens britanniques. Aujourd'hui",
+   "title": "Les suicides se multiplient parmi les troupes russes envoyées en Ukraine Plus de 1 000 militaires russes se sont suicidés depuis le début de l’invasion à grande échelle de l’Ukraine, en février 2022. Un phénomène dissimulé par les autorités, que révèlent deux quotidiens britanniques. 11 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-suicides-se-multiplient-parmi-les-troupes-russes-envoyees-en-ukraine_8325084.html",
    "summary": "Les suicides se multiplient parmi les troupes russes envoyées en Ukraine",
    "image": "https://www.franceinfo.fr/pictures/JEx5eYPbDXj870Hi-X78pEEu_0c/0x377:5237x3323/432x243/filters:format(jpg)/2026/12/11/6b1be4fd1ff88873506634.jpg",
@@ -123,7 +156,7 @@
    "pubdate": "2026-12-11T23:40:20.640223+00:00"
   },
   {
-   "title": "Cinq personnes sont mortes dans une frappe russe sur un taxi collectif dans le sud de l'Ukraine \"Les Russes ont délibérément et cyniquement visé des transports en commun en pleine journée\", a dénoncé le gouverneur de la région. Aujourd'hui",
+   "title": "Cinq personnes sont mortes dans une frappe russe sur un taxi collectif dans le sud de l'Ukraine \"Les Russes ont délibérément et cyniquement visé des transports en commun en pleine journée\", a dénoncé le gouverneur de la région. 11 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/cinq-personnes-sont-mortes-dans-une-frappe-russe-sur-un-taxi-collectif-dans-le-sud-de-l-ukraine_8325111.html",
    "summary": "Cinq personnes sont mortes dans une frappe russe sur un taxi collectif dans le sud de l'Ukraine",
    "image": "https://www.franceinfo.fr/pictures/j-H_1k5yuQeQBxE7R8ae0kAyyAo/0x224:4300x2642/432x243/filters:format(jpg)/2026/12/11/6b1bde3c8ba31316239348.jpg",
@@ -131,7 +164,7 @@
    "pubdate": "2026-12-11T23:40:20.640223+00:00"
   },
   {
-   "title": "Au moins quatre morts dans des frappes russes sur plusieurs villes ukrainiennes, Volodymyr Zelensky estime que \"la Russie ne s'intéresse qu'à la poursuite des tueries\" Ces frappes sont intervenues quelques heures après la conférence de presse annuelle de Vladimir Poutine, qui n'a fixé ni date ni objectif pour la fin de la guerre. Aujourd'hui",
+   "title": "Au moins quatre morts dans des frappes russes sur plusieurs villes ukrainiennes, Volodymyr Zelensky estime que \"la Russie ne s'intéresse qu'à la poursuite des tueries\" Ces frappes sont intervenues quelques heures après la conférence de presse annuelle de Vladimir Poutine, qui n'a fixé ni date ni objectif pour la fin de la guerre. 11 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-quatre-morts-dans-des-frappes-russes-sur-plusieurs-villes-ukrainiennes-volodymyr-zelensky-estime-que-la-russie-ne-s-interesse-qu-a-la-poursuite-des-tueries_8324655.html",
    "summary": "Au moins quatre morts dans des frappes russes sur plusieurs villes ukrainiennes, Volodymyr Zelensky estime que \"la Russie ne s'intéresse qu'à la poursuite des tueries\"",
    "image": "https://www.franceinfo.fr/pictures/cK-VIgQeDD3DlfNV6erFkwK9Z68/0x166:3928x2375/432x243/filters:format(jpg)/2026/12/11/6b1b99d708b90828687146.jpg",
@@ -147,7 +180,7 @@
    "pubdate": "2026-12-11T05:56:48.156967+00:00"
   },
   {
-   "title": "Comment la France a livré à l'Azerbaïdjan un repenti des services de renseignement du pays Un ancien agent du renseignement intérieur azerbaïdjanais, qui avait révélé des opérations d’assassinat prévues sur le sol français, a été reconduit de force à Bakou, dans la nuit de mardi à mercredi. Aujourd'hui",
+   "title": "Comment la France a livré à l'Azerbaïdjan un repenti des services de renseignement du pays Un ancien agent du renseignement intérieur azerbaïdjanais, qui avait révélé des opérations d’assassinat prévues sur le sol français, a été reconduit de force à Bakou, dans la nuit de mardi à mercredi. 11 décembre",
    "link": "https://www.franceinfo.fr/monde/comment-la-france-a-livre-a-l-azerbaidjan-un-repenti-des-services-de-renseignement-du-pays_8324532.html",
    "summary": "Comment la France a livré à l'Azerbaïdjan un repenti des services de renseignement du pays",
    "image": "https://www.franceinfo.fr/pictures/YSqLdTDS6fOhXASPcnFJlibcdo4/0x472:6000x3847/432x243/filters:format(jpg)/2026/12/11/6b1b8bbf9ba92925022196.jpg",
@@ -171,7 +204,7 @@
    "pubdate": "2026-12-11T05:56:48.156967+00:00"
   },
   {
-   "title": "Drones, robots, intelligence artificielle : comment la technologie transforme la guerre en Ukraine Invité de franceinfo, le général Dominique Trinquant, ancien chef de la mission militaire française auprès de l’ONU, a évoqué la place grandissante des robots et de l’intelligence artificielle dans les conflits armés, notamment en Ukraine. Une évolution rapide qui transforme les pratiques militaires, sans pour autant rendre les soldats inutiles. 10 décembre 10:13 audio 10 minutes 13",
+   "title": "Drones, robots, intelligence artificielle : comment la technologie transforme la guerre en Ukraine Invité de franceinfo, le général Dominique Trinquand, ancien chef de la mission militaire française auprès de l’ONU, a évoqué la place grandissante des robots et de l’intelligence artificielle dans les conflits armés, notamment en Ukraine. Une évolution rapide qui transforme les pratiques militaires, sans pour autant rendre les soldats inutiles. 10 décembre 10:13 audio 10 minutes 13",
    "link": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/drones-robots-intelligence-artificielle-comment-la-technologie-transforme-la-guerre-en-ukraine_8300523.html",
    "summary": "Drones, robots, intelligence artificielle : comment la technologie transforme la guerre en Ukraine",
    "image": "https://www.franceinfo.fr/pictures/KHp0E_NVOQeG0J2djaTXfTWp1d4/4x0:708x396/432x243/filters:format(jpg)/2022/04/19/phpXzxzbx.jpg",
@@ -203,36 +236,12 @@
    "pubdate": "2026-12-11T05:56:48.156967+00:00"
   },
   {
-   "title": "Vladimir Poutine se dit prêt à \"rétablir des relations pleines et entières\" avec la France après la présidentielle de 2027 Le président russe s'est exprimé sur le successeur d'Emmanuel Macron, assurant souhaiter le rétablissement des relations avec la France, rompues dans le cadre de la guerre en Ukraine. 10 décembre",
-   "link": "https://www.franceinfo.fr/monde/russie/vladimir-poutine/vladimir-poutine-se-dit-pret-a-retablir-des-relations-pleines-et-entieres-avec-la-france-apres-la-presidentielle-de-2027_8323536.html",
-   "summary": "Vladimir Poutine se dit prêt à \"rétablir des relations pleines et entières\" avec la France après la présidentielle de 2027",
-   "image": "https://www.franceinfo.fr/pictures/XJgXXj78GAQL8_t2ndgdKfQXdxQ/0x0:5440x3060/432x243/filters:format(jpg)/2026/12/10/6b1a949a45f22692620122.jpg",
-   "date": null,
-   "pubdate": "2026-12-11T05:56:48.156967+00:00"
-  },
-  {
    "title": "Guerre du futur : l'avertissement de Macron... Les informés du jeudi 10 décembre 2026 Tous les soirs, les informés débattent de l'actualité autour d'Hadrien Bect. 10 décembre 24:21 audio 24 minutes 21",
    "link": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/guerre-du-futur-l-avertissement-de-macron-les-informes-du-jeudi-10-decembre-2026_8300553.html",
    "summary": "Guerre du futur : l'avertissement de Macron... Les informés du jeudi 10 décembre 2026",
    "image": "https://www.franceinfo.fr/pictures/dRILtWZj9sGPoQmysKm03tcTiQ0/0x0:1280x720/432x243/filters:format(jpg)/2026/12/10/6b1af56e7f214122412987.jpg",
    "date": "2026-12-10T11:00:00+00:00",
    "pubdate": "2026-12-10T11:00:00+00:00"
-  },
-  {
-   "title": "Nétanyahou détrôné, l'extrême droite à la tête d'un Land allemand, aide à l'Ukraine... Le \"8h30 franceinfo\" de Jean-Yves Le Drian Jean-Yves Le Drian, ancien ministre de la Défense et des Affaires étrangères, envoyé personnel du président de la République pour le Liban, est l'invité du \"8h30 franceinfo\" le 10 décembre 2026. 10 décembre 23:24 audio 23 minutes 24",
-   "link": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/netanyahou-detrone-l-extreme-droite-a-la-tete-d-un-land-allemand-aide-a-l-ukraine-le-8h30-franceinfo-de-jean-yves-le-drian_8300526.html",
-   "summary": "Nétanyahou détrôné, l'extrême droite à la tête d'un Land allemand, aide à l'Ukraine... Le \"8h30 franceinfo\" de Jean-Yves Le Drian",
-   "image": "https://www.franceinfo.fr/pictures/CPbbHX60gfd3u_33JiTcGapt7EE/0x0:1280x720/432x243/filters:format(jpg)/2026/12/10/6b1a6a909b7ec314887688.jpg",
-   "date": "2026-12-10T11:00:00+00:00",
-   "pubdate": "2026-12-10T11:00:00+00:00"
-  },
-  {
-   "title": "\"La haine, c'est déjà un pied à Auschwitz\" : Ginette Kolinka, rescapée des camps et infatigable passeuse de mémoire, est morte à 101 ans Rescapée du camp d'extermination d'Auschwitz-Birkenau, où elle avait été déportée à 19 ans, Ginette Kolinka est morte mercredi. Elle avait consacré des années de sa vie à témoigner auprès des jeunes générations et à transmettre un message de tolérance. 10 décembre 2:57 audio 2 minutes 57",
-   "link": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/la-haine-c-est-deja-un-pied-a-auschwitz-ginette-kolinka-rescapee-des-camps-et-infatigable-passeuse-de-memoire-est-morte-a-101-ans_8319909.html",
-   "summary": "\"La haine, c'est déjà un pied à Auschwitz\" : Ginette Kolinka, rescapée des camps et infatigable passeuse de mémoire, est morte à 101 ans",
-   "image": "https://www.franceinfo.fr/pictures/Ze2sgF-S-T8y2JLW-tH7JgFy52w/0x430:8256x5074/432x243/filters:format(jpg)/2026/12/10/6b1a594c6b994562679930.jpg",
-   "date": null,
-   "pubdate": "2026-12-10T09:46:58.457999+00:00"
   },
   {
    "title": "Vos questions sur l'effort de guerre de la France 6 contenus",
