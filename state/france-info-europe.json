@@ -1,55 +1,110 @@
 {
- "etag": "\"58d1dfcf89130fe6d5c5007901eac496-gzip\"",
+ "etag": "\"c697e88a8b68c67378b3d3069715bdbd-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-ca-facilite-grandement-le-travail-de-nos-soldats-les-robots-de-combat-ukrainiens-deviennent-incontournables-sur-le-front-et-permettent-de-reprendre-du-terrain-aux-russes_8284292.html": "2026-11-27T23:30:20.906398+00:00",
   "https://www.franceinfo.fr/monde/europe/de-l-espagne-a-l-albanie-en-passant-par-la-france-une-jeunesse-europeenne-unie-par-des-causes-communes-descend-dans-la-rue_8290049.html": "2026-12-02T02:51:58.531973+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/temoignages-j-ai-vraiment-cru-que-j-allais-y-rester-le-recit-de-soldats-ukrainiens-qui-ont-survecu-a-l-enfer-de-la-guerre-souterraine_8277137.html": "2026-12-03T02:32:43.228376+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vos-questions-sur-l-effort-de-guerre-de-la-france/": "2026-12-06T07:43:55.155784+00:00",
-  "https://www.franceinfo.fr/monde/comment-la-france-a-livre-a-l-azerbaidjan-un-repenti-des-services-de-renseignement-du-pays_8324532.html": "2026-12-11T05:56:48.156967+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-pont-touche-dans-des-frappes-russes-en-cours-sur-la-capitale-ukrainienne-annonce-le-maire-de-kiev_8324241.html": "2026-12-11T05:56:48.156967+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html": "2026-12-11T05:56:48.156967+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html": "2026-12-11T23:40:20.640223+00:00",
   "https://www.franceinfo.fr/monde/europe/union-europeenne/les-pays-de-l-ue-ciblent-les-athletes-russes-dans-de-nouvelles-sanctions_8325567.html": "2026-12-11T23:40:20.640223+00:00",
-  "https://www.franceinfo.fr/sante/l-union-europeenne-va-taxer-le-vapotage-au-nom-de-la-sante-publique_8325297.html": "2026-12-11T23:40:20.640223+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-20-morts-dans-une-frappe-russe-sur-un-bus-dans-le-sud-de-l-ukraine_8325324.html": "2026-12-11T23:40:20.640223+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-suicides-se-multiplient-parmi-les-troupes-russes-envoyees-en-ukraine_8325084.html": "2026-12-11T23:40:20.640223+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/cinq-personnes-sont-mortes-dans-une-frappe-russe-sur-un-taxi-collectif-dans-le-sud-de-l-ukraine_8325111.html": "2026-12-11T23:40:20.640223+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-quatre-morts-dans-des-frappes-russes-sur-plusieurs-villes-ukrainiennes-volodymyr-zelensky-estime-que-la-russie-ne-s-interesse-qu-a-la-poursuite-des-tueries_8324655.html": "2026-12-11T23:40:20.640223+00:00",
   "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html": "2026-12-12T14:53:20.081767+00:00",
   "https://www.franceinfo.fr/monde/europe/maisons-eventrees-secours-et-hopitaux-debordes-elan-de-solidarite-internationale-la-serbie-sous-le-choc-apres-l-explosion-pres-de-belgrade_8326695.html": "2026-12-12T14:53:20.081767+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-mi-chemin-entre-flight-simulator-et-call-of-duty-un-jeu-video-pour-sauver-kiev_8325294.html": "2026-12-12T14:53:20.081767+00:00",
-  "https://www.franceinfo.fr/replay-jt/france-2/13-heures/plusieurs-morts-et-plus-de-1-000-blesses-apres-l-explosion-d-une-usine-en-serbie_8326632.html": "2026-12-12T14:53:20.081767+00:00",
   "https://www.franceinfo.fr/monde/europe/en-images-les-photos-et-videos-impressionnantes-de-l-explosion-dans-une-usine-d-armement-en-serbie-qui-a-fait-au-moins-1-000-blesses_8326482.html": "2026-12-12T14:53:20.081767+00:00",
   "https://www.franceinfo.fr/monde/europe/allemagne/plus-elabores-plus-efficaces-et-donc-de-plus-en-plus-couteux-en-allemagne-les-tres-chers-dispositifs-de-securite-des-marches-de-noel_8326410.html": "2026-12-12T14:53:20.081767+00:00",
-  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/des-debris-sont-tombes-juste-a-cote-de-mon-petit-fils-plusieurs-morts-apres-l-explosion-d-une-usine-en-serbie_8327037.html": "2026-12-13T05:59:09.372830+00:00",
-  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/l-explosion-devastatrice-d-une-usine-en-serbie-fait-au-moins-11-morts-et-1-700-blesses_8327022.html": "2026-12-13T05:59:09.372830+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/donald-trump-se-dit-confiant-dans-le-fait-que-vladimir-poutine-va-cesser-d-intensifier-la-guerre-en-ukraine_8326995.html": "2026-12-13T05:59:09.372830+00:00",
   "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-extreme-droite-en-saxe-anhalt_8326947.html": "2026-12-13T05:59:09.372830+00:00",
   "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/rearmement-de-la-france-defense-europeenne-doctrine-de-la-dissuasion-avancee-le-bilan-militaire-des-annees-macron_8303958.html": "2026-12-13T05:59:09.372830+00:00",
   "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html": "2026-12-13T05:59:09.372830+00:00",
-  "https://www.franceinfo.fr/monde/de-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-font-un-tres-grand-nombre-de-blesses_8326308.html": "2026-12-13T05:59:09.372830+00:00"
+  "https://www.franceinfo.fr/monde/de-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-font-un-tres-grand-nombre-de-blesses_8326308.html": "2026-12-13T05:59:09.372830+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-la-guerre-se-deroule-aussi-dans-l-enfer-des-gazoducs_8328069.html": "2026-12-13T21:51:00.596378+00:00",
+  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/explosions-dans-une-usine-en-serbie-les-equipes-de-france-televisions-se-sont-rendues-au-c-ur-de-la-zone-devastee_8328027.html": "2026-12-13T21:51:00.596378+00:00",
+  "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/c-est-tout-ce-qu-on-peut-faire-a-belgrade-des-centaines-d-habitants-donnent-leur-sang-apres-l-explosion-meurtriere_8327937.html": "2026-12-13T21:51:00.596378+00:00",
+  "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-est-prete-a-relancer-les-relations-avec-israel-apres-l-arrivee-au-pouvoir-de-gadi-einsekot-affirme-ursula-von-der-leyen_8327928.html": "2026-12-13T21:51:00.596378+00:00",
+  "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/le-made-in-europe-a-l-epreuve-pour-contrer-la-concurrence-des-voitures-electriques-chinoises_8282981.html": "2026-12-13T21:51:00.596378+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-le-g20-volodymyr-zelensky-appelle-a-ne-pas-oublier-que-la-russie-est-l-agresseur-en-ukraine_8327706.html": "2026-12-13T21:51:00.596378+00:00",
+  "https://www.franceinfo.fr/replay-jt/france-2/13-heures/explosions-en-serbie-accident-ou-sabotage_8327688.html": "2026-12-13T21:51:00.596378+00:00",
+  "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/un-nouveau-bilan-fait-etat-de-13-morts-apres-l-explosion-d-une-usine-en-serbie_8327559.html": "2026-12-13T21:51:00.596378+00:00",
+  "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-c-etait-comme-un-film-d-horreur-en-serbie-la-solidarite-s-organise-dans-les-villes-voisines-de-l-usine-soufflee-par-une-explosion_8141603.html": "2026-12-13T21:51:00.596378+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "\"Des débris sont tombés juste à côté de mon petit-fils\" : plusieurs morts après l’explosion d’une usine en Serbie La Hongrie et la Bulgarie, pays frontaliers de la Serbie, ont proposé leur aide après l’explosion d’une usine près de Belgrade. Les images et les témoignages des victimes sur place révèlent l’intensité du choc qu’elles ont vécu. 12 décembre 2:07 vidéo 2 minutes 7",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/des-debris-sont-tombes-juste-a-cote-de-mon-petit-fils-plusieurs-morts-apres-l-explosion-d-une-usine-en-serbie_8327037.html",
-   "summary": "\"Des débris sont tombés juste à côté de mon petit-fils\" : plusieurs morts après l’explosion d’une usine en Serbie",
-   "image": "https://www.franceinfo.fr/pictures/sBHhHqwc2AeJSvu870LWt0WaUE4/174x0:1745x1080/432x297/filters:format(jpg)/2026/12/12/6b1da6a388742930780249.jpg",
+   "title": "En Ukraine, la guerre se déroule aussi dans l'enfer des gazoducs Dans la région de Koupiansk, en Ukraine, les combats se poursuivent jusque dans les anciens gazoducs qui reliaient autrefois la Russie à l’Ukraine. Pour échapper aux drones et progresser sur le front, les soldats ukrainiens s’aventurent dans ces conduites étroites, au prix de conditions extrêmes. Un réseau souterrain devenu à la fois un piège et une voie de survie. Aujourd'hui 3:51 vidéo 3 minutes 51",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-la-guerre-se-deroule-aussi-dans-l-enfer-des-gazoducs_8328069.html",
+   "summary": "En Ukraine, la guerre se déroule aussi dans l'enfer des gazoducs",
+   "image": "https://www.franceinfo.fr/pictures/YKByUwGhkvrPsFPVrKPFVnYo37E/83x0:1246x800/432x297/filters:format(jpg)/2026/12/13/6b1f0938a8ffc600612020.jpg",
    "date": null,
-   "pubdate": "2026-12-13T05:59:09.372830+00:00"
+   "pubdate": "2026-12-13T21:51:00.596378+00:00"
   },
   {
-   "title": "L'explosion dévastatrice d'une usine en Serbie fait au moins 11 morts et 1 700 blessés 12 décembre 2:15 vidéo 2 minutes 15",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/l-explosion-devastatrice-d-une-usine-en-serbie-fait-au-moins-11-morts-et-1-700-blesses_8327022.html",
-   "summary": "L'explosion dévastatrice d'une usine en Serbie fait au moins 11 morts et 1 700 blessés",
-   "image": "https://www.franceinfo.fr/pictures/cgkyBc9yfoG_sH2eC5o3mR_M5Tw/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/12/6b1d9d659a696137914944.jpg",
+   "title": "Explosions dans une usine en Serbie : les équipes de France Télévisions se sont rendues au cœur de la zone dévastée Aujourd'hui 2:14 vidéo 2 minutes 14",
+   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/explosions-dans-une-usine-en-serbie-les-equipes-de-france-televisions-se-sont-rendues-au-c-ur-de-la-zone-devastee_8328027.html",
+   "summary": "Explosions dans une usine en Serbie : les équipes de France Télévisions se sont rendues au cœur de la zone dévastée",
+   "image": "https://www.franceinfo.fr/pictures/sjPKPMgqGZRF4qGgs7oHzQ9EqSU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/13/6b1ef0c979894343756922.jpg",
    "date": null,
-   "pubdate": "2026-12-13T05:59:09.372830+00:00"
+   "pubdate": "2026-12-13T21:51:00.596378+00:00"
   },
   {
-   "title": "Donald Trump se dit confiant dans le fait que Vladimir Poutine va cesser d'intensifier la guerre en Ukraine 12 décembre",
+   "title": "\"C'est tout ce qu'on peut faire\" : à Belgrade, des centaines d'habitants donnent leur sang après l'explosion meurtrière Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/c-est-tout-ce-qu-on-peut-faire-a-belgrade-des-centaines-d-habitants-donnent-leur-sang-apres-l-explosion-meurtriere_8327937.html",
+   "summary": "\"C'est tout ce qu'on peut faire\" : à Belgrade, des centaines d'habitants donnent leur sang après l'explosion meurtrière",
+   "image": "https://www.franceinfo.fr/pictures/bTYyOQKIu6IAk96IsDC6-hR_7Dw/0x247:4741x2913/432x243/filters:format(jpg)/2026/12/13/6b1ee356d06b7405853872.jpg",
+   "date": null,
+   "pubdate": "2026-12-13T21:51:00.596378+00:00"
+  },
+  {
+   "title": "L'Union européenne est \"prête à relancer\" les relations avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, affirme Ursula von der Leyen Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-est-prete-a-relancer-les-relations-avec-israel-apres-l-arrivee-au-pouvoir-de-gadi-einsekot-affirme-ursula-von-der-leyen_8327928.html",
+   "summary": "L'Union européenne est \"prête à relancer\" les relations avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, affirme Ursula von der Leyen",
+   "image": "https://www.franceinfo.fr/pictures/gvs7CsiWuZXI_Os_eMvwtKM9-kw/0x255:7929x4715/432x243/filters:format(jpg)/2026/12/13/6b1eda6045986937417569.jpg",
+   "date": null,
+   "pubdate": "2026-12-13T21:51:00.596378+00:00"
+  },
+  {
+   "title": "Le \"Made in Europe\" à l'épreuve, pour contrer la concurrence des voitures électriques chinoises Aujourd'hui 2:39 audio 2 minutes 39",
+   "link": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/le-made-in-europe-a-l-epreuve-pour-contrer-la-concurrence-des-voitures-electriques-chinoises_8282981.html",
+   "summary": "Le \"Made in Europe\" à l'épreuve, pour contrer la concurrence des voitures électriques chinoises",
+   "image": "https://www.franceinfo.fr/pictures/54UKBvlb8WoqLnk_OskNklHRTtU/0x0:3500x1968/432x243/filters:format(jpg)/2026/12/13/6b1eaef254bca333541863.jpg",
+   "date": null,
+   "pubdate": "2026-12-13T21:51:00.596378+00:00"
+  },
+  {
+   "title": "Avant le G20, Volodymyr Zelensky appelle à ne \"pas oublier\" que la Russie est l'agresseur en Ukraine Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-le-g20-volodymyr-zelensky-appelle-a-ne-pas-oublier-que-la-russie-est-l-agresseur-en-ukraine_8327706.html",
+   "summary": "Avant le G20, Volodymyr Zelensky appelle à ne \"pas oublier\" que la Russie est l'agresseur en Ukraine",
+   "image": "https://www.franceinfo.fr/pictures/-PhYq-RoTtG3RcG5l4d7F7JR0_k/0x62:1200x737/432x243/filters:format(jpg)/2026/12/13/6b1e9c588b9ab919206541.jpg",
+   "date": null,
+   "pubdate": "2026-12-13T21:51:00.596378+00:00"
+  },
+  {
+   "title": "Explosions en Serbie : accident ou sabotage ? Aujourd'hui 1:50 vidéo 1 minute 50",
+   "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/explosions-en-serbie-accident-ou-sabotage_8327688.html",
+   "summary": "Explosions en Serbie : accident ou sabotage ?",
+   "image": "https://www.franceinfo.fr/pictures/VP464ZgFFrNtBfDdpvi-YFh8r4Q/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/13/6b1e94d2ec258367806094.jpg",
+   "date": null,
+   "pubdate": "2026-12-13T21:51:00.596378+00:00"
+  },
+  {
+   "title": "Un nouveau bilan fait état de 14 morts après l'explosion de l'usine près de la capitale serbe Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/un-nouveau-bilan-fait-etat-de-13-morts-apres-l-explosion-d-une-usine-en-serbie_8327559.html",
+   "summary": "Un nouveau bilan fait état de 14 morts après l'explosion de l'usine près de la capitale serbe",
+   "image": "https://www.franceinfo.fr/pictures/qj3GS2cSK_s5ItaH4M6pBRE0vro/0x0:1200x675/432x243/filters:format(jpg)/2026/12/13/6b1e75734db37219615644.jpg",
+   "date": null,
+   "pubdate": "2026-12-13T21:51:00.596378+00:00"
+  },
+  {
+   "title": ": Reportage \"C'était comme un film d'horreur\" : en Serbie, la solidarité s'organise dans les villes voisines de l'usine soufflée par une explosion Aujourd'hui : Reportage",
+   "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-c-etait-comme-un-film-d-horreur-en-serbie-la-solidarite-s-organise-dans-les-villes-voisines-de-l-usine-soufflee-par-une-explosion_8141603.html",
+   "summary": "\"C'était comme un film d'horreur\" : en Serbie, la solidarité s'organise dans les villes voisines de l'usine soufflée par une explosion",
+   "image": "https://www.franceinfo.fr/pictures/fPcoz66C7FRrV4PS2-Hk3VBq_cg/0x0:8256x4644/432x243/filters:format(jpg)/2026/12/13/6b1e3bf9ad492830765158.jpg",
+   "date": null,
+   "pubdate": "2026-12-13T21:51:00.596378+00:00"
+  },
+  {
+   "title": "Donald Trump se dit confiant dans le fait que Vladimir Poutine va cesser d'intensifier la guerre en Ukraine La Russie a accepté deux cessez-le-feu de courte durée pendant les fêtes de fin d'année, dont les dates doivent encore être négociées. 12 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/donald-trump-se-dit-confiant-dans-le-fait-que-vladimir-poutine-va-cesser-d-intensifier-la-guerre-en-ukraine_8326995.html",
    "summary": "Donald Trump se dit confiant dans le fait que Vladimir Poutine va cesser d'intensifier la guerre en Ukraine",
    "image": "https://www.franceinfo.fr/pictures/yL-aIMH_iInTyXyNuidcBTv_8ak/0x0:1200x675/432x243/filters:format(jpg)/2026/12/12/6b1d9ae643a54092071427.jpg",
@@ -57,7 +112,7 @@
    "pubdate": "2026-12-13T05:59:09.372830+00:00"
   },
   {
-   "title": "En Allemagne, des dizaines de milliers de personnes manifestent contre l'arrivée au pouvoir de l'extrême droite en Saxe-Anhalt 12 décembre",
+   "title": "En Allemagne, des dizaines de milliers de personnes manifestent contre l'arrivée au pouvoir de l'extrême droite en Saxe-Anhalt Ulrich Siegmund a pris la tête de la région allemande mardi, après avoir remporté les élections avec l'AfD en septembre. 12 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-extreme-droite-en-saxe-anhalt_8326947.html",
    "summary": "En Allemagne, des dizaines de milliers de personnes manifestent contre l'arrivée au pouvoir de l'extrême droite en Saxe-Anhalt",
    "image": "https://www.franceinfo.fr/pictures/GEqew7zh39IHSe3sJ0v3Xrdrcmc/0x0:1200x675/432x243/filters:format(jpg)/2026/12/12/6b1d8ced61407646334017.jpg",
@@ -65,7 +120,7 @@
    "pubdate": "2026-12-13T05:59:09.372830+00:00"
   },
   {
-   "title": "Réarmement de la France, défense européenne, doctrine de la dissuasion avancée... Le bilan militaire des années Macron 12 décembre 2:47 audio 2 minutes 47",
+   "title": "Réarmement de la France, défense européenne, doctrine de la dissuasion avancée... Le bilan militaire des années Macron À quelques mois de la fin de son quinquennat, Emmanuel Macron était à l'Ecole de guerre, à Paris, jeudi, pour exposer sa vision de la défense française pour les dix prochaines années. 12 décembre 2:47 audio 2 minutes 47",
    "link": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/rearmement-de-la-france-defense-europeenne-doctrine-de-la-dissuasion-avancee-le-bilan-militaire-des-annees-macron_8303958.html",
    "summary": "Réarmement de la France, défense européenne, doctrine de la dissuasion avancée... Le bilan militaire des années Macron",
    "image": "https://www.franceinfo.fr/pictures/jETfKsKqJyqZfzRP-25l_Zut7g0/0x62:5660x3246/432x243/filters:format(jpg)/2026/12/12/6b1d30c06dc31169507457.jpg",
@@ -89,7 +144,7 @@
    "pubdate": "2026-12-13T05:59:09.372830+00:00"
   },
   {
-   "title": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise 12 décembre",
+   "title": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise Le conservateur flamand avait déjà tenté de démissionner début novembre, face à l'impossibilité de trouver un accord sur le budget avec les cinq partis de sa coalition. 12 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html",
    "summary": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
    "image": "https://www.franceinfo.fr/pictures/RFt1ycs5CyOxC6yxl0m_pzl1w_Q/0x0:1024x576/432x243/filters:format(jpg)/2026/12/12/6b1d595cb6c5b572154097.jpg",
@@ -97,7 +152,7 @@
    "pubdate": "2026-12-12T14:53:20.081767+00:00"
   },
   {
-   "title": "Maisons éventrées, secours et hôpitaux débordés, élan de solidarité internationale... La Serbie sous le choc après l'explosion près de Belgrade 12 décembre",
+   "title": "Maisons éventrées, secours et hôpitaux débordés, élan de solidarité internationale... La Serbie sous le choc après l'explosion près de Belgrade Au moins onze personnes sont mortes et plus de 1 600 ont été blessées après la violente déflagration survenue dans la nuit de vendredi à samedi dans une localité près de Belgrade, selon un nouveau bilan provisoire des autorités. 12 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/maisons-eventrees-secours-et-hopitaux-debordes-elan-de-solidarite-internationale-la-serbie-sous-le-choc-apres-l-explosion-pres-de-belgrade_8326695.html",
    "summary": "Maisons éventrées, secours et hôpitaux débordés, élan de solidarité internationale... La Serbie sous le choc après l'explosion près de Belgrade",
    "image": "https://www.franceinfo.fr/pictures/_ygAQ_TWDx_ELF303x1L0_pvX60/0x0:1895x1066/432x243/filters:format(jpg)/2026/12/12/6b1d556465b36617864157.jpg",
@@ -105,7 +160,7 @@
    "pubdate": "2026-12-12T14:53:20.081767+00:00"
   },
   {
-   "title": "À mi-chemin entre \"Flight Simulator\" et \"Call of Duty\", un jeu vidéo pour \"sauver\" Kiev 12 décembre",
+   "title": "À mi-chemin entre \"Flight Simulator\" et \"Call of Duty\", un jeu vidéo pour \"sauver\" Kiev Le jeu, qui doit sortir le 31 décembre prochain, est réalisé par une équipe ukrainienne. Son créateur, Oleksandr Berdychev, s'est directement inspiré de sa vie quotidienne. 12 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-mi-chemin-entre-flight-simulator-et-call-of-duty-un-jeu-video-pour-sauver-kiev_8325294.html",
    "summary": "À mi-chemin entre \"Flight Simulator\" et \"Call of Duty\", un jeu vidéo pour \"sauver\" Kiev",
    "image": "https://www.franceinfo.fr/pictures/4CBO8_2ooW-tj44HIdxH_YNy2_I/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/11/6b1c3837a21a7163528772.jpg",
@@ -113,15 +168,7 @@
    "pubdate": "2026-12-12T14:53:20.081767+00:00"
   },
   {
-   "title": "Plusieurs morts et plus de 1 000 blessés après l'explosion d'une usine en Serbie 12 décembre 1:54 vidéo 1 minute 54",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/plusieurs-morts-et-plus-de-1-000-blesses-apres-l-explosion-d-une-usine-en-serbie_8326632.html",
-   "summary": "Plusieurs morts et plus de 1 000 blessés après l'explosion d'une usine en Serbie",
-   "image": "https://www.franceinfo.fr/pictures/OxoZIBo1WKzbMQvxVBJMG3YRy7A/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/12/6b1d3eec8941e530033798.jpg",
-   "date": null,
-   "pubdate": "2026-12-12T14:53:20.081767+00:00"
-  },
-  {
-   "title": ": En images Les photos et vidéos impressionnantes de l'explosion meurtrière dans une usine d'armement en Serbie 12 décembre : En images",
+   "title": ": En images Les photos et vidéos impressionnantes de l'explosion meurtrière dans une usine d'armement en Serbie La ville de Baric a été totalement évacuée alors que les premiers secours constatent les dégâts et vérifient s'il n'y a pas de victimes sous les décombres. 12 décembre : En images",
    "link": "https://www.franceinfo.fr/monde/europe/en-images-les-photos-et-videos-impressionnantes-de-l-explosion-dans-une-usine-d-armement-en-serbie-qui-a-fait-au-moins-1-000-blesses_8326482.html",
    "summary": "Les photos et vidéos impressionnantes de l'explosion meurtrière dans une usine d'armement en Serbie",
    "image": "https://www.franceinfo.fr/pictures/cQhDRhO8S6pTfVY8RuSkDFD-rLg/0x126:1200x801/432x243/filters:format(jpg)/2026/12/12/6b1d2fbbe425f801913532.jpg",
@@ -153,66 +200,10 @@
    "pubdate": "2026-12-11T23:40:20.640223+00:00"
   },
   {
-   "title": "L'Union européenne va taxer davantage le vapotage au nom de la santé publique La vapotage ou les sachets de nicotine à usage oral, qui ciblent souvent les jeunes, échappaient jusqu'ici aux taux de taxation minimale appliqués dans tous les pays de l'UE sur les cigarettes, cigares et autres tabacs à rouler. 11 décembre",
-   "link": "https://www.franceinfo.fr/sante/l-union-europeenne-va-taxer-le-vapotage-au-nom-de-la-sante-publique_8325297.html",
-   "summary": "L'Union européenne va taxer davantage le vapotage au nom de la santé publique",
-   "image": "https://www.franceinfo.fr/pictures/s4EbDZt9elGn7SloIX5KjJtQsuo/0x254:4928x3026/432x243/filters:format(jpg)/2026/12/11/6b1c020ca82bf678814611.jpg",
-   "date": null,
-   "pubdate": "2026-12-11T23:40:20.640223+00:00"
-  },
-  {
-   "title": "Une frappe russe sur un bus dans le sud de l'Ukraine fait moins 20 morts, 5 personnes tués dans une attaque contre un taxi collectif Le gouverneur de la région de Zaporijjia a dénoncé \"une frappe cruelle, purement terroriste, contre la population civile\" après l'attaque qui a visé un bus municipal, et a aussi fait onze blessés. 11 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-20-morts-dans-une-frappe-russe-sur-un-bus-dans-le-sud-de-l-ukraine_8325324.html",
-   "summary": "Une frappe russe sur un bus dans le sud de l'Ukraine fait moins 20 morts, 5 personnes tués dans une attaque contre un taxi collectif",
-   "image": "https://www.franceinfo.fr/pictures/XQdRLpnYHrBIJIpjT7s7ik2zSNU/0x224:4300x2642/432x243/filters:format(jpg)/2026/12/11/6b1c08541fd02431542426.jpg",
-   "date": null,
-   "pubdate": "2026-12-11T23:40:20.640223+00:00"
-  },
-  {
-   "title": "Les suicides se multiplient parmi les troupes russes envoyées en Ukraine Plus de 1 000 militaires russes se sont suicidés depuis le début de l’invasion à grande échelle de l’Ukraine, en février 2022. Un phénomène dissimulé par les autorités, que révèlent deux quotidiens britanniques. 11 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-suicides-se-multiplient-parmi-les-troupes-russes-envoyees-en-ukraine_8325084.html",
-   "summary": "Les suicides se multiplient parmi les troupes russes envoyées en Ukraine",
-   "image": "https://www.franceinfo.fr/pictures/JEx5eYPbDXj870Hi-X78pEEu_0c/0x377:5237x3323/432x243/filters:format(jpg)/2026/12/11/6b1be4fd1ff88873506634.jpg",
-   "date": null,
-   "pubdate": "2026-12-11T23:40:20.640223+00:00"
-  },
-  {
-   "title": "Cinq personnes sont mortes dans une frappe russe sur un taxi collectif dans le sud de l'Ukraine \"Les Russes ont délibérément et cyniquement visé des transports en commun en pleine journée\", a dénoncé le gouverneur de la région. 11 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/cinq-personnes-sont-mortes-dans-une-frappe-russe-sur-un-taxi-collectif-dans-le-sud-de-l-ukraine_8325111.html",
-   "summary": "Cinq personnes sont mortes dans une frappe russe sur un taxi collectif dans le sud de l'Ukraine",
-   "image": "https://www.franceinfo.fr/pictures/j-H_1k5yuQeQBxE7R8ae0kAyyAo/0x224:4300x2642/432x243/filters:format(jpg)/2026/12/11/6b1bde3c8ba31316239348.jpg",
-   "date": null,
-   "pubdate": "2026-12-11T23:40:20.640223+00:00"
-  },
-  {
-   "title": "Au moins quatre morts dans des frappes russes sur plusieurs villes ukrainiennes, Volodymyr Zelensky estime que \"la Russie ne s'intéresse qu'à la poursuite des tueries\" Ces frappes sont intervenues quelques heures après la conférence de presse annuelle de Vladimir Poutine, qui n'a fixé ni date ni objectif pour la fin de la guerre. 11 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-quatre-morts-dans-des-frappes-russes-sur-plusieurs-villes-ukrainiennes-volodymyr-zelensky-estime-que-la-russie-ne-s-interesse-qu-a-la-poursuite-des-tueries_8324655.html",
-   "summary": "Au moins quatre morts dans des frappes russes sur plusieurs villes ukrainiennes, Volodymyr Zelensky estime que \"la Russie ne s'intéresse qu'à la poursuite des tueries\"",
-   "image": "https://www.franceinfo.fr/pictures/cK-VIgQeDD3DlfNV6erFkwK9Z68/0x166:3928x2375/432x243/filters:format(jpg)/2026/12/11/6b1b99d708b90828687146.jpg",
-   "date": null,
-   "pubdate": "2026-12-11T23:40:20.640223+00:00"
-  },
-  {
    "title": "\"Si ça commence à exploser, s'il te plaît, cours au garage\" : à Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes russes 9:13 vidéo 9 minutes 13",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html",
    "summary": "\"Si ça commence à exploser, s'il te plaît, cours au garage\" : à Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes russes",
    "image": "https://www.franceinfo.fr/pictures/i90rJgsSIuXbh916-xX-A0WLt2E/297x0:1078x781/100x100/filters:format(jpg)/2026/12/10/6b1b0e30d3383352891264.jpg",
-   "date": null,
-   "pubdate": "2026-12-11T05:56:48.156967+00:00"
-  },
-  {
-   "title": "Comment la France a livré à l'Azerbaïdjan un repenti des services de renseignement du pays Un ancien agent du renseignement intérieur azerbaïdjanais, qui avait révélé des opérations d’assassinat prévues sur le sol français, a été reconduit de force à Bakou, dans la nuit de mardi à mercredi. 11 décembre",
-   "link": "https://www.franceinfo.fr/monde/comment-la-france-a-livre-a-l-azerbaidjan-un-repenti-des-services-de-renseignement-du-pays_8324532.html",
-   "summary": "Comment la France a livré à l'Azerbaïdjan un repenti des services de renseignement du pays",
-   "image": "https://www.franceinfo.fr/pictures/YSqLdTDS6fOhXASPcnFJlibcdo4/0x472:6000x3847/432x243/filters:format(jpg)/2026/12/11/6b1b8bbf9ba92925022196.jpg",
-   "date": null,
-   "pubdate": "2026-12-11T05:56:48.156967+00:00"
-  },
-  {
-   "title": "Un pont touché dans des frappes russes en cours sur la capitale ukrainienne, annonce le maire de Kiev La Russie a pris pour cible les ponts de Kiev à plusieurs reprises ces dernières semaines, intensifiant ses frappes sur la capitale ukrainienne alors qu'un nouvel hiver de guerre s'installe. 10 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-pont-touche-dans-des-frappes-russes-en-cours-sur-la-capitale-ukrainienne-annonce-le-maire-de-kiev_8324241.html",
-   "summary": "Un pont touché dans des frappes russes en cours sur la capitale ukrainienne, annonce le maire de Kiev",
-   "image": "https://www.franceinfo.fr/pictures/l_NHdiMAW_HsCPqlMELRz03ICVA/0x185:3561x2188/432x243/filters:format(jpg)/2026/12/10/6b1b14bfced1b200611066.jpg",
    "date": null,
    "pubdate": "2026-12-11T05:56:48.156967+00:00"
   },
