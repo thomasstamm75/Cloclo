@@ -1,5 +1,5 @@
 {
- "etag": "\"f1d7fe02135983ba4e0864092fdc4a30-gzip\"",
+ "etag": "\"14d04524fa6869a7e05fcd3287e97d29-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/societe/education/blocage-des-lycees/ai-je-sacrifie-mes-enfants-en-les-mettant-dans-le-public-dans-les-lycees-bloques-le-grand-desarroi-des-parents-d-eleves_8312322.html": "2026-12-07T13:42:32.428016+00:00",
@@ -7,38 +7,104 @@
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-je-sentais-que-je-ne-servais-a-rien-dans-les-yvelines-un-papa-club-reunit-des-peres-pour-les-aider-a-trouver-leur-place_8300532.html": "2026-12-10T09:46:54.943239+00:00",
   "https://www.franceinfo.fr/societe/justice/nous-n-avons-pas-fait-le-choix-d-etre-du-cote-du-mal-salah-abdeslam-dahbia-benkired-leurs-avocats-racontent-comment-ils-ont-defendu-l-ennemi-public-numero-1_8322366.html": "2026-12-10T09:46:54.943239+00:00",
   "https://www.franceinfo.fr/faits-divers/justice-proces/a-draguignan-un-jeune-homme-de-19-ans-condamne-a-quatre-ans-de-prison-ferme-pour-avoir-contraint-une-adolescente-de-15-ans-a-se-prostituer_8325978.html": "2026-12-11T23:40:15.893632+00:00",
-  "https://www.franceinfo.fr/societe/drogue/saisie-record-de-cocaine-au-large-des-antilles-comment-le-narcotrafic-affecte-la-vie-des-habitants-en-martinique_8325891.html": "2026-12-11T23:40:15.893632+00:00",
   "https://www.franceinfo.fr/faits-divers/dans-les-hautes-pyrenees-quatre-plaintes-deposees-contre-une-enseignante-de-maternelle-soupconnee-de-viols-et-de-violence_8325888.html": "2026-12-11T23:40:15.893632+00:00",
   "https://www.franceinfo.fr/societe/education/blocage-des-lycees/mobilisation-lyceenne-une-quarantaine-d-etablissements-encore-bloques-vendredi-selon-le-syndicat-national-des-personnels-de-direction_8325456.html": "2026-12-11T23:40:15.893632+00:00",
   "https://www.franceinfo.fr/replay-magazine/france-2/13h15/13h15-le-dimanche-ginette-marceline-et-simone-episodes-3-4_8299629.html": "2026-12-09T11:00:00+00:00",
   "https://www.franceinfo.fr/replay-magazine/france-2/13h15/13h15-le-dimanche-ginette-marceline-et-simone-episodes-1-2_8299626.html": "2026-12-09T11:00:00+00:00",
-  "https://www.franceinfo.fr/decouverte/noel/dans-les-pyrenees-orientales-une-chanson-de-noel-d-aldebert-apprise-par-des-ecoliers-fait-polemique_8324931.html": "2026-12-11T23:40:15.893632+00:00",
-  "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/reportage-dans-les-cages-d-escalier-je-pouvais-etre-a-peu-pres-au-chaud-et-sans-danger-pres-de-la-moitie-des-personnes-sans-domicile-sont-des-femmes_8324631.html": "2026-12-11T23:40:15.893632+00:00",
-  "https://www.franceinfo.fr/replay-radio/histoire-du-jour/l-iconique-revenge-dress-de-la-princesse-diana-bientot-exposee-a-paris_8319906.html": "2026-12-11T23:40:15.893632+00:00",
   "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/periscolaire-les-raisons-d-un-scandale_8326668.html": "2026-12-12T14:53:13.960287+00:00",
   "https://www.franceinfo.fr/societe/justice/l-avocat-juan-branco-accuse-de-viols-et-d-agression-sexuelle-obtient-un-non-lieu-les-plaignantes-font-appel_8326671.html": "2026-12-12T14:53:13.960287+00:00",
   "https://www.franceinfo.fr/replay-radio/l-invite-culture/mathieu-larnaudie-le-17-octobre-l-actualite-est-venue-donner-un-fort-echo-a-notre-scenario_8303967.html": "2026-12-12T14:53:13.960287+00:00",
   "https://www.franceinfo.fr/replay-jt/france-2/13-heures/etats-unis-tirs-mortels-devant-une-mosquee-de-milwaukee_8326644.html": "2026-12-12T14:53:13.960287+00:00",
   "https://www.franceinfo.fr/culture/l-enseigne-relay-affirme-son-attachement-a-la-liberte-d-expression-et-au-pluralisme-apres-des-actions-de-militants-anti-bollore_8326503.html": "2026-12-12T14:53:13.960287+00:00",
   "https://www.franceinfo.fr/societe/baisse-de-la-consommation-chute-des-ventes-emplois-menaces-au-salon-des-vignerons-independants-les-viticulteurs-s-inquietent-pour-leur-avenir_8325756.html": "2026-12-12T14:53:13.960287+00:00",
-  "https://www.franceinfo.fr/societe/drogue/au-c-ur-du-narcotrafic-aux-antilles_8325906.html": "2026-12-12T14:53:13.960287+00:00",
   "https://www.franceinfo.fr/societe/drogue/sept-tonnes-de-cocaine-saisies-lors-d-une-operation-commando-dans-les-antilles_8325207.html": "2026-12-12T14:53:13.960287+00:00",
   "https://www.franceinfo.fr/societe/pauvrete/dominique-sdf-une-cagnotte-solidaire-lui-redonne-espoir_8325054.html": "2026-12-12T14:53:13.960287+00:00",
   "https://www.franceinfo.fr/societe/drogue/saisie-record-de-sept-tonnes-de-cocaine-aux-antilles-debut-decembre_8324967.html": "2026-12-12T14:53:13.960287+00:00",
-  "https://www.franceinfo.fr/societe/sdf/343-000-personnes-sont-sans-domicile-en-france-en-2025_8324979.html": "2026-12-12T14:53:13.960287+00:00"
+  "https://www.franceinfo.fr/societe/on-est-oblige-de-cacher-ce-qu-on-fait-le-quotidien-sous-pression-d-un-surveillant-penitentiaire_8327034.html": "2026-12-13T05:59:05.435367+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-si-on-s-arrete-maintenant-on-n-a-rien-gagne-apres-trois-mois-de-mobilisation-des-lyceens-determines-a-poursuivre-la-lutte_8326881.html": "2026-12-13T05:59:05.435367+00:00",
+  "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/certains-produits-alimentaires-sont-ils-interdits-sur-les-marches-de-noel_8303997.html": "2026-12-13T05:59:05.435367+00:00",
+  "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/rearmement-de-la-france-defense-europeenne-doctrine-de-la-dissuasion-avancee-le-bilan-militaire-des-annees-macron_8303958.html": "2026-12-13T05:59:05.435367+00:00",
+  "https://www.franceinfo.fr/societe/nos-jours-heureux/": "2026-12-13T05:59:05.435367+00:00",
+  "https://www.franceinfo.fr/societe/euthanasie/comprendre-les-debats-sur-la-fin-de-vie/": "2026-12-13T05:59:05.435367+00:00",
+  "https://www.franceinfo.fr/marseille/a-marseille-la-police-municipale-investit-les-quartiers-nord-avec-l-operation-grappin-les-habitants-sceptiques_8325315.html": "2026-12-13T05:59:05.435367+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/ces-pancartes-des-mobilisations-lyceennes-entrent-au-musee_8325378.html": "2026-12-13T05:59:05.435367+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Périscolaire : les raisons d'un scandale Le scandale du périscolaire à Paris prend de l’ampleur avec la suspension de deux nouveaux agents. Plus de 280 animateurs sont désormais concernés, dont 108 pour des soupçons de violences sexuelles sur des enfants. Les familles et les associations dénoncent la lenteur des procédures et réclament que toute la lumière soit faite sur cette affaire. Aujourd'hui 2:59 vidéo 2 minutes 59",
+   "title": "\"On est obligé de cacher ce qu’on fait\" : le quotidien sous pression d’un surveillant pénitentiaire Après l’incendie criminel du domicile d’un couple de surveillants pénitentiaires près de Lille, la profession s’inquiète pour sa sécurité, jusque dans sa vie privée. À Fresnes (Val-de-Marne), David Grondin, qui exerce depuis neuf ans, témoigne des menaces auxquelles il est confronté, à l’intérieur comme à l’extérieur de la prison. 12 décembre 2:20 vidéo 2 minutes 20",
+   "link": "https://www.franceinfo.fr/societe/on-est-oblige-de-cacher-ce-qu-on-fait-le-quotidien-sous-pression-d-un-surveillant-penitentiaire_8327034.html",
+   "summary": "\"On est obligé de cacher ce qu’on fait\" : le quotidien sous pression d’un surveillant pénitentiaire",
+   "image": "https://www.franceinfo.fr/pictures/5GJirg1dYWhqpGELWHEWgJALU4Q/48x0:846x549/432x297/filters:format(jpg)/2026/12/12/6b1da4a5c4efd268820227.jpg",
+   "date": null,
+   "pubdate": "2026-12-13T05:59:05.435367+00:00"
+  },
+  {
+   "title": ": Reportage \"Si on s'arrête maintenant, on n'a rien gagné\" : après trois mois de mobilisation, des lycéens déterminés à poursuivre la lutte 12 décembre : Reportage",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-si-on-s-arrete-maintenant-on-n-a-rien-gagne-apres-trois-mois-de-mobilisation-des-lyceens-determines-a-poursuivre-la-lutte_8326881.html",
+   "summary": "\"Si on s'arrête maintenant, on n'a rien gagné\" : après trois mois de mobilisation, des lycéens déterminés à poursuivre la lutte",
+   "image": "https://www.franceinfo.fr/pictures/ltOejoIF0fGnJuW4mm-BEhowIIM/37x0:7709x4315/432x243/filters:format(jpg)/2026/12/12/6b1d815637f58916651247.jpg",
+   "date": null,
+   "pubdate": "2026-12-13T05:59:05.435367+00:00"
+  },
+  {
+   "title": "Certains produits alimentaires sont-ils interdits sur les marchés de Noël ? 12 décembre 2:52 audio 2 minutes 52",
+   "link": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/certains-produits-alimentaires-sont-ils-interdits-sur-les-marches-de-noel_8303997.html",
+   "summary": "Certains produits alimentaires sont-ils interdits sur les marchés de Noël ?",
+   "image": "https://www.franceinfo.fr/pictures/-TEVDhPUC2AFIg7wNaBcGxqtxik/0x107:1024x683/432x243/filters:format(jpg)/2026/12/12/6b1d1ec79cb12538884796.jpg",
+   "date": null,
+   "pubdate": "2026-12-13T05:59:05.435367+00:00"
+  },
+  {
+   "title": "Réarmement de la France, défense européenne, doctrine de la dissuasion avancée... Le bilan militaire des années Macron 12 décembre 2:47 audio 2 minutes 47",
+   "link": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/rearmement-de-la-france-defense-europeenne-doctrine-de-la-dissuasion-avancee-le-bilan-militaire-des-annees-macron_8303958.html",
+   "summary": "Réarmement de la France, défense européenne, doctrine de la dissuasion avancée... Le bilan militaire des années Macron",
+   "image": "https://www.franceinfo.fr/pictures/jETfKsKqJyqZfzRP-25l_Zut7g0/0x62:5660x3246/432x243/filters:format(jpg)/2026/12/12/6b1d30c06dc31169507457.jpg",
+   "date": null,
+   "pubdate": "2026-12-13T05:59:05.435367+00:00"
+  },
+  {
+   "title": "Nos jours heureux 5 contenus",
+   "link": "https://www.franceinfo.fr/societe/nos-jours-heureux/",
+   "summary": "",
+   "image": "https://www.franceinfo.fr/pictures/70hxXkCD_HnVl93vv3dfs138KJQ/432x297/filters:format(jpg)/2026/07/30/6a6b142e19c9c745704318.jpg",
+   "date": null,
+   "pubdate": "2026-12-13T05:59:05.435367+00:00"
+  },
+  {
+   "title": "Comprendre les débats sur la fin de vie 15 contenus",
+   "link": "https://www.franceinfo.fr/societe/euthanasie/comprendre-les-debats-sur-la-fin-de-vie/",
+   "summary": "",
+   "image": "https://www.franceinfo.fr/pictures/gZwL6mlJ39yMRDzurzn4EQx_sgw/432x297/filters:format(jpg)/2025/05/27/illustration-aide-a-mourir-68357ca797624128014806.jpg",
+   "date": null,
+   "pubdate": "2026-12-13T05:59:05.435367+00:00"
+  },
+  {
+   "title": "À Marseille, la police municipale investit les quartiers Nord avec l'opération \"Grappin\", les habitants sceptiques A Marseille, la police municipale est mobilisée dans les quartiers Nord. Face à la mainmise des dealers, ils mènent désormais des opérations à répétition pour dégager les rues, effacer les tags et les signes du trafic de drogue. Qu'en pensent les habitants, qui bien souvent se sentent abandonnés ? 11 décembre 2:06 vidéo 2 minutes 6",
+   "link": "https://www.franceinfo.fr/marseille/a-marseille-la-police-municipale-investit-les-quartiers-nord-avec-l-operation-grappin-les-habitants-sceptiques_8325315.html",
+   "summary": "À Marseille, la police municipale investit les quartiers Nord avec l'opération \"Grappin\", les habitants sceptiques",
+   "image": "https://www.franceinfo.fr/pictures/BsQCszXShs0IWWbL6OBzNsYoZUc/0x52:1596x949/432x243/filters:format(jpg)/2026/12/11/6b1c05e364947841248039.png",
+   "date": null,
+   "pubdate": "2026-12-13T05:59:05.435367+00:00"
+  },
+  {
+   "title": "Ces pancartes des mobilisations lycéennes entrent au musée Le musée de l’Histoire vivante de Montreuil (Seine-Saint-Denis) a lancé une collecte des pancartes, largement photographiées lors des mobilisations, pour “valoriser l’histoire” du mouvement social lancé par la jeunesse en septembre 2026. #franceinfo 11 décembre 1:50 vidéo 1 minute 50",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/ces-pancartes-des-mobilisations-lyceennes-entrent-au-musee_8325378.html",
+   "summary": "Ces pancartes des mobilisations lycéennes entrent au musée",
+   "image": "https://www.franceinfo.fr/pictures/ndh2yCxlfgc6MJ5483hPxWMg-uc/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/11/6b1c0be85b46e167641031.png",
+   "date": null,
+   "pubdate": "2026-12-13T05:59:05.435367+00:00"
+  },
+  {
+   "title": "Périscolaire : les raisons d'un scandale 12 décembre 2:59 vidéo 2 minutes 59",
    "link": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/periscolaire-les-raisons-d-un-scandale_8326668.html",
    "summary": "Périscolaire : les raisons d'un scandale",
-   "image": "https://www.franceinfo.fr/pictures/aQHjtCIf7V7WU-54WyAlRJ7moVA/0x0:1080x1920/fit-in/432x297/filters:upscale():fill(blur):format(jpg)/2026/12/12/6b1d47cf2f4aa032775710.jpg",
+   "image": "https://www.franceinfo.fr/pictures/wz5jvQeh6e7DHjc2vFrcwDGOp7M/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/12/6b1d47cf2f4aa032775710.jpg",
    "date": null,
    "pubdate": "2026-12-12T14:53:13.960287+00:00"
   },
   {
-   "title": "L'avocat Juan Branco, accusé de viols et d'agression sexuelle, obtient un non-lieu, les plaignantes font appel Aujourd'hui",
+   "title": "L'avocat Juan Branco, accusé de viols et d'agression sexuelle, obtient un non-lieu, les plaignantes font appel 12 décembre",
    "link": "https://www.franceinfo.fr/societe/justice/l-avocat-juan-branco-accuse-de-viols-et-d-agression-sexuelle-obtient-un-non-lieu-les-plaignantes-font-appel_8326671.html",
    "summary": "L'avocat Juan Branco, accusé de viols et d'agression sexuelle, obtient un non-lieu, les plaignantes font appel",
    "image": "https://www.franceinfo.fr/pictures/f0py007QrAJcyD9i3BuY7xPbRSM/0x106:1024x682/432x243/filters:format(jpg)/2026/12/12/6b1d4ab2a6c33423552764.jpg",
@@ -46,7 +112,7 @@
    "pubdate": "2026-12-12T14:53:13.960287+00:00"
   },
   {
-   "title": "Mathieu Larnaudie : \"Le 17 octobre, l'actualité est venue donner un fort écho à notre scénario\" Aujourd'hui 7:09 audio 7 minutes 9",
+   "title": "Mathieu Larnaudie : \"Le 17 octobre, l'actualité est venue donner un fort écho à notre scénario\" 12 décembre 7:09 audio 7 minutes 9",
    "link": "https://www.franceinfo.fr/replay-radio/l-invite-culture/mathieu-larnaudie-le-17-octobre-l-actualite-est-venue-donner-un-fort-echo-a-notre-scenario_8303967.html",
    "summary": "Mathieu Larnaudie : \"Le 17 octobre, l'actualité est venue donner un fort écho à notre scénario\"",
    "image": "https://www.franceinfo.fr/pictures/G8VVex3AO1idH4VYJRDcNPxWrqk/0x617:6000x3992/432x243/filters:format(jpg)/2026/12/09/6b196740d8765061519876.jpg",
@@ -54,7 +120,7 @@
    "pubdate": "2026-12-12T14:53:13.960287+00:00"
   },
   {
-   "title": "États-Unis : tirs mortels devant une mosquée de Milwaukee Aujourd'hui 1:41 vidéo 1 minute 41",
+   "title": "États-Unis : tirs mortels devant une mosquée de Milwaukee 12 décembre 1:41 vidéo 1 minute 41",
    "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/etats-unis-tirs-mortels-devant-une-mosquee-de-milwaukee_8326644.html",
    "summary": "États-Unis : tirs mortels devant une mosquée de Milwaukee",
    "image": "https://www.franceinfo.fr/pictures/UZNxys2ylqWwvtZSoVo5Qq2yBFQ/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/12/6b1d43d5b267c051385507.jpg",
@@ -62,7 +128,7 @@
    "pubdate": "2026-12-12T14:53:13.960287+00:00"
   },
   {
-   "title": "L'enseigne Relay affirme \"son attachement à la liberté d'expression\" et \"au pluralisme\" après des actions de militants anti-Bolloré Aujourd'hui",
+   "title": "L'enseigne Relay affirme \"son attachement à la liberté d'expression\" et \"au pluralisme\" après des actions de militants anti-Bolloré 12 décembre",
    "link": "https://www.franceinfo.fr/culture/l-enseigne-relay-affirme-son-attachement-a-la-liberte-d-expression-et-au-pluralisme-apres-des-actions-de-militants-anti-bollore_8326503.html",
    "summary": "L'enseigne Relay affirme \"son attachement à la liberté d'expression\" et \"au pluralisme\" après des actions de militants anti-Bolloré",
    "image": "https://www.franceinfo.fr/pictures/17a8Nk4PiovCZ6BGiQZIq-G00lw/0x53:1024x629/432x243/filters:format(jpg)/2026/12/12/6b1d284893eeb303433679.jpg",
@@ -70,18 +136,10 @@
    "pubdate": "2026-12-12T14:53:13.960287+00:00"
   },
   {
-   "title": "Baisse de la consommation, chute des ventes, emplois menacés... Au salon des vignerons indépendants, les viticulteurs s'inquiètent pour leur avenir Aujourd'hui",
+   "title": "Baisse de la consommation, chute des ventes, emplois menacés... Au salon des vignerons indépendants, les viticulteurs s'inquiètent pour leur avenir 12 décembre",
    "link": "https://www.franceinfo.fr/societe/baisse-de-la-consommation-chute-des-ventes-emplois-menaces-au-salon-des-vignerons-independants-les-viticulteurs-s-inquietent-pour-leur-avenir_8325756.html",
    "summary": "Baisse de la consommation, chute des ventes, emplois menacés... Au salon des vignerons indépendants, les viticulteurs s'inquiètent pour leur avenir",
    "image": "https://www.franceinfo.fr/pictures/X4Vm1Hk9ChDWkUK6VPdLx8k7FQM/0x312:6000x3687/432x243/filters:format(jpg)/2026/12/11/6b1c57a2a41e1512821240.jpg",
-   "date": null,
-   "pubdate": "2026-12-12T14:53:13.960287+00:00"
-  },
-  {
-   "title": "Au cœur du narcotrafic aux Antilles Aujourd'hui 2:09 vidéo 2 minutes 9",
-   "link": "https://www.franceinfo.fr/societe/drogue/au-c-ur-du-narcotrafic-aux-antilles_8325906.html",
-   "summary": "",
-   "image": "https://www.franceinfo.fr/pictures/ktK2d0QprYZXRl9JhU0vdc34zOI/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/11/6b1c613facc4e280498088.jpg",
    "date": null,
    "pubdate": "2026-12-12T14:53:13.960287+00:00"
   },
@@ -110,15 +168,7 @@
    "pubdate": "2026-12-12T14:53:13.960287+00:00"
   },
   {
-   "title": "343 000 personnes sont sans domicile en France en 2025 Salut c’est Sarah, ça dit quoi ? En 2025, 343 000 personnes étaient sans domicile en France, selon l’Insee, ce chiffre a plus que doublé en 13 ans. Selon l’étude de l’Insee, la moitié des personnes sans domicile ont entre 16 et 34 ans, 8 sur 10 sont immigrés, venues en France pour fuir la guerre, les persécutions ou l'instabilité politique. Aussi, 42% des personnes sans domicile sont des femmes, contre 38% en 2012. 11 décembre 1:15 vidéo 1 minute 15",
-   "link": "https://www.franceinfo.fr/societe/sdf/343-000-personnes-sont-sans-domicile-en-france-en-2025_8324979.html",
-   "summary": "343 000 personnes sont sans domicile en France en 2025",
-   "image": "https://www.franceinfo.fr/pictures/Tx4lha_eRhWXtwXtTavoCSF5xxg/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/11/6b1bcb12a1b2e627675790.png",
-   "date": null,
-   "pubdate": "2026-12-12T14:53:13.960287+00:00"
-  },
-  {
-   "title": "A Draguignan, un jeune homme de 19 ans condamné à quatre ans de prison ferme pour avoir contraint une adolescente de 15 ans à se prostituer 11 décembre",
+   "title": "A Draguignan, un jeune homme de 19 ans condamné à quatre ans de prison ferme pour avoir contraint une adolescente de 15 ans à se prostituer Devant le tribunal, les gendarmes ont estimé que l'adolescente avait eu \"entre 900 et 1 350 clients\". 11 décembre",
    "link": "https://www.franceinfo.fr/faits-divers/justice-proces/a-draguignan-un-jeune-homme-de-19-ans-condamne-a-quatre-ans-de-prison-ferme-pour-avoir-contraint-une-adolescente-de-15-ans-a-se-prostituer_8325978.html",
    "summary": "A Draguignan, un jeune homme de 19 ans condamné à quatre ans de prison ferme pour avoir contraint une adolescente de 15 ans à se prostituer",
    "image": "https://www.franceinfo.fr/pictures/gi6ixcA5CYl2t-7qLz840gI5_aw/0x0:3968x2232/432x243/filters:format(jpg)/2026/12/11/6b1c741d3861b066105326.jpg",
@@ -126,15 +176,7 @@
    "pubdate": "2026-12-11T23:40:15.893632+00:00"
   },
   {
-   "title": "Saisie record de cocaïne au large des Antilles : comment le narcotrafic affecte la vie des habitants en Martinique 11 décembre 2:06 vidéo 2 minutes 6",
-   "link": "https://www.franceinfo.fr/societe/drogue/saisie-record-de-cocaine-au-large-des-antilles-comment-le-narcotrafic-affecte-la-vie-des-habitants-en-martinique_8325891.html",
-   "summary": "Saisie record de cocaïne au large des Antilles : comment le narcotrafic affecte la vie des habitants en Martinique",
-   "image": "https://www.franceinfo.fr/pictures/qfdJa1dBusQB6VecaeJ3ERYYOYg/37x0:1235x674/432x243/filters:format(jpg)/2026/12/11/6b1c607b76400026508252.jpg",
-   "date": null,
-   "pubdate": "2026-12-11T23:40:15.893632+00:00"
-  },
-  {
-   "title": "Dans les Hautes-Pyrénées, quatre plaintes déposées contre une enseignante de maternelle, soupçonnée de viols et de violence 11 décembre",
+   "title": "Dans les Hautes-Pyrénées, quatre plaintes déposées contre une enseignante de maternelle, soupçonnée de viols et de violence Selon les témoignages recueillis par ICI Béarn Bigorre, la suspecte, qui enseignait dans une commune située au nord de Tarbes, a infligé des fessées à des élèves et violé trois fillettes, au cours de l'année scolaire 2025-2026. 11 décembre",
    "link": "https://www.franceinfo.fr/faits-divers/dans-les-hautes-pyrenees-quatre-plaintes-deposees-contre-une-enseignante-de-maternelle-soupconnee-de-viols-et-de-violence_8325888.html",
    "summary": "Dans les Hautes-Pyrénées, quatre plaintes déposées contre une enseignante de maternelle, soupçonnée de viols et de violence",
    "image": "https://www.franceinfo.fr/pictures/B5xASTbHvBfCXmkIpcz9v5EvjUg/0x2:1200x677/432x243/filters:format(jpg)/2026/12/11/6b1c5c84985cd220510952.jpeg",
@@ -146,30 +188,6 @@
    "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/mobilisation-lyceenne-une-quarantaine-d-etablissements-encore-bloques-vendredi-selon-le-syndicat-national-des-personnels-de-direction_8325456.html",
    "summary": "Mobilisation lycéenne : \"Une quarantaine d'établissements encore bloqués\" vendredi selon le Syndicat national des personnels de direction",
    "image": "https://www.franceinfo.fr/pictures/fQYMmsX1R52JE1rhGsFomu51m5k/874x865:4032x2641/432x243/filters:format(jpg)/2026/12/11/6b1c1b80863b9991419259.jpg",
-   "date": null,
-   "pubdate": "2026-12-11T23:40:15.893632+00:00"
-  },
-  {
-   "title": "Menaces de mort, courrier du maire... Dans les Pyrénées-Orientales, une chanson de Noël d'Aldebert apprise par des écoliers fait polémique Le maire RN de la ville a interrogé le choix de l'équipe pédagogique dans un courrier adressé à la directrice de l'école, fin novembre. 11 décembre",
-   "link": "https://www.franceinfo.fr/decouverte/noel/dans-les-pyrenees-orientales-une-chanson-de-noel-d-aldebert-apprise-par-des-ecoliers-fait-polemique_8324931.html",
-   "summary": "Menaces de mort, courrier du maire... Dans les Pyrénées-Orientales, une chanson de Noël d'Aldebert apprise par des écoliers fait polémique",
-   "image": "https://www.franceinfo.fr/pictures/nhQ2DskmhS3dgaqd1T-g8KC_1vc/0x208:4000x2458/432x243/filters:format(jpg)/2026/12/11/6b1bc9549f292180797550.jpg",
-   "date": null,
-   "pubdate": "2026-12-11T23:40:15.893632+00:00"
-  },
-  {
-   "title": ": Reportage \"Dans les cages d'escalier, je pouvais être à peu près au chaud et sans danger\" : près de la moitié des personnes sans domicile sont des femmes Le nombre de personnes sans domicile a plus que doublé entre 2012 et 2025, selon l'Insee. Parmi elles, la part des femmes progresse. À Dijon, Séverine, 49ans, raconte comment elle s'est retrouvée à la rue après avoir été expulsée de son logement. 11 décembre : Reportage 4:54 audio 4 minutes 54",
-   "link": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/reportage-dans-les-cages-d-escalier-je-pouvais-etre-a-peu-pres-au-chaud-et-sans-danger-pres-de-la-moitie-des-personnes-sans-domicile-sont-des-femmes_8324631.html",
-   "summary": "\"Dans les cages d'escalier, je pouvais être à peu près au chaud et sans danger\" : près de la moitié des personnes sans domicile sont des femmes",
-   "image": "https://www.franceinfo.fr/pictures/eALa27EdPSCKSBYFlS5F4SWaA2U/0x91:2491x1493/432x243/filters:format(jpg)/2026/12/11/6b1bb7d9197c6734467255.jpg",
-   "date": null,
-   "pubdate": "2026-12-11T23:40:15.893632+00:00"
-  },
-  {
-   "title": "L'iconique \"revenge dress\" de la princesse Diana bientôt exposée à Paris Vendue plus de sept millions de dollars lors d'enchères à New York, la robe culte portée par la princesse Diana sera visible d'ici quelques mois dans la capitale. 11 décembre 2:10 audio 2 minutes 10",
-   "link": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/l-iconique-revenge-dress-de-la-princesse-diana-bientot-exposee-a-paris_8319906.html",
-   "summary": "L'iconique \"revenge dress\" de la princesse Diana bientôt exposée à Paris",
-   "image": "https://www.franceinfo.fr/pictures/_SSVAywR8UaSATEny6NHyuJg9NM/0x233:5505x3329/432x243/filters:format(jpg)/2026/12/11/6b1ba29fb743e845350567.jpg",
    "date": null,
    "pubdate": "2026-12-11T23:40:15.893632+00:00"
   },
@@ -198,7 +216,7 @@
    "pubdate": "2026-12-09T21:14:45.146108+00:00"
   },
   {
-   "title": "\"13h15 le dimanche\". Ginette, Marceline et Simone > Épisodes 3 & 4 Pour rendre hommage à Ginette Kolinka, décédée mercredi 9 décembre 2026 à l'âge de 101 ans, \"13h15 le dimanche\" rediffuse son témoignage sur l'horreur de la déportation dans les camps de concentration et d'extermination nazis, ainsi que ceux de Simone Veil et Marceline Loridan. 13 décembre 59:00 vidéo 59 minutes",
+   "title": "\"13h15 le dimanche\". Ginette, Marceline et Simone > Épisodes 3 & 4 Pour rendre hommage à Ginette Kolinka, décédée mercredi 9 décembre 2026 à l'âge de 101 ans, \"13h15 le dimanche\" rediffuse son témoignage sur l'horreur de la déportation dans les camps de concentration et d'extermination nazis, ainsi que ceux de Simone Veil et Marceline Loridan. Aujourd'hui 59:00 vidéo 59 minutes",
    "link": "https://www.franceinfo.fr/replay-magazine/france-2/13h15/13h15-le-dimanche-ginette-marceline-et-simone-episodes-3-4_8299629.html",
    "summary": "\"13h15 le dimanche\". Ginette, Marceline et Simone > Épisodes 3 & 4",
    "image": "https://www.franceinfo.fr/pictures/0HDUJM24KQQR-XnNrtwlnxHS4E0/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/10/6b1ab57321efc494858935.png",
@@ -206,7 +224,7 @@
    "pubdate": "2026-12-09T11:00:00+00:00"
   },
   {
-   "title": "\"13h15 le dimanche\". Ginette, Marceline et Simone > Épisodes 1 & 2 Pour rendre hommage à Ginette Kolinka, décédée mercredi 9 décembre 2026 à l'âge de 101 ans, \"13h15 le dimanche\" rediffuse son témoignage sur l'horreur de la déportation dans les camps de concentration et d'extermination nazis, ainsi que ceux de Simone Veil et Marceline Loridan. 13 décembre 55:00 vidéo 55 minutes",
+   "title": "\"13h15 le dimanche\". Ginette, Marceline et Simone > Épisodes 1 & 2 Pour rendre hommage à Ginette Kolinka, décédée mercredi 9 décembre 2026 à l'âge de 101 ans, \"13h15 le dimanche\" rediffuse son témoignage sur l'horreur de la déportation dans les camps de concentration et d'extermination nazis, ainsi que ceux de Simone Veil et Marceline Loridan. Aujourd'hui 55:00 vidéo 55 minutes",
    "link": "https://www.franceinfo.fr/replay-magazine/france-2/13h15/13h15-le-dimanche-ginette-marceline-et-simone-episodes-1-2_8299626.html",
    "summary": "\"13h15 le dimanche\". Ginette, Marceline et Simone > Épisodes 1 & 2",
    "image": "https://www.franceinfo.fr/pictures/0HDUJM24KQQR-XnNrtwlnxHS4E0/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/10/6b1ab57321efc494858935.png",
