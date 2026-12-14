@@ -1,45 +1,210 @@
 {
- "etag": "\"98d9deff1b017c0f2beef249a1a2db14-gzip\"",
+ "etag": "\"5e6b43da90a11b9f24d7f5dcaefe1e2e-gzip\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html": "2026-12-10T09:46:59.677335+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html": "2026-12-11T05:56:50.250070+00:00",
-  "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-le-nouveau-gouvernement-a-herite-d-une-situation-economique-catastrophique-la-syrie-peine-toujours-a-se-reconstruire-deux-ans-apres-la-chute-de-bachar-al-assad_8296944.html": "2026-12-11T23:40:22.442861+00:00",
-  "https://www.franceinfo.fr/monde/israel/en-israel-le-nouveau-ministre-de-la-defense-veut-renforcer-la-cooperation-avec-les-etats-unis_8326992.html": "2026-12-13T05:59:10.841119+00:00",
-  "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-des-voyages-en-car-anti-vie-chere-en-espagne-99-de-nos-clients-viennent-de-france_8298561.html": "2026-12-13T05:59:10.841119+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-la-guerre-se-deroule-aussi-dans-l-enfer-des-gazoducs_8328069.html": "2026-12-13T21:51:02.207323+00:00",
   "https://www.franceinfo.fr/monde/inde/en-inde-le-gouvernement-previent-qu-une-quarantaine-de-mineurs-sont-pieges-dans-une-mine-de-charbon-apres-une-explosion_8328030.html": "2026-12-13T21:51:02.207323+00:00",
-  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/explosions-dans-une-usine-en-serbie-les-equipes-de-france-televisions-se-sont-rendues-au-c-ur-de-la-zone-devastee_8328027.html": "2026-12-13T21:51:02.207323+00:00",
   "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/c-est-tout-ce-qu-on-peut-faire-a-belgrade-des-centaines-d-habitants-donnent-leur-sang-apres-l-explosion-meurtriere_8327937.html": "2026-12-13T21:51:02.207323+00:00",
   "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-est-prete-a-relancer-les-relations-avec-israel-apres-l-arrivee-au-pouvoir-de-gadi-einsekot-affirme-ursula-von-der-leyen_8327928.html": "2026-12-13T21:51:02.207323+00:00",
   "https://www.franceinfo.fr/monde/palestine/gaza/a-gaza-des-tirs-israeliens-font-quatre-morts-dont-une-enfant-de-sept-ans_8327871.html": "2026-12-13T21:51:02.207323+00:00",
   "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/le-made-in-europe-a-l-epreuve-pour-contrer-la-concurrence-des-voitures-electriques-chinoises_8282981.html": "2026-12-13T21:51:02.207323+00:00",
   "https://www.franceinfo.fr/sante/drogue-addictions/cocaine/un-francais-arrete-en-colombie-soupconne-de-coordonner-des-expeditions-de-cocaine-vers-la-martinique-et-l-europe_8327850.html": "2026-12-13T21:51:02.207323+00:00",
-  "https://www.franceinfo.fr/replay-jt/france-2/13-heures/la-nuit-des-faugni-a-la-decouverte-du-feu-sacre-des-abruzzes_8327775.html": "2026-12-13T21:51:02.207323+00:00",
   "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-l-archeveque-de-paris_8327799.html": "2026-12-13T21:51:02.207323+00:00",
   "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html": "2026-12-13T21:51:02.207323+00:00",
   "https://www.franceinfo.fr/monde/israel/la-souffrance-humaine-n-est-pas-une-arme-en-israel-le-nouveau-chef-de-la-diplomatie-promet-de-changer-d-approche_8327712.html": "2026-12-13T21:51:02.207323+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-le-g20-volodymyr-zelensky-appelle-a-ne-pas-oublier-que-la-russie-est-l-agresseur-en-ukraine_8327706.html": "2026-12-13T21:51:02.207323+00:00",
-  "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-qu-il-approuvera-lundi-la-creation-de-la-commission-d-enquete-sur-le-7-octobre_8327700.html": "2026-12-13T21:51:02.207323+00:00",
-  "https://www.franceinfo.fr/monde/palestine/gaza/une-association-de-journalistes-appelle-gadi-eisenkot-a-autoriser-la-presse-a-acceder-a-gaza_8327544.html": "2026-12-13T21:51:02.207323+00:00",
-  "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/un-nouveau-bilan-fait-etat-de-13-morts-apres-l-explosion-d-une-usine-en-serbie_8327559.html": "2026-12-13T21:51:02.207323+00:00",
-  "https://www.franceinfo.fr/monde/usa/si-vous-commettez-un-tel-crime-vous-devez-payer-aux-etats-unis-des-centaines-de-personnes-rendent-hommage-a-jacky-liang-tue-dans-le-metro-de-new-york_8327442.html": "2026-12-13T21:51:02.207323+00:00",
-  "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-c-etait-comme-un-film-d-horreur-en-serbie-la-solidarite-s-organise-dans-les-villes-voisines-de-l-usine-soufflee-par-une-explosion_8141603.html": "2026-12-13T21:51:02.207323+00:00",
-  "https://www.franceinfo.fr/monde/israel/en-israel-deux-manifestations-rivales-entre-partisans-de-gadi-eisenkot-et-de-benyamin-netanyahou_8327397.html": "2026-12-13T21:51:02.207323+00:00",
-  "https://www.franceinfo.fr/monde/g20/les-dirigeants-du-g20-arrivent-a-miami-vladimir-poutine-participera-en-visioconference_8327376.html": "2026-12-13T21:51:02.207323+00:00"
+  "https://www.franceinfo.fr/monde/chine/un-violent-seisme-fait-plus-de-60-morts-en-chine_8328867.html": "2026-12-14T14:23:12.309468+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-armee-russe-confirme-trois-periodes-de-cessez-le-feu-pendant-les-fetes-de-fin-d-annee_8328846.html": "2026-12-14T14:23:12.309468+00:00",
+  "https://www.franceinfo.fr/monde/palestine/reportage-nous-sommes-encercles-en-cisjordanie-une-ecole-vit-barricadee-redoutant-la-menace-des-colons_8328624.html": "2026-12-14T14:23:12.309468+00:00",
+  "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/le-japon-reflechit-a-redefinir-l-age-de-la-vieillesse-pour-faire-des-economies_8306265.html": "2026-12-14T14:23:12.309468+00:00",
+  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/l-union-europeenne-sanctionne-l-iran-apres-les-cyberattaques-ayant-vise-des-refrigerateurs-en-france-et-dans-plusieurs-autres-pays_8328717.html": "2026-12-14T14:23:12.309468+00:00",
+  "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/sommet-du-g20-en-floride-vladimir-poutine-n-est-pas-present-physiquement-pour-eviter-une-humiliation-estime-frederic-encel-essayiste_8328543.html": "2026-12-14T14:23:12.309468+00:00",
+  "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/le-nouveau-premier-ministre-israelien-gadi-eisenkot-promet-que-le-hamas-sera-detruit-ou-desarme-d-ici-un-an-et-demi_8328183.html": "2026-12-14T14:23:12.309468+00:00",
+  "https://www.franceinfo.fr/monde/g20/ce-ne-sera-pas-simple-pour-son-dernier-g20-emmanuel-macron-se-fait-peu-d-illusions-sur-une-avancee-en-ukraine_8328402.html": "2026-12-14T14:23:12.309468+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-dit-avoir-insiste-aupres-de-donald-trump-sur-le-soutien-a-l-ukraine-en-amont-du-g20_8328315.html": "2026-12-14T14:23:12.309468+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/temoignage-c-est-un-combat-pour-la-civilisation-un-americain-raconte-pourquoi-il-a-quitte-wall-street-pour-se-battre-sur-le-front-ukrainien_8327922.html": "2026-12-14T14:23:12.309468+00:00",
+  "https://www.franceinfo.fr/monde/usa/midterms-2018/midterms-2026-l-essentiel-des-elections-de-mi-mandat/": "2026-12-14T14:23:12.309468+00:00",
+  "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/leon-xiv-en-france-retrouvez-l-essentiel/": "2026-12-14T14:23:12.309468+00:00",
+  "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/l-essentiel-des-revelations-sur-l-affaire-epstein/": "2026-12-14T14:23:12.309468+00:00",
+  "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/tout-comprendre-a-la-guerre-au-moyen-orient/": "2026-12-14T14:23:12.309468+00:00",
+  "https://www.franceinfo.fr/monde/royaume-uni/le-premier-ministre-britannique-andy-burnham-accuse-la-russie-d-etre-responsable-d-une-cyberattaque-ayant-vise-le-secteur-energetique-en-juin_8328357.html": "2026-12-14T14:23:12.309468+00:00",
+  "https://www.franceinfo.fr/monde/onu/candidature-emiratie-au-poste-de-prochain-secretaire-general-des-nations-unies-c-est-peut-etre-l-avenir-de-l-onu-qui-se-joue-sur-ce-poste-denonce-l-ong-human-rights-watch_8328336.html": "2026-12-14T14:23:12.309468+00:00",
+  "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/en-israel-gadi-eisenkot-pourra-t-il-se-defaire-de-l-ombre-de-benyamin-netanyahou_8306271.html": "2026-12-14T14:23:12.309468+00:00",
+  "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-tout-s-est-mis-a-voler-autour-de-moi-en-serbie-les-habitants-de-baric-sous-le-choc-apres-les-explosions-meurtrieres-dans-une-usine-d-armement_8328243.html": "2026-12-14T14:23:12.309468+00:00",
+  "https://www.franceinfo.fr/monde/chine/un-seisme-fait-61-morts-et-une-centaine-de-blesses-dans-le-nord-ouest-de-la-chine_8328279.html": "2026-12-14T14:23:12.309468+00:00",
+  "https://www.franceinfo.fr/environnement/il-y-aura-des-consequences-economiques-majeures-en-normandie-les-pecheurs-de-sole-redoutent-une-baisse-drastique-des-quotas_8327073.html": "2026-12-14T14:23:12.309468+00:00",
+  "https://www.franceinfo.fr/monde/g20/guerre-en-ukraine-regulation-de-l-ia-treve-commerciale-entre-la-chine-et-les-etats-unis-quels-seront-les-sujets-abordes-lors-du-g20-qui-demarre-lundi-en-floride_8327454.html": "2026-12-14T14:23:12.309468+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "En Ukraine, la guerre se déroule aussi dans l'enfer des gazoducs Dans la région de Koupiansk, en Ukraine, les combats se poursuivent jusque dans les anciens gazoducs qui reliaient autrefois la Russie à l’Ukraine. Pour échapper aux drones et progresser sur le front, les soldats ukrainiens s’aventurent dans ces conduites étroites, au prix de conditions extrêmes. Un réseau souterrain devenu à la fois un piège et une voie de survie. Aujourd'hui 3:51 vidéo 3 minutes 51",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-la-guerre-se-deroule-aussi-dans-l-enfer-des-gazoducs_8328069.html",
-   "summary": "En Ukraine, la guerre se déroule aussi dans l'enfer des gazoducs",
-   "image": "https://www.franceinfo.fr/pictures/YKByUwGhkvrPsFPVrKPFVnYo37E/83x0:1246x800/432x297/filters:format(jpg)/2026/12/13/6b1f0938a8ffc600612020.jpg",
+   "title": "Un violent séisme fait plus de 60 morts en Chine Un séisme de magnitude 5,8 a frappé la région du Gansu, dans le nord-ouest de la Chine, au petit matin du lundi 14 décembre, faisant plus de 60 morts et une centaine de blessés. Dans cette région rurale, des centaines de maisons ont été détruites et les secours sont mobilisés pour retrouver les personnes ensevelies sous les décombres. Aujourd'hui 1:28 vidéo 1 minute 28",
+   "link": "https://www.franceinfo.fr/monde/chine/un-violent-seisme-fait-plus-de-60-morts-en-chine_8328867.html",
+   "summary": "Un violent séisme fait plus de 60 morts en Chine",
+   "image": "https://www.franceinfo.fr/pictures/gjvKFIyKuS23D9pFFahqN69fR7g/128x0:1181x724/432x297/filters:format(jpg)/2026/12/14/6b1ff9c962635780191457.jpg",
    "date": null,
-   "pubdate": "2026-12-13T21:51:02.207323+00:00"
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
   },
   {
-   "title": "En Inde, le gouvernement prévient qu'une quarantaine de mineurs sont piégés dans une mine de charbon après une explosion Aujourd'hui",
+   "title": "Guerre en Ukraine : l'armée russe confirme trois périodes de cessez-le-feu pendant les fêtes de fin d'année Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-armee-russe-confirme-trois-periodes-de-cessez-le-feu-pendant-les-fetes-de-fin-d-annee_8328846.html",
+   "summary": "Guerre en Ukraine : l'armée russe confirme trois périodes de cessez-le-feu pendant les fêtes de fin d'année",
+   "image": "https://www.franceinfo.fr/pictures/q7LmWruhC_4Oei2L9eY17Exvdm8/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/14/6b1ff5816252f447887307.jpg",
+   "date": null,
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
+  },
+  {
+   "title": ": Reportage \"Nous sommes encerclés\" : en Cisjordanie, une école vit barricadée, redoutant la menace des colons Aujourd'hui : Reportage",
+   "link": "https://www.franceinfo.fr/monde/palestine/reportage-nous-sommes-encercles-en-cisjordanie-une-ecole-vit-barricadee-redoutant-la-menace-des-colons_8328624.html",
+   "summary": "\"Nous sommes encerclés\" : en Cisjordanie, une école vit barricadée, redoutant la menace des colons",
+   "image": "https://www.franceinfo.fr/pictures/X1Y7eERdAblPO_Dk3JoTAAedyUw/0x1:4000x2251/432x243/filters:format(jpg)/2026/12/14/6b1ff282d79b0042786357.jpg",
+   "date": null,
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
+  },
+  {
+   "title": "Le Japon réfléchit à redéfinir l'âge de la vieillesse pour faire des économies Aujourd'hui 2:35 audio 2 minutes 35",
+   "link": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/le-japon-reflechit-a-redefinir-l-age-de-la-vieillesse-pour-faire-des-economies_8306265.html",
+   "summary": "Le Japon réfléchit à redéfinir l'âge de la vieillesse pour faire des économies",
+   "image": "https://www.franceinfo.fr/pictures/VHdy9N6JodkZrcP82h38Nll0SFA/0x65:1559x941/432x243/filters:format(jpg)/2026/12/14/6b1fe030cc144038980471.jpg",
+   "date": null,
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
+  },
+  {
+   "title": "L'Union européenne sanctionne l'Iran après les cyberattaques ayant visé des réfrigérateurs en France et dans plusieurs autres pays Aujourd'hui",
+   "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/l-union-europeenne-sanctionne-l-iran-apres-les-cyberattaques-ayant-vise-des-refrigerateurs-en-france-et-dans-plusieurs-autres-pays_8328717.html",
+   "summary": "L'Union européenne sanctionne l'Iran après les cyberattaques ayant visé des réfrigérateurs en France et dans plusieurs autres pays",
+   "image": "https://www.franceinfo.fr/pictures/TZuj1mghfjlCsg11SawnL60eVF0/0x375:4000x2625/432x243/filters:format(jpg)/2026/12/14/6b1fe08c0f7d9567762409.jpg",
+   "date": null,
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
+  },
+  {
+   "title": "Sommet du G20 en Floride : \"Vladimir Poutine n'est pas présent physiquement pour éviter une humiliation\", estime Frédéric Encel, essayiste Aujourd'hui 11:23 vidéo 11 minutes 23",
+   "link": "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/sommet-du-g20-en-floride-vladimir-poutine-n-est-pas-present-physiquement-pour-eviter-une-humiliation-estime-frederic-encel-essayiste_8328543.html",
+   "summary": "Sommet du G20 en Floride : \"Vladimir Poutine n'est pas présent physiquement pour éviter une humiliation\", estime Frédéric Encel, essayiste",
+   "image": "https://www.franceinfo.fr/pictures/MVpYZj8CbrZeOZZk7-xxH1rzUeM/0x0:1048x589/432x243/filters:format(jpg)/2026/12/14/6b1fc81db48a8478335612.jpg",
+   "date": null,
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
+  },
+  {
+   "title": "Le Premier ministre israélien Gadi Eisenkot promet que le Hamas sera \"détruit ou désarmé\" d'ici un an et demi Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/le-nouveau-premier-ministre-israelien-gadi-eisenkot-promet-que-le-hamas-sera-detruit-ou-desarme-d-ici-un-an-et-demi_8328183.html",
+   "summary": "Le Premier ministre israélien Gadi Eisenkot promet que le Hamas sera \"détruit ou désarmé\" d'ici un an et demi",
+   "image": "https://www.franceinfo.fr/pictures/TVPYDUm3p-5jqSVQLkCnTnEr3vw/0x54:1200x729/432x243/filters:format(jpg)/2026/12/14/6b1fbc359cbe5549907539.jpg",
+   "date": null,
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
+  },
+  {
+   "title": "\"Ce ne sera pas simple\" : avant de se rendre au sommet du G20, Emmanuel Macron se fait peu d'illusions sur une avancée en Ukraine Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/g20/ce-ne-sera-pas-simple-pour-son-dernier-g20-emmanuel-macron-se-fait-peu-d-illusions-sur-une-avancee-en-ukraine_8328402.html",
+   "summary": "\"Ce ne sera pas simple\" : avant de se rendre au sommet du G20, Emmanuel Macron se fait peu d'illusions sur une avancée en Ukraine",
+   "image": "https://www.franceinfo.fr/pictures/lS8nVpG__obuc4DF3Mi9r7ZrMWA/0x0:7082x3983/432x243/filters:format(jpg)/2026/12/14/6b1faf9e9db76682441415.jpg",
+   "date": null,
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
+  },
+  {
+   "title": "Emmanuel Macron dit avoir insisté auprès de Donald Trump sur le \"soutien\" à l'Ukraine en amont du G20 Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-dit-avoir-insiste-aupres-de-donald-trump-sur-le-soutien-a-l-ukraine-en-amont-du-g20_8328315.html",
+   "summary": "Emmanuel Macron dit avoir insisté auprès de Donald Trump sur le \"soutien\" à l'Ukraine en amont du G20",
+   "image": "https://www.franceinfo.fr/pictures/J3bekCJiJTpALoRMej49mf3Npqg/0x79:1200x754/432x243/filters:format(jpg)/2026/12/14/6b1faa59af8bf064592477.jpg",
+   "date": null,
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
+  },
+  {
+   "title": ": Témoignage \"C'est un combat pour la civilisation\" : un Américain raconte pourquoi il a quitté Wall Street pour se battre sur le front ukrainien Aujourd'hui : Témoignage",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/temoignage-c-est-un-combat-pour-la-civilisation-un-americain-raconte-pourquoi-il-a-quitte-wall-street-pour-se-battre-sur-le-front-ukrainien_8327922.html",
+   "summary": "\"C'est un combat pour la civilisation\" : un Américain raconte pourquoi il a quitté Wall Street pour se battre sur le front ukrainien",
+   "image": "https://www.franceinfo.fr/pictures/zU-oIqtp_DqXMXwZAco4NXvO0u4/0x208:4000x2458/432x243/filters:format(jpg)/2026/12/13/6b1ef857357b9931006571.jpg",
+   "date": null,
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
+  },
+  {
+   "title": "Midterms 2026 : l'essentiel des élections de mi-mandat 28 contenus",
+   "link": "https://www.franceinfo.fr/monde/usa/midterms-2018/midterms-2026-l-essentiel-des-elections-de-mi-mandat/",
+   "summary": "Midterms 2026 : l'essentiel des élections de mi-mandat",
+   "image": "https://www.franceinfo.fr/pictures/brT3BkVaFOL26KI_ApRVmr8Jytk/432x297/filters:format(jpg)/2026/10/29/6ae37a1b0991c168765960.jpg",
+   "date": null,
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
+  },
+  {
+   "title": "Léon XIV en France : l'essentiel de la visite du pape 15 contenus",
+   "link": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/leon-xiv-en-france-retrouvez-l-essentiel/",
+   "summary": "Léon XIV en France : l'essentiel de la visite du pape",
+   "image": "https://www.franceinfo.fr/pictures/bgiweXyFgu0BUNMikE3oBZK0JG4/432x297/filters:format(jpg)/2026/09/24/6ab4f4233a728679965697.jpg",
+   "date": null,
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
+  },
+  {
+   "title": "L'essentiel des révélations sur l'affaire Epstein 14 contenus",
+   "link": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/l-essentiel-des-revelations-sur-l-affaire-epstein/",
+   "summary": "L'essentiel des révélations sur l'affaire Epstein",
+   "image": "https://www.franceinfo.fr/pictures/btENVL4vmQDLNvnJ4uUtTATvN9k/432x297/filters:format(jpg)/2026/02/12/000-96rl2gk-1-698def9a11d8a867290796.jpg",
+   "date": null,
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
+  },
+  {
+   "title": "Tout comprendre à la guerre au Moyen-Orient 27 contenus",
+   "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/tout-comprendre-a-la-guerre-au-moyen-orient/",
+   "summary": "Tout comprendre à la guerre au Moyen-Orient",
+   "image": "https://www.franceinfo.fr/pictures/1mjbL6KrEfhdf8kkM-fiwv8Aqs4/432x297/filters:format(jpg)/2026/03/01/075-nikoubazl-mourning260301-npgop-69a44a7350cd8738092334.jpg",
+   "date": null,
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
+  },
+  {
+   "title": "\"Cela montre jusqu'où le Kremlin est prêt à aller\" : le Royaume-Uni accuse la Russie d'être responsable d'une cyberattaque ayant visé son secteur énergétique en juin Le Premier ministre Andy Burnham a accusé une branche du FSB, les services secrets russes, d'avoir mené cette attaque en juin. Moscou a rejeté des accusations \"totalement infondées\", selon le porte-parole Dmitri Peskov. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/royaume-uni/le-premier-ministre-britannique-andy-burnham-accuse-la-russie-d-etre-responsable-d-une-cyberattaque-ayant-vise-le-secteur-energetique-en-juin_8328357.html",
+   "summary": "\"Cela montre jusqu'où le Kremlin est prêt à aller\" : le Royaume-Uni accuse la Russie d'être responsable d'une cyberattaque ayant visé son secteur énergétique en juin",
+   "image": "https://www.franceinfo.fr/pictures/nQaanEslzQA5Q3A84Qck7Cdw6ew/0x0:1200x675/432x243/filters:format(jpg)/2026/12/14/6b1f99e4f2727662840103.jpg",
+   "date": null,
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
+  },
+  {
+   "title": "Candidature émiratie au poste de prochain secrétaire général des Nations unies : \"C'est peut-être l'avenir de l'ONU qui se joue sur ce poste\", dénonce l'ONG Human Rights Watch L'élection de la candidate émiratie au poste de secrétaire général de l'ONU est à éviter selon Philippe Bolopion, directeur exécutif de l'ONG Human Rights Watch, invité de France Inter. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/onu/candidature-emiratie-au-poste-de-prochain-secretaire-general-des-nations-unies-c-est-peut-etre-l-avenir-de-l-onu-qui-se-joue-sur-ce-poste-denonce-l-ong-human-rights-watch_8328336.html",
+   "summary": "Candidature émiratie au poste de prochain secrétaire général des Nations unies : \"C'est peut-être l'avenir de l'ONU qui se joue sur ce poste\", dénonce l'ONG Human Rights Watch",
+   "image": "https://www.franceinfo.fr/pictures/LHzpvyPMNdIwzz2H6GijbF1t9f8/0x356:6816x4190/432x243/filters:format(jpg)/2026/12/14/6b1f936b0fdfd261579370.jpg",
+   "date": null,
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
+  },
+  {
+   "title": "En Israël, Gadi Eisenkot pourra-t-il se défaire de l’ombre de Benyamin Nétanyahou ? À peine investi, le nouveau Premier ministre israélien doit déjà composer avec un adversaire de poids : son prédécesseur, Benyamin Nétanyahou, politiquement toujours en vie, avec une envie de revanche intacte. Aujourd'hui 2:50 audio 2 minutes 50",
+   "link": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/en-israel-gadi-eisenkot-pourra-t-il-se-defaire-de-l-ombre-de-benyamin-netanyahou_8306271.html",
+   "summary": "En Israël, Gadi Eisenkot pourra-t-il se défaire de l’ombre de Benyamin Nétanyahou ?",
+   "image": "https://www.franceinfo.fr/pictures/FNGx-ZgBhP24KbKTwGdreAghO6g/0x0:1024x576/432x243/filters:format(jpg)/2026/12/14/6b1f846bb3998427853026.jpg",
+   "date": null,
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
+  },
+  {
+   "title": ": Reportage \"Tout s'est mis à voler autour de moi\" : en Serbie, les habitants de Baric sous le choc après les explosions meurtrières dans une usine d'armement Deux jours après les explosions dans une usine d'armement qui ont fait au moins 14 morts et près de 1 800 blessés, les rescapés du village de Baric, près de Belgrade, racontent une nuit de cauchemar. Aujourd'hui : Reportage",
+   "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-tout-s-est-mis-a-voler-autour-de-moi-en-serbie-les-habitants-de-baric-sous-le-choc-apres-les-explosions-meurtrieres-dans-une-usine-d-armement_8328243.html",
+   "summary": "\"Tout s'est mis à voler autour de moi\" : en Serbie, les habitants de Baric sous le choc après les explosions meurtrières dans une usine d'armement",
+   "image": "https://www.franceinfo.fr/pictures/VE7ljSqMT50MTWbHILb73RNMi_0/0x343:6600x4056/432x243/filters:format(jpg)/2026/12/14/6b1f8c57088e7137792353.jpg",
+   "date": null,
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
+  },
+  {
+   "title": "Un séisme fait 61 morts et une centaine de blessés dans le nord-ouest de la Chine \"Les opérations de recherche et de secours sur place sont pratiquement terminées\", selon l'agence officielle Chine Nouvelle. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/chine/un-seisme-fait-61-morts-et-une-centaine-de-blesses-dans-le-nord-ouest-de-la-chine_8328279.html",
+   "summary": "Un séisme fait 61 morts et une centaine de blessés dans le nord-ouest de la Chine",
+   "image": "https://www.franceinfo.fr/pictures/cZCdhT_age9ThNiRb61uPAapAhM/0x96:1024x672/432x243/filters:format(jpg)/2026/12/14/6b1f86b820594247236411.jpg",
+   "date": null,
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
+  },
+  {
+   "title": "\"Il y aura des conséquences économiques majeures\" : en Normandie, les pêcheurs de sole redoutent une baisse drastique des quotas Face à l'épuisement des stocks de sole dans la Manche, les scientifiques recommandent une réduction de 87% des captures en 2027. Une perspective qui inquiète les pêcheurs normands, déjà fragilisés par la baisse des quotas de maquereau. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/environnement/il-y-aura-des-consequences-economiques-majeures-en-normandie-les-pecheurs-de-sole-redoutent-une-baisse-drastique-des-quotas_8327073.html",
+   "summary": "\"Il y aura des conséquences économiques majeures\" : en Normandie, les pêcheurs de sole redoutent une baisse drastique des quotas",
+   "image": "https://www.franceinfo.fr/pictures/YsfzKOhzEAYog4iG7cSANESyl0M/0x327:6290x3865/432x243/filters:format(jpg)/2026/12/12/6b1db62f75d5c347427630.jpg",
+   "date": null,
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
+  },
+  {
+   "title": "Guerre en Ukraine, régulation de l'IA, trêve commerciale entre la Chine et les Etats-Unis... Quels seront les sujets abordés lors du G20, qui démarre lundi en Floride ? Le président américain, Donald Trump, accueille cette réunion des vingt plus grandes puissances mondiales dans son golf de Doral, en Floride, pour des discussions sur les grands enjeux du moment, lundi et mardi. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/g20/guerre-en-ukraine-regulation-de-l-ia-treve-commerciale-entre-la-chine-et-les-etats-unis-quels-seront-les-sujets-abordes-lors-du-g20-qui-demarre-lundi-en-floride_8327454.html",
+   "summary": "Guerre en Ukraine, régulation de l'IA, trêve commerciale entre la Chine et les Etats-Unis... Quels seront les sujets abordés lors du G20, qui démarre lundi en Floride ?",
+   "image": "https://www.franceinfo.fr/pictures/mTvbWEOK-yYUvGQVbKjeL0RpGMU/0x0:1200x675/432x243/filters:format(jpg)/2026/12/13/6b1e808298f49248760043.jpg",
+   "date": null,
+   "pubdate": "2026-12-14T14:23:12.309468+00:00"
+  },
+  {
+   "title": "En Inde, le gouvernement prévient qu'une quarantaine de mineurs sont piégés dans une mine de charbon après une explosion L'explosion s'est produite dans une mine située près de la ville d'Asansol, à environ 230 km de Kolkata, capitale du Bengale-Occidental 13 décembre",
    "link": "https://www.franceinfo.fr/monde/inde/en-inde-le-gouvernement-previent-qu-une-quarantaine-de-mineurs-sont-pieges-dans-une-mine-de-charbon-apres-une-explosion_8328030.html",
    "summary": "En Inde, le gouvernement prévient qu'une quarantaine de mineurs sont piégés dans une mine de charbon après une explosion",
    "image": "https://www.franceinfo.fr/pictures/Je1RpSzBOwHSNZ86qvV061ABX74/0x306:5951x3653/432x243/filters:format(jpg)/2026/12/13/6b1ef51b2f8e3039232849.jpg",
@@ -47,15 +212,7 @@
    "pubdate": "2026-12-13T21:51:02.207323+00:00"
   },
   {
-   "title": "Explosions dans une usine en Serbie : les équipes de France Télévisions se sont rendues au cœur de la zone dévastée Aujourd'hui 2:14 vidéo 2 minutes 14",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/explosions-dans-une-usine-en-serbie-les-equipes-de-france-televisions-se-sont-rendues-au-c-ur-de-la-zone-devastee_8328027.html",
-   "summary": "Explosions dans une usine en Serbie : les équipes de France Télévisions se sont rendues au cœur de la zone dévastée",
-   "image": "https://www.franceinfo.fr/pictures/sjPKPMgqGZRF4qGgs7oHzQ9EqSU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/13/6b1ef0c979894343756922.jpg",
-   "date": null,
-   "pubdate": "2026-12-13T21:51:02.207323+00:00"
-  },
-  {
-   "title": "\"C'est tout ce qu'on peut faire\" : à Belgrade, des centaines d'habitants donnent leur sang après l'explosion meurtrière Aujourd'hui",
+   "title": "\"C'est tout ce qu'on peut faire\" : à Belgrade, des centaines d'habitants donnent leur sang après l'explosion meurtrière Au lendemain de l'explosion dévastatrice d'une usine d'explosifs près de Belgrade, qui a fait au moins 14 morts et près de 1 800 blessés, les habitants se mobilisent pour venir en aide aux victimes. Entre tristesse, colère et solidarité, des centaines de personnes patientent dans le froid pour donner leur sang. 13 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/c-est-tout-ce-qu-on-peut-faire-a-belgrade-des-centaines-d-habitants-donnent-leur-sang-apres-l-explosion-meurtriere_8327937.html",
    "summary": "\"C'est tout ce qu'on peut faire\" : à Belgrade, des centaines d'habitants donnent leur sang après l'explosion meurtrière",
    "image": "https://www.franceinfo.fr/pictures/bTYyOQKIu6IAk96IsDC6-hR_7Dw/0x247:4741x2913/432x243/filters:format(jpg)/2026/12/13/6b1ee356d06b7405853872.jpg",
@@ -63,7 +220,7 @@
    "pubdate": "2026-12-13T21:51:02.207323+00:00"
   },
   {
-   "title": "L'Union européenne est \"prête à relancer\" les relations avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, affirme Ursula von der Leyen Aujourd'hui",
+   "title": "L'Union européenne est \"prête à relancer\" les relations avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, affirme Ursula von der Leyen La présidente de la Commission européenne s'est entretenue dimanche avec le nouveau Premier ministre israélien. 13 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-est-prete-a-relancer-les-relations-avec-israel-apres-l-arrivee-au-pouvoir-de-gadi-einsekot-affirme-ursula-von-der-leyen_8327928.html",
    "summary": "L'Union européenne est \"prête à relancer\" les relations avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, affirme Ursula von der Leyen",
    "image": "https://www.franceinfo.fr/pictures/gvs7CsiWuZXI_Os_eMvwtKM9-kw/0x255:7929x4715/432x243/filters:format(jpg)/2026/12/13/6b1eda6045986937417569.jpg",
@@ -71,7 +228,7 @@
    "pubdate": "2026-12-13T21:51:02.207323+00:00"
   },
   {
-   "title": "A Gaza, des tirs israéliens font quatre morts, dont une enfant de 7 ans Aujourd'hui",
+   "title": "A Gaza, des tirs israéliens font quatre morts, dont une enfant de 7 ans Ces nouveaux tirs interviennent quelques jours après l'investiture du gouvernement de Gadi Eisenkot. 13 décembre",
    "link": "https://www.franceinfo.fr/monde/palestine/gaza/a-gaza-des-tirs-israeliens-font-quatre-morts-dont-une-enfant-de-sept-ans_8327871.html",
    "summary": "A Gaza, des tirs israéliens font quatre morts, dont une enfant de 7 ans",
    "image": "https://www.franceinfo.fr/pictures/ghsl1ulRXp2TljWVoG43jcTPw-s/0x484:6720x4264/432x243/filters:format(jpg)/2026/12/13/6b1ecad39be4a791506387.jpg",
@@ -79,7 +236,7 @@
    "pubdate": "2026-12-13T21:51:02.207323+00:00"
   },
   {
-   "title": "Le \"Made in Europe\" à l'épreuve, pour contrer la concurrence des voitures électriques chinoises Aujourd'hui 2:39 audio 2 minutes 39",
+   "title": "Le \"Made in Europe\" à l'épreuve, pour contrer la concurrence des voitures électriques chinoises Pour contrer la concurrence chinoise, l'UE veut se doter d'un dispositif permettant de valoriser les produits made in Europe, en particulier dans le secteur automobile. Sur la table, un texte, examiné demain, qu'on appelle communément l'accélérateur industriel européen. Mais il n'est pas si simple de s'accorder à 27 sur les critères. 13 décembre 2:39 audio 2 minutes 39",
    "link": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/le-made-in-europe-a-l-epreuve-pour-contrer-la-concurrence-des-voitures-electriques-chinoises_8282981.html",
    "summary": "Le \"Made in Europe\" à l'épreuve, pour contrer la concurrence des voitures électriques chinoises",
    "image": "https://www.franceinfo.fr/pictures/54UKBvlb8WoqLnk_OskNklHRTtU/0x0:3500x1968/432x243/filters:format(jpg)/2026/12/13/6b1eaef254bca333541863.jpg",
@@ -87,7 +244,7 @@
    "pubdate": "2026-12-13T21:51:02.207323+00:00"
   },
   {
-   "title": "Un Français arrêté en Colombie, soupçonné de coordonner des expéditions de cocaïne vers la Martinique et l'Europe Aujourd'hui",
+   "title": "Un Français arrêté en Colombie, soupçonné de coordonner des expéditions de cocaïne vers la Martinique et l'Europe Bamady Diaby a été arrêté au lendemain de l'émission par Interpol d'une notice rouge à son encontre, a annoncé le président colombien. 13 décembre",
    "link": "https://www.franceinfo.fr/sante/drogue-addictions/cocaine/un-francais-arrete-en-colombie-soupconne-de-coordonner-des-expeditions-de-cocaine-vers-la-martinique-et-l-europe_8327850.html",
    "summary": "Un Français arrêté en Colombie, soupçonné de coordonner des expéditions de cocaïne vers la Martinique et l'Europe",
    "image": "https://www.franceinfo.fr/pictures/dZkJXAFBINIj3dVRXJ75hpef2LI/0x782:7512x5008/432x243/filters:format(jpg)/2026/12/13/6b1ec2ee16bfd075542860.jpg",
@@ -95,15 +252,7 @@
    "pubdate": "2026-12-13T21:51:02.207323+00:00"
   },
   {
-   "title": "La nuit des Faugni : à la découverte du feu sacré des Abruzzes Aujourd'hui 3:51 vidéo 3 minutes 51",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/la-nuit-des-faugni-a-la-decouverte-du-feu-sacre-des-abruzzes_8327775.html",
-   "summary": "La nuit des Faugni : à la découverte du feu sacré des Abruzzes",
-   "image": "https://www.franceinfo.fr/pictures/DzCKL2xg1d7Dc4_UX6uCJ6wXDuk/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/13/6b1eb1f897ac2348997927.jpg",
-   "date": null,
-   "pubdate": "2026-12-13T21:51:02.207323+00:00"
-  },
-  {
-   "title": "Le pape annonce la création de sept nouveaux cardinaux, dont l'archevêque de Paris Aujourd'hui",
+   "title": "Le pape annonce la création de sept nouveaux cardinaux, dont l'archevêque de Paris La composition du Collège des cardinaux est suivie avec attention car elle constitue l'un des principaux leviers d'influence d'un pontificat et offre des indications sur les équilibres futurs de l'Église catholique et sur le profil de ceux qui éliront un jour le successeur de Léon XIV. 13 décembre",
    "link": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-l-archeveque-de-paris_8327799.html",
    "summary": "Le pape annonce la création de sept nouveaux cardinaux, dont l'archevêque de Paris",
    "image": "https://www.franceinfo.fr/pictures/wgeIPj4M7MyScVIVURSISC68Li4/0x364:5316x3355/432x243/filters:format(jpg)/2026/12/13/6b1eb2edefe69585064694.jpg",
@@ -111,7 +260,7 @@
    "pubdate": "2026-12-13T21:51:02.207323+00:00"
   },
   {
-   "title": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans La star hollywoodienne était aussi connue pour son rôle dans la série \"L'homme qui tombe à pic\", adapté au cinéma en 2024 avec Ryan Gosling. Aujourd'hui",
+   "title": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans La star hollywoodienne était aussi connue pour son rôle dans la série \"L'homme qui tombe à pic\", adapté au cinéma en 2024 avec Ryan Gosling. 13 décembre",
    "link": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html",
    "summary": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans",
    "image": "https://www.franceinfo.fr/pictures/vQn4LyxeQKbvQy79-rkH6UhCX14/0x0:1024x576/432x243/filters:format(jpg)/2026/12/13/6b1eac9b63a48723591554.jpg",
@@ -119,116 +268,12 @@
    "pubdate": "2026-12-13T21:51:02.207323+00:00"
   },
   {
-   "title": "\"La souffrance humaine n'est pas une arme\" : en Israël, le nouveau chef de la diplomatie promet de changer d'approche Pour regagner la confiance de ses partenaires occidentaux et améliorer son image, Israël doit, selon Yaïr Lapid, se montrer davantage à l'écoute de leurs préoccupations et ne pas assimiler toute critique à de l'antisémitisme. Aujourd'hui",
+   "title": "\"La souffrance humaine n'est pas une arme\" : en Israël, le nouveau chef de la diplomatie promet de changer d'approche Pour regagner la confiance de ses partenaires occidentaux et améliorer son image, Israël doit, selon Yaïr Lapid, se montrer davantage à l'écoute de leurs préoccupations et ne pas assimiler toute critique à de l'antisémitisme. 13 décembre",
    "link": "https://www.franceinfo.fr/monde/israel/la-souffrance-humaine-n-est-pas-une-arme-en-israel-le-nouveau-chef-de-la-diplomatie-promet-de-changer-d-approche_8327712.html",
    "summary": "\"La souffrance humaine n'est pas une arme\" : en Israël, le nouveau chef de la diplomatie promet de changer d'approche",
    "image": "https://www.franceinfo.fr/pictures/FN4p9jX8fa5m1_VTw68Tof9TK4s/0x14:1200x689/432x243/filters:format(jpg)/2026/12/13/6b1ea737d9b5b101627642.jpg",
    "date": null,
    "pubdate": "2026-12-13T21:51:02.207323+00:00"
-  },
-  {
-   "title": "Avant le G20, Volodymyr Zelensky appelle à ne \"pas oublier\" que la Russie est l'agresseur en Ukraine Le chef d'Etat ukrainien, dont les relations avec Donald Trump ont été houleuses, n'a pas été invité à Miami, l'Ukraine n'étant pas membre du G20. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-le-g20-volodymyr-zelensky-appelle-a-ne-pas-oublier-que-la-russie-est-l-agresseur-en-ukraine_8327706.html",
-   "summary": "Avant le G20, Volodymyr Zelensky appelle à ne \"pas oublier\" que la Russie est l'agresseur en Ukraine",
-   "image": "https://www.franceinfo.fr/pictures/-PhYq-RoTtG3RcG5l4d7F7JR0_k/0x62:1200x737/432x243/filters:format(jpg)/2026/12/13/6b1e9c588b9ab919206541.jpg",
-   "date": null,
-   "pubdate": "2026-12-13T21:51:02.207323+00:00"
-  },
-  {
-   "title": "En Israël, Gadi Eisenkot annonce qu'il approuvera lundi la création de la commission d'enquête sur le 7-Octobre Le nouveau Premier ministre israélien accuse son prédécesseur Benyamin Nétanyahou de négligences sécuritaires. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-qu-il-approuvera-lundi-la-creation-de-la-commission-d-enquete-sur-le-7-octobre_8327700.html",
-   "summary": "En Israël, Gadi Eisenkot annonce qu'il approuvera lundi la création de la commission d'enquête sur le 7-Octobre",
-   "image": "https://www.franceinfo.fr/pictures/TYgBVycP2GxzWCPGXZq1sQx9CBI/0x212:5472x3290/432x243/filters:format(jpg)/2026/12/13/6b1e975ce10d9657247568.jpg",
-   "date": null,
-   "pubdate": "2026-12-13T21:51:02.207323+00:00"
-  },
-  {
-   "title": "Une association de journalistes appelle Gadi Eisenkot à autoriser la presse à accéder à la bande de Gaza \"Laissez-nous entrer dans Gaza. Il est grand temps\", écrit l'Association de la presse étrangère au nouveau Premier ministre israélien. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/palestine/gaza/une-association-de-journalistes-appelle-gadi-eisenkot-a-autoriser-la-presse-a-acceder-a-gaza_8327544.html",
-   "summary": "Une association de journalistes appelle Gadi Eisenkot à autoriser la presse à accéder à la bande de Gaza",
-   "image": "https://www.franceinfo.fr/pictures/ohDCa-HJ74iMSdSZOVQ_Sn6DzoI/0x12:1024x588/432x243/filters:format(jpg)/2026/12/13/6b1e78a10b93d245566902.jpg",
-   "date": null,
-   "pubdate": "2026-12-13T21:51:02.207323+00:00"
-  },
-  {
-   "title": "Un nouveau bilan fait état de 14 morts après l'explosion de l'usine près de la capitale serbe Samedi, les autorités du pays avaient d'abord recensé 11 morts et près de 1 800 blessés. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/un-nouveau-bilan-fait-etat-de-13-morts-apres-l-explosion-d-une-usine-en-serbie_8327559.html",
-   "summary": "Un nouveau bilan fait état de 14 morts après l'explosion de l'usine près de la capitale serbe",
-   "image": "https://www.franceinfo.fr/pictures/qj3GS2cSK_s5ItaH4M6pBRE0vro/0x0:1200x675/432x243/filters:format(jpg)/2026/12/13/6b1e75734db37219615644.jpg",
-   "date": null,
-   "pubdate": "2026-12-13T21:51:02.207323+00:00"
-  },
-  {
-   "title": "\"Si vous commettez un tel crime, vous devez payer\" : aux États-Unis, des centaines de milliers de personnes rendent hommage à Jacky Liang, tué dans le métro de New York L'émotion a saisi le pays face à la brutalité du crime et au jeune âge des trois agresseurs, tous mineurs. Une cagnotte en ligne a rassemblé la somme record de 12 millions de dollars pour aider la famille de la victime. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/usa/si-vous-commettez-un-tel-crime-vous-devez-payer-aux-etats-unis-des-centaines-de-personnes-rendent-hommage-a-jacky-liang-tue-dans-le-metro-de-new-york_8327442.html",
-   "summary": "\"Si vous commettez un tel crime, vous devez payer\" : aux États-Unis, des centaines de milliers de personnes rendent hommage à Jacky Liang, tué dans le métro de New York",
-   "image": "https://www.franceinfo.fr/pictures/TDyZ-zAAb70WFqrq0zdSiJ57VsI/0x229:4080x2524/432x243/filters:format(jpg)/2026/12/13/6b1e5a6b6108b425349512.jpg",
-   "date": null,
-   "pubdate": "2026-12-13T21:51:02.207323+00:00"
-  },
-  {
-   "title": ": Reportage \"C'était comme un film d'horreur\" : en Serbie, la solidarité s'organise dans les villes voisines de l'usine soufflée par une explosion La Serbie observe à partir de dimanche un deuil national de trois jours après la violente déflagration survenue samedi dans la nuit, dans une usine d'explosifs près de Belgrade, faisant au moins onze personnes sont mortes et près de 1 800 blessés. Le pays se mobilise pour apporter de l’aide aux rescapés. Aujourd'hui : Reportage",
-   "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-c-etait-comme-un-film-d-horreur-en-serbie-la-solidarite-s-organise-dans-les-villes-voisines-de-l-usine-soufflee-par-une-explosion_8141603.html",
-   "summary": "\"C'était comme un film d'horreur\" : en Serbie, la solidarité s'organise dans les villes voisines de l'usine soufflée par une explosion",
-   "image": "https://www.franceinfo.fr/pictures/fPcoz66C7FRrV4PS2-Hk3VBq_cg/0x0:8256x4644/432x243/filters:format(jpg)/2026/12/13/6b1e3bf9ad492830765158.jpg",
-   "date": null,
-   "pubdate": "2026-12-13T21:51:02.207323+00:00"
-  },
-  {
-   "title": "En Israël, deux manifestations rivales entre partisans de Gadi Eisenkot et de Benyamin Nétanyahou L'ancien Premier ministre avait appelé ses soutiens à se rassembler samedi soir contre son successeur. \"Levez-vous et faites entendre vos voix\", leur a-t-il lancé dans un message vidéo. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/israel/en-israel-deux-manifestations-rivales-entre-partisans-de-gadi-eisenkot-et-de-benyamin-netanyahou_8327397.html",
-   "summary": "En Israël, deux manifestations rivales entre partisans de Gadi Eisenkot et de Benyamin Nétanyahou",
-   "image": "https://www.franceinfo.fr/pictures/Or6bgfU3mlNKwcorfOVuRD0WDJY/0x54:1200x729/432x243/filters:format(jpg)/2026/12/13/6b1e47e8157b4422471009.jpg",
-   "date": null,
-   "pubdate": "2026-12-13T21:51:02.207323+00:00"
-  },
-  {
-   "title": "Les dirigeants invités au G20 attendus à Miami, Vladimir Poutine participera en visioconférence Le sommet démarre lundi en Floride, avec notamment Emmanuel Macron, Donald Trump et Xi Jinping. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/g20/les-dirigeants-du-g20-arrivent-a-miami-vladimir-poutine-participera-en-visioconference_8327376.html",
-   "summary": "Les dirigeants invités au G20 attendus à Miami, Vladimir Poutine participera en visioconférence",
-   "image": "https://www.franceinfo.fr/pictures/dqydmUp6IddvDV7BWFOjJd-V5bs/0x54:1200x729/432x243/filters:format(jpg)/2026/12/13/6b1e3eabddca4440428574.jpg",
-   "date": null,
-   "pubdate": "2026-12-13T21:51:02.207323+00:00"
-  },
-  {
-   "title": ": Reportage Des voyages en car \"anti-vie chère\" en Espagne : \"99% de nos clients viennent de France !\" : Reportage 4:39 audio 4 minutes 39",
-   "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-des-voyages-en-car-anti-vie-chere-en-espagne-99-de-nos-clients-viennent-de-france_8298561.html",
-   "summary": "Des voyages en car \"anti-vie chère\" en Espagne : \"99% de nos clients viennent de France !\"",
-   "image": "https://www.franceinfo.fr/pictures/FwOIe13u_pSbOf9tMdvorO-Ch7o/896x0:3199x2303/100x100/filters:format(jpg)/2026/12/08/6b182fbf4aebe412416105.jpg",
-   "date": null,
-   "pubdate": "2026-12-13T05:59:10.841119+00:00"
-  },
-  {
-   "title": "En Israël, le nouveau ministre de la Défense veut \"renforcer la coopération\" avec les Etats-Unis Parmi les priorités qu'il s'est données, Gadi Eisenkot a promis de restaurer l'image d'Israël à l'étranger, écornée par la politique de Benyamin Nétanyahou. 12 décembre",
-   "link": "https://www.franceinfo.fr/monde/israel/en-israel-le-nouveau-ministre-de-la-defense-veut-renforcer-la-cooperation-avec-les-etats-unis_8326992.html",
-   "summary": "En Israël, le nouveau ministre de la Défense veut \"renforcer la coopération\" avec les Etats-Unis",
-   "image": "https://www.franceinfo.fr/pictures/9ocjIb1JaOTiV5T6XEI2g77JcU4/0x0:1024x576/432x243/filters:format(jpg)/2026/12/12/6b1d9dd70ce5f779071549.jpg",
-   "date": null,
-   "pubdate": "2026-12-13T05:59:10.841119+00:00"
-  },
-  {
-   "title": ": Reportage \"Le nouveau gouvernement a hérité d'une situation économique catastrophique\" : la Syrie peine toujours à se reconstruire, deux ans après la chute de Bachar al-Assad : Reportage 4:52 audio 4 minutes 52",
-   "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-le-nouveau-gouvernement-a-herite-d-une-situation-economique-catastrophique-la-syrie-peine-toujours-a-se-reconstruire-deux-ans-apres-la-chute-de-bachar-al-assad_8296944.html",
-   "summary": "\"Le nouveau gouvernement a hérité d'une situation économique catastrophique\" : la Syrie peine toujours à se reconstruire, deux ans après la chute de Bachar al-Assad",
-   "image": "https://www.franceinfo.fr/pictures/onad7XVX4GkvmFkPtF24DrLROH8/302x0:2118x1816/100x100/filters:format(jpg)/2026/12/08/6b1811df3f734246451226.jpg",
-   "date": null,
-   "pubdate": "2026-12-11T23:40:22.442861+00:00"
-  },
-  {
-   "title": "\"Si ça commence à exploser, s'il te plaît, cours au garage\" : à Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes russes 9:13 vidéo 9 minutes 13",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html",
-   "summary": "\"Si ça commence à exploser, s'il te plaît, cours au garage\" : à Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes russes",
-   "image": "https://www.franceinfo.fr/pictures/i90rJgsSIuXbh916-xX-A0WLt2E/297x0:1078x781/100x100/filters:format(jpg)/2026/12/10/6b1b0e30d3383352891264.jpg",
-   "date": null,
-   "pubdate": "2026-12-11T05:56:50.250070+00:00"
-  },
-  {
-   "title": "\"Un coup de poker \" : après huit années au pouvoir en Espagne, le socialiste Pedro Sanchez défend son bilan lors d'élections législatives cruciales 8:00 article 8 minutes",
-   "link": "https://www.franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html",
-   "summary": "\"Un coup de poker \" : après huit années au pouvoir en Espagne, le socialiste Pedro Sanchez défend son bilan lors d'élections législatives cruciales",
-   "image": "https://www.franceinfo.fr/pictures/IYZCR-8dFG0DKsRU_yBBolQHyEI/858x0:4098x3240/100x100/filters:format(jpg)/2026/11/25/6b06ab9d524b9870931251.jpg",
-   "date": null,
-   "pubdate": "2026-12-10T09:46:59.677335+00:00"
   }
  ]
 }

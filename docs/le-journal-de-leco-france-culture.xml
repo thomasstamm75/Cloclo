@@ -5,8 +5,15 @@
     <link>https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco</link>
     <description>Flux fabriqué par Cloclo à partir de https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:51:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:23:20 +0000</lastBuildDate>
     <atom:link href="https://thomasstamm75.github.io/Cloclo/le-journal-de-leco-france-culture.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Panique sur le prix des médicaments en Europe</title>
+      <link>https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/panique-sur-le-prix-des-medicaments-en-europe-8571867</link>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/panique-sur-le-prix-des-medicaments-en-europe-8571867</guid>
+      <pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
+      <description>&lt;img src="https://www.radiofrance.fr/pikapi/images/03dc0228-6e55-4ed4-a1bd-9ba1bc845b9d/2048" alt=""/&gt;&lt;p&gt;Alors qu’en France le gouvernement boucle dans la douleur les négociations sur le budget de la Sécurité sociale pour l’an prochain, de plus en plus de pays européens craignent de devoir faire face à des hausses de prix de médicaments en provenance directe des États-Unis.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Quel est le poids économique des associations ?</title>
       <link>https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/quel-est-le-poids-economique-des-associations-9842890</link>
@@ -132,13 +139,6 @@
       <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-journal-de-l-eco-du-mercredi-18-novembre-2026-5186070</guid>
       <pubDate>Wed, 18 Nov 2026 11:52:13 +0000</pubDate>
       <description>&lt;img src="https://www.radiofrance.fr/pikapi/images/30be30b6-491a-467d-a063-2b940802fb14/2048" alt=""/&gt;&lt;p&gt;En plein essor en Allemagne, les batteries géantes sont essentielles pour stocker l’électricité renouvelable. Mais leur développement se heurte à plusieurs obstacles et à une forte dépendance envers la Chine, qui domine la production des cellules. Berlin tente de rattraper son retard.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Guerre des puces : la Chine peut-elle se passer de Nvidia ?</title>
-      <link>https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/guerre-des-puces-la-chine-peut-elle-se-passer-de-nvidia-2157143</link>
-      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/guerre-des-puces-la-chine-peut-elle-se-passer-de-nvidia-2157143</guid>
-      <pubDate>Tue, 17 Nov 2026 16:09:19 +0000</pubDate>
-      <description>&lt;img src="https://www.radiofrance.fr/pikapi/images/52b5ad73-05ab-43b7-b600-aeb10eaf752f/2048" alt=""/&gt;&lt;p&gt;Alors que l’APEC s’ouvre en Chine, la guerre des puces devrait s’inviter dans les discussions entre Donald Trump et Xi Jinping. Moins d’une semaine après la démission du patron de Nvidia, le Congrès américain veut restreindre davantage l’accès de Pékin aux semi-conducteurs indispensables à l’IA.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

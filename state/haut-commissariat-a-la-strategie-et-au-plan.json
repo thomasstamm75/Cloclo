@@ -1,6 +1,6 @@
 {
- "etag": "W/\"1797193534\"",
- "last_modified": "Sun, 13 Dec 2026 20:25:34 GMT",
+ "etag": "W/\"1797244564\"",
+ "last_modified": "Mon, 14 Dec 2026 10:36:04 GMT",
  "first_seen": {
   "https://www.strategie-plan.gouv.fr/france-2035-france-2050-decouvrez-le-projet": "2026-09-10T11:00:00+00:00",
   "https://www.strategie-plan.gouv.fr/focus-finances-publiques-politiques-inchangees-comment-evolueraient-les-depenses-et-les-recettes": "2026-11-16T11:00:00+00:00",
@@ -8,19 +8,27 @@
   "https://www.strategie-plan.gouv.fr/publications/hcfea-les-politiques-sociales-et-fiscales-en-direction-des-jeunes-adultes-de-18-24-ans": "2026-11-06T11:00:00+00:00",
   "https://www.strategie-plan.gouv.fr/publications/hcfips-salaire-brut-salaire-net-evolutions-comparees-et-constats": "2026-06-16T11:00:00+00:00",
   "https://www.strategie-plan.gouv.fr/publications/hcaam-rapport-du-hcaam-trois-scenarios-pour-une-reforme-des-depassements-dhonoraires": "2026-06-09T11:00:00+00:00",
-  "https://www.strategie-plan.gouv.fr/publications/maitriser-les-depenses-sociales-sans-sacrifier-la-protection": "2026-11-26T17:00:23.954163+00:00",
   "https://www.strategie-plan.gouv.fr/publications/consommation-de-drogues-et-addictions-un-reflet-des-changements-generationnels": "2026-12-04T04:28:15.231699+00:00",
-  "https://www.strategie-plan.gouv.fr/publications/de-la-formation-lemploi-comment-ameliorer-la-situation-des-jeunes": "2026-12-11T05:56:55.812035+00:00"
+  "https://www.strategie-plan.gouv.fr/publications/de-la-formation-lemploi-comment-ameliorer-la-situation-des-jeunes": "2026-12-11T05:56:55.812035+00:00",
+  "https://www.strategie-plan.gouv.fr/publications/parcoursup-un-coupable-trop-ideal": "2026-12-14T14:23:17.185116+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
    "title": "Bienvenue sur le site du Haut-commissariat à la Stratégie et au Plan",
-   "link": "https://www.strategie-plan.gouv.fr/publications/de-la-formation-lemploi-comment-ameliorer-la-situation-des-jeunes",
+   "link": "https://www.strategie-plan.gouv.fr/publications/parcoursup-un-coupable-trop-ideal",
    "summary": "Le Haut-commissariat à la Stratégie et au Plan contribue à l’action publique par ses analyses et ses propositions. Il éclaire les choix collectifs sur les enjeux démographiques, économiques, sociaux, environnementaux, sanitaires, technologiques et culturels, dans un cadre national et européen.",
    "image": "https://www.strategie-plan.gouv.fr/files/styles/ds_image_paragraphe/public/files/accueil-fstrat.png?itok=ZH0UHCYU",
    "date": null,
-   "pubdate": "2026-12-11T05:56:55.812035+00:00"
+   "pubdate": "2026-12-14T14:23:17.185116+00:00"
+  },
+  {
+   "title": "De la formation à l’emploi : comment améliorer la situation des jeunes ?",
+   "link": "https://www.strategie-plan.gouv.fr/publications/de-la-formation-lemploi-comment-ameliorer-la-situation-des-jeunes",
+   "summary": "Haut-commissariat à la Stratégie et au Plan",
+   "image": "",
+   "date": "2026-12-10T11:00:00+00:00",
+   "pubdate": "2026-12-10T11:00:00+00:00"
   },
   {
    "title": "Consommation de drogues et addictions : un reflet des changements générationnels ?",
@@ -29,14 +37,6 @@
    "image": "",
    "date": "2026-12-03T11:00:00+00:00",
    "pubdate": "2026-12-03T11:00:00+00:00"
-  },
-  {
-   "title": "Maîtriser les dépenses sociales sans sacrifier la protection",
-   "link": "https://www.strategie-plan.gouv.fr/publications/maitriser-les-depenses-sociales-sans-sacrifier-la-protection",
-   "summary": "Haut-commissariat à la Stratégie et au Plan",
-   "image": "",
-   "date": "2026-11-26T11:00:00+00:00",
-   "pubdate": "2026-11-26T11:00:00+00:00"
   },
   {
    "title": "Focus Finances publiques | À politiques inchangées, comment évolueraient les dépenses et les recettes des administrations publiques ?",
