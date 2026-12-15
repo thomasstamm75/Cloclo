@@ -1,8 +1,7 @@
 {
- "etag": "\"1vz4k65\"",
+ "etag": "\"j4585c\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-journal-de-l-eco-du-mercredi-18-novembre-2026-5186070": "2026-11-18T11:52:13.962103+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/la-rue-belge-se-mobilise-contre-la-vie-chere-4886214": "2026-11-19T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/italie-quand-les-salaires-baissent-2536678": "2026-11-20T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/qu-est-ce-qu-une-entreprise-francaise-5294417": "2026-11-23T11:00:00+00:00",
@@ -20,10 +19,19 @@
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/l-intelligence-artificielle-le-mythe-de-la-souverainete-europeenne-5714693": "2026-12-09T21:14:57.954728+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/fiscalite-mondiale-a-nairobi-les-pays-du-sud-veulent-reecrire-les-regles-9916377": "2026-12-10T09:47:06.431620+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/quel-est-le-poids-economique-des-associations-9842890": "2026-12-11T23:40:29.630384+00:00",
-  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/panique-sur-le-prix-des-medicaments-en-europe-8571867": "2026-12-14T11:00:00+00:00"
+  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/panique-sur-le-prix-des-medicaments-en-europe-8571867": "2026-12-14T11:00:00+00:00",
+  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-journal-de-l-eco-du-mardi-15-decembre-2026-4819124": "2026-12-15T12:03:47.081159+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "En Hongrie, un nouvel impôt sur la fortune",
+   "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-journal-de-l-eco-du-mardi-15-decembre-2026-4819124",
+   "summary": "Le nouveau chef de gouvernement conservateur et pro-européen, Péter Magyar, l'avait promis pendant sa campagne contre Viktor Orbán. Il vient de le mettre en place par souci, dit-il, de corriger les inégalités économiques. Ce nouvel impôt sur la fortune annuel devrait ainsi corriger quelques dérives.",
+   "image": "https://www.radiofrance.fr/pikapi/images/21373924-3fe5-4f98-ad63-b3e75d95473c/2048",
+   "date": null,
+   "pubdate": "2026-12-15T12:03:47.081159+00:00"
+  },
   {
    "title": "Panique sur le prix des médicaments en Europe",
    "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/panique-sur-le-prix-des-medicaments-en-europe-8571867",
@@ -167,14 +175,6 @@
    "image": "https://www.radiofrance.fr/pikapi/images/7fa6ca6f-91af-4403-9ca2-49563d29f2eb/2048",
    "date": "2026-11-19T11:00:00+00:00",
    "pubdate": "2026-11-19T11:00:00+00:00"
-  },
-  {
-   "title": "Les batteries électriques allemandes accroissent la dépendance à la Chine",
-   "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-journal-de-l-eco-du-mercredi-18-novembre-2026-5186070",
-   "summary": "En plein essor en Allemagne, les batteries géantes sont essentielles pour stocker l’électricité renouvelable. Mais leur développement se heurte à plusieurs obstacles et à une forte dépendance envers la Chine, qui domine la production des cellules. Berlin tente de rattraper son retard.",
-   "image": "https://www.radiofrance.fr/pikapi/images/30be30b6-491a-467d-a063-2b940802fb14/2048",
-   "date": null,
-   "pubdate": "2026-11-18T11:52:13.962103+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "etag": "\"e5cafe024b41fcc9feb46478e21b07b2-gzip\"",
+ "etag": "\"6c4528ff771f34619858bbf104a74f1a-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-ca-facilite-grandement-le-travail-de-nos-soldats-les-robots-de-combat-ukrainiens-deviennent-incontournables-sur-le-front-et-permettent-de-reprendre-du-terrain-aux-russes_8284292.html": "2026-11-27T23:30:20.906398+00:00",
@@ -7,51 +7,136 @@
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/temoignages-j-ai-vraiment-cru-que-j-allais-y-rester-le-recit-de-soldats-ukrainiens-qui-ont-survecu-a-l-enfer-de-la-guerre-souterraine_8277137.html": "2026-12-03T02:32:43.228376+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vos-questions-sur-l-effort-de-guerre-de-la-france/": "2026-12-06T07:43:55.155784+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html": "2026-12-11T05:56:48.156967+00:00",
-  "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html": "2026-12-12T14:53:20.081767+00:00",
-  "https://www.franceinfo.fr/monde/europe/maisons-eventrees-secours-et-hopitaux-debordes-elan-de-solidarite-internationale-la-serbie-sous-le-choc-apres-l-explosion-pres-de-belgrade_8326695.html": "2026-12-12T14:53:20.081767+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-mi-chemin-entre-flight-simulator-et-call-of-duty-un-jeu-video-pour-sauver-kiev_8325294.html": "2026-12-12T14:53:20.081767+00:00",
-  "https://www.franceinfo.fr/monde/europe/en-images-les-photos-et-videos-impressionnantes-de-l-explosion-dans-une-usine-d-armement-en-serbie-qui-a-fait-au-moins-1-000-blesses_8326482.html": "2026-12-12T14:53:20.081767+00:00",
-  "https://www.franceinfo.fr/monde/europe/allemagne/plus-elabores-plus-efficaces-et-donc-de-plus-en-plus-couteux-en-allemagne-les-tres-chers-dispositifs-de-securite-des-marches-de-noel_8326410.html": "2026-12-12T14:53:20.081767+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/donald-trump-se-dit-confiant-dans-le-fait-que-vladimir-poutine-va-cesser-d-intensifier-la-guerre-en-ukraine_8326995.html": "2026-12-13T05:59:09.372830+00:00",
-  "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-extreme-droite-en-saxe-anhalt_8326947.html": "2026-12-13T05:59:09.372830+00:00",
-  "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/rearmement-de-la-france-defense-europeenne-doctrine-de-la-dissuasion-avancee-le-bilan-militaire-des-annees-macron_8303958.html": "2026-12-13T05:59:09.372830+00:00",
-  "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html": "2026-12-13T05:59:09.372830+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-la-guerre-se-deroule-aussi-dans-l-enfer-des-gazoducs_8328069.html": "2026-12-13T21:51:00.596378+00:00",
-  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/explosions-dans-une-usine-en-serbie-les-equipes-de-france-televisions-se-sont-rendues-au-c-ur-de-la-zone-devastee_8328027.html": "2026-12-13T21:51:00.596378+00:00",
   "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/c-est-tout-ce-qu-on-peut-faire-a-belgrade-des-centaines-d-habitants-donnent-leur-sang-apres-l-explosion-meurtriere_8327937.html": "2026-12-13T21:51:00.596378+00:00",
   "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-est-prete-a-relancer-les-relations-avec-israel-apres-l-arrivee-au-pouvoir-de-gadi-einsekot-affirme-ursula-von-der-leyen_8327928.html": "2026-12-13T21:51:00.596378+00:00",
   "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/le-made-in-europe-a-l-epreuve-pour-contrer-la-concurrence-des-voitures-electriques-chinoises_8282981.html": "2026-12-13T21:51:00.596378+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-le-g20-volodymyr-zelensky-appelle-a-ne-pas-oublier-que-la-russie-est-l-agresseur-en-ukraine_8327706.html": "2026-12-13T21:51:00.596378+00:00",
-  "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/un-nouveau-bilan-fait-etat-de-13-morts-apres-l-explosion-d-une-usine-en-serbie_8327559.html": "2026-12-13T21:51:00.596378+00:00",
-  "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-c-etait-comme-un-film-d-horreur-en-serbie-la-solidarite-s-organise-dans-les-villes-voisines-de-l-usine-soufflee-par-une-explosion_8141603.html": "2026-12-13T21:51:00.596378+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-armee-russe-confirme-trois-periodes-de-cessez-le-feu-pendant-les-fetes-de-fin-d-annee_8328846.html": "2026-12-14T14:23:10.644278+00:00",
-  "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/sommet-du-g20-en-floride-vladimir-poutine-n-est-pas-present-physiquement-pour-eviter-une-humiliation-estime-frederic-encel-essayiste_8328543.html": "2026-12-14T14:23:10.644278+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-dit-avoir-insiste-aupres-de-donald-trump-sur-le-soutien-a-l-ukraine-en-amont-du-g20_8328315.html": "2026-12-14T14:23:10.644278+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/temoignage-c-est-un-combat-pour-la-civilisation-un-americain-raconte-pourquoi-il-a-quitte-wall-street-pour-se-battre-sur-le-front-ukrainien_8327922.html": "2026-12-14T14:23:10.644278+00:00",
-  "https://www.franceinfo.fr/monde/g20/donald-trump-s-apprete-a-accueillir-les-dirigeants-du-g20-en-floride-vladimir-poutine-participera-a-distance_8328351.html": "2026-12-14T14:23:10.644278+00:00",
   "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-tout-s-est-mis-a-voler-autour-de-moi-en-serbie-les-habitants-de-baric-sous-le-choc-apres-les-explosions-meurtrieres-dans-une-usine-d-armement_8328243.html": "2026-12-14T14:23:10.644278+00:00",
-  "https://www.franceinfo.fr/environnement/il-y-aura-des-consequences-economiques-majeures-en-normandie-les-pecheurs-de-sole-redoutent-une-baisse-drastique-des-quotas_8327073.html": "2026-12-14T14:23:10.644278+00:00"
+  "https://www.franceinfo.fr/environnement/il-y-aura-des-consequences-economiques-majeures-en-normandie-les-pecheurs-de-sole-redoutent-une-baisse-drastique-des-quotas_8327073.html": "2026-12-14T14:23:10.644278+00:00",
+  "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-ce-qui-nous-arrive-c-est-vraiment-une-catastrophe-apres-les-explosions-dans-une-usine-de-serbie-les-habitants-confrontes-aux-risques-de-pollution_8330028.html": "2026-12-15T12:03:39.442849+00:00",
+  "https://www.franceinfo.fr/monde/g20/g20-en-floride-l-objectif-de-poutine-etait-de-se-replacer-au-centre-du-jeu-international-et-c-est-en-bonne-partie-une-mission-accomplie-constate-l-essayiste-romuald-sciora_8330109.html": "2026-12-15T12:03:39.442849+00:00",
+  "https://www.franceinfo.fr/economie/transports/prix-des-carburants/le-bioethanol-menace-par-l-europe-l-avenir-du-biocarburant-plebiscite-pour-ses-prix-en-jeu-a-bruxelles_8330037.html": "2026-12-15T12:03:39.442849+00:00",
+  "https://www.franceinfo.fr/sciences/espace/reportage-on-est-au-milieu-du-processus-de-fabrication-pres-de-bordeaux-dans-les-coulisses-de-la-conception-du-futur-vaisseau-spatial-reutilisable-franco-allemand_8329380.html": "2026-12-15T12:03:39.442849+00:00",
+  "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/on-aurait-dit-une-fusee-qui-approche-au-c-ur-de-baric-ville-serbe-ravagee-par-plusieurs-explosions_8329836.html": "2026-12-15T12:03:39.442849+00:00",
+  "https://www.franceinfo.fr/monde/europe/la-suisse-malgre-une-des-demographies-les-plus-dynamiques-d-europe-a-aussi-des-villages-qui-craignent-de-disparaitre_8328888.html": "2026-12-15T12:03:39.442849+00:00",
+  "https://www.franceinfo.fr/vaucluse/on-n-est-pas-a-l-abri-apres-l-explosion-en-serbie-les-habitants-de-sorgues-craignent-un-accident-similaire_8329311.html": "2026-12-15T12:03:39.442849+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vladimir-poutine-defend-son-offensive-militaire-contre-l-ukraine-devant-le-g20-plusieurs-dirigeants-occidentaux-l-appellent-a-mettre-fin-au-conflit_8329305.html": "2026-12-15T12:03:39.442849+00:00",
+  "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/il-ne-reste-plus-rien-a-baric-en-serbie-les-equipes-de-france-televisions-au-plus-pres-du-chaos_8329299.html": "2026-12-15T12:03:39.442849+00:00",
+  "https://www.franceinfo.fr/monde/europe/union-europeenne/rima-hassan-sanctionnee-par-le-parlement-europeen-pour-avoir-perturbe-une-exposition-sur-le-7-octobre_8329230.html": "2026-12-15T12:03:39.442849+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-nombre-de-civils-tues-ou-blesses-entre-juin-et-novembre-a-augmente-de-76-par-rapport-a-2025_8329137.html": "2026-12-15T12:03:39.442849+00:00",
+  "https://www.franceinfo.fr/economie/votre-argent/des-oiseaux-des-fleuves-et-des-institutions-europeennes-decouvrez-les-futurs-billets-en-euros-qui-seront-mis-en-circulation-au-debut-des-annees-2030_8329029.html": "2026-12-15T12:03:39.442849+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Guerre en Ukraine : l'armée russe confirme trois périodes de cessez-le-feu pendant les fêtes de fin d'année La Russie s'engage à cesser \"totalement\" ses attaques \"sur l'ensemble du territoire ukrainien\" pour Noël, le jour de l'An et le Noël orthodoxe. Aujourd'hui",
+   "title": ": Reportage \"Ce qui nous arrive, c'est vraiment une catastrophe\" : après les explosions dans une usine de Serbie, les habitants confrontés aux risques de pollution Après l'explosion qui a fait 14 morts et près de 1800 blessés près de Belgrade en Serbie, c'est maintenant la peur de la pollution de l'air, du sol et de l'eau qui préoccupe les habitants des alentours. Aujourd'hui : Reportage",
+   "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-ce-qui-nous-arrive-c-est-vraiment-une-catastrophe-apres-les-explosions-dans-une-usine-de-serbie-les-habitants-confrontes-aux-risques-de-pollution_8330028.html",
+   "summary": "\"Ce qui nous arrive, c'est vraiment une catastrophe\" : après les explosions dans une usine de Serbie, les habitants confrontés aux risques de pollution",
+   "image": "https://www.franceinfo.fr/pictures/Cb-L5I4P95dHKjv-LF1z2LGdtQw/996x0:3736x1884/432x297/filters:format(jpg)/2026/12/15/6b2110303c22f713344095.jpg",
+   "date": null,
+   "pubdate": "2026-12-15T12:03:39.442849+00:00"
+  },
+  {
+   "title": "G20 en Floride : \"L'objectif de Poutine était de se replacer au centre du jeu international et c'est en bonne partie une mission accomplie\", constate l'essayiste Romuald Sciora Aujourd'hui 9:20 vidéo 9 minutes 20",
+   "link": "https://www.franceinfo.fr/monde/g20/g20-en-floride-l-objectif-de-poutine-etait-de-se-replacer-au-centre-du-jeu-international-et-c-est-en-bonne-partie-une-mission-accomplie-constate-l-essayiste-romuald-sciora_8330109.html",
+   "summary": "G20 en Floride : \"L'objectif de Poutine était de se replacer au centre du jeu international et c'est en bonne partie une mission accomplie\", constate l'essayiste Romuald Sciora",
+   "image": "https://www.franceinfo.fr/pictures/qImfBNaG74i2k_gVP68XUkw8V98/5x0:1071x600/432x243/filters:format(jpg)/2026/12/15/6b211d54176b8293623609.jpg",
+   "date": null,
+   "pubdate": "2026-12-15T12:03:39.442849+00:00"
+  },
+  {
+   "title": "Le bioéthanol menacé par l'Europe ? L'avenir du biocarburant plébiscité pour ses prix en jeu à Bruxelles Aujourd'hui 1:08 vidéo 1 minute 8",
+   "link": "https://www.franceinfo.fr/economie/transports/prix-des-carburants/le-bioethanol-menace-par-l-europe-l-avenir-du-biocarburant-plebiscite-pour-ses-prix-en-jeu-a-bruxelles_8330037.html",
+   "summary": "Le bioéthanol menacé par l'Europe ? L'avenir du biocarburant plébiscité pour ses prix en jeu à Bruxelles",
+   "image": "https://www.franceinfo.fr/pictures/hyvcGpH9pUG2Oja4DP4QI5kC5Y0/0x65:975x614/432x243/filters:format(jpg)/2026/12/15/6b210da877ea8593452422.jpg",
+   "date": null,
+   "pubdate": "2026-12-15T12:03:39.442849+00:00"
+  },
+  {
+   "title": ": Reportage \"On est au milieu du processus de fabrication\" : près de Bordeaux, dans les coulisses de la conception du futur vaisseau spatial réutilisable franco-allemand Aujourd'hui : Reportage",
+   "link": "https://www.franceinfo.fr/sciences/espace/reportage-on-est-au-milieu-du-processus-de-fabrication-pres-de-bordeaux-dans-les-coulisses-de-la-conception-du-futur-vaisseau-spatial-reutilisable-franco-allemand_8329380.html",
+   "summary": "\"On est au milieu du processus de fabrication\" : près de Bordeaux, dans les coulisses de la conception du futur vaisseau spatial réutilisable franco-allemand",
+   "image": "https://www.franceinfo.fr/pictures/07vXlnLDOkjEYA0GwQaq5TiPkTM/25x0:1024x561/432x243/filters:format(jpg)/2026/12/14/6b205dc97f9d9625037436.jpg",
+   "date": null,
+   "pubdate": "2026-12-15T12:03:39.442849+00:00"
+  },
+  {
+   "title": "\"On aurait dit une fusée qui approche\" : au cœur de Barič, ville serbe ravagée par plusieurs explosions Aujourd'hui 1:37 vidéo 1 minute 37",
+   "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/on-aurait-dit-une-fusee-qui-approche-au-c-ur-de-baric-ville-serbe-ravagee-par-plusieurs-explosions_8329836.html",
+   "summary": "\"On aurait dit une fusée qui approche\" : au cœur de Barič, ville serbe ravagée par plusieurs explosions",
+   "image": "https://www.franceinfo.fr/pictures/njlPRdU5t9W7tbhPEHhAMA-LOws/0x12:1181x677/432x243/filters:format(jpg)/2026/12/15/6b20e3054b43b687877598.jpg",
+   "date": null,
+   "pubdate": "2026-12-15T12:03:39.442849+00:00"
+  },
+  {
+   "title": "La Suisse, malgré une des démographies les plus dynamiques d'Europe, a aussi des villages qui craignent de disparaître Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/la-suisse-malgre-une-des-demographies-les-plus-dynamiques-d-europe-a-aussi-des-villages-qui-craignent-de-disparaitre_8328888.html",
+   "summary": "La Suisse, malgré une des démographies les plus dynamiques d'Europe, a aussi des villages qui craignent de disparaître",
+   "image": "https://www.franceinfo.fr/pictures/PAL628IVsHRxA8fz1VmAmOl910o/0x271:5214x3204/432x243/filters:format(jpg)/2026/12/14/6b1ffc3393ecf348905055.jpg",
+   "date": null,
+   "pubdate": "2026-12-15T12:03:39.442849+00:00"
+  },
+  {
+   "title": "\"On n'est pas à l'abri\" : après l'explosion en Serbie, les habitants de Sorgues craignent un accident similaire 14 décembre 2:13 vidéo 2 minutes 13",
+   "link": "https://www.franceinfo.fr/vaucluse/on-n-est-pas-a-l-abri-apres-l-explosion-en-serbie-les-habitants-de-sorgues-craignent-un-accident-similaire_8329311.html",
+   "summary": "\"On n'est pas à l'abri\" : après l'explosion en Serbie, les habitants de Sorgues craignent un accident similaire",
+   "image": "https://www.franceinfo.fr/pictures/yVGxJoGxzygVbak4PrzZ4moBnj4/0x24:1511x873/432x243/filters:format(jpg)/2026/12/14/6b204dad0359d491340741.jpg",
+   "date": null,
+   "pubdate": "2026-12-15T12:03:39.442849+00:00"
+  },
+  {
+   "title": "Au sommet du G20, Vladimir Poutine défend son offensive militaire contre l'Ukraine, plusieurs dirigeants occidentaux l'appellent à nouveau à mettre fin au conflit 14 décembre",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vladimir-poutine-defend-son-offensive-militaire-contre-l-ukraine-devant-le-g20-plusieurs-dirigeants-occidentaux-l-appellent-a-mettre-fin-au-conflit_8329305.html",
+   "summary": "Au sommet du G20, Vladimir Poutine défend son offensive militaire contre l'Ukraine, plusieurs dirigeants occidentaux l'appellent à nouveau à mettre fin au conflit",
+   "image": "https://www.franceinfo.fr/pictures/I_dkmlxTHpSVMpTleGqABrhw9kY/0x38:1200x713/432x243/filters:format(jpg)/2026/12/14/6b204b5488f3c310346368.jpg",
+   "date": null,
+   "pubdate": "2026-12-15T12:03:39.442849+00:00"
+  },
+  {
+   "title": ": Vidéo \"Il ne reste plus rien à Barič\" : en Serbie, au plus près du chaos après l'explosion de l'usine d'explosifs 14 décembre : Vidéo 1:24 vidéo 1 minute 24",
+   "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/il-ne-reste-plus-rien-a-baric-en-serbie-les-equipes-de-france-televisions-au-plus-pres-du-chaos_8329299.html",
+   "summary": "\"Il ne reste plus rien à Barič\" : en Serbie, au plus près du chaos après l'explosion de l'usine d'explosifs",
+   "image": "https://www.franceinfo.fr/pictures/hwp3VcvgVohF9SNsBpO962GeXTI/0x33:1485x868/432x243/filters:format(jpg)/2026/12/14/6b20499dd5d8c552432402.jpg",
+   "date": null,
+   "pubdate": "2026-12-15T12:03:39.442849+00:00"
+  },
+  {
+   "title": "Rima Hassan sanctionnée par le Parlement européen pour avoir perturbé une exposition sur le 7-Octobre 14 décembre",
+   "link": "https://www.franceinfo.fr/monde/europe/union-europeenne/rima-hassan-sanctionnee-par-le-parlement-europeen-pour-avoir-perturbe-une-exposition-sur-le-7-octobre_8329230.html",
+   "summary": "Rima Hassan sanctionnée par le Parlement européen pour avoir perturbé une exposition sur le 7-Octobre",
+   "image": "https://www.franceinfo.fr/pictures/jOKrCfUAZSqHeaw_C0auTQsJkU0/0x0:1024x576/432x243/filters:format(jpg)/2026/12/14/6b203eeb14db0799872740.jpg",
+   "date": null,
+   "pubdate": "2026-12-15T12:03:39.442849+00:00"
+  },
+  {
+   "title": "En Ukraine, le nombre de civils tués ou blessés entre juin et novembre a augmenté de 76% par rapport à 2025 Alors que l'Ukraine approche de sa cinquième année de guerre depuis l'invasion russe, le nombre de victimes chez les civils ukrainiens ne cesse d'augmenter, et ce depuis 2022, selon un rapport du Haut-Commissaire de l'ONU aux droits de l'homme. 14 décembre",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-nombre-de-civils-tues-ou-blesses-entre-juin-et-novembre-a-augmente-de-76-par-rapport-a-2025_8329137.html",
+   "summary": "En Ukraine, le nombre de civils tués ou blessés entre juin et novembre a augmenté de 76% par rapport à 2025",
+   "image": "https://www.franceinfo.fr/pictures/qU0lJXhXGrr1RthIeFRk5RYKAJI/0x126:1200x801/432x243/filters:format(jpg)/2026/12/14/6b2025391f55c154652420.jpg",
+   "date": null,
+   "pubdate": "2026-12-15T12:03:39.442849+00:00"
+  },
+  {
+   "title": ": En images Des oiseaux, des fleuves et des institutions européennes... Découvrez les futurs billets en euros qui seront mis en circulation au début des années 2030 Ces nouvelles coupures ont été choisies par la Banque centrale européenne au terme notamment d'une consultation à laquelle plus de 10 millions d'Européens ont participé cet été. 14 décembre : En images",
+   "link": "https://www.franceinfo.fr/economie/votre-argent/des-oiseaux-des-fleuves-et-des-institutions-europeennes-decouvrez-les-futurs-billets-en-euros-qui-seront-mis-en-circulation-au-debut-des-annees-2030_8329029.html",
+   "summary": "Des oiseaux, des fleuves et des institutions européennes... Découvrez les futurs billets en euros qui seront mis en circulation au début des années 2030",
+   "image": "https://www.franceinfo.fr/pictures/vc9MXEEkBnfbRwqscFApBNOnuBk/83x0:982x506/432x243/filters:format(jpg)/2026/12/14/6b201ccc4a90c947878089.jpg",
+   "date": null,
+   "pubdate": "2026-12-15T12:03:39.442849+00:00"
+  },
+  {
+   "title": "Guerre en Ukraine : l'armée russe confirme trois périodes de cessez-le-feu pendant les fêtes de fin d'année La Russie s'engage à cesser \"totalement\" ses attaques \"sur l'ensemble du territoire ukrainien\" pour Noël, le jour de l'An et le Noël orthodoxe. 14 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-armee-russe-confirme-trois-periodes-de-cessez-le-feu-pendant-les-fetes-de-fin-d-annee_8328846.html",
    "summary": "Guerre en Ukraine : l'armée russe confirme trois périodes de cessez-le-feu pendant les fêtes de fin d'année",
-   "image": "https://www.franceinfo.fr/pictures/-nrzYA8CYJa9uMDXRr8YPsBDhkg/90x0:5909x4000/432x297/filters:format(jpg)/2026/12/14/6b1ff5816252f447887307.jpg",
+   "image": "https://www.franceinfo.fr/pictures/q7LmWruhC_4Oei2L9eY17Exvdm8/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/14/6b1ff5816252f447887307.jpg",
    "date": null,
    "pubdate": "2026-12-14T14:23:10.644278+00:00"
   },
   {
-   "title": "Sommet du G20 en Floride : \"Vladimir Poutine n'est pas présent physiquement pour éviter une humiliation\", estime Frédéric Encel, essayiste Aujourd'hui 11:23 vidéo 11 minutes 23",
-   "link": "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/sommet-du-g20-en-floride-vladimir-poutine-n-est-pas-present-physiquement-pour-eviter-une-humiliation-estime-frederic-encel-essayiste_8328543.html",
-   "summary": "Sommet du G20 en Floride : \"Vladimir Poutine n'est pas présent physiquement pour éviter une humiliation\", estime Frédéric Encel, essayiste",
-   "image": "https://www.franceinfo.fr/pictures/MVpYZj8CbrZeOZZk7-xxH1rzUeM/0x0:1048x589/432x243/filters:format(jpg)/2026/12/14/6b1fc81db48a8478335612.jpg",
-   "date": null,
-   "pubdate": "2026-12-14T14:23:10.644278+00:00"
-  },
-  {
-   "title": "Emmanuel Macron dit avoir insisté auprès de Donald Trump sur le \"soutien\" à l'Ukraine en amont du G20 Aujourd'hui",
+   "title": "Emmanuel Macron dit avoir insisté auprès de Donald Trump sur le \"soutien\" à l'Ukraine en amont du G20 Le chef de l'Etat avait appelé son homologue américain à convier Volodymyr Zelensky au G20, dont l'Ukraine n'est pas membre, en vain. 14 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-dit-avoir-insiste-aupres-de-donald-trump-sur-le-soutien-a-l-ukraine-en-amont-du-g20_8328315.html",
    "summary": "Emmanuel Macron dit avoir insisté auprès de Donald Trump sur le \"soutien\" à l'Ukraine en amont du G20",
    "image": "https://www.franceinfo.fr/pictures/J3bekCJiJTpALoRMej49mf3Npqg/0x79:1200x754/432x243/filters:format(jpg)/2026/12/14/6b1faa59af8bf064592477.jpg",
@@ -59,7 +144,7 @@
    "pubdate": "2026-12-14T14:23:10.644278+00:00"
   },
   {
-   "title": ": Témoignage \"C'est un combat pour la civilisation\" : un Américain raconte pourquoi il a quitté Wall Street pour se battre sur le front ukrainien Aujourd'hui : Témoignage",
+   "title": ": Témoignage \"C'est un combat pour la civilisation\" : un Américain raconte pourquoi il a quitté Wall Street pour se battre sur le front ukrainien Ancien employé d'une banque d'investissement à New York, ce soldat américain a abandonné sa carrière pour rejoindre l'armée ukrainienne. Devenu pilote de drone, il raconte son engagement, la réalité du front et les réactions de ses proches. 14 décembre : Témoignage",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/temoignage-c-est-un-combat-pour-la-civilisation-un-americain-raconte-pourquoi-il-a-quitte-wall-street-pour-se-battre-sur-le-front-ukrainien_8327922.html",
    "summary": "\"C'est un combat pour la civilisation\" : un Américain raconte pourquoi il a quitté Wall Street pour se battre sur le front ukrainien",
    "image": "https://www.franceinfo.fr/pictures/zU-oIqtp_DqXMXwZAco4NXvO0u4/0x208:4000x2458/432x243/filters:format(jpg)/2026/12/13/6b1ef857357b9931006571.jpg",
@@ -67,15 +152,7 @@
    "pubdate": "2026-12-14T14:23:10.644278+00:00"
   },
   {
-   "title": "Donald Trump s'apprête à accueillir les dirigeants du G20 en Floride, Vladimir Poutine participera à distance Aujourd'hui 1:09 vidéo 1 minute 9",
-   "link": "https://www.franceinfo.fr/monde/g20/donald-trump-s-apprete-a-accueillir-les-dirigeants-du-g20-en-floride-vladimir-poutine-participera-a-distance_8328351.html",
-   "summary": "Donald Trump s'apprête à accueillir les dirigeants du G20 en Floride, Vladimir Poutine participera à distance",
-   "image": "https://www.franceinfo.fr/pictures/IW8e3daL5zPqE5hFsFaAxp2msOE/0x49:937x577/432x243/filters:format(jpg)/2026/12/14/6b1f969297fde360947553.jpg",
-   "date": null,
-   "pubdate": "2026-12-14T14:23:10.644278+00:00"
-  },
-  {
-   "title": ": Reportage \"Tout s'est mis à voler autour de moi\" : en Serbie, les habitants de Baric sous le choc après les explosions meurtrières dans une usine d'armement Aujourd'hui : Reportage",
+   "title": ": Reportage \"Tout s'est mis à voler autour de moi\" : en Serbie, les habitants de Baric sous le choc après les explosions meurtrières dans une usine d'armement Deux jours après les explosions dans une usine d'armement qui ont fait au moins 14 morts et près de 1 800 blessés, les rescapés du village de Baric, près de Belgrade, racontent une nuit de cauchemar. 14 décembre : Reportage",
    "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-tout-s-est-mis-a-voler-autour-de-moi-en-serbie-les-habitants-de-baric-sous-le-choc-apres-les-explosions-meurtrieres-dans-une-usine-d-armement_8328243.html",
    "summary": "\"Tout s'est mis à voler autour de moi\" : en Serbie, les habitants de Baric sous le choc après les explosions meurtrières dans une usine d'armement",
    "image": "https://www.franceinfo.fr/pictures/VE7ljSqMT50MTWbHILb73RNMi_0/0x343:6600x4056/432x243/filters:format(jpg)/2026/12/14/6b1f8c57088e7137792353.jpg",
@@ -83,7 +160,7 @@
    "pubdate": "2026-12-14T14:23:10.644278+00:00"
   },
   {
-   "title": "\"Il y aura des conséquences économiques majeures\" : en Normandie, les pêcheurs de sole redoutent une baisse drastique des quotas Aujourd'hui",
+   "title": "\"Il y aura des conséquences économiques majeures\" : en Normandie, les pêcheurs de sole redoutent une baisse drastique des quotas Face à l'épuisement des stocks de sole dans la Manche, les scientifiques recommandent une réduction de 87% des captures en 2027. Une perspective qui inquiète les pêcheurs normands, déjà fragilisés par la baisse des quotas de maquereau. 14 décembre",
    "link": "https://www.franceinfo.fr/environnement/il-y-aura-des-consequences-economiques-majeures-en-normandie-les-pecheurs-de-sole-redoutent-une-baisse-drastique-des-quotas_8327073.html",
    "summary": "\"Il y aura des conséquences économiques majeures\" : en Normandie, les pêcheurs de sole redoutent une baisse drastique des quotas",
    "image": "https://www.franceinfo.fr/pictures/YsfzKOhzEAYog4iG7cSANESyl0M/0x327:6290x3865/432x243/filters:format(jpg)/2026/12/12/6b1db62f75d5c347427630.jpg",
@@ -91,23 +168,7 @@
    "pubdate": "2026-12-14T14:23:10.644278+00:00"
   },
   {
-   "title": "En Ukraine, la guerre se déroule aussi dans l'enfer des gazoducs 13 décembre 3:51 vidéo 3 minutes 51",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-la-guerre-se-deroule-aussi-dans-l-enfer-des-gazoducs_8328069.html",
-   "summary": "En Ukraine, la guerre se déroule aussi dans l'enfer des gazoducs",
-   "image": "https://www.franceinfo.fr/pictures/PkVnWQOBmkZcjJCsGK-m2dW_8Ug/0x25:1330x774/432x243/filters:format(jpg)/2026/12/13/6b1f0938a8ffc600612020.jpg",
-   "date": null,
-   "pubdate": "2026-12-13T21:51:00.596378+00:00"
-  },
-  {
-   "title": "Explosions dans une usine en Serbie : les équipes de France Télévisions se sont rendues au cœur de la zone dévastée 13 décembre 2:14 vidéo 2 minutes 14",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/explosions-dans-une-usine-en-serbie-les-equipes-de-france-televisions-se-sont-rendues-au-c-ur-de-la-zone-devastee_8328027.html",
-   "summary": "Explosions dans une usine en Serbie : les équipes de France Télévisions se sont rendues au cœur de la zone dévastée",
-   "image": "https://www.franceinfo.fr/pictures/sjPKPMgqGZRF4qGgs7oHzQ9EqSU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/13/6b1ef0c979894343756922.jpg",
-   "date": null,
-   "pubdate": "2026-12-13T21:51:00.596378+00:00"
-  },
-  {
-   "title": "\"C'est tout ce qu'on peut faire\" : à Belgrade, des centaines d'habitants donnent leur sang après l'explosion meurtrière 13 décembre",
+   "title": "\"C'est tout ce qu'on peut faire\" : à Belgrade, des centaines d'habitants donnent leur sang après l'explosion meurtrière Au lendemain de l'explosion dévastatrice d'une usine d'explosifs près de Belgrade, qui a fait au moins 14 morts et près de 1 800 blessés, les habitants se mobilisent pour venir en aide aux victimes. Entre tristesse, colère et solidarité, des centaines de personnes patientent dans le froid pour donner leur sang. 13 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/c-est-tout-ce-qu-on-peut-faire-a-belgrade-des-centaines-d-habitants-donnent-leur-sang-apres-l-explosion-meurtriere_8327937.html",
    "summary": "\"C'est tout ce qu'on peut faire\" : à Belgrade, des centaines d'habitants donnent leur sang après l'explosion meurtrière",
    "image": "https://www.franceinfo.fr/pictures/bTYyOQKIu6IAk96IsDC6-hR_7Dw/0x247:4741x2913/432x243/filters:format(jpg)/2026/12/13/6b1ee356d06b7405853872.jpg",
@@ -137,94 +198,6 @@
    "image": "https://www.franceinfo.fr/pictures/-PhYq-RoTtG3RcG5l4d7F7JR0_k/0x62:1200x737/432x243/filters:format(jpg)/2026/12/13/6b1e9c588b9ab919206541.jpg",
    "date": null,
    "pubdate": "2026-12-13T21:51:00.596378+00:00"
-  },
-  {
-   "title": "Un nouveau bilan fait état de 14 morts après l'explosion de l'usine près de la capitale serbe Samedi, les autorités du pays avaient d'abord recensé 11 morts et près de 1 800 blessés. 13 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/un-nouveau-bilan-fait-etat-de-13-morts-apres-l-explosion-d-une-usine-en-serbie_8327559.html",
-   "summary": "Un nouveau bilan fait état de 14 morts après l'explosion de l'usine près de la capitale serbe",
-   "image": "https://www.franceinfo.fr/pictures/qj3GS2cSK_s5ItaH4M6pBRE0vro/0x0:1200x675/432x243/filters:format(jpg)/2026/12/13/6b1e75734db37219615644.jpg",
-   "date": null,
-   "pubdate": "2026-12-13T21:51:00.596378+00:00"
-  },
-  {
-   "title": ": Reportage \"C'était comme un film d'horreur\" : en Serbie, la solidarité s'organise dans les villes voisines de l'usine soufflée par une explosion La Serbie observe à partir de dimanche un deuil national de trois jours après la violente déflagration survenue samedi dans la nuit, dans une usine d'explosifs près de Belgrade, faisant au moins onze personnes sont mortes et près de 1 800 blessés. Le pays se mobilise pour apporter de l’aide aux rescapés. 13 décembre : Reportage",
-   "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-c-etait-comme-un-film-d-horreur-en-serbie-la-solidarite-s-organise-dans-les-villes-voisines-de-l-usine-soufflee-par-une-explosion_8141603.html",
-   "summary": "\"C'était comme un film d'horreur\" : en Serbie, la solidarité s'organise dans les villes voisines de l'usine soufflée par une explosion",
-   "image": "https://www.franceinfo.fr/pictures/fPcoz66C7FRrV4PS2-Hk3VBq_cg/0x0:8256x4644/432x243/filters:format(jpg)/2026/12/13/6b1e3bf9ad492830765158.jpg",
-   "date": null,
-   "pubdate": "2026-12-13T21:51:00.596378+00:00"
-  },
-  {
-   "title": "Donald Trump se dit confiant dans le fait que Vladimir Poutine va cesser d'intensifier la guerre en Ukraine La Russie a accepté deux cessez-le-feu de courte durée pendant les fêtes de fin d'année, dont les dates doivent encore être négociées. 12 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/donald-trump-se-dit-confiant-dans-le-fait-que-vladimir-poutine-va-cesser-d-intensifier-la-guerre-en-ukraine_8326995.html",
-   "summary": "Donald Trump se dit confiant dans le fait que Vladimir Poutine va cesser d'intensifier la guerre en Ukraine",
-   "image": "https://www.franceinfo.fr/pictures/yL-aIMH_iInTyXyNuidcBTv_8ak/0x0:1200x675/432x243/filters:format(jpg)/2026/12/12/6b1d9ae643a54092071427.jpg",
-   "date": null,
-   "pubdate": "2026-12-13T05:59:09.372830+00:00"
-  },
-  {
-   "title": "En Allemagne, des dizaines de milliers de personnes manifestent contre l'arrivée au pouvoir de l'extrême droite en Saxe-Anhalt Ulrich Siegmund a pris la tête de la région allemande mardi, après avoir remporté les élections avec l'AfD en septembre. 12 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-extreme-droite-en-saxe-anhalt_8326947.html",
-   "summary": "En Allemagne, des dizaines de milliers de personnes manifestent contre l'arrivée au pouvoir de l'extrême droite en Saxe-Anhalt",
-   "image": "https://www.franceinfo.fr/pictures/GEqew7zh39IHSe3sJ0v3Xrdrcmc/0x0:1200x675/432x243/filters:format(jpg)/2026/12/12/6b1d8ced61407646334017.jpg",
-   "date": null,
-   "pubdate": "2026-12-13T05:59:09.372830+00:00"
-  },
-  {
-   "title": "Réarmement de la France, défense européenne, doctrine de la dissuasion avancée... Le bilan militaire des années Macron À quelques mois de la fin de son quinquennat, Emmanuel Macron était à l'Ecole de guerre, à Paris, jeudi, pour exposer sa vision de la défense française pour les dix prochaines années. 12 décembre 2:47 audio 2 minutes 47",
-   "link": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/rearmement-de-la-france-defense-europeenne-doctrine-de-la-dissuasion-avancee-le-bilan-militaire-des-annees-macron_8303958.html",
-   "summary": "Réarmement de la France, défense européenne, doctrine de la dissuasion avancée... Le bilan militaire des années Macron",
-   "image": "https://www.franceinfo.fr/pictures/jETfKsKqJyqZfzRP-25l_Zut7g0/0x62:5660x3246/432x243/filters:format(jpg)/2026/12/12/6b1d30c06dc31169507457.jpg",
-   "date": null,
-   "pubdate": "2026-12-13T05:59:09.372830+00:00"
-  },
-  {
-   "title": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan Une série de déflagrations a eu lieu dans une usine d'explosifs, à une trentaine de kilomètres de Belgrade, dans la nuit de vendredi à samedi. 12 décembre",
-   "link": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html",
-   "summary": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan",
-   "image": "https://www.franceinfo.fr/pictures/au5JMNEQFW9j1G2dbb60GaWf6m4/0x54:1200x729/432x243/filters:format(jpg)/2026/12/12/6b1da60a13413479913110.jpg",
-   "date": null,
-   "pubdate": "2026-12-13T05:59:09.372830+00:00"
-  },
-  {
-   "title": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise Le conservateur flamand avait déjà tenté de démissionner début novembre, face à l'impossibilité de trouver un accord sur le budget avec les cinq partis de sa coalition. 12 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html",
-   "summary": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
-   "image": "https://www.franceinfo.fr/pictures/RFt1ycs5CyOxC6yxl0m_pzl1w_Q/0x0:1024x576/432x243/filters:format(jpg)/2026/12/12/6b1d595cb6c5b572154097.jpg",
-   "date": null,
-   "pubdate": "2026-12-12T14:53:20.081767+00:00"
-  },
-  {
-   "title": "Maisons éventrées, secours et hôpitaux débordés, élan de solidarité internationale... La Serbie sous le choc après l'explosion près de Belgrade Au moins onze personnes sont mortes et plus de 1 600 ont été blessées après la violente déflagration survenue dans la nuit de vendredi à samedi dans une localité près de Belgrade, selon un nouveau bilan provisoire des autorités. 12 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/maisons-eventrees-secours-et-hopitaux-debordes-elan-de-solidarite-internationale-la-serbie-sous-le-choc-apres-l-explosion-pres-de-belgrade_8326695.html",
-   "summary": "Maisons éventrées, secours et hôpitaux débordés, élan de solidarité internationale... La Serbie sous le choc après l'explosion près de Belgrade",
-   "image": "https://www.franceinfo.fr/pictures/_ygAQ_TWDx_ELF303x1L0_pvX60/0x0:1895x1066/432x243/filters:format(jpg)/2026/12/12/6b1d556465b36617864157.jpg",
-   "date": null,
-   "pubdate": "2026-12-12T14:53:20.081767+00:00"
-  },
-  {
-   "title": "À mi-chemin entre \"Flight Simulator\" et \"Call of Duty\", un jeu vidéo pour \"sauver\" Kiev Le jeu, qui doit sortir le 31 décembre prochain, est réalisé par une équipe ukrainienne. Son créateur, Oleksandr Berdychev, s'est directement inspiré de sa vie quotidienne. 12 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-mi-chemin-entre-flight-simulator-et-call-of-duty-un-jeu-video-pour-sauver-kiev_8325294.html",
-   "summary": "À mi-chemin entre \"Flight Simulator\" et \"Call of Duty\", un jeu vidéo pour \"sauver\" Kiev",
-   "image": "https://www.franceinfo.fr/pictures/4CBO8_2ooW-tj44HIdxH_YNy2_I/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/11/6b1c3837a21a7163528772.jpg",
-   "date": null,
-   "pubdate": "2026-12-12T14:53:20.081767+00:00"
-  },
-  {
-   "title": ": En images Les photos et vidéos impressionnantes de l'explosion meurtrière dans une usine d'armement en Serbie La ville de Baric a été totalement évacuée alors que les premiers secours constatent les dégâts et vérifient s'il n'y a pas de victimes sous les décombres. 12 décembre : En images",
-   "link": "https://www.franceinfo.fr/monde/europe/en-images-les-photos-et-videos-impressionnantes-de-l-explosion-dans-une-usine-d-armement-en-serbie-qui-a-fait-au-moins-1-000-blesses_8326482.html",
-   "summary": "Les photos et vidéos impressionnantes de l'explosion meurtrière dans une usine d'armement en Serbie",
-   "image": "https://www.franceinfo.fr/pictures/cQhDRhO8S6pTfVY8RuSkDFD-rLg/0x126:1200x801/432x243/filters:format(jpg)/2026/12/12/6b1d2fbbe425f801913532.jpg",
-   "date": null,
-   "pubdate": "2026-12-12T14:53:20.081767+00:00"
-  },
-  {
-   "title": "\"Plus élaborés, plus efficaces et donc de plus en plus coûteux\" : en Allemagne, les très chers dispositifs de sécurité des marchés de Noël Blocs de bétons, barrières métalliques, bornes anti-véhicules, agents de sécurité… À Magdebourg, où le souvenir de l'attentat de 2014 est encore présent, les coûts liés à la sécurité sont de plus en plus élevés. 12 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/allemagne/plus-elabores-plus-efficaces-et-donc-de-plus-en-plus-couteux-en-allemagne-les-tres-chers-dispositifs-de-securite-des-marches-de-noel_8326410.html",
-   "summary": "\"Plus élaborés, plus efficaces et donc de plus en plus coûteux\" : en Allemagne, les très chers dispositifs de sécurité des marchés de Noël",
-   "image": "https://www.franceinfo.fr/pictures/sjdKTw4PzXI_g91AC8Ie4spNKN8/0x53:1024x629/432x243/filters:format(jpg)/2026/12/12/6b1d15dbc1908839246926.jpg",
-   "date": null,
-   "pubdate": "2026-12-12T14:53:20.081767+00:00"
   },
   {
    "title": "\"Si ça commence à exploser, s'il te plaît, cours au garage\" : à Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes russes 9:13 vidéo 9 minutes 13",
