@@ -1,8 +1,7 @@
 {
- "etag": "W/\"1797376242\"",
- "last_modified": "Tue, 15 Dec 2026 23:10:42 GMT",
+ "etag": "W/\"1797435639\"",
+ "last_modified": "Wed, 16 Dec 2026 15:40:39 GMT",
  "first_seen": {
-  "https://www.ccomptes.fr/fr/publications/les-entrepots-de-donnees-de-sante-hospitaliers-edsh": "2026-11-27T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/le-conservatoire-national-superieur-dart-dramatique": "2026-11-30T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/note-thematique-les-moyens-de-la-politique-de-defense": "2026-12-01T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/groupement-de-cooperation-sanitaire-gcs-logistique-de-lorne": "2026-12-01T11:00:00+00:00",
@@ -11,10 +10,19 @@
   "https://www.ccomptes.fr/fr/publications/note-thematique-la-politique-en-faveur-de-la-recherche-et-de-linnovation": "2026-12-02T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/le-livret-de-developpement-durable-et-solidaire": "2026-12-04T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/la-situation-financiere-de-luniversite-de-lille": "2026-12-08T11:00:00+00:00",
-  "https://www.ccomptes.fr/fr/publications/etablissement-dhebergement-pour-personnes-agees-dependantes-ehpad-les-jardins-1": "2026-12-11T11:00:00+00:00"
+  "https://www.ccomptes.fr/fr/publications/etablissement-dhebergement-pour-personnes-agees-dependantes-ehpad-les-jardins-1": "2026-12-11T11:00:00+00:00",
+  "https://www.ccomptes.fr/fr/publications/les-sous-prefectures": "2026-12-16T11:00:00+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "Les sous-préfectures",
+   "link": "https://www.ccomptes.fr/fr/publications/les-sous-prefectures",
+   "summary": "Alors que la dernière grande réforme de la carte des arrondissements est intervenue il y a cent ans, par le décret-loi du 10 septembre 1926, la Cour des comptes publie un rapport consacré aux 232 sous-préfectures d’arrondissement. Échelon de proximité de l’État, ces administrations ont connu de...",
+   "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2026-11/Reseau-des-sous-prefectures-182x98.jpg?itok=Ga7ew_Wo",
+   "date": "2026-12-16T11:00:00+00:00",
+   "pubdate": "2026-12-16T11:00:00+00:00"
+  },
   {
    "title": "Établissement d’hébergement pour personnes âgées dépendantes (Ehpad) « Les jardins d’Iroise de Mansle » (Charente)",
    "link": "https://www.ccomptes.fr/fr/publications/etablissement-dhebergement-pour-personnes-agees-dependantes-ehpad-les-jardins-1",
@@ -86,14 +94,6 @@
    "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2026-10/Conservatoire-national-superieur-d-art-dramatique-182x98.jpg?itok=9AXzacZ6",
    "date": "2026-11-30T11:00:00+00:00",
    "pubdate": "2026-11-30T11:00:00+00:00"
-  },
-  {
-   "title": "Les entrepôts de données de santé hospitaliers (EDSH)",
-   "link": "https://www.ccomptes.fr/fr/publications/les-entrepots-de-donnees-de-sante-hospitaliers-edsh",
-   "summary": "Les données de santé produites par les hôpitaux et cliniques constituent une ressource précieuse pour la recherche médicale, l'amélioration des soins et le pilotage des établissements. Pour en faciliter la réutilisation, la France a soutenu le développement des entrepôts de données de santé hospital...",
-   "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2026-11/Entrepots-donnees-sante-hospitaliers-182x98.jpg?itok=oCIEnlvY",
-   "date": "2026-11-27T11:00:00+00:00",
-   "pubdate": "2026-11-27T11:00:00+00:00"
   }
  ]
 }
