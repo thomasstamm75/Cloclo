@@ -1,20 +1,13 @@
 {
- "etag": "\"da72dc088818959591d653296cdd911f-gzip\"",
+ "etag": "\"2b0cf4d45da6a3b5b10a11afe8f2d471-gzip\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html": "2026-12-15T12:03:40.643510+00:00",
-  "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-des-voyages-en-car-anti-vie-chere-en-espagne-99-de-nos-clients-viennent-de-france_8298561.html": "2026-12-15T12:03:40.643510+00:00",
-  "https://www.franceinfo.fr/monde/onu/pourquoi-l-emiratie-lana-nusseibeh-l-une-des-favorites-pour-succeder-a-antonio-guterres-au-secretariat-general-de-l-onu-est-elle-decriee_8328504.html": "2026-12-16T05:59:21.463622+00:00",
-  "https://www.franceinfo.fr/monde/g20/le-sommet-du-g20-organise-par-donald-trump-se-termine-sans-un-mot-sur-l-ukraine-dans-la-declaration-finale_8330970.html": "2026-12-16T05:59:21.463622+00:00",
   "https://www.franceinfo.fr/monde/syrie/deux-casques-bleus-tues-dans-une-frappe-israelienne-par-erreur-en-syrie-gadi-eisenkot-exprime-de-profonds-regrets_8332254.html": "2026-12-16T17:21:24.430291+00:00",
   "https://www.franceinfo.fr/societe/drogue/les-narcotrafiquants-cherchent-a-diversifier-leur-business-pourquoi-l-europe-fait-face-a-un-tsunami-de-cocaine_8332011.html": "2026-12-16T17:21:24.430291+00:00",
   "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-et-l-inde-signent-un-accord-commercial-historique-etablissant-une-zone-de-libre-echange-reliant-deux-milliards-d-habitants_8332182.html": "2026-12-16T17:21:24.430291+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-repond-emmanuel-macron-a-donald-trump_8331897.html": "2026-12-16T17:21:24.430291+00:00",
   "https://www.franceinfo.fr/sante/maladie/chikungunya/comment-les-virus-tropicaux-prennent-pied-en-suisse_8332032.html": "2026-12-16T17:21:24.430291+00:00",
-  "https://www.franceinfo.fr/decouverte/noel/en-allemagne-ce-couple-bat-son-propre-record-du-monde-en-installant-650-sapins-de-noel-dans-sa-maison_8332074.html": "2026-12-16T17:21:24.430291+00:00",
   "https://www.franceinfo.fr/monde/proche-orient/attaques-du-7-octobre/un-survivant-des-attaques-du-7-octobre-gagne-au-loto-en-israel-et-dit-vouloir-faire-le-bien-avec-une-partie-de-ses-gains_8331963.html": "2026-12-16T17:21:24.430291+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-3-400-prisonniers-liberes-dans-le-cadre-d-une-operation-d-echange-avec-la-russie_8332029.html": "2026-12-16T17:21:24.430291+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/3-400-prisonniers-ukrainiens-liberes-par-la-russie_8331975.html": "2026-12-16T17:21:24.430291+00:00",
   "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/podcast-fin-du-g20-voitures-autonomes-et-dunesday-ca-dit-quoi-ce-16-decembre_8322378.html": "2026-12-16T17:21:24.430291+00:00",
   "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/leon-xiv-en-france-retrouvez-l-essentiel/": "2026-12-16T17:21:24.430291+00:00",
   "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/l-essentiel-des-revelations-sur-l-affaire-epstein/": "2026-12-16T17:21:24.430291+00:00",
@@ -29,17 +22,104 @@
   "https://www.franceinfo.fr/monde/bresil/en-marge-du-g20-le-chef-d-etat-bresilien-lula-reproche-a-donald-trump-de-ne-pas-avoir-reconnu-sa-victoire-a-la-presidentielle_8331288.html": "2026-12-16T17:21:24.430291+00:00",
   "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/canada-bresil-et-mexique-les-nouveaux-partenariats-qui-forgeront-le-monde-de-demain_8310309.html": "2026-12-16T17:21:24.430291+00:00",
   "https://www.franceinfo.fr/monde/usa/police-de-l-immigration-americaine/un-agent-de-la-police-aux-frontieres-americaine-inculpe-pour-le-meurtre-du-manifestant-anti-ice-alex-pretti-tue-en-janvier-a-minneapolis_8331315.html": "2026-12-16T17:21:24.430291+00:00",
-  "https://www.franceinfo.fr/internet/intelligence-artificielle/au-g20-donald-trump-rejette-categoriquement-toute-forme-de-regulation-mondiale-de-l-ia_8331312.html": "2026-12-16T17:21:24.430291+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html": "2026-12-16T17:21:24.430291+00:00",
-  "https://www.franceinfo.fr/internet/intelligence-artificielle/reportage-je-ne-vais-pas-me-mettre-a-sourire-a-une-ia-aux-etats-unis-des-machines-font-passer-des-entretiens-d-embauche_8330850.html": "2026-12-16T17:21:24.430291+00:00"
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-appelle-tous-les-pays-qui-le-peuvent-a-fournir-des-intercepteurs-de-missiles-a-l-ukraine_8332668.html": "2026-12-17T00:15:09.078790+00:00",
+  "https://www.franceinfo.fr/monde/chine/en-chine-les-marques-de-luxe-francaises-en-perte-de-vitesse_8332599.html": "2026-12-17T00:15:09.078790+00:00",
+  "https://www.franceinfo.fr/monde/venezuela/est-ce-l-heure-de-la-reconciliation-au-venezuela_8332464.html": "2026-12-17T00:15:09.078790+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-lendemain-du-g20-emmanuel-macron-affiche-son-soutien-a-l-ukraine_8332563.html": "2026-12-17T00:15:09.078790+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ca-n-avait-aucun-sens-un-ancien-soldat-russe-deserteur-de-l-armee-de-poutine-temoigne-dans-le-20-heures_8332566.html": "2026-12-17T00:15:09.078790+00:00",
+  "https://www.franceinfo.fr/environnement/biodiversite/chasse-et-braconnage/particulierement-cynique-les-photos-de-chasse-de-l-influenceuse-francaise-johanna-clermont-en-ukraine-provoquent-un-tolle_8331606.html": "2026-12-17T00:15:09.078790+00:00",
+  "https://www.franceinfo.fr/internet/intelligence-artificielle/l-urgence-est-la-on-vous-explique-le-debat-qui-oppose-donald-trump-l-europe-et-la-chine-sur-la-regulation-de-l-ia_8332068.html": "2026-12-17T00:15:09.078790+00:00",
+  "https://www.franceinfo.fr/monde/usa/midterms-2018/midterms-2026-l-essentiel-des-elections-de-mi-mandat/": "2026-12-17T00:15:09.078790+00:00",
+  "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-le-nouveau-gouvernement-a-herite-d-une-situation-economique-catastrophique-la-syrie-peine-toujours-a-se-reconstruire-deux-ans-apres-la-chute-de-bachar-al-assad_8296944.html": "2026-12-17T00:15:09.078790+00:00",
+  "https://www.franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html": "2026-12-17T00:15:09.078790+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Deux casques bleus tués dans une frappe israélienne \"par erreur\" en Syrie, Gadi Eisenkot exprime de \"profonds regrets\" La Syrie a condamné ce tir d'obus \"avec la plus grande fermeté\" et dénoncé \"une violation flagrante du droit international\". Aujourd'hui",
+   "title": "Emmanuel Macron appelle tous les pays qui le peuvent à fournir des intercepteurs de missiles à l'Ukraine Le premier intercepteur antibalistique ukraino-européen sera testé \"au début de l'année 2027\", a aussi annoncé le chef de l'Etat lors d'une réunion avec Volodymyr Zelensky à Paris. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-appelle-tous-les-pays-qui-le-peuvent-a-fournir-des-intercepteurs-de-missiles-a-l-ukraine_8332668.html",
+   "summary": "Emmanuel Macron appelle tous les pays qui le peuvent à fournir des intercepteurs de missiles à l'Ukraine",
+   "image": "https://www.franceinfo.fr/pictures/RVXFR7yw4mJpScCLS_vfQ5TrFEQ/71x0:4640x3141/432x297/filters:format(jpg)/2026/12/16/6b23101573200826835918.jpg",
+   "date": null,
+   "pubdate": "2026-12-17T00:15:09.078790+00:00"
+  },
+  {
+   "title": "En Chine, les marques de luxe françaises en perte de vitesse Aujourd'hui 3:49 vidéo 3 minutes 49",
+   "link": "https://www.franceinfo.fr/monde/chine/en-chine-les-marques-de-luxe-francaises-en-perte-de-vitesse_8332599.html",
+   "summary": "En Chine, les marques de luxe françaises en perte de vitesse",
+   "image": "https://www.franceinfo.fr/pictures/_xr6WGFtC7nf6OKAaTi8uhWiO7c/0x90:1368x859/432x243/filters:format(jpg)/2026/12/16/6b22fc4db0382795116438.png",
+   "date": null,
+   "pubdate": "2026-12-17T00:15:09.078790+00:00"
+  },
+  {
+   "title": "Est-ce l’heure de la réconciliation au Venezuela ? Aujourd'hui 1:00 vidéo 1 minute",
+   "link": "https://www.franceinfo.fr/monde/venezuela/est-ce-l-heure-de-la-reconciliation-au-venezuela_8332464.html",
+   "summary": "Est-ce l’heure de la réconciliation au Venezuela ?",
+   "image": "https://www.franceinfo.fr/pictures/WlTz9CWUk_EJVEziUxlIPnZxuUg/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/16/6b22d7ec5f077028272313.jpg",
+   "date": null,
+   "pubdate": "2026-12-17T00:15:09.078790+00:00"
+  },
+  {
+   "title": "Au lendemain du G20, Emmanuel Macron affiche son soutien à l'Ukraine Aujourd'hui 1:43 vidéo 1 minute 43",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-lendemain-du-g20-emmanuel-macron-affiche-son-soutien-a-l-ukraine_8332563.html",
+   "summary": "Au lendemain du G20, Emmanuel Macron affiche son soutien à l'Ukraine",
+   "image": "https://www.franceinfo.fr/pictures/-J1PU7GfLkft2EPjBHRQ6OGcdw0/0x0:1486x835/432x243/filters:format(jpg)/2026/12/16/6b22f3c7dd16f420237707.jpg",
+   "date": null,
+   "pubdate": "2026-12-17T00:15:09.078790+00:00"
+  },
+  {
+   "title": "\"Ça n'avait aucun sens\" : un ancien soldat russe, déserteur de l'armée de Poutine, témoigne dans le 20 Heures Aujourd'hui 2:25 vidéo 2 minutes 25",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ca-n-avait-aucun-sens-un-ancien-soldat-russe-deserteur-de-l-armee-de-poutine-temoigne-dans-le-20-heures_8332566.html",
+   "summary": "\"Ça n'avait aucun sens\" : un ancien soldat russe, déserteur de l'armée de Poutine, témoigne dans le 20 Heures",
+   "image": "https://www.franceinfo.fr/pictures/RqU3AwXYWg81g-k0zpbfNGDK6dY/0x78:1380x855/432x243/filters:format(jpg)/2026/12/16/6b22f121a4a60953755564.png",
+   "date": null,
+   "pubdate": "2026-12-17T00:15:09.078790+00:00"
+  },
+  {
+   "title": "\"Particulièrement cynique\" : les photos de chasse de l'influenceuse française Johanna Clermont en Ukraine provoquent un tollé Aujourd'hui",
+   "link": "https://www.franceinfo.fr/environnement/biodiversite/chasse-et-braconnage/particulierement-cynique-les-photos-de-chasse-de-l-influenceuse-francaise-johanna-clermont-en-ukraine-provoquent-un-tolle_8331606.html",
+   "summary": "\"Particulièrement cynique\" : les photos de chasse de l'influenceuse française Johanna Clermont en Ukraine provoquent un tollé",
+   "image": "https://www.franceinfo.fr/pictures/sidsGw5OqJEUDERd31_nRX8rcps/0x0:1800x1012/432x243/filters:format(jpg)/2026/12/16/6b2290ce5fb79420630713.jpg",
+   "date": null,
+   "pubdate": "2026-12-17T00:15:09.078790+00:00"
+  },
+  {
+   "title": "\"L'urgence est là\" : on vous explique le débat qui oppose Donald Trump, l'Europe et la Chine sur la régulation de l'IA Aujourd'hui",
+   "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-urgence-est-la-on-vous-explique-le-debat-qui-oppose-donald-trump-l-europe-et-la-chine-sur-la-regulation-de-l-ia_8332068.html",
+   "summary": "\"L'urgence est là\" : on vous explique le débat qui oppose Donald Trump, l'Europe et la Chine sur la régulation de l'IA",
+   "image": "https://www.franceinfo.fr/pictures/rsvHDHtRyhN6LIPZvO4R394hCyE/0x0:4032x2268/432x243/filters:format(jpg)/2026/12/16/6b22b9abef648735879235.jpg",
+   "date": null,
+   "pubdate": "2026-12-17T00:15:09.078790+00:00"
+  },
+  {
+   "title": "Midterms 2026 : l'essentiel des élections de mi-mandat 28 contenus",
+   "link": "https://www.franceinfo.fr/monde/usa/midterms-2018/midterms-2026-l-essentiel-des-elections-de-mi-mandat/",
+   "summary": "Midterms 2026 : l'essentiel des élections de mi-mandat",
+   "image": "https://www.franceinfo.fr/pictures/brT3BkVaFOL26KI_ApRVmr8Jytk/432x297/filters:format(jpg)/2026/10/29/6ae37a1b0991c168765960.jpg",
+   "date": null,
+   "pubdate": "2026-12-17T00:15:09.078790+00:00"
+  },
+  {
+   "title": ": Reportage \"Le nouveau gouvernement a hérité d'une situation économique catastrophique\" : la Syrie peine toujours à se reconstruire, deux ans après la chute de Bachar al-Assad : Reportage 4:52 audio 4 minutes 52",
+   "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-le-nouveau-gouvernement-a-herite-d-une-situation-economique-catastrophique-la-syrie-peine-toujours-a-se-reconstruire-deux-ans-apres-la-chute-de-bachar-al-assad_8296944.html",
+   "summary": "\"Le nouveau gouvernement a hérité d'une situation économique catastrophique\" : la Syrie peine toujours à se reconstruire, deux ans après la chute de Bachar al-Assad",
+   "image": "https://www.franceinfo.fr/pictures/onad7XVX4GkvmFkPtF24DrLROH8/302x0:2118x1816/100x100/filters:format(jpg)/2026/12/08/6b1811df3f734246451226.jpg",
+   "date": null,
+   "pubdate": "2026-12-17T00:15:09.078790+00:00"
+  },
+  {
+   "title": "\"Un coup de poker \" : après huit années au pouvoir en Espagne, le socialiste Pedro Sanchez défend son bilan lors d'élections législatives cruciales 8:00 article 8 minutes",
+   "link": "https://www.franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html",
+   "summary": "\"Un coup de poker \" : après huit années au pouvoir en Espagne, le socialiste Pedro Sanchez défend son bilan lors d'élections législatives cruciales",
+   "image": "https://www.franceinfo.fr/pictures/IYZCR-8dFG0DKsRU_yBBolQHyEI/858x0:4098x3240/100x100/filters:format(jpg)/2026/11/25/6b06ab9d524b9870931251.jpg",
+   "date": null,
+   "pubdate": "2026-12-17T00:15:09.078790+00:00"
+  },
+  {
+   "title": "Deux casques bleus tués dans une frappe israélienne \"par erreur\" en Syrie, Gadi Eisenkot exprime de \"profonds regrets\" Aujourd'hui",
    "link": "https://www.franceinfo.fr/monde/syrie/deux-casques-bleus-tues-dans-une-frappe-israelienne-par-erreur-en-syrie-gadi-eisenkot-exprime-de-profonds-regrets_8332254.html",
    "summary": "Deux casques bleus tués dans une frappe israélienne \"par erreur\" en Syrie, Gadi Eisenkot exprime de \"profonds regrets\"",
-   "image": "https://www.franceinfo.fr/pictures/mX6PiaL-Yum09i_R_QihAdPhCus/18x0:1181x800/432x297/filters:format(jpg)/2026/12/16/6b22c2f172888590506683.jpg",
+   "image": "https://www.franceinfo.fr/pictures/KeqfuVzfQJEGrdRpBOzbRYkeZ_Q/0x0:1200x675/432x243/filters:format(jpg)/2026/12/16/6b22c2f172888590506683.jpg",
    "date": null,
    "pubdate": "2026-12-16T17:21:24.430291+00:00"
   },
@@ -48,70 +128,6 @@
    "link": "https://www.franceinfo.fr/societe/drogue/les-narcotrafiquants-cherchent-a-diversifier-leur-business-pourquoi-l-europe-fait-face-a-un-tsunami-de-cocaine_8332011.html",
    "summary": "\"Les narcotrafiquants cherchent à diversifier leur business\" : pourquoi l'Europe fait face à un \"tsunami de cocaïne\"",
    "image": "https://www.franceinfo.fr/pictures/IhPo7xgKfMD9AMWChsqfvctS_2A/0x302:5806x3568/432x243/filters:format(jpg)/2026/12/16/6b22bb57b4730951600013.jpg",
-   "date": null,
-   "pubdate": "2026-12-16T17:21:24.430291+00:00"
-  },
-  {
-   "title": "L'Union européenne et l'Inde signent un accord commercial \"historique\" établissant une zone de libre-échange reliant deux milliards d'habitants Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-et-l-inde-signent-un-accord-commercial-historique-etablissant-une-zone-de-libre-echange-reliant-deux-milliards-d-habitants_8332182.html",
-   "summary": "L'Union européenne et l'Inde signent un accord commercial \"historique\" établissant une zone de libre-échange reliant deux milliards d'habitants",
-   "image": "https://www.franceinfo.fr/pictures/DX3ExFzGFBQ3gr0ALwk1trmmuYw/0x0:1200x675/432x243/filters:format(jpg)/2026/12/16/6b22ba88abdeb456232372.jpg",
-   "date": null,
-   "pubdate": "2026-12-16T17:21:24.430291+00:00"
-  },
-  {
-   "title": "\"S'il y a un pays qui veut la paix, c'est l'Ukraine\", répond Emmanuel Macron à Donald Trump Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-repond-emmanuel-macron-a-donald-trump_8331897.html",
-   "summary": "\"S'il y a un pays qui veut la paix, c'est l'Ukraine\", répond Emmanuel Macron à Donald Trump",
-   "image": "https://www.franceinfo.fr/pictures/xhTyx4IfmbJocqnSDMC9rLp7pRw/0x0:1200x675/432x243/filters:format(jpg)/2026/12/16/6b2294223a0af867752645.jpg",
-   "date": null,
-   "pubdate": "2026-12-16T17:21:24.430291+00:00"
-  },
-  {
-   "title": "Comment les virus tropicaux prennent pied en Suisse Aujourd'hui",
-   "link": "https://www.franceinfo.fr/sante/maladie/chikungunya/comment-les-virus-tropicaux-prennent-pied-en-suisse_8332032.html",
-   "summary": "Comment les virus tropicaux prennent pied en Suisse",
-   "image": "https://www.franceinfo.fr/pictures/UBhvFlzABikaojuK9TRN1-STt1c/0x96:1840x1131/432x243/filters:format(jpg)/2026/12/16/6b22a97195a64248216470.jpg",
-   "date": null,
-   "pubdate": "2026-12-16T17:21:24.430291+00:00"
-  },
-  {
-   "title": "En Allemagne, un couple bat son propre record du monde en installant 650 sapins de Noël dans sa maison Aujourd'hui 1:57 vidéo 1 minute 57",
-   "link": "https://www.franceinfo.fr/decouverte/noel/en-allemagne-ce-couple-bat-son-propre-record-du-monde-en-installant-650-sapins-de-noel-dans-sa-maison_8332074.html",
-   "summary": "En Allemagne, un couple bat son propre record du monde en installant 650 sapins de Noël dans sa maison",
-   "image": "https://www.franceinfo.fr/pictures/6YnznyCzORhVrKJ5a7F2S7-Lhoc/0x0:1514x852/432x243/filters:format(jpg)/2026/12/16/6b22af980f1d0124914215.jpg",
-   "date": null,
-   "pubdate": "2026-12-16T17:21:24.430291+00:00"
-  },
-  {
-   "title": "Un survivant des attaques du 7-Octobre gagne au loto en Israël et dit vouloir \"faire le bien\" avec une partie de ses gains Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/proche-orient/attaques-du-7-octobre/un-survivant-des-attaques-du-7-octobre-gagne-au-loto-en-israel-et-dit-vouloir-faire-le-bien-avec-une-partie-de-ses-gains_8331963.html",
-   "summary": "Un survivant des attaques du 7-Octobre gagne au loto en Israël et dit vouloir \"faire le bien\" avec une partie de ses gains",
-   "image": "https://www.franceinfo.fr/pictures/gBeK8rL_xriolSKHJ4pK2mCC9Do/0x124:1024x700/432x243/filters:format(jpg)/2026/12/16/6b22a8c953a2b982974070.jpg",
-   "date": null,
-   "pubdate": "2026-12-16T17:21:24.430291+00:00"
-  },
-  {
-   "title": "Guerre en Ukraine : 3 400 prisonniers libérés dans le cadre d'une opération d'échange avec la Russie Aujourd'hui 2:02 vidéo 2 minutes 2",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-3-400-prisonniers-liberes-dans-le-cadre-d-une-operation-d-echange-avec-la-russie_8332029.html",
-   "summary": "Guerre en Ukraine : 3 400 prisonniers libérés dans le cadre d'une opération d'échange avec la Russie",
-   "image": "https://www.franceinfo.fr/pictures/85PQrZH4USeo_00FZPi4TbtTEao/0x71:1492x910/432x243/filters:format(jpg)/2026/12/16/6b22a7da258f4257204554.png",
-   "date": null,
-   "pubdate": "2026-12-16T17:21:24.430291+00:00"
-  },
-  {
-   "title": "3 400 prisonniers ukrainiens libérés par la Russie Aujourd'hui vidéo",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/3-400-prisonniers-ukrainiens-liberes-par-la-russie_8331975.html",
-   "summary": "3 400 prisonniers ukrainiens libérés par la Russie",
-   "image": "https://www.franceinfo.fr/pictures/m6Y_u2aI9CmE1J_mAvLtmnZl29U/0x0:606x1077/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/16/6b229e49f219c451430579.png",
-   "date": null,
-   "pubdate": "2026-12-16T17:21:24.430291+00:00"
-  },
-  {
-   "title": ": Podcast Fin du G20, voitures autonomes et “Dunesday” : ça dit quoi ce 16 décembre ? Aujourd'hui : Podcast 6:46 audio 6 minutes 46",
-   "link": "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/podcast-fin-du-g20-voitures-autonomes-et-dunesday-ca-dit-quoi-ce-16-decembre_8322378.html",
-   "summary": "Fin du G20, voitures autonomes et “Dunesday” : ça dit quoi ce 16 décembre ?",
-   "image": "https://www.franceinfo.fr/pictures/gS70vVQtF7t9PeOlvE8wpLZqG24/0x125:1200x800/432x243/filters:format(jpg)/2026/12/16/6b2294d1870a1024800009.jpg",
    "date": null,
    "pubdate": "2026-12-16T17:21:24.430291+00:00"
   },
@@ -136,6 +152,46 @@
    "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/tout-comprendre-a-la-guerre-au-moyen-orient/",
    "summary": "Tout comprendre à la guerre au Moyen-Orient",
    "image": "https://www.franceinfo.fr/pictures/1mjbL6KrEfhdf8kkM-fiwv8Aqs4/432x297/filters:format(jpg)/2026/03/01/075-nikoubazl-mourning260301-npgop-69a44a7350cd8738092334.jpg",
+   "date": null,
+   "pubdate": "2026-12-16T17:21:24.430291+00:00"
+  },
+  {
+   "title": "L'Union européenne et l'Inde signent un accord commercial \"historique\" établissant une zone de libre-échange reliant deux milliards d'habitants Cet accord \"marque le début d'un âge d'or dans nos relations\", a salué le Premier ministre indien, Narendra Modi, mercredi à Bruxelles. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-et-l-inde-signent-un-accord-commercial-historique-etablissant-une-zone-de-libre-echange-reliant-deux-milliards-d-habitants_8332182.html",
+   "summary": "L'Union européenne et l'Inde signent un accord commercial \"historique\" établissant une zone de libre-échange reliant deux milliards d'habitants",
+   "image": "https://www.franceinfo.fr/pictures/DX3ExFzGFBQ3gr0ALwk1trmmuYw/0x0:1200x675/432x243/filters:format(jpg)/2026/12/16/6b22ba88abdeb456232372.jpg",
+   "date": null,
+   "pubdate": "2026-12-16T17:21:24.430291+00:00"
+  },
+  {
+   "title": "\"S'il y a un pays qui veut la paix, c'est l'Ukraine\", répond Emmanuel Macron à Donald Trump Mardi soir, le président américain avait estimé que Vladimir Poutine souhaitait \"conclure un accord\", ce qui n'est pas le cas, selon lui, de son homologue ukrainien, Volodymyr Zelensky. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-repond-emmanuel-macron-a-donald-trump_8331897.html",
+   "summary": "\"S'il y a un pays qui veut la paix, c'est l'Ukraine\", répond Emmanuel Macron à Donald Trump",
+   "image": "https://www.franceinfo.fr/pictures/xhTyx4IfmbJocqnSDMC9rLp7pRw/0x0:1200x675/432x243/filters:format(jpg)/2026/12/16/6b2294223a0af867752645.jpg",
+   "date": null,
+   "pubdate": "2026-12-16T17:21:24.430291+00:00"
+  },
+  {
+   "title": "Comment les virus tropicaux prennent pied en Suisse Les premiers cas de chikungunya acquis localement en Suisse sont un signe de ce qui nous attend, préviennent les chercheurs. Quatre infections au Tessin, au sud du pays, en novembre, ont souligné l'influence du changement climatique dans l'augmentation du risque de virus tropicaux, analyse le média public suisse Swiss info dans cet article. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/sante/maladie/chikungunya/comment-les-virus-tropicaux-prennent-pied-en-suisse_8332032.html",
+   "summary": "Comment les virus tropicaux prennent pied en Suisse",
+   "image": "https://www.franceinfo.fr/pictures/UBhvFlzABikaojuK9TRN1-STt1c/0x96:1840x1131/432x243/filters:format(jpg)/2026/12/16/6b22a97195a64248216470.jpg",
+   "date": null,
+   "pubdate": "2026-12-16T17:21:24.430291+00:00"
+  },
+  {
+   "title": "Un survivant des attaques du 7-Octobre gagne au loto en Israël et dit vouloir \"faire le bien\" avec une partie de ses gains Assurant vouloir conserver son mode de vie actuel, le jeune homme a fait savoir qu'il consacrerait une dîme, un dixième de ses gains, selon la tradition juive, à \"faire le bien\". Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/proche-orient/attaques-du-7-octobre/un-survivant-des-attaques-du-7-octobre-gagne-au-loto-en-israel-et-dit-vouloir-faire-le-bien-avec-une-partie-de-ses-gains_8331963.html",
+   "summary": "Un survivant des attaques du 7-Octobre gagne au loto en Israël et dit vouloir \"faire le bien\" avec une partie de ses gains",
+   "image": "https://www.franceinfo.fr/pictures/gBeK8rL_xriolSKHJ4pK2mCC9Do/0x124:1024x700/432x243/filters:format(jpg)/2026/12/16/6b22a8c953a2b982974070.jpg",
+   "date": null,
+   "pubdate": "2026-12-16T17:21:24.430291+00:00"
+  },
+  {
+   "title": ": Podcast Fin du G20, voitures autonomes et “Dunesday” : ça dit quoi ce 16 décembre ? Ce mercredi 16 décembre, on revient sur la fin d’un G20 très Trumpien, l’Union européenne donne son feu vert aux voitures qui se conduisent presque toutes seules et “Dunesday” : Dune contre Avengers au cinéma. Aujourd'hui : Podcast 6:46 audio 6 minutes 46",
+   "link": "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/podcast-fin-du-g20-voitures-autonomes-et-dunesday-ca-dit-quoi-ce-16-decembre_8322378.html",
+   "summary": "Fin du G20, voitures autonomes et “Dunesday” : ça dit quoi ce 16 décembre ?",
+   "image": "https://www.franceinfo.fr/pictures/gS70vVQtF7t9PeOlvE8wpLZqG24/0x125:1200x800/432x243/filters:format(jpg)/2026/12/16/6b2294d1870a1024800009.jpg",
    "date": null,
    "pubdate": "2026-12-16T17:21:24.430291+00:00"
   },
@@ -218,62 +274,6 @@
    "image": "https://www.franceinfo.fr/pictures/acJFZPMG48T6TkJ5mVdjGdH0FYA/0x613:5886x3924/432x243/filters:format(jpg)/2026/12/16/6b2231ec71ea2462173596.jpg",
    "date": null,
    "pubdate": "2026-12-16T17:21:24.430291+00:00"
-  },
-  {
-   "title": "Au G20, Donald Trump rejette \"catégoriquement\" toute forme de régulation mondiale de l'IA Le président américain a ensuite assuré qu'il serait prêt à soutenir l'idée de \"garde-fous\", si la Chine en faisait de même. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/au-g20-donald-trump-rejette-categoriquement-toute-forme-de-regulation-mondiale-de-l-ia_8331312.html",
-   "summary": "Au G20, Donald Trump rejette \"catégoriquement\" toute forme de régulation mondiale de l'IA",
-   "image": "https://www.franceinfo.fr/pictures/HP-JFpHL6t_qkjbbABkkxYIy8oM/0x415:7986x4908/432x243/filters:format(jpg)/2026/12/16/6b222fbab5adc748186959.jpg",
-   "date": null,
-   "pubdate": "2026-12-16T17:21:24.430291+00:00"
-  },
-  {
-   "title": "• Direct Guerre en Ukraine : le premier intercepteur antibalistique ukraino-européen sera testé \"au début de l'année 2027\", annonce Emmanuel Macron Le président de la République a accueilli mercredi une réunion de la \"coalition antibalistique\" qui travaille sur le projet Freyja, qui vise à mettre au point un système de défense alternatif au Patriot américain. Aujourd'hui • Direct",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html",
-   "summary": "Guerre en Ukraine : le premier intercepteur antibalistique ukraino-européen sera testé \"au début de l'année 2027\", annonce Emmanuel Macron",
-   "image": "https://www.franceinfo.fr/pictures/6Y4bI5d1g2EQgX7q5lpruExcCrA/0x282:2721x1813/432x243/filters:format(jpg)/2026/12/16/6b227e8028194075497399.jpg",
-   "date": null,
-   "pubdate": "2026-12-16T17:21:24.430291+00:00"
-  },
-  {
-   "title": ": Reportage \"Je ne vais pas me mettre à sourire à une IA\" : aux Etats-Unis, des machines font passer des entretiens d'embauche Après s'être imposée dans le tri des CV, l'intelligence artificielle s'impose désormais face aux candidats lors des entretiens. La pratique questionne les candidats et le secteur. Aujourd'hui : Reportage",
-   "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/reportage-je-ne-vais-pas-me-mettre-a-sourire-a-une-ia-aux-etats-unis-des-machines-font-passer-des-entretiens-d-embauche_8330850.html",
-   "summary": "\"Je ne vais pas me mettre à sourire à une IA\" : aux Etats-Unis, des machines font passer des entretiens d'embauche",
-   "image": "https://www.franceinfo.fr/pictures/gS8kFn-PWOoyPiEM8qTL1rtbfIw/0x35:1024x611/432x243/filters:format(jpg)/2026/12/15/6b21a1dbcf852113189614.jpg",
-   "date": null,
-   "pubdate": "2026-12-16T17:21:24.430291+00:00"
-  },
-  {
-   "title": "Pourquoi l'Emiratie Lana Nusseibeh, l'une des favorites pour succéder à Antonio Guterres au secrétariat général de l'ONU, est-elle décriée ? Le Conseil de sécurité de l'Organisation des Nations unies ne s'est toujours pas mis d'accord sur le nom du prochain secrétaire général. Le temps presse : le mandat du Portugais prend fin le 31 décembre. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/onu/pourquoi-l-emiratie-lana-nusseibeh-l-une-des-favorites-pour-succeder-a-antonio-guterres-au-secretariat-general-de-l-onu-est-elle-decriee_8328504.html",
-   "summary": "Pourquoi l'Emiratie Lana Nusseibeh, l'une des favorites pour succéder à Antonio Guterres au secrétariat général de l'ONU, est-elle décriée ?",
-   "image": "https://www.franceinfo.fr/pictures/gzknegVe1TB1bh543YpZE-6OIBY/0x0:1200x675/432x243/filters:format(jpg)/2026/12/14/6b2005bb1a471234566350.jpg",
-   "date": null,
-   "pubdate": "2026-12-16T05:59:21.463622+00:00"
-  },
-  {
-   "title": "Le G20 s'achève sans mention de l'Ukraine dans la déclaration finale et avec un tacle de Donald Trump à Volodymyr Zelensky Le président américain a dit penser \"que Poutine souhaite conclure un accord\" de paix, mais pas Volodymyr Zelensky, mardi. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/g20/le-sommet-du-g20-organise-par-donald-trump-se-termine-sans-un-mot-sur-l-ukraine-dans-la-declaration-finale_8330970.html",
-   "summary": "Le G20 s'achève sans mention de l'Ukraine dans la déclaration finale et avec un tacle de Donald Trump à Volodymyr Zelensky",
-   "image": "https://www.franceinfo.fr/pictures/5WJRRLjI-1RRqa3Bcq2XyN6Qm_I/0x53:1024x629/432x243/filters:format(jpg)/2026/12/16/6b21c9f3f3352507338454.jpg",
-   "date": null,
-   "pubdate": "2026-12-16T05:59:21.463622+00:00"
-  },
-  {
-   "title": "\"Si ça commence à exploser, s'il te plaît, cours au garage\" : à Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes russes 9:13 vidéo 9 minutes 13",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html",
-   "summary": "\"Si ça commence à exploser, s'il te plaît, cours au garage\" : à Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes russes",
-   "image": "https://www.franceinfo.fr/pictures/i90rJgsSIuXbh916-xX-A0WLt2E/297x0:1078x781/100x100/filters:format(jpg)/2026/12/10/6b1b0e30d3383352891264.jpg",
-   "date": null,
-   "pubdate": "2026-12-15T12:03:40.643510+00:00"
-  },
-  {
-   "title": ": Reportage Des voyages en car \"anti-vie chère\" en Espagne : \"99% de nos clients viennent de France !\" : Reportage 4:39 audio 4 minutes 39",
-   "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-des-voyages-en-car-anti-vie-chere-en-espagne-99-de-nos-clients-viennent-de-france_8298561.html",
-   "summary": "Des voyages en car \"anti-vie chère\" en Espagne : \"99% de nos clients viennent de France !\"",
-   "image": "https://www.franceinfo.fr/pictures/FwOIe13u_pSbOf9tMdvorO-Ch7o/896x0:3199x2303/100x100/filters:format(jpg)/2026/12/08/6b182fbf4aebe412416105.jpg",
-   "date": null,
-   "pubdate": "2026-12-15T12:03:40.643510+00:00"
   }
  ]
 }

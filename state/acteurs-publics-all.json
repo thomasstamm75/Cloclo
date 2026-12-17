@@ -2,13 +2,21 @@
  "etag": "",
  "last_modified": "",
  "first_seen": {
-  "https://acteurspublics.fr/evenement/acteurs-publics-tv-au-salon-des-maires-2026-laudace-est-locale/": "2026-11-26T11:00:00+00:00",
   "https://acteurspublics.fr/evenement/les-journees-achat-et-logistique-du-resah/": "2026-12-04T11:00:00+00:00",
   "https://acteurspublics.fr/evenement/mobilite-infrastructures-climat-comment-la-donnee-geospatiale-renouvelle-laction-publique/": "2026-12-09T11:00:00+00:00",
-  "https://acteurspublics.fr/evenement/lafterwork-acteurs-publics-solutions-du-15-decembre-2026/": "2026-12-15T11:00:00+00:00"
+  "https://acteurspublics.fr/evenement/lafterwork-acteurs-publics-solutions-du-15-decembre-2026/": "2026-12-15T11:00:00+00:00",
+  "https://acteurspublics.fr/evenement/fonctionnaire-une-identite-en-mouvement/": "2026-12-16T11:00:00+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "16 décembre 2026 Fonctionnaire : une identité en mouvement ? Acteurs publics Solutions X MGEN",
+   "link": "https://acteurspublics.fr/evenement/fonctionnaire-une-identite-en-mouvement/",
+   "summary": "Fonctionnaire : une identité en mouvement ?",
+   "image": "",
+   "date": "2026-12-16T11:00:00+00:00",
+   "pubdate": "2026-12-16T11:00:00+00:00"
+  },
   {
    "title": "15 décembre 2026 L’Afterwork Acteurs publics Solutions du 15 décembre 2026",
    "link": "https://acteurspublics.fr/evenement/lafterwork-acteurs-publics-solutions-du-15-decembre-2026/",
@@ -32,14 +40,6 @@
    "image": "",
    "date": "2026-12-04T11:00:00+00:00",
    "pubdate": "2026-12-04T11:00:00+00:00"
-  },
-  {
-   "title": "Du 24 au 26 novembre 2026 Acteurs publics TV au Salon des Maires 2026 : l’audace est locale Acteurs publics Solutions X Ugap",
-   "link": "https://acteurspublics.fr/evenement/acteurs-publics-tv-au-salon-des-maires-2026-laudace-est-locale/",
-   "summary": "Acteurs publics TV au Salon des Maires 2026 : l’audace est locale",
-   "image": "",
-   "date": "2026-11-26T11:00:00+00:00",
-   "pubdate": "2026-11-26T11:00:00+00:00"
   }
  ]
 }
