@@ -2,62 +2,62 @@
  "etag": "",
  "last_modified": "",
  "first_seen": {
-  "https://www.bfmtv.com/economie/replay-emissions/les-experts/video-les-experts-croissance-la-france-en-zone-rouge-10-12_VN-202612100380.html": "2026-12-10T09:02:00+00:00",
-  "https://lessentieldeleco.fr/9933-melenchon-lheritage-premiere-cible-de-son-programme/": "2026-12-10T08:56:00+00:00",
-  "https://www.europe1.fr/emissions/ledito-eco/sans-plan-credible-la-bce-ne-viendra-pas-sauver-la-france-1255019": "2026-12-10T08:54:00+00:00",
-  "https://www.cnews.fr/emission/2026-12-10/la-matinale-emission-du-10122026-1969717": "2026-12-10T07:52:00+00:00",
-  "https://x.com/Europe1/status/2132735283271487985": "2026-12-15T09:07:00+00:00",
-  "https://lessentieldeleco.fr/9745-cout-dun-salarie-du-smic-au-cadre-ce-que-paie-reellement-lemployeur/": "2026-12-14T10:16:00+00:00"
+  "https://www.capital.fr/economie-politique/les-baisses-d-impots-d-emmanuel-macron-un-effet-d-optique-le-calcul-qui-derange-d-agnes-verdier-molinie-1532737": "2026-12-17T10:18:00+00:00",
+  "https://www.europe1.fr/emissions/ledito-eco/demandez-le-vrai-bilan-fiscal-1259927": "2026-12-17T08:12:00+00:00",
+  "https://www.cnews.fr/emission/2026-12-17/la-matinale-emission-du-17122026-1973865": "2026-12-17T06:06:00+00:00",
+  "https://www.ifrap.org/lifrap-dans-les-medias/le-chiffre-du-mois-les-milliardaires-pesent-4-du-patrimoine-mondial": "2026-12-16T18:59:00+00:00",
+  "https://www.lagazettedescommunes.com/etat-et-collectivites/reformes-institutionnelles/reforme-de-l-etat/quand-la-galaxie-liberale-sattaque-a-la-depense-publique.A6QYTXVUNNO25IWQY7RTET7H7M.html": "2026-12-16T17:57:00+00:00",
+  "https://www.causeur.fr/attal-et-philippe-ont-ils-vocation-a-garder-la-place-au-chaud-jusquen-2032-339319": "2026-12-16T15:51:00+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Taxe des péages : Qui est la vache à lait de qui ?",
-   "link": "https://x.com/Europe1/status/2132735283271487985",
+   "title": "Les baisses d'impôts d'Emmanuel Macron, \"un effet d'optique\" ?",
+   "link": "https://www.capital.fr/economie-politique/les-baisses-d-impots-d-emmanuel-macron-un-effet-d-optique-le-calcul-qui-derange-d-agnes-verdier-molinie-1532737",
+   "summary": "",
+   "image": "https://www.ifrap.org/sites/default/files/styles/100x/public/images/2023-10/capital.jpg?itok=NAVpztHz",
+   "date": "2026-12-17T10:18:00+00:00",
+   "pubdate": "2026-12-17T10:18:00+00:00"
+  },
+  {
+   "title": "Demandez le vrai bilan fiscal !",
+   "link": "https://www.europe1.fr/emissions/ledito-eco/demandez-le-vrai-bilan-fiscal-1259927",
    "summary": "",
    "image": "https://www.ifrap.org/sites/default/files/styles/100x/public/images/import/logo_europe1_6.jpg?itok=6FMdFcfZ",
-   "date": "2026-12-15T09:07:00+00:00",
-   "pubdate": "2026-12-15T09:07:00+00:00"
+   "date": "2026-12-17T08:12:00+00:00",
+   "pubdate": "2026-12-17T08:12:00+00:00"
   },
   {
-   "title": "Coût d’un salarié : du Smic au cadre, ce que paie réellement l’employeur",
-   "link": "https://lessentieldeleco.fr/9745-cout-dun-salarie-du-smic-au-cadre-ce-que-paie-reellement-lemployeur/",
-   "summary": "",
-   "image": "https://www.ifrap.org/sites/default/files/styles/100x/public/images/2026-03/1f0ad7b331213873715409f8420d0b3f.jpeg?itok=q3tBS-sz",
-   "date": "2026-12-14T10:16:00+00:00",
-   "pubdate": "2026-12-14T10:16:00+00:00"
-  },
-  {
-   "title": "Croissance les prévisions divisées par deux",
-   "link": "https://www.bfmtv.com/economie/replay-emissions/les-experts/video-les-experts-croissance-la-france-en-zone-rouge-10-12_VN-202612100380.html",
-   "summary": "",
-   "image": "https://www.ifrap.org/sites/default/files/styles/100x/public/images/2024-02/bfm_logo.png?itok=H-GCw7a5",
-   "date": "2026-12-10T09:02:00+00:00",
-   "pubdate": "2026-12-10T09:02:00+00:00"
-  },
-  {
-   "title": "Mélenchon : l’héritage, première cible de son programme",
-   "link": "https://lessentieldeleco.fr/9933-melenchon-lheritage-premiere-cible-de-son-programme/",
-   "summary": "",
-   "image": "https://www.ifrap.org/sites/default/files/styles/100x/public/images/2026-03/1f0ad7b331213873715409f8420d0b3f.jpeg?itok=q3tBS-sz",
-   "date": "2026-12-10T08:56:00+00:00",
-   "pubdate": "2026-12-10T08:56:00+00:00"
-  },
-  {
-   "title": "Sans plan crédible, la BCE ne viendra pas sauver la France !",
-   "link": "https://www.europe1.fr/emissions/ledito-eco/sans-plan-credible-la-bce-ne-viendra-pas-sauver-la-france-1255019",
-   "summary": "",
-   "image": "https://www.ifrap.org/sites/default/files/styles/100x/public/images/import/logo_europe1_6.jpg?itok=6FMdFcfZ",
-   "date": "2026-12-10T08:54:00+00:00",
-   "pubdate": "2026-12-10T08:54:00+00:00"
-  },
-  {
-   "title": "Sans plan, la BCE ne viendra pas sauver la France !",
-   "link": "https://www.cnews.fr/emission/2026-12-10/la-matinale-emission-du-10122026-1969717",
+   "title": "Demandez le vrai bilan fiscal !",
+   "link": "https://www.cnews.fr/emission/2026-12-17/la-matinale-emission-du-17122026-1973865",
    "summary": "",
    "image": "https://www.ifrap.org/sites/default/files/styles/100x/public/images/2025-01/images_nl_29.png?itok=gFuWqP5h",
-   "date": "2026-12-10T07:52:00+00:00",
-   "pubdate": "2026-12-10T07:52:00+00:00"
+   "date": "2026-12-17T06:06:00+00:00",
+   "pubdate": "2026-12-17T06:06:00+00:00"
+  },
+  {
+   "title": "Le chiffre du mois : les milliardaires pèsent 4 % du patrimoine mondial",
+   "link": "https://www.ifrap.org/lifrap-dans-les-medias/le-chiffre-du-mois-les-milliardaires-pesent-4-du-patrimoine-mondial",
+   "summary": "",
+   "image": "https://www.ifrap.org/sites/default/files/styles/100x/public/images/2023-10/capital.jpg?itok=NAVpztHz",
+   "date": "2026-12-16T18:59:00+00:00",
+   "pubdate": "2026-12-16T18:59:00+00:00"
+  },
+  {
+   "title": "Reforme de l’Etat : quand la galaxie libérale s’attaque à la dépense publique",
+   "link": "https://www.lagazettedescommunes.com/etat-et-collectivites/reformes-institutionnelles/reforme-de-l-etat/quand-la-galaxie-liberale-sattaque-a-la-depense-publique.A6QYTXVUNNO25IWQY7RTET7H7M.html",
+   "summary": "",
+   "image": "",
+   "date": "2026-12-16T17:57:00+00:00",
+   "pubdate": "2026-12-16T17:57:00+00:00"
+  },
+  {
+   "title": "Attal et Philippe ont-ils vocation à garder la place au chaud jusqu’en 2032 ?",
+   "link": "https://www.causeur.fr/attal-et-philippe-ont-ils-vocation-a-garder-la-place-au-chaud-jusquen-2032-339319",
+   "summary": "",
+   "image": "https://www.ifrap.org/sites/default/files/styles/100x/public/images/2026-12/design_sans_titre_8.png?itok=Pt1aHQvy",
+   "date": "2026-12-16T15:51:00+00:00",
+   "pubdate": "2026-12-16T15:51:00+00:00"
   }
  ]
 }
