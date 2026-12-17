@@ -1,5 +1,5 @@
 {
- "etag": "\"2b0cf4d45da6a3b5b10a11afe8f2d471-gzip\"",
+ "etag": "\"2a59c1f64ca8d9ed3bfbe54f567efdb8-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/monde/syrie/deux-casques-bleus-tues-dans-une-frappe-israelienne-par-erreur-en-syrie-gadi-eisenkot-exprime-de-profonds-regrets_8332254.html": "2026-12-16T17:21:24.430291+00:00",
@@ -16,12 +16,6 @@
   "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/le-japon-supprime-pour-deux-ans-la-tva-alimentaire_8310306.html": "2026-12-16T17:21:24.430291+00:00",
   "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/reportage-je-n-ai-jamais-vraiment-subi-de-cyberattaques-l-estonie-le-bon-eleve-de-l-europe-en-matiere-de-cybersecurite_8330079.html": "2026-12-16T17:21:24.430291+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/qu-est-ce-que-le-projet-de-defense-antibalistique-freyja-sur-lequel-travaillent-l-ukraine-et-les-europeens_8331456.html": "2026-12-16T17:21:24.430291+00:00",
-  "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-promet-de-reprimer-les-violences-racistes-contre-les-citoyens-arabes_8331507.html": "2026-12-16T17:21:24.430291+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-peut-etre-que-quelqu-un-l-a-vu-l-espoir-des-familles-apres-la-liberation-de-prisonniers-ukrainiens-par-la-russie_8331450.html": "2026-12-16T17:21:24.430291+00:00",
-  "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/exportations-d-armes-comment-la-guerre-en-ukraine-fait-evoluer-la-neutralite-suisse_8310282.html": "2026-12-16T17:21:24.430291+00:00",
-  "https://www.franceinfo.fr/monde/bresil/en-marge-du-g20-le-chef-d-etat-bresilien-lula-reproche-a-donald-trump-de-ne-pas-avoir-reconnu-sa-victoire-a-la-presidentielle_8331288.html": "2026-12-16T17:21:24.430291+00:00",
-  "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/canada-bresil-et-mexique-les-nouveaux-partenariats-qui-forgeront-le-monde-de-demain_8310309.html": "2026-12-16T17:21:24.430291+00:00",
-  "https://www.franceinfo.fr/monde/usa/police-de-l-immigration-americaine/un-agent-de-la-police-aux-frontieres-americaine-inculpe-pour-le-meurtre-du-manifestant-anti-ice-alex-pretti-tue-en-janvier-a-minneapolis_8331315.html": "2026-12-16T17:21:24.430291+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-appelle-tous-les-pays-qui-le-peuvent-a-fournir-des-intercepteurs-de-missiles-a-l-ukraine_8332668.html": "2026-12-17T00:15:09.078790+00:00",
   "https://www.franceinfo.fr/monde/chine/en-chine-les-marques-de-luxe-francaises-en-perte-de-vitesse_8332599.html": "2026-12-17T00:15:09.078790+00:00",
   "https://www.franceinfo.fr/monde/venezuela/est-ce-l-heure-de-la-reconciliation-au-venezuela_8332464.html": "2026-12-17T00:15:09.078790+00:00",
@@ -31,20 +25,74 @@
   "https://www.franceinfo.fr/internet/intelligence-artificielle/l-urgence-est-la-on-vous-explique-le-debat-qui-oppose-donald-trump-l-europe-et-la-chine-sur-la-regulation-de-l-ia_8332068.html": "2026-12-17T00:15:09.078790+00:00",
   "https://www.franceinfo.fr/monde/usa/midterms-2018/midterms-2026-l-essentiel-des-elections-de-mi-mandat/": "2026-12-17T00:15:09.078790+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-le-nouveau-gouvernement-a-herite-d-une-situation-economique-catastrophique-la-syrie-peine-toujours-a-se-reconstruire-deux-ans-apres-la-chute-de-bachar-al-assad_8296944.html": "2026-12-17T00:15:09.078790+00:00",
-  "https://www.franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html": "2026-12-17T00:15:09.078790+00:00"
+  "https://www.franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html": "2026-12-17T00:15:09.078790+00:00",
+  "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/donald-trump-met-son-veto-a-une-loi-contraignant-le-ministere-de-la-justice-a-publier-des-documents-dans-l-affaire-epstein_8332989.html": "2026-12-17T06:07:43.251149+00:00",
+  "https://www.franceinfo.fr/societe/justice/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_8332968.html": "2026-12-17T06:07:43.251149+00:00",
+  "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/ce-projet-avec-steven-spielberg-a-libere-quelque-chose-en-elle-le-jour-ou-ginette-kolinka-a-temoigne-pour-la-premiere-fois-de-l-horreur-de-la-shoah_8328744.html": "2026-12-17T06:07:43.251149+00:00",
+  "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html": "2026-12-17T06:07:43.251149+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html": "2026-12-17T06:07:43.251149+00:00",
+  "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-des-voyages-en-car-anti-vie-chere-en-espagne-99-de-nos-clients-viennent-de-france_8298561.html": "2026-12-17T06:07:43.251149+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Emmanuel Macron appelle tous les pays qui le peuvent à fournir des intercepteurs de missiles à l'Ukraine Le premier intercepteur antibalistique ukraino-européen sera testé \"au début de l'année 2027\", a aussi annoncé le chef de l'Etat lors d'une réunion avec Volodymyr Zelensky à Paris. Aujourd'hui",
+   "title": "Donald Trump met son veto à une loi contraignant le ministère de la Justice à publier des documents dans l'affaire Epstein Le président américain en a informé les élus de la Chambre des Représentants par une missive, quelques minutes avant la date butoir de promulgation du texte, à minuit. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/donald-trump-met-son-veto-a-une-loi-contraignant-le-ministere-de-la-justice-a-publier-des-documents-dans-l-affaire-epstein_8332989.html",
+   "summary": "Donald Trump met son veto à une loi contraignant le ministère de la Justice à publier des documents dans l'affaire Epstein",
+   "image": "https://www.franceinfo.fr/pictures/aC2qn3DVSW64bjEhAlLqqIaMB_c/61x0:3970x2688/432x297/filters:format(jpg)/2026/12/17/6b23792489ca8319063454.jpg",
+   "date": null,
+   "pubdate": "2026-12-17T06:07:43.251149+00:00"
+  },
+  {
+   "title": "Xenia Fedorova visée par une enquête pour non-déclaration d’activités d’influence étrangère Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/justice/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_8332968.html",
+   "summary": "Xenia Fedorova visée par une enquête pour non-déclaration d’activités d’influence étrangère",
+   "image": "https://www.franceinfo.fr/pictures/PMByx-F9uBAnmbtXKt0BkRqIj78/0x145:4300x2564/432x243/filters:format(jpg)/2026/12/17/6b2374f5442c1124620989.jpg",
+   "date": null,
+   "pubdate": "2026-12-17T06:07:43.251149+00:00"
+  },
+  {
+   "title": "\"Ce projet avec Steven Spielberg a libéré quelque chose en elle\" : le jour où Ginette Kolinka a témoigné pour la première fois de l'horreur de la Shoah Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/ce-projet-avec-steven-spielberg-a-libere-quelque-chose-en-elle-le-jour-ou-ginette-kolinka-a-temoigne-pour-la-premiere-fois-de-l-horreur-de-la-shoah_8328744.html",
+   "summary": "\"Ce projet avec Steven Spielberg a libéré quelque chose en elle\" : le jour où Ginette Kolinka a témoigné pour la première fois de l'horreur de la Shoah",
+   "image": "https://www.franceinfo.fr/pictures/aB3zXUgLgJ61OnMmvMvJToJPTO8/0x0:7488x4212/432x243/filters:format(jpg)/2026/12/15/6b215c65193f9252213412.jpg",
+   "date": null,
+   "pubdate": "2026-12-17T06:07:43.251149+00:00"
+  },
+  {
+   "title": "• Direct Hommage national à Ginette Kolinka : suivez la cérémonie consacrée à la survivante de la Shoah à partir de 11h30 aux Invalides Aujourd'hui • Direct",
+   "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html",
+   "summary": "Hommage national à Ginette Kolinka : suivez la cérémonie consacrée à la survivante de la Shoah à partir de 11h30 aux Invalides",
+   "image": "https://www.franceinfo.fr/pictures/EvT3AKXmjpXEWd3-7BfWK1mrpWs/0x90:2835x1684/432x243/filters:format(jpg)/2026/12/16/6b224b352ddc7138997702.jpg",
+   "date": null,
+   "pubdate": "2026-12-17T06:07:43.251149+00:00"
+  },
+  {
+   "title": "\"Si ça commence à exploser, s'il te plaît, cours au garage\" : à Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes russes 9:13 vidéo 9 minutes 13",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html",
+   "summary": "\"Si ça commence à exploser, s'il te plaît, cours au garage\" : à Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes russes",
+   "image": "https://www.franceinfo.fr/pictures/i90rJgsSIuXbh916-xX-A0WLt2E/297x0:1078x781/100x100/filters:format(jpg)/2026/12/10/6b1b0e30d3383352891264.jpg",
+   "date": null,
+   "pubdate": "2026-12-17T06:07:43.251149+00:00"
+  },
+  {
+   "title": ": Reportage Des voyages en car \"anti-vie chère\" en Espagne : \"99% de nos clients viennent de France !\" : Reportage 4:39 audio 4 minutes 39",
+   "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-des-voyages-en-car-anti-vie-chere-en-espagne-99-de-nos-clients-viennent-de-france_8298561.html",
+   "summary": "Des voyages en car \"anti-vie chère\" en Espagne : \"99% de nos clients viennent de France !\"",
+   "image": "https://www.franceinfo.fr/pictures/FwOIe13u_pSbOf9tMdvorO-Ch7o/896x0:3199x2303/100x100/filters:format(jpg)/2026/12/08/6b182fbf4aebe412416105.jpg",
+   "date": null,
+   "pubdate": "2026-12-17T06:07:43.251149+00:00"
+  },
+  {
+   "title": "Emmanuel Macron appelle tous les pays qui le peuvent à fournir des intercepteurs de missiles à l'Ukraine 16 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-appelle-tous-les-pays-qui-le-peuvent-a-fournir-des-intercepteurs-de-missiles-a-l-ukraine_8332668.html",
    "summary": "Emmanuel Macron appelle tous les pays qui le peuvent à fournir des intercepteurs de missiles à l'Ukraine",
-   "image": "https://www.franceinfo.fr/pictures/RVXFR7yw4mJpScCLS_vfQ5TrFEQ/71x0:4640x3141/432x297/filters:format(jpg)/2026/12/16/6b23101573200826835918.jpg",
+   "image": "https://www.franceinfo.fr/pictures/nvhYQa5nGrBP4SyCL9UXOmer8dY/0x245:4712x2895/432x243/filters:format(jpg)/2026/12/16/6b23101573200826835918.jpg",
    "date": null,
    "pubdate": "2026-12-17T00:15:09.078790+00:00"
   },
   {
-   "title": "En Chine, les marques de luxe françaises en perte de vitesse Aujourd'hui 3:49 vidéo 3 minutes 49",
+   "title": "En Chine, les marques de luxe françaises en perte de vitesse 16 décembre 3:49 vidéo 3 minutes 49",
    "link": "https://www.franceinfo.fr/monde/chine/en-chine-les-marques-de-luxe-francaises-en-perte-de-vitesse_8332599.html",
    "summary": "En Chine, les marques de luxe françaises en perte de vitesse",
    "image": "https://www.franceinfo.fr/pictures/_xr6WGFtC7nf6OKAaTi8uhWiO7c/0x90:1368x859/432x243/filters:format(jpg)/2026/12/16/6b22fc4db0382795116438.png",
@@ -52,7 +100,7 @@
    "pubdate": "2026-12-17T00:15:09.078790+00:00"
   },
   {
-   "title": "Est-ce l’heure de la réconciliation au Venezuela ? Aujourd'hui 1:00 vidéo 1 minute",
+   "title": "Est-ce l’heure de la réconciliation au Venezuela ? 16 décembre 1:00 vidéo 1 minute",
    "link": "https://www.franceinfo.fr/monde/venezuela/est-ce-l-heure-de-la-reconciliation-au-venezuela_8332464.html",
    "summary": "Est-ce l’heure de la réconciliation au Venezuela ?",
    "image": "https://www.franceinfo.fr/pictures/WlTz9CWUk_EJVEziUxlIPnZxuUg/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/16/6b22d7ec5f077028272313.jpg",
@@ -60,7 +108,7 @@
    "pubdate": "2026-12-17T00:15:09.078790+00:00"
   },
   {
-   "title": "Au lendemain du G20, Emmanuel Macron affiche son soutien à l'Ukraine Aujourd'hui 1:43 vidéo 1 minute 43",
+   "title": "Au lendemain du G20, Emmanuel Macron affiche son soutien à l'Ukraine 16 décembre 1:43 vidéo 1 minute 43",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-lendemain-du-g20-emmanuel-macron-affiche-son-soutien-a-l-ukraine_8332563.html",
    "summary": "Au lendemain du G20, Emmanuel Macron affiche son soutien à l'Ukraine",
    "image": "https://www.franceinfo.fr/pictures/-J1PU7GfLkft2EPjBHRQ6OGcdw0/0x0:1486x835/432x243/filters:format(jpg)/2026/12/16/6b22f3c7dd16f420237707.jpg",
@@ -68,26 +116,10 @@
    "pubdate": "2026-12-17T00:15:09.078790+00:00"
   },
   {
-   "title": "\"Ça n'avait aucun sens\" : un ancien soldat russe, déserteur de l'armée de Poutine, témoigne dans le 20 Heures Aujourd'hui 2:25 vidéo 2 minutes 25",
+   "title": "\"Ça n'avait aucun sens\" : un ancien soldat russe, déserteur de l'armée de Poutine, témoigne dans le 20 Heures 16 décembre 2:25 vidéo 2 minutes 25",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ca-n-avait-aucun-sens-un-ancien-soldat-russe-deserteur-de-l-armee-de-poutine-temoigne-dans-le-20-heures_8332566.html",
    "summary": "\"Ça n'avait aucun sens\" : un ancien soldat russe, déserteur de l'armée de Poutine, témoigne dans le 20 Heures",
    "image": "https://www.franceinfo.fr/pictures/RqU3AwXYWg81g-k0zpbfNGDK6dY/0x78:1380x855/432x243/filters:format(jpg)/2026/12/16/6b22f121a4a60953755564.png",
-   "date": null,
-   "pubdate": "2026-12-17T00:15:09.078790+00:00"
-  },
-  {
-   "title": "\"Particulièrement cynique\" : les photos de chasse de l'influenceuse française Johanna Clermont en Ukraine provoquent un tollé Aujourd'hui",
-   "link": "https://www.franceinfo.fr/environnement/biodiversite/chasse-et-braconnage/particulierement-cynique-les-photos-de-chasse-de-l-influenceuse-francaise-johanna-clermont-en-ukraine-provoquent-un-tolle_8331606.html",
-   "summary": "\"Particulièrement cynique\" : les photos de chasse de l'influenceuse française Johanna Clermont en Ukraine provoquent un tollé",
-   "image": "https://www.franceinfo.fr/pictures/sidsGw5OqJEUDERd31_nRX8rcps/0x0:1800x1012/432x243/filters:format(jpg)/2026/12/16/6b2290ce5fb79420630713.jpg",
-   "date": null,
-   "pubdate": "2026-12-17T00:15:09.078790+00:00"
-  },
-  {
-   "title": "\"L'urgence est là\" : on vous explique le débat qui oppose Donald Trump, l'Europe et la Chine sur la régulation de l'IA Aujourd'hui",
-   "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-urgence-est-la-on-vous-explique-le-debat-qui-oppose-donald-trump-l-europe-et-la-chine-sur-la-regulation-de-l-ia_8332068.html",
-   "summary": "\"L'urgence est là\" : on vous explique le débat qui oppose Donald Trump, l'Europe et la Chine sur la régulation de l'IA",
-   "image": "https://www.franceinfo.fr/pictures/rsvHDHtRyhN6LIPZvO4R394hCyE/0x0:4032x2268/432x243/filters:format(jpg)/2026/12/16/6b22b9abef648735879235.jpg",
    "date": null,
    "pubdate": "2026-12-17T00:15:09.078790+00:00"
   },
@@ -116,20 +148,20 @@
    "pubdate": "2026-12-17T00:15:09.078790+00:00"
   },
   {
-   "title": "Deux casques bleus tués dans une frappe israélienne \"par erreur\" en Syrie, Gadi Eisenkot exprime de \"profonds regrets\" Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/syrie/deux-casques-bleus-tues-dans-une-frappe-israelienne-par-erreur-en-syrie-gadi-eisenkot-exprime-de-profonds-regrets_8332254.html",
-   "summary": "Deux casques bleus tués dans une frappe israélienne \"par erreur\" en Syrie, Gadi Eisenkot exprime de \"profonds regrets\"",
-   "image": "https://www.franceinfo.fr/pictures/KeqfuVzfQJEGrdRpBOzbRYkeZ_Q/0x0:1200x675/432x243/filters:format(jpg)/2026/12/16/6b22c2f172888590506683.jpg",
+   "title": "\"Particulièrement cynique\" : les photos de chasse de l'influenceuse française Johanna Clermont en Ukraine provoquent un tollé De nombreux Ukrainiens ont été offusqués par la publication de \"l'influenceuse chasse\" posant fièrement devant un cerf abattu, dans une région où la chasse est strictement interdite. Une enquête a été ouverte par la police locale. 16 décembre",
+   "link": "https://www.franceinfo.fr/environnement/biodiversite/chasse-et-braconnage/particulierement-cynique-les-photos-de-chasse-de-l-influenceuse-francaise-johanna-clermont-en-ukraine-provoquent-un-tolle_8331606.html",
+   "summary": "\"Particulièrement cynique\" : les photos de chasse de l'influenceuse française Johanna Clermont en Ukraine provoquent un tollé",
+   "image": "https://www.franceinfo.fr/pictures/sidsGw5OqJEUDERd31_nRX8rcps/0x0:1800x1012/432x243/filters:format(jpg)/2026/12/16/6b2290ce5fb79420630713.jpg",
    "date": null,
-   "pubdate": "2026-12-16T17:21:24.430291+00:00"
+   "pubdate": "2026-12-17T00:15:09.078790+00:00"
   },
   {
-   "title": "\"Les narcotrafiquants cherchent à diversifier leur business\" : pourquoi l'Europe fait face à un \"tsunami de cocaïne\" Aujourd'hui",
-   "link": "https://www.franceinfo.fr/societe/drogue/les-narcotrafiquants-cherchent-a-diversifier-leur-business-pourquoi-l-europe-fait-face-a-un-tsunami-de-cocaine_8332011.html",
-   "summary": "\"Les narcotrafiquants cherchent à diversifier leur business\" : pourquoi l'Europe fait face à un \"tsunami de cocaïne\"",
-   "image": "https://www.franceinfo.fr/pictures/IhPo7xgKfMD9AMWChsqfvctS_2A/0x302:5806x3568/432x243/filters:format(jpg)/2026/12/16/6b22bb57b4730951600013.jpg",
+   "title": "\"L'urgence est là\" : on vous explique le débat qui oppose Donald Trump, l'Europe et la Chine sur la régulation de l'IA L'encadrement du développement de l'Intelligence artificielle s'est retrouvé au cœur des discussions lors du G20 à Miami, où trois visions se sont affrontées. 16 décembre",
+   "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-urgence-est-la-on-vous-explique-le-debat-qui-oppose-donald-trump-l-europe-et-la-chine-sur-la-regulation-de-l-ia_8332068.html",
+   "summary": "\"L'urgence est là\" : on vous explique le débat qui oppose Donald Trump, l'Europe et la Chine sur la régulation de l'IA",
+   "image": "https://www.franceinfo.fr/pictures/rsvHDHtRyhN6LIPZvO4R394hCyE/0x0:4032x2268/432x243/filters:format(jpg)/2026/12/16/6b22b9abef648735879235.jpg",
    "date": null,
-   "pubdate": "2026-12-16T17:21:24.430291+00:00"
+   "pubdate": "2026-12-17T00:15:09.078790+00:00"
   },
   {
    "title": "Léon XIV en France : l'essentiel de la visite du pape 15 contenus",
@@ -156,7 +188,23 @@
    "pubdate": "2026-12-16T17:21:24.430291+00:00"
   },
   {
-   "title": "L'Union européenne et l'Inde signent un accord commercial \"historique\" établissant une zone de libre-échange reliant deux milliards d'habitants Cet accord \"marque le début d'un âge d'or dans nos relations\", a salué le Premier ministre indien, Narendra Modi, mercredi à Bruxelles. Aujourd'hui",
+   "title": "Deux casques bleus tués dans une frappe israélienne \"par erreur\" en Syrie, Gadi Eisenkot exprime de \"profonds regrets\" Le régime syrien a condamné ce tir d'obus \"avec la plus grande fermeté\" et dénoncé \"une violation flagrante du droit international\". 16 décembre",
+   "link": "https://www.franceinfo.fr/monde/syrie/deux-casques-bleus-tues-dans-une-frappe-israelienne-par-erreur-en-syrie-gadi-eisenkot-exprime-de-profonds-regrets_8332254.html",
+   "summary": "Deux casques bleus tués dans une frappe israélienne \"par erreur\" en Syrie, Gadi Eisenkot exprime de \"profonds regrets\"",
+   "image": "https://www.franceinfo.fr/pictures/KeqfuVzfQJEGrdRpBOzbRYkeZ_Q/0x0:1200x675/432x243/filters:format(jpg)/2026/12/16/6b22c2f172888590506683.jpg",
+   "date": null,
+   "pubdate": "2026-12-16T17:21:24.430291+00:00"
+  },
+  {
+   "title": "\"Les narcotrafiquants cherchent à diversifier leur business\" : pourquoi l'Europe fait face à un \"tsunami de cocaïne\" Selon le spécialiste de l'économie du crime organisé, il y a 50% de production de cocaïne en plus en Colombie. Les narcotrafiquants ont quasiment des moyens illimités pour déverser leur production en France. 16 décembre",
+   "link": "https://www.franceinfo.fr/societe/drogue/les-narcotrafiquants-cherchent-a-diversifier-leur-business-pourquoi-l-europe-fait-face-a-un-tsunami-de-cocaine_8332011.html",
+   "summary": "\"Les narcotrafiquants cherchent à diversifier leur business\" : pourquoi l'Europe fait face à un \"tsunami de cocaïne\"",
+   "image": "https://www.franceinfo.fr/pictures/IhPo7xgKfMD9AMWChsqfvctS_2A/0x302:5806x3568/432x243/filters:format(jpg)/2026/12/16/6b22bb57b4730951600013.jpg",
+   "date": null,
+   "pubdate": "2026-12-16T17:21:24.430291+00:00"
+  },
+  {
+   "title": "L'Union européenne et l'Inde signent un accord commercial \"historique\" établissant une zone de libre-échange reliant deux milliards d'habitants Cet accord \"marque le début d'un âge d'or dans nos relations\", a salué le Premier ministre indien, Narendra Modi, mercredi à Bruxelles. 16 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-et-l-inde-signent-un-accord-commercial-historique-etablissant-une-zone-de-libre-echange-reliant-deux-milliards-d-habitants_8332182.html",
    "summary": "L'Union européenne et l'Inde signent un accord commercial \"historique\" établissant une zone de libre-échange reliant deux milliards d'habitants",
    "image": "https://www.franceinfo.fr/pictures/DX3ExFzGFBQ3gr0ALwk1trmmuYw/0x0:1200x675/432x243/filters:format(jpg)/2026/12/16/6b22ba88abdeb456232372.jpg",
@@ -164,7 +212,7 @@
    "pubdate": "2026-12-16T17:21:24.430291+00:00"
   },
   {
-   "title": "\"S'il y a un pays qui veut la paix, c'est l'Ukraine\", répond Emmanuel Macron à Donald Trump Mardi soir, le président américain avait estimé que Vladimir Poutine souhaitait \"conclure un accord\", ce qui n'est pas le cas, selon lui, de son homologue ukrainien, Volodymyr Zelensky. Aujourd'hui",
+   "title": "\"S'il y a un pays qui veut la paix, c'est l'Ukraine\", répond Emmanuel Macron à Donald Trump Mardi soir, le président américain avait estimé que Vladimir Poutine souhaitait \"conclure un accord\", ce qui n'est pas le cas, selon lui, de son homologue ukrainien, Volodymyr Zelensky. 16 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-repond-emmanuel-macron-a-donald-trump_8331897.html",
    "summary": "\"S'il y a un pays qui veut la paix, c'est l'Ukraine\", répond Emmanuel Macron à Donald Trump",
    "image": "https://www.franceinfo.fr/pictures/xhTyx4IfmbJocqnSDMC9rLp7pRw/0x0:1200x675/432x243/filters:format(jpg)/2026/12/16/6b2294223a0af867752645.jpg",
@@ -172,7 +220,7 @@
    "pubdate": "2026-12-16T17:21:24.430291+00:00"
   },
   {
-   "title": "Comment les virus tropicaux prennent pied en Suisse Les premiers cas de chikungunya acquis localement en Suisse sont un signe de ce qui nous attend, préviennent les chercheurs. Quatre infections au Tessin, au sud du pays, en novembre, ont souligné l'influence du changement climatique dans l'augmentation du risque de virus tropicaux, analyse le média public suisse Swiss info dans cet article. Aujourd'hui",
+   "title": "Comment les virus tropicaux prennent pied en Suisse Les premiers cas de chikungunya acquis localement en Suisse sont un signe de ce qui nous attend, préviennent les chercheurs. Quatre infections au Tessin, au sud du pays, en novembre, ont souligné l'influence du changement climatique dans l'augmentation du risque de virus tropicaux, analyse le média public suisse Swiss info dans cet article. 16 décembre",
    "link": "https://www.franceinfo.fr/sante/maladie/chikungunya/comment-les-virus-tropicaux-prennent-pied-en-suisse_8332032.html",
    "summary": "Comment les virus tropicaux prennent pied en Suisse",
    "image": "https://www.franceinfo.fr/pictures/UBhvFlzABikaojuK9TRN1-STt1c/0x96:1840x1131/432x243/filters:format(jpg)/2026/12/16/6b22a97195a64248216470.jpg",
@@ -180,7 +228,7 @@
    "pubdate": "2026-12-16T17:21:24.430291+00:00"
   },
   {
-   "title": "Un survivant des attaques du 7-Octobre gagne au loto en Israël et dit vouloir \"faire le bien\" avec une partie de ses gains Assurant vouloir conserver son mode de vie actuel, le jeune homme a fait savoir qu'il consacrerait une dîme, un dixième de ses gains, selon la tradition juive, à \"faire le bien\". Aujourd'hui",
+   "title": "Un survivant des attaques du 7-Octobre gagne au loto en Israël et dit vouloir \"faire le bien\" avec une partie de ses gains Assurant vouloir conserver son mode de vie actuel, le jeune homme a fait savoir qu'il consacrerait une dîme, un dixième de ses gains, selon la tradition juive, à \"faire le bien\". 16 décembre",
    "link": "https://www.franceinfo.fr/monde/proche-orient/attaques-du-7-octobre/un-survivant-des-attaques-du-7-octobre-gagne-au-loto-en-israel-et-dit-vouloir-faire-le-bien-avec-une-partie-de-ses-gains_8331963.html",
    "summary": "Un survivant des attaques du 7-Octobre gagne au loto en Israël et dit vouloir \"faire le bien\" avec une partie de ses gains",
    "image": "https://www.franceinfo.fr/pictures/gBeK8rL_xriolSKHJ4pK2mCC9Do/0x124:1024x700/432x243/filters:format(jpg)/2026/12/16/6b22a8c953a2b982974070.jpg",
@@ -188,7 +236,7 @@
    "pubdate": "2026-12-16T17:21:24.430291+00:00"
   },
   {
-   "title": ": Podcast Fin du G20, voitures autonomes et “Dunesday” : ça dit quoi ce 16 décembre ? Ce mercredi 16 décembre, on revient sur la fin d’un G20 très Trumpien, l’Union européenne donne son feu vert aux voitures qui se conduisent presque toutes seules et “Dunesday” : Dune contre Avengers au cinéma. Aujourd'hui : Podcast 6:46 audio 6 minutes 46",
+   "title": ": Podcast Fin du G20, voitures autonomes et “Dunesday” : ça dit quoi ce 16 décembre ? Ce mercredi 16 décembre, on revient sur la fin d’un G20 très Trumpien, l’Union européenne donne son feu vert aux voitures qui se conduisent presque toutes seules et “Dunesday” : Dune contre Avengers au cinéma. 16 décembre : Podcast 6:46 audio 6 minutes 46",
    "link": "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/podcast-fin-du-g20-voitures-autonomes-et-dunesday-ca-dit-quoi-ce-16-decembre_8322378.html",
    "summary": "Fin du G20, voitures autonomes et “Dunesday” : ça dit quoi ce 16 décembre ?",
    "image": "https://www.franceinfo.fr/pictures/gS70vVQtF7t9PeOlvE8wpLZqG24/0x125:1200x800/432x243/filters:format(jpg)/2026/12/16/6b2294d1870a1024800009.jpg",
@@ -196,7 +244,7 @@
    "pubdate": "2026-12-16T17:21:24.430291+00:00"
   },
   {
-   "title": "Le glyphosate reste autorisé jusqu'en 2033, après une nouvelle décision de justice européenne L'avocate Corinne Lepage était notamment à l'origine de la contestation menée par plusieurs ONG et annonce faire appel, a appris France Inter. Mais elle dénonce un \"concours de lenteur\" entre les instances judiciaires européennes. Aujourd'hui",
+   "title": "Le glyphosate reste autorisé jusqu'en 2033, après une nouvelle décision de justice européenne L'avocate Corinne Lepage était notamment à l'origine de la contestation menée par plusieurs ONG et annonce faire appel, a appris France Inter. Mais elle dénonce un \"concours de lenteur\" entre les instances judiciaires européennes. 16 décembre",
    "link": "https://www.franceinfo.fr/environnement/transition-ecologique-de-l-agriculture/pesticides/glyphosate/la-justice-europeenne-a-deboute-des-ong-environnementales-le-glyphosate-reste-autorise-jusqu-en-2033_8331858.html",
    "summary": "Le glyphosate reste autorisé jusqu'en 2033, après une nouvelle décision de justice européenne",
    "image": "https://www.franceinfo.fr/pictures/GoKldKFgdZNGxX0FfeGGRndbAFc/0x290:5568x3422/432x243/filters:format(jpg)/2026/12/16/6b22860e03ed3947686298.jpg",
@@ -204,7 +252,7 @@
    "pubdate": "2026-12-16T17:21:24.430291+00:00"
   },
   {
-   "title": "Le Japon supprime pour deux ans la TVA alimentaire À l'occasion de la campagne présidentielle en France, plusieurs candidats proposent de supprimer la TVA sur les produits de première nécessité. Or un pays vient d’annoncer qu’il allait tout de suite appliquer cette solution pour l'alimentation. C'est le Japon. Mais les experts ont des doutes sur son efficacité. Aujourd'hui 2:36 audio 2 minutes 36",
+   "title": "Le Japon supprime pour deux ans la TVA alimentaire À l'occasion de la campagne présidentielle en France, plusieurs candidats proposent de supprimer la TVA sur les produits de première nécessité. Or un pays vient d’annoncer qu’il allait tout de suite appliquer cette solution pour l'alimentation. C'est le Japon. Mais les experts ont des doutes sur son efficacité. 16 décembre 2:36 audio 2 minutes 36",
    "link": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/le-japon-supprime-pour-deux-ans-la-tva-alimentaire_8310306.html",
    "summary": "Le Japon supprime pour deux ans la TVA alimentaire",
    "image": "https://www.franceinfo.fr/pictures/wzyHOQnkk8j54_iu0Yren2cWQg0/0x100:1920x1180/432x243/filters:format(jpg)/2026/12/16/6b22811d08df8226711438.jpg",
@@ -212,7 +260,7 @@
    "pubdate": "2026-12-16T17:21:24.430291+00:00"
   },
   {
-   "title": ": Reportage \"Je n'ai jamais vraiment subi de cyberattaques\" : l'Estonie, le bon élève de l'Europe en matière de cybersécurité Citoyens sensibilisés, entreprises vigilantes et données publiques sauvegardées à l'étranger… Face aux menaces informatiques qui s'intensifient en Europe, les Estoniens affichent une certaine sérénité. Aujourd'hui : Reportage",
+   "title": ": Reportage \"Je n'ai jamais vraiment subi de cyberattaques\" : l'Estonie, le bon élève de l'Europe en matière de cybersécurité Citoyens sensibilisés, entreprises vigilantes et données publiques sauvegardées à l'étranger… Face aux menaces informatiques qui s'intensifient en Europe, les Estoniens affichent une certaine sérénité. 16 décembre : Reportage",
    "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/reportage-je-n-ai-jamais-vraiment-subi-de-cyberattaques-l-estonie-le-bon-eleve-de-l-europe-en-matiere-de-cybersecurite_8330079.html",
    "summary": "\"Je n'ai jamais vraiment subi de cyberattaques\" : l'Estonie, le bon élève de l'Europe en matière de cybersécurité",
    "image": "https://www.franceinfo.fr/pictures/qYhUOnicLqlyOWGFmf9kLxQOSTc/0x120:1280x840/432x243/filters:format(jpg)/2026/12/16/6b22b7210f9f7068390314.jpeg",
@@ -220,58 +268,10 @@
    "pubdate": "2026-12-16T17:21:24.430291+00:00"
   },
   {
-   "title": "Qu'est-ce que le projet de défense antibalistique Freyja, sur lequel travaillent l'Ukraine et les Européens ? Le projet, lancé en juillet, vise à donner des moyens de défense supplémentaires à l'Ukraine pour protéger son espace aérien des missiles balistiques russes. Neuf pays européens, dont la France, se sont associés à Kiev dans ce cadre. Aujourd'hui",
+   "title": "Qu'est-ce que le projet de défense antibalistique Freyja, sur lequel travaillent l'Ukraine et les Européens ? Le projet, lancé en juillet, vise à donner des moyens de défense supplémentaires à l'Ukraine pour protéger son espace aérien des missiles balistiques russes. Neuf pays européens, dont la France, se sont associés à Kiev dans ce cadre. 16 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/qu-est-ce-que-le-projet-de-defense-antibalistique-freyja-sur-lequel-travaillent-l-ukraine-et-les-europeens_8331456.html",
    "summary": "Qu'est-ce que le projet de défense antibalistique Freyja, sur lequel travaillent l'Ukraine et les Européens ?",
    "image": "https://www.franceinfo.fr/pictures/6OntoSsygTMB8Bc7ZIxFtHmCgbw/0x554:5616x3713/432x243/filters:format(jpg)/2026/12/16/6b2248bb90e05684923034.jpg",
-   "date": null,
-   "pubdate": "2026-12-16T17:21:24.430291+00:00"
-  },
-  {
-   "title": "Le Premier ministre israélien Gadi Eisenkot promet de réprimer les violences racistes contre les citoyens arabes Il a précisé que le nouveau ministre de la Sécurité nationale, Yaïr Golan, avait ordonné à la police d'arrêter les émeutiers et de faire preuve d'une \"main de fer\" pour prévenir de nouvelles violences. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-promet-de-reprimer-les-violences-racistes-contre-les-citoyens-arabes_8331507.html",
-   "summary": "Le Premier ministre israélien Gadi Eisenkot promet de réprimer les violences racistes contre les citoyens arabes",
-   "image": "https://www.franceinfo.fr/pictures/dDW53y4qWaqVIQtmmXj7Pbj6VFc/0x0:3519x1979/432x243/filters:format(jpg)/2026/12/16/6b226a0fe1050393174508.jpg",
-   "date": null,
-   "pubdate": "2026-12-16T17:21:24.430291+00:00"
-  },
-  {
-   "title": ": Reportage \"Peut-être que quelqu'un l'a vu\" : l'espoir des familles après la libération de prisonniers ukrainiens par la Russie Des centaines de prisonniers ukrainiens ont retrouvé leur pays mardi. Après des mois, parfois des années sans nouvelles, de nombreuses familles se sont rassemblées dans l'espoir de retrouver un proche parmi ceux libérés par la Russie. Aujourd'hui : Reportage",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-peut-etre-que-quelqu-un-l-a-vu-l-espoir-des-familles-apres-la-liberation-de-prisonniers-ukrainiens-par-la-russie_8331450.html",
-   "summary": "\"Peut-être que quelqu'un l'a vu\" : l'espoir des familles après la libération de prisonniers ukrainiens par la Russie",
-   "image": "https://www.franceinfo.fr/pictures/B3gXZ0ydn5fF-z4WEsdokyhQ9k4/0x0:5817x3272/432x243/filters:format(jpg)/2026/12/16/6b2241ed1969a711170975.jpg",
-   "date": null,
-   "pubdate": "2026-12-16T17:21:24.430291+00:00"
-  },
-  {
-   "title": "Exportations d'armes : comment la guerre en Ukraine fait évoluer la neutralité suisse Les Suisses ont approuvé une réforme permettant à leur pays d'exporter plus facilement du matériel militaire. Soutenue par le gouvernement et les milieux économiques, cette modification de la loi sur le matériel de guerre ravive le débat sur la traditionnelle neutralité helvétique. Aujourd'hui 2:32 audio 2 minutes 32",
-   "link": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/exportations-d-armes-comment-la-guerre-en-ukraine-fait-evoluer-la-neutralite-suisse_8310282.html",
-   "summary": "Exportations d'armes : comment la guerre en Ukraine fait évoluer la neutralité suisse",
-   "image": "https://www.franceinfo.fr/pictures/8N8ZeveCenBhNsMFZlC76n6y5j4/0x5:1024x581/432x243/filters:format(jpg)/2026/11/12/6af5755dea1a1921551249.jpg",
-   "date": null,
-   "pubdate": "2026-12-16T17:21:24.430291+00:00"
-  },
-  {
-   "title": "En marge du G20, le Brésilien Lula reproche à Donald Trump de ne pas avoir reconnu sa victoire à la présidentielle Le président brésilien a par ailleurs évoqué la fuite du sénateur Flavio Bolsonaro aux Etats-Unis, estimant qu'il s'agissait d'une \"erreur politique\" de la part de son homologue américain. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/bresil/en-marge-du-g20-le-chef-d-etat-bresilien-lula-reproche-a-donald-trump-de-ne-pas-avoir-reconnu-sa-victoire-a-la-presidentielle_8331288.html",
-   "summary": "En marge du G20, le Brésilien Lula reproche à Donald Trump de ne pas avoir reconnu sa victoire à la présidentielle",
-   "image": "https://www.franceinfo.fr/pictures/hY5HM4FYTTzbpW-eqn5EhLul7m4/0x81:4343x2524/432x243/filters:format(jpg)/2026/12/16/6b223b99a5bfb932793675.jpg",
-   "date": null,
-   "pubdate": "2026-12-16T17:21:24.430291+00:00"
-  },
-  {
-   "title": "Canada, Brésil et Mexique... Les nouveaux partenariats qui forgeront le monde de demain L’information peut paraître anodine et pourtant elle est plus importante qu’il n’y paraît. Canada, Brésil et Mexique annoncent la création d’un partenariat stratégique depuis Miami. Aujourd'hui 2:56 audio 2 minutes 56",
-   "link": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/canada-bresil-et-mexique-les-nouveaux-partenariats-qui-forgeront-le-monde-de-demain_8310309.html",
-   "summary": "Canada, Brésil et Mexique... Les nouveaux partenariats qui forgeront le monde de demain",
-   "image": "https://www.franceinfo.fr/pictures/3pVaNE8zfffyAGrOu0guXbw0WSA/0x0:1200x675/432x243/filters:format(jpg)/2026/12/16/6b223535e8f44305775272.jpg",
-   "date": null,
-   "pubdate": "2026-12-16T17:21:24.430291+00:00"
-  },
-  {
-   "title": "Un agent de la police aux frontières américaine inculpé pour le meurtre d'Alex Pretti, tué en janvier à Minneapolis L'infirmier de 37 ans avait été abattu par deux agents de la police aux frontières alors qu'il résistait à son interpellation. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/usa/police-de-l-immigration-americaine/un-agent-de-la-police-aux-frontieres-americaine-inculpe-pour-le-meurtre-du-manifestant-anti-ice-alex-pretti-tue-en-janvier-a-minneapolis_8331315.html",
-   "summary": "Un agent de la police aux frontières américaine inculpé pour le meurtre d'Alex Pretti, tué en janvier à Minneapolis",
-   "image": "https://www.franceinfo.fr/pictures/acJFZPMG48T6TkJ5mVdjGdH0FYA/0x613:5886x3924/432x243/filters:format(jpg)/2026/12/16/6b2231ec71ea2462173596.jpg",
    "date": null,
    "pubdate": "2026-12-16T17:21:24.430291+00:00"
   }
