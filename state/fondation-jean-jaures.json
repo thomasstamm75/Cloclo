@@ -1,16 +1,24 @@
 {
  "etag": "",
- "last_modified": "Wed, 16 Dec 2026 17:23:24 GMT",
+ "last_modified": "Thu, 17 Dec 2026 13:02:10 GMT",
  "first_seen": {
-  "https://www.jean-jaures.org/publication/la-politique-etrangere-francaise-en-afrique-de-louest-a-lepreuve-de-ses-limites-lurgence-de-se-reinventer/": "2026-12-10T11:00:00+00:00",
-  "https://www.jean-jaures.org/publication/les-centres-de-donnees-nouvel-objet-economique-et-politique-vers-une-nouvelle-doctrine-collective/": "2026-12-10T11:00:00+00:00",
   "https://www.jean-jaures.org/publication/au-coeur-des-foyers-enquete-sur-lemploi-a-domicile-en-france/": "2026-12-11T11:00:00+00:00",
   "https://www.jean-jaures.org/publication/pourquoi-et-comment-la-gauche-devrait-semparer-de-la-question-des-pme/": "2026-12-14T11:00:00+00:00",
   "https://www.jean-jaures.org/publication/les-angles-morts-de-la-solitude-au-travail-et-les-pistes-pour-y-remedier/": "2026-12-15T11:00:00+00:00",
-  "https://www.jean-jaures.org/publication/la-tech-un-secteur-en-ebullition/": "2026-12-16T11:00:00+00:00"
+  "https://www.jean-jaures.org/publication/la-tech-un-secteur-en-ebullition/": "2026-12-16T11:00:00+00:00",
+  "https://www.jean-jaures.org/publication/travail-quand-zola-imaginait-une-societe-future-fondee-sur-leconomie-sociale-et-solidaire/": "2026-12-17T11:00:00+00:00",
+  "https://www.jean-jaures.org/publication/de-la-haine-des-fonctionnaires-a-la-haine-de-la-democratie/": "2026-12-15T11:00:00+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "Travail : quand Zola imaginait une société future fondée sur l’économie sociale et solidaire",
+   "link": "https://www.jean-jaures.org/publication/travail-quand-zola-imaginait-une-societe-future-fondee-sur-leconomie-sociale-et-solidaire/",
+   "summary": "",
+   "image": "",
+   "date": "2026-12-17T11:00:00+00:00",
+   "pubdate": "2026-12-17T11:00:00+00:00"
+  },
   {
    "title": "La tech, un secteur en ébullition",
    "link": "https://www.jean-jaures.org/publication/la-tech-un-secteur-en-ebullition/",
@@ -18,6 +26,14 @@
    "image": "",
    "date": "2026-12-16T11:00:00+00:00",
    "pubdate": "2026-12-16T11:00:00+00:00"
+  },
+  {
+   "title": "De la haine des fonctionnaires à la haine de la démocratie",
+   "link": "https://www.jean-jaures.org/publication/de-la-haine-des-fonctionnaires-a-la-haine-de-la-democratie/",
+   "summary": "",
+   "image": "",
+   "date": "2026-12-15T11:00:00+00:00",
+   "pubdate": "2026-12-15T11:00:00+00:00"
   },
   {
    "title": "Les angles morts de la solitude au travail et les pistes pour y remédier",
@@ -42,22 +58,6 @@
    "image": "",
    "date": "2026-12-11T11:00:00+00:00",
    "pubdate": "2026-12-11T11:00:00+00:00"
-  },
-  {
-   "title": "Les centres de données, nouvel objet économique et politique : vers une nouvelle doctrine collective ?",
-   "link": "https://www.jean-jaures.org/publication/les-centres-de-donnees-nouvel-objet-economique-et-politique-vers-une-nouvelle-doctrine-collective/",
-   "summary": "",
-   "image": "",
-   "date": "2026-12-10T11:00:00+00:00",
-   "pubdate": "2026-12-10T11:00:00+00:00"
-  },
-  {
-   "title": "La politique étrangère française en Afrique de l’Ouest à l’épreuve de ses limites : l’urgence de se réinventer",
-   "link": "https://www.jean-jaures.org/publication/la-politique-etrangere-francaise-en-afrique-de-louest-a-lepreuve-de-ses-limites-lurgence-de-se-reinventer/",
-   "summary": "",
-   "image": "",
-   "date": "2026-12-10T11:00:00+00:00",
-   "pubdate": "2026-12-10T11:00:00+00:00"
   }
  ]
 }

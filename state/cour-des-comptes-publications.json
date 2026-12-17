@@ -1,8 +1,7 @@
 {
- "etag": "W/\"1797481851\"",
- "last_modified": "Thu, 17 Dec 2026 04:30:51 GMT",
+ "etag": "W/\"1797512674\"",
+ "last_modified": "Thu, 17 Dec 2026 13:04:34 GMT",
  "first_seen": {
-  "https://www.ccomptes.fr/fr/publications/le-conservatoire-national-superieur-dart-dramatique": "2026-11-30T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/note-thematique-les-moyens-de-la-politique-de-defense": "2026-12-01T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/groupement-de-cooperation-sanitaire-gcs-logistique-de-lorne": "2026-12-01T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/note-thematique-lexecution-des-sanctions-penales": "2026-12-01T11:00:00+00:00",
@@ -11,10 +10,19 @@
   "https://www.ccomptes.fr/fr/publications/le-livret-de-developpement-durable-et-solidaire": "2026-12-04T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/la-situation-financiere-de-luniversite-de-lille": "2026-12-08T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/etablissement-dhebergement-pour-personnes-agees-dependantes-ehpad-les-jardins-1": "2026-12-11T11:00:00+00:00",
-  "https://www.ccomptes.fr/fr/publications/les-sous-prefectures": "2026-12-16T11:00:00+00:00"
+  "https://www.ccomptes.fr/fr/publications/les-sous-prefectures": "2026-12-16T11:00:00+00:00",
+  "https://www.ccomptes.fr/fr/publications/institut-hospitalo-universitaire-ihu-de-strasbourg": "2026-12-17T11:00:00+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "Institut hospitalo-universitaire (IHU) de Strasbourg",
+   "link": "https://www.ccomptes.fr/fr/publications/institut-hospitalo-universitaire-ihu-de-strasbourg",
+   "summary": "La procureure générale près la Cour des comptes avait renvoyé devant la chambre du contentieux des dirigeants de l’IHU de Strasbourg, pour qu’il soit statué sur leur responsabilité au regard des infractions d’engagement de dépenses sans habilitation, d’octroi d’un avantage injustiﬁé et de fautes gra...",
+   "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2024-07/balance-182x98.jpg?itok=LL1Wvw-F",
+   "date": "2026-12-17T11:00:00+00:00",
+   "pubdate": "2026-12-17T11:00:00+00:00"
+  },
   {
    "title": "Les sous-préfectures",
    "link": "https://www.ccomptes.fr/fr/publications/les-sous-prefectures",
@@ -86,14 +94,6 @@
    "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2026-09/Notes%20structurelles-182x98.jpg?itok=s2UZMOhh",
    "date": "2026-12-01T11:00:00+00:00",
    "pubdate": "2026-12-01T11:00:00+00:00"
-  },
-  {
-   "title": "Le Conservatoire national supérieur d’art dramatique",
-   "link": "https://www.ccomptes.fr/fr/publications/le-conservatoire-national-superieur-dart-dramatique",
-   "summary": "Le Conservatoire national supérieur d’art dramatique (CNSAD) est l’un des plus anciens établissements européens d’enseignement artistique supérieur. Héritier de l’École royale de chant et de déclamation créée en 1784, érigé en établissement distinct en 1946, il a retrouvé depuis 1947 la rue du Conse...",
-   "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2026-10/Conservatoire-national-superieur-d-art-dramatique-182x98.jpg?itok=9AXzacZ6",
-   "date": "2026-11-30T11:00:00+00:00",
-   "pubdate": "2026-11-30T11:00:00+00:00"
   }
  ]
 }
