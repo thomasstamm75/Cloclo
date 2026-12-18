@@ -5,8 +5,15 @@
     <link>https://www.radiofrance.fr/franceculture/podcasts/le-temps-du-debat</link>
     <description>Flux fabriqué par Cloclo à partir de https://www.radiofrance.fr/franceculture/podcasts/le-temps-du-debat</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:46:28 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:44:50 +0000</lastBuildDate>
     <atom:link href="https://thomasstamm75.github.io/Cloclo/france-culture-question-du-soir.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>L'ONU est-elle dans l'impasse ?</title>
+      <link>https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/l-onu-est-elle-dans-l-impasse-7602219</link>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/l-onu-est-elle-dans-l-impasse-7602219</guid>
+      <pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
+      <description>&lt;img src="https://www.radiofrance.fr/pikapi/images/e5ef5200-aff4-460d-83ee-8dc89de87fbe/2048" alt=""/&gt;&lt;p&gt;À quelques jours de la fin du mandat d’Antonio Guterres, l’ONU n’a toujours pas désigné son successeur. Entre rivalités diplomatiques et vétos des grandes puissances, cette impasse illustre-t-elle la crise que traverse l’institution internationale ?&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Le bon sens est-il démocratique ?</title>
       <link>https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/le-bon-sens-est-il-democratique-2945660</link>
@@ -132,13 +139,6 @@
       <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/les-hauts-fonctionnaires-peuvent-ils-s-engager-dans-la-presidentielle-5630984</guid>
       <pubDate>Tue, 24 Nov 2026 23:57:20 +0000</pubDate>
       <description>&lt;img src="https://www.radiofrance.fr/pikapi/images/ba65ebf3-2c70-4817-8d94-504b91800d02/2048" alt=""/&gt;&lt;p&gt;Cette semaine, la question de la neutralité des hauts fonctionnaires a été remise sur le devant de la scène. Trois invités viennent discuter des spécificités de ce statut, entre neutralité, intérêt général et intérêt des gouvernements pour lesquels ils travaillent.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Faut-il une règle d'or budgétaire ?</title>
-      <link>https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/faut-il-une-regle-d-or-budgetaire-9050437</link>
-      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/faut-il-une-regle-d-or-budgetaire-9050437</guid>
-      <pubDate>Mon, 23 Nov 2026 11:00:00 +0000</pubDate>
-      <description>&lt;img src="https://www.radiofrance.fr/pikapi/images/2c4a1205-f09e-4d7c-a1a9-3aae3d0ec289/2048" alt=""/&gt;&lt;p&gt;Emmanuel Macron a confirmé au Figaro sa volonté d'inscrire dans la Constitution une règle d'or budgétaire, suivant les issues du débat budgétaire au Parlement et les "volatilités" sur les marchés. Quels sont les enjeux de cette proposition ? Deux économistes s'emparent de la question.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
