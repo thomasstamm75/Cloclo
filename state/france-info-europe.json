@@ -1,13 +1,11 @@
 {
- "etag": "\"e120b44a9b52182fa0d6fd2b9010e15a-gzip\"",
+ "etag": "\"532e6977e4da99c2d5cad4061f93f1ee-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-ca-facilite-grandement-le-travail-de-nos-soldats-les-robots-de-combat-ukrainiens-deviennent-incontournables-sur-le-front-et-permettent-de-reprendre-du-terrain-aux-russes_8284292.html": "2026-11-27T23:30:20.906398+00:00",
   "https://www.franceinfo.fr/monde/europe/de-l-espagne-a-l-albanie-en-passant-par-la-france-une-jeunesse-europeenne-unie-par-des-causes-communes-descend-dans-la-rue_8290049.html": "2026-12-02T02:51:58.531973+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/temoignages-j-ai-vraiment-cru-que-j-allais-y-rester-le-recit-de-soldats-ukrainiens-qui-ont-survecu-a-l-enfer-de-la-guerre-souterraine_8277137.html": "2026-12-03T02:32:43.228376+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html": "2026-12-11T05:56:48.156967+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-appelle-tous-les-pays-qui-le-peuvent-a-fournir-des-intercepteurs-de-missiles-a-l-ukraine_8332668.html": "2026-12-17T00:15:07.567481+00:00",
-  "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/budget-malgre-les-promesses-plus-d-impots-en-2027-les-informes-du-mercredi-16-decembre-2026_8310297.html": "2026-12-16T11:00:00+00:00",
   "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/ce-projet-avec-steven-spielberg-a-libere-quelque-chose-en-elle-le-jour-ou-ginette-kolinka-a-temoigne-pour-la-premiere-fois-de-l-horreur-de-la-shoah_8328744.html": "2026-12-17T06:07:42.094362+00:00",
   "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html": "2026-12-17T06:07:42.094362+00:00",
   "https://www.franceinfo.fr/internet/reseaux-sociaux/tiktok/l-union-europeenne-inflige-une-amende-de-pres-de-2-milliards-a-tiktok-pour-atteinte-au-bien-etre-des-utilisateurs_8333604.html": "2026-12-17T13:20:23.723762+00:00",
@@ -22,21 +20,55 @@
   "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-et-le-president-ukrainien-volodymyr-zelensky-ont-convenu-au-telephone-de-se-rencontrer-prochainement_8334213.html": "2026-12-18T00:43:46.691027+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-ukrainienne-a-fait-trois-morts-en-territoire-occupe-par-la-russie-affirment-les-autorites-prorusses-de-lougansk_8334645.html": "2026-12-18T09:46:19.648820+00:00",
   "https://www.franceinfo.fr/replay-radio/le-brief-eco/pourquoi-la-banque-centrale-europeenne-releve-pour-la-troisieme-fois-de-l-annee-ses-taux-d-interet_8313486.html": "2026-12-18T09:46:19.648820+00:00",
-  "https://www.franceinfo.fr/environnement/biodiversite/chasse-et-braconnage/une-influenceuse-chasse-fait-polemique-en-ukraine_8333859.html": "2026-12-18T09:46:19.648820+00:00",
-  "https://www.franceinfo.fr/monde/europe/marches-de-noel-en-allemagne-la-securite-a-tout-prix_8333874.html": "2026-12-18T09:46:19.648820+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vos-questions-sur-l-effort-de-guerre-de-la-france/": "2026-12-18T09:46:19.648820+00:00",
   "https://www.franceinfo.fr/monde/europe/union-europeenne/l-ue-inflige-une-amende-de-pres-de-2-milliards-d-euros-a-tiktok_8335131.html": "2026-12-18T17:44:41.296771+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/crimee/sans-electricite-eau-ni-internet-les-habitants-de-crimee-annexee-lancent-des-appels-collectifs-a-vladimir-poutine_8335392.html": "2026-12-18T17:44:41.296771+00:00",
   "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-disparition-du-francais-luka-gaugein-a-la-sortie-d-une-boite-de-nuit-en-allemagne_8335122.html": "2026-12-18T17:44:41.296771+00:00",
-  "https://www.franceinfo.fr/monde/europe/migrants/huit-femmes-et-sept-enfants-meurent-dans-un-naufrage-a-lampedusa-apres-etre-partis-de-libye_8335209.html": "2026-12-18T17:44:41.296771+00:00"
+  "https://www.franceinfo.fr/monde/europe/migrants/huit-femmes-et-sept-enfants-meurent-dans-un-naufrage-a-lampedusa-apres-etre-partis-de-libye_8335209.html": "2026-12-18T17:44:41.296771+00:00",
+  "https://www.franceinfo.fr/monde/europe/naufrage-a-lampedusa/huit-femmes-et-sept-enfants-meurent-dans-un-naufrage-a-lampedusa_8335848.html": "2026-12-18T22:07:12.612504+00:00",
+  "https://www.franceinfo.fr/monde/europe/migrants/huit-femmes-et-sept-enfants-ont-perdu-la-vie-lors-d-un-naufrage-a-lampedusa_8335764.html": "2026-12-18T22:07:12.612504+00:00",
+  "https://www.franceinfo.fr/economie/des-cars-vers-l-espagne-pour-lutter-contre-la-vie-chere_8335536.html": "2026-12-18T22:07:12.612504+00:00",
+  "https://www.franceinfo.fr/monde/europe/belgique/la-belgique-instaure-des-tests-antifatigue-au-volant_8335488.html": "2026-12-18T22:07:12.612504+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "L'UE inflige une amende de près de 2 milliards d'euros à TikTok Près de 2 milliards d’euros, c’est le montant de l’amende infligée jeudi 17 décembre par l’Union européenne à TikTok. Bruxelles reproche au réseau social d’avoir nui au bien-être de ses utilisateurs avec des fonctionnalités jugées “addictives”. La plateforme chinoise annonce qu’elle “contestera cette décision devant les juridictions de l’Union européenne”. Aujourd'hui 0:30 vidéo 30 secondes",
+   "title": "Huit femmes et sept enfants meurent dans un naufrage à Lampedusa Les corps de huit femmes et sept enfants ont été retrouvés en mer, vendredi 18 décembre. Le canot pneumatique à bord duquel ils tentaient de rejoindre l’Europe a heurté des rochers de l’île italienne de Lampedusa. Trente-deux personnes ont été secourues. Aujourd'hui 0:37 vidéo 37 secondes",
+   "link": "https://www.franceinfo.fr/monde/europe/naufrage-a-lampedusa/huit-femmes-et-sept-enfants-meurent-dans-un-naufrage-a-lampedusa_8335848.html",
+   "summary": "Huit femmes et sept enfants meurent dans un naufrage à Lampedusa",
+   "image": "https://www.franceinfo.fr/pictures/Iazi9HedpZK0spGusxUydjr8Ug8/0x0:1080x1920/fit-in/432x297/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b25a8c124e26458710685.jpg",
+   "date": null,
+   "pubdate": "2026-12-18T22:07:12.612504+00:00"
+  },
+  {
+   "title": "Huit femmes et sept enfants ont perdu la vie lors d'un naufrage à Lampedusa Aujourd'hui 2:02 vidéo 2 minutes 2",
+   "link": "https://www.franceinfo.fr/monde/europe/migrants/huit-femmes-et-sept-enfants-ont-perdu-la-vie-lors-d-un-naufrage-a-lampedusa_8335764.html",
+   "summary": "Huit femmes et sept enfants ont perdu la vie lors d'un naufrage à Lampedusa",
+   "image": "https://www.franceinfo.fr/pictures/EMvruVsCplzq-3dWwlLmUNNYzEs/0x0:1527x858/432x243/filters:format(jpg)/2026/12/18/6b259417bfef6213085651.jpg",
+   "date": null,
+   "pubdate": "2026-12-18T22:07:12.612504+00:00"
+  },
+  {
+   "title": "Des cars vers l'Espagne pour lutter contre la vie chère Aujourd'hui 2:45 vidéo 2 minutes 45",
+   "link": "https://www.franceinfo.fr/economie/des-cars-vers-l-espagne-pour-lutter-contre-la-vie-chere_8335536.html",
+   "summary": "Des cars vers l'Espagne pour lutter contre la vie chère",
+   "image": "https://www.franceinfo.fr/pictures/zRYQ8KYDyOaUC60aCfzKfDGytx0/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b2561405ef42002624359.jpg",
+   "date": null,
+   "pubdate": "2026-12-18T22:07:12.612504+00:00"
+  },
+  {
+   "title": "La Belgique instaure des tests antifatigue au volant Aujourd'hui 1:45 vidéo 1 minute 45",
+   "link": "https://www.franceinfo.fr/monde/europe/belgique/la-belgique-instaure-des-tests-antifatigue-au-volant_8335488.html",
+   "summary": "La Belgique instaure des tests antifatigue au volant",
+   "image": "https://www.franceinfo.fr/pictures/z1fcZO-fRzumbosct13_z0f0HJM/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b255d8038a0c453122137.jpg",
+   "date": null,
+   "pubdate": "2026-12-18T22:07:12.612504+00:00"
+  },
+  {
+   "title": "L'UE inflige une amende de près de 2 milliards d'euros à TikTok Aujourd'hui 0:30 vidéo 30 secondes",
    "link": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-ue-inflige-une-amende-de-pres-de-2-milliards-d-euros-a-tiktok_8335131.html",
    "summary": "L'UE inflige une amende de près de 2 milliards d'euros à TikTok",
-   "image": "https://www.franceinfo.fr/pictures/_RD5oX0Isix1w-iPRZ_hcEyDdRU/0x0:1080x1920/fit-in/432x297/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b2532f969e85258544943.jpg",
+   "image": "https://www.franceinfo.fr/pictures/1fMnR0bb43Vmy193iHhXZ2TJXvg/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b2532f969e85258544943.jpg",
    "date": null,
    "pubdate": "2026-12-18T17:44:41.296771+00:00"
   },
@@ -81,22 +113,6 @@
    "pubdate": "2026-12-18T09:46:19.648820+00:00"
   },
   {
-   "title": "Une influenceuse chasse fait polémique en Ukraine Aujourd'hui 0:52 vidéo 52 secondes",
-   "link": "https://www.franceinfo.fr/environnement/biodiversite/chasse-et-braconnage/une-influenceuse-chasse-fait-polemique-en-ukraine_8333859.html",
-   "summary": "Une influenceuse chasse fait polémique en Ukraine",
-   "image": "https://www.franceinfo.fr/pictures/t5sGJjvMXEkNn3z9fdK0p9Y3IC8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/17/6b24075804776982680096.png",
-   "date": null,
-   "pubdate": "2026-12-18T09:46:19.648820+00:00"
-  },
-  {
-   "title": "Marchés de Noël en Allemagne : la sécurité à tout prix Aujourd'hui 2:05 vidéo 2 minutes 5",
-   "link": "https://www.franceinfo.fr/monde/europe/marches-de-noel-en-allemagne-la-securite-a-tout-prix_8333874.html",
-   "summary": "Marchés de Noël en Allemagne : la sécurité à tout prix",
-   "image": "https://www.franceinfo.fr/pictures/GWgcV_MoY6XcbfcgT6owHzzx9jI/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/17/6b2408e9d47ce120093971.jpg",
-   "date": null,
-   "pubdate": "2026-12-18T09:46:19.648820+00:00"
-  },
-  {
    "title": "Vos questions sur l'effort de guerre de la France 6 contenus",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vos-questions-sur-l-effort-de-guerre-de-la-france/",
    "summary": "Vos questions sur l'effort de guerre de la France",
@@ -105,7 +121,7 @@
    "pubdate": "2026-12-18T09:46:19.648820+00:00"
   },
   {
-   "title": "Le Premier ministre israélien Gadi Eisenkot et le président ukrainien Volodymyr Zelensky ont convenu au téléphone de se rencontrer prochainement 17 décembre",
+   "title": "Le Premier ministre israélien Gadi Eisenkot et le président ukrainien Volodymyr Zelensky ont convenu au téléphone de se rencontrer prochainement Lors de cet appel téléphonique, le dirigeant israélien \"a dit souhaiter poursuivre le développement des relations entre Israël et l'Ukraine et promouvoir la coopération entre les deux pays\", selon un communiqué de son cabinet. 17 décembre",
    "link": "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-et-le-president-ukrainien-volodymyr-zelensky-ont-convenu-au-telephone-de-se-rencontrer-prochainement_8334213.html",
    "summary": "Le Premier ministre israélien Gadi Eisenkot et le président ukrainien Volodymyr Zelensky ont convenu au téléphone de se rencontrer prochainement",
    "image": "https://www.franceinfo.fr/pictures/1TrpiTcqJ52_gI0Iw5Jh1Olj200/0x62:1200x737/432x243/filters:format(jpg)/2026/12/17/6b24656ac16eb850677250.jpg",
@@ -113,7 +129,7 @@
    "pubdate": "2026-12-18T00:43:46.691027+00:00"
   },
   {
-   "title": "Un Français de 21 ans porté disparu depuis six jours en Allemagne, une information judiciaire ouverte contre X pour enlèvement et séquestration 17 décembre",
+   "title": "Un Français de 21 ans porté disparu depuis six jours en Allemagne, une information judiciaire ouverte contre X pour enlèvement et séquestration Cet habitant de Dieffenthal (Bas-Rhin) n'a plus donné de signe de vie depuis une sortie dans la ville allemande frontalière avec Strasbourg, dans la nuit du 11 au 12 décembre. 17 décembre",
    "link": "https://www.franceinfo.fr/faits-divers/enlevements/un-francais-de-21-ans-porte-disparu-depuis-six-jours-en-allemagne-une-information-judiciaire-ouverte-contre-x-pour-enlevement-et-sequestration_8334027.html",
    "summary": "Un Français de 21 ans porté disparu depuis six jours en Allemagne, une information judiciaire ouverte contre X pour enlèvement et séquestration",
    "image": "https://www.franceinfo.fr/pictures/SxBHR7sMIZSr1vpnWs9gxMcXK0I/0x0:4999x2811/432x243/filters:format(jpg)/2026/12/17/6b2424ae51eb0220908811.jpg",
@@ -199,22 +215,6 @@
    "image": "https://www.franceinfo.fr/pictures/CW3lXQDOnjmHOdOwlO2xGK1LIUg/0x0:1200x675/432x243/filters:format(jpg)/2026/12/17/6b23ca21c68a7633460245.jpg",
    "date": null,
    "pubdate": "2026-12-17T06:07:42.094362+00:00"
-  },
-  {
-   "title": "Emmanuel Macron appelle tous les pays qui le peuvent à fournir des intercepteurs de missiles à l'Ukraine Le premier intercepteur antibalistique ukraino-européen sera testé \"au début de l'année 2027\", a aussi annoncé le chef de l'Etat lors d'une réunion avec Volodymyr Zelensky à Paris. 16 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-appelle-tous-les-pays-qui-le-peuvent-a-fournir-des-intercepteurs-de-missiles-a-l-ukraine_8332668.html",
-   "summary": "Emmanuel Macron appelle tous les pays qui le peuvent à fournir des intercepteurs de missiles à l'Ukraine",
-   "image": "https://www.franceinfo.fr/pictures/nvhYQa5nGrBP4SyCL9UXOmer8dY/0x245:4712x2895/432x243/filters:format(jpg)/2026/12/16/6b23101573200826835918.jpg",
-   "date": null,
-   "pubdate": "2026-12-17T00:15:07.567481+00:00"
-  },
-  {
-   "title": "Comment protéger le ciel ukrainien ? Les informés du mercredi 16 décembre 2026 Tous les soirs, les Informés débattent de l'actualité autour d'Hadrien Bect. 16 décembre 24:54 audio 24 minutes 54",
-   "link": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/budget-malgre-les-promesses-plus-d-impots-en-2027-les-informes-du-mercredi-16-decembre-2026_8310297.html",
-   "summary": "Comment protéger le ciel ukrainien ? Les informés du mercredi 16 décembre 2026",
-   "image": "https://www.franceinfo.fr/pictures/imKZ-j9GETaSPfcAHOq-UKoxyRY/206x72:1073x560/432x243/filters:format(jpg)/2026/12/16/6b22e67b4e792428353037.png",
-   "date": "2026-12-16T11:00:00+00:00",
-   "pubdate": "2026-12-16T11:00:00+00:00"
   },
   {
    "title": "\"Si ça commence à exploser, s'il te plaît, cours au garage\" : à Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes russes 9:13 vidéo 9 minutes 13",

@@ -1,15 +1,9 @@
 {
- "etag": "\"d7b90018113c848dc2e74e7f1e9feab5-gzip\"",
+ "etag": "\"8d6dd54611cc22fb52ff5b6907bd9bfb-gzip\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-le-nouveau-gouvernement-a-herite-d-une-situation-economique-catastrophique-la-syrie-peine-toujours-a-se-reconstruire-deux-ans-apres-la-chute-de-bachar-al-assad_8296944.html": "2026-12-17T00:15:09.078790+00:00",
-  "https://www.franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html": "2026-12-17T00:15:09.078790+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html": "2026-12-17T06:07:43.251149+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-des-voyages-en-car-anti-vie-chere-en-espagne-99-de-nos-clients-viennent-de-france_8298561.html": "2026-12-17T06:07:43.251149+00:00",
-  "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html": "2026-12-17T19:46:31.790358+00:00",
-  "https://www.franceinfo.fr/faits-divers/enlevements/un-francais-de-21-ans-porte-disparu-depuis-six-jours-en-allemagne-une-information-judiciaire-ouverte-contre-x-pour-enlevement-et-sequestration_8334027.html": "2026-12-17T19:46:31.790358+00:00",
-  "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-et-le-president-ukrainien-volodymyr-zelensky-ont-convenu-au-telephone-de-se-rencontrer-prochainement_8334213.html": "2026-12-18T00:43:48.398211+00:00",
-  "https://www.franceinfo.fr/monde/russie/qu-est-ce-que-le-repertoire-de-l-influence-etrangere-cette-liste-qui-vaut-a-la-russe-xenia-fedorova-d-etre-visee-par-une-enquete-pour-ne-pas-s-y-etre-inscrite_8334042.html": "2026-12-18T00:43:48.398211+00:00",
   "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/l-egypte-va-former-la-nouvelle-police-de-gaza-annonce-le-conseil-de-paix_8334411.html": "2026-12-18T09:46:20.734223+00:00",
   "https://www.franceinfo.fr/monde/palestine/gaza/temoignages-une-trentaine-de-personnes-ces-derniers-jours-a-gaza-le-froid-et-la-pluie-favorisent-le-developpement-des-maladies-respiratoires_8334693.html": "2026-12-18T09:46:20.734223+00:00",
   "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/maladies-a-gaza-trump-vs-congres-et-pixar-recompensee-par-peta-ca-dit-quoi-ce-18-decembre_8325951.html": "2026-12-18T09:46:20.734223+00:00",
@@ -18,24 +12,130 @@
   "https://www.franceinfo.fr/replay-radio/le-brief-eco/pourquoi-la-banque-centrale-europeenne-releve-pour-la-troisieme-fois-de-l-annee-ses-taux-d-interet_8313486.html": "2026-12-18T09:46:20.734223+00:00",
   "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/l-onu-peine-a-trouver-un-successeur-a-antonio-guterres_8313519.html": "2026-12-18T09:46:20.734223+00:00",
   "https://www.franceinfo.fr/monde/asie/attaque-antisemite-pres-d-une-plage-en-australie/le-rapport-sur-l-attentat-de-sydney-evoque-une-menace-antisemite-durable-en-australie_8334465.html": "2026-12-18T09:46:20.734223+00:00",
-  "https://www.franceinfo.fr/monde/ameriques/amazonie/le-cacique-raoni-a-ete-inhume-par-son-peuple-au-c-ur-de-l-amazonie-qu-il-avait-defendue-toute-sa-vie_8331279.html": "2026-12-18T09:46:20.734223+00:00",
   "https://www.franceinfo.fr/monde/europe/union-europeenne/l-ue-inflige-une-amende-de-pres-de-2-milliards-d-euros-a-tiktok_8335131.html": "2026-12-18T17:44:42.404797+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/crimee/sans-electricite-eau-ni-internet-les-habitants-de-crimee-annexee-lancent-des-appels-collectifs-a-vladimir-poutine_8335392.html": "2026-12-18T17:44:42.404797+00:00",
   "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-disparition-du-francais-luka-gaugein-a-la-sortie-d-une-boite-de-nuit-en-allemagne_8335122.html": "2026-12-18T17:44:42.404797+00:00",
   "https://www.franceinfo.fr/monde/europe/migrants/huit-femmes-et-sept-enfants-meurent-dans-un-naufrage-a-lampedusa-apres-etre-partis-de-libye_8335209.html": "2026-12-18T17:44:42.404797+00:00",
-  "https://www.franceinfo.fr/monde/israel/des-voyages-scolaires-pour-aider-l-armee-israelienne-le-ministre-de-l-education-nationale-ouvre-une-enquete_8335104.html": "2026-12-18T17:44:42.404797+00:00",
   "https://www.franceinfo.fr/monde/usa/le-congres-americain-adopte-une-loi-interdisant-les-importations-de-vehicules-chinois_8334420.html": "2026-12-18T17:44:42.404797+00:00",
   "https://www.franceinfo.fr/monde/afrique/algerie/le-president-algerien-abdelmadjid-tebboune-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires-dans-le-sahara_8334852.html": "2026-12-18T17:44:42.404797+00:00",
   "https://www.franceinfo.fr/monde/israel/le-gouvernement-israelien-valide-la-construction-de-3-000-logements-dans-des-colonies-de-cisjordanie-occupee-la-france-y-voit-un-signal-preoccupant_8334825.html": "2026-12-18T17:44:42.404797+00:00",
-  "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/les-japonaises-vont-pouvoir-retourner-a-la-mine_8313516.html": "2026-12-18T17:44:42.404797+00:00"
+  "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/les-japonaises-vont-pouvoir-retourner-a-la-mine_8313516.html": "2026-12-18T17:44:42.404797+00:00",
+  "https://www.franceinfo.fr/monde/europe/naufrage-a-lampedusa/huit-femmes-et-sept-enfants-meurent-dans-un-naufrage-a-lampedusa_8335848.html": "2026-12-18T22:07:14.292356+00:00",
+  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/atterrissage-a-haut-risque-au-groenland-pour-l-a400m-francais_8335827.html": "2026-12-18T22:07:14.292356+00:00",
+  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/accuse-du-meurtre-d-un-patron-d-assurance-sante-luigi-mangione-divise-l-amerique_8335818.html": "2026-12-18T22:07:14.292356+00:00",
+  "https://www.franceinfo.fr/monde/afrique/algerie/le-president-algerien-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires_8335791.html": "2026-12-18T22:07:14.292356+00:00",
+  "https://www.franceinfo.fr/monde/europe/migrants/huit-femmes-et-sept-enfants-ont-perdu-la-vie-lors-d-un-naufrage-a-lampedusa_8335764.html": "2026-12-18T22:07:14.292356+00:00",
+  "https://www.franceinfo.fr/economie/des-cars-vers-l-espagne-pour-lutter-contre-la-vie-chere_8335536.html": "2026-12-18T22:07:14.292356+00:00",
+  "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_8335704.html": "2026-12-18T22:07:14.292356+00:00",
+  "https://www.franceinfo.fr/monde/europe/belgique/la-belgique-instaure-des-tests-antifatigue-au-volant_8335488.html": "2026-12-18T22:07:14.292356+00:00",
+  "https://www.franceinfo.fr/monde/usa/midterms-2018/midterms-2026-l-essentiel-des-elections-de-mi-mandat/": "2026-12-18T22:07:14.292356+00:00",
+  "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/leon-xiv-en-france-retrouvez-l-essentiel/": "2026-12-18T22:07:14.292356+00:00",
+  "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/l-essentiel-des-revelations-sur-l-affaire-epstein/": "2026-12-18T22:07:14.292356+00:00",
+  "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/tout-comprendre-a-la-guerre-au-moyen-orient/": "2026-12-18T22:07:14.292356+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "L'UE inflige une amende de près de 2 milliards d'euros à TikTok Près de 2 milliards d’euros, c’est le montant de l’amende infligée jeudi 17 décembre par l’Union européenne à TikTok. Bruxelles reproche au réseau social d’avoir nui au bien-être de ses utilisateurs avec des fonctionnalités jugées “addictives”. La plateforme chinoise annonce qu’elle “contestera cette décision devant les juridictions de l’Union européenne”. Aujourd'hui 0:30 vidéo 30 secondes",
+   "title": "Huit femmes et sept enfants meurent dans un naufrage à Lampedusa Les corps de huit femmes et sept enfants ont été retrouvés en mer, vendredi 18 décembre. Le canot pneumatique à bord duquel ils tentaient de rejoindre l’Europe a heurté des rochers de l’île italienne de Lampedusa. Trente-deux personnes ont été secourues. Aujourd'hui 0:37 vidéo 37 secondes",
+   "link": "https://www.franceinfo.fr/monde/europe/naufrage-a-lampedusa/huit-femmes-et-sept-enfants-meurent-dans-un-naufrage-a-lampedusa_8335848.html",
+   "summary": "Huit femmes et sept enfants meurent dans un naufrage à Lampedusa",
+   "image": "https://www.franceinfo.fr/pictures/Iazi9HedpZK0spGusxUydjr8Ug8/0x0:1080x1920/fit-in/432x297/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b25a8c124e26458710685.jpg",
+   "date": null,
+   "pubdate": "2026-12-18T22:07:14.292356+00:00"
+  },
+  {
+   "title": "Atterrissage à haut risque au Groenland pour l’A400M français Aujourd'hui 1:41 vidéo 1 minute 41",
+   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/atterrissage-a-haut-risque-au-groenland-pour-l-a400m-francais_8335827.html",
+   "summary": "Atterrissage à haut risque au Groenland pour l’A400M français",
+   "image": "https://www.franceinfo.fr/pictures/tE9iP86da2tJS8Bd2P0iTzqsU5M/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/18/6b25a628937cc849710886.jpg",
+   "date": null,
+   "pubdate": "2026-12-18T22:07:14.292356+00:00"
+  },
+  {
+   "title": "Accusé du meurtre d’un patron d’assurance santé, Luigi Mangione divise l’Amérique Aujourd'hui 1:55 vidéo 1 minute 55",
+   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/accuse-du-meurtre-d-un-patron-d-assurance-sante-luigi-mangione-divise-l-amerique_8335818.html",
+   "summary": "Accusé du meurtre d’un patron d’assurance santé, Luigi Mangione divise l’Amérique",
+   "image": "https://www.franceinfo.fr/pictures/1q1MZbb4LBJgZeY3w0vubwxd2kc/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/18/6b25a17863455494657310.jpg",
+   "date": null,
+   "pubdate": "2026-12-18T22:07:14.292356+00:00"
+  },
+  {
+   "title": "Le président algérien relance la France sur l'indemnisation des victimes des essais nucléaires Aujourd'hui 0:56 vidéo 56 secondes",
+   "link": "https://www.franceinfo.fr/monde/afrique/algerie/le-president-algerien-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires_8335791.html",
+   "summary": "Le président algérien relance la France sur l'indemnisation des victimes des essais nucléaires",
+   "image": "https://www.franceinfo.fr/pictures/mE5nLGWlLn1NQrhpyjjn1N_6AKU/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b2596f3c8b66120100850.jpg",
+   "date": null,
+   "pubdate": "2026-12-18T22:07:14.292356+00:00"
+  },
+  {
+   "title": "Huit femmes et sept enfants ont perdu la vie lors d'un naufrage à Lampedusa Aujourd'hui 2:02 vidéo 2 minutes 2",
+   "link": "https://www.franceinfo.fr/monde/europe/migrants/huit-femmes-et-sept-enfants-ont-perdu-la-vie-lors-d-un-naufrage-a-lampedusa_8335764.html",
+   "summary": "Huit femmes et sept enfants ont perdu la vie lors d'un naufrage à Lampedusa",
+   "image": "https://www.franceinfo.fr/pictures/EMvruVsCplzq-3dWwlLmUNNYzEs/0x0:1527x858/432x243/filters:format(jpg)/2026/12/18/6b259417bfef6213085651.jpg",
+   "date": null,
+   "pubdate": "2026-12-18T22:07:14.292356+00:00"
+  },
+  {
+   "title": "Des cars vers l'Espagne pour lutter contre la vie chère Aujourd'hui 2:45 vidéo 2 minutes 45",
+   "link": "https://www.franceinfo.fr/economie/des-cars-vers-l-espagne-pour-lutter-contre-la-vie-chere_8335536.html",
+   "summary": "Des cars vers l'Espagne pour lutter contre la vie chère",
+   "image": "https://www.franceinfo.fr/pictures/zRYQ8KYDyOaUC60aCfzKfDGytx0/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b2561405ef42002624359.jpg",
+   "date": null,
+   "pubdate": "2026-12-18T22:07:14.292356+00:00"
+  },
+  {
+   "title": "\"Ce dispositif est appelé à durer très longtemps\" : le Premier ministre israélien, Gadi Eisenkot, affirme qu'Israël ne quittera pas Gaza dans un \"avenir proche\" Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_8335704.html",
+   "summary": "\"Ce dispositif est appelé à durer très longtemps\" : le Premier ministre israélien, Gadi Eisenkot, affirme qu'Israël ne quittera pas Gaza dans un \"avenir proche\"",
+   "image": "https://www.franceinfo.fr/pictures/c098GBms0DQs01fC98g9QmoKkOs/0x182:3498x2149/432x243/filters:format(jpg)/2026/12/18/6b257ad5858e7308206311.jpg",
+   "date": null,
+   "pubdate": "2026-12-18T22:07:14.292356+00:00"
+  },
+  {
+   "title": "La Belgique instaure des tests antifatigue au volant Aujourd'hui 1:45 vidéo 1 minute 45",
+   "link": "https://www.franceinfo.fr/monde/europe/belgique/la-belgique-instaure-des-tests-antifatigue-au-volant_8335488.html",
+   "summary": "La Belgique instaure des tests antifatigue au volant",
+   "image": "https://www.franceinfo.fr/pictures/z1fcZO-fRzumbosct13_z0f0HJM/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b255d8038a0c453122137.jpg",
+   "date": null,
+   "pubdate": "2026-12-18T22:07:14.292356+00:00"
+  },
+  {
+   "title": "Midterms 2026 : l'essentiel des élections de mi-mandat 28 contenus",
+   "link": "https://www.franceinfo.fr/monde/usa/midterms-2018/midterms-2026-l-essentiel-des-elections-de-mi-mandat/",
+   "summary": "Midterms 2026 : l'essentiel des élections de mi-mandat",
+   "image": "https://www.franceinfo.fr/pictures/brT3BkVaFOL26KI_ApRVmr8Jytk/432x297/filters:format(jpg)/2026/10/29/6ae37a1b0991c168765960.jpg",
+   "date": null,
+   "pubdate": "2026-12-18T22:07:14.292356+00:00"
+  },
+  {
+   "title": "Léon XIV en France : l'essentiel de la visite du pape 15 contenus",
+   "link": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/leon-xiv-en-france-retrouvez-l-essentiel/",
+   "summary": "Léon XIV en France : l'essentiel de la visite du pape",
+   "image": "https://www.franceinfo.fr/pictures/bgiweXyFgu0BUNMikE3oBZK0JG4/432x297/filters:format(jpg)/2026/09/24/6ab4f4233a728679965697.jpg",
+   "date": null,
+   "pubdate": "2026-12-18T22:07:14.292356+00:00"
+  },
+  {
+   "title": "L'essentiel des révélations sur l'affaire Epstein 14 contenus",
+   "link": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/l-essentiel-des-revelations-sur-l-affaire-epstein/",
+   "summary": "L'essentiel des révélations sur l'affaire Epstein",
+   "image": "https://www.franceinfo.fr/pictures/btENVL4vmQDLNvnJ4uUtTATvN9k/432x297/filters:format(jpg)/2026/02/12/000-96rl2gk-1-698def9a11d8a867290796.jpg",
+   "date": null,
+   "pubdate": "2026-12-18T22:07:14.292356+00:00"
+  },
+  {
+   "title": "Tout comprendre à la guerre au Moyen-Orient 27 contenus",
+   "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/tout-comprendre-a-la-guerre-au-moyen-orient/",
+   "summary": "Tout comprendre à la guerre au Moyen-Orient",
+   "image": "https://www.franceinfo.fr/pictures/1mjbL6KrEfhdf8kkM-fiwv8Aqs4/432x297/filters:format(jpg)/2026/03/01/075-nikoubazl-mourning260301-npgop-69a44a7350cd8738092334.jpg",
+   "date": null,
+   "pubdate": "2026-12-18T22:07:14.292356+00:00"
+  },
+  {
+   "title": "L'UE inflige une amende de près de 2 milliards d'euros à TikTok Aujourd'hui 0:30 vidéo 30 secondes",
    "link": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-ue-inflige-une-amende-de-pres-de-2-milliards-d-euros-a-tiktok_8335131.html",
    "summary": "L'UE inflige une amende de près de 2 milliards d'euros à TikTok",
-   "image": "https://www.franceinfo.fr/pictures/_RD5oX0Isix1w-iPRZ_hcEyDdRU/0x0:1080x1920/fit-in/432x297/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b2532f969e85258544943.jpg",
+   "image": "https://www.franceinfo.fr/pictures/1fMnR0bb43Vmy193iHhXZ2TJXvg/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b2532f969e85258544943.jpg",
    "date": null,
    "pubdate": "2026-12-18T17:44:42.404797+00:00"
   },
@@ -48,7 +148,7 @@
    "pubdate": "2026-12-18T17:44:42.404797+00:00"
   },
   {
-   "title": "Ce que l'on sait de la disparition du Français Luka Gaugein à la sortie d'une boîte de nuit en Allemagne Aujourd'hui",
+   "title": "Ce que l'on sait de la disparition du Français Luka Gaugein à la sortie d'une boîte de nuit en Allemagne Le jeune homme de 21 ans a disparu après une soirée à Kehl, ville allemande frontalière avec Strasbourg. Une information judiciaire contre X pour \"enlèvement et séquestration\" a été ouverte jeudi. Aujourd'hui",
    "link": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-disparition-du-francais-luka-gaugein-a-la-sortie-d-une-boite-de-nuit-en-allemagne_8335122.html",
    "summary": "Ce que l'on sait de la disparition du Français Luka Gaugein à la sortie d'une boîte de nuit en Allemagne",
    "image": "https://www.franceinfo.fr/pictures/H0I3DMFF7awN6wn-Jox8BgaAIu0/0x0:4999x2811/432x243/filters:format(jpg)/2026/12/18/6b2548641823f361393198.jpg",
@@ -56,7 +156,7 @@
    "pubdate": "2026-12-18T17:44:42.404797+00:00"
   },
   {
-   "title": "Huit femmes et sept enfants meurent dans un naufrage à Lampedusa après être partis de Libye Aujourd'hui",
+   "title": "Huit femmes et sept enfants meurent dans un naufrage à Lampedusa après être partis de Libye Leur canot pneumatique a heurté des rochers juste avant leur arrivée sur l'île italienne. \"C'est horrible de voir des enfants morts\", s'est ému le maire de la commune. Aujourd'hui",
    "link": "https://www.franceinfo.fr/monde/europe/migrants/huit-femmes-et-sept-enfants-meurent-dans-un-naufrage-a-lampedusa-apres-etre-partis-de-libye_8335209.html",
    "summary": "Huit femmes et sept enfants meurent dans un naufrage à Lampedusa après être partis de Libye",
    "image": "https://www.franceinfo.fr/pictures/gC-TddRcFoPfylnhh0CUXLNAk_Y/0x38:1200x713/432x243/filters:format(jpg)/2026/12/18/6b254b2b6d07c281700882.jpg",
@@ -64,15 +164,7 @@
    "pubdate": "2026-12-18T17:44:42.404797+00:00"
   },
   {
-   "title": "Des voyages scolaires pour “aider l’armée israélienne” ? Le ministre de l’Éducation nationale ouvre une enquête Aujourd'hui 2:04 vidéo 2 minutes 4",
-   "link": "https://www.franceinfo.fr/monde/israel/des-voyages-scolaires-pour-aider-l-armee-israelienne-le-ministre-de-l-education-nationale-ouvre-une-enquete_8335104.html",
-   "summary": "Des voyages scolaires pour “aider l’armée israélienne” ? Le ministre de l’Éducation nationale ouvre une enquête",
-   "image": "https://www.franceinfo.fr/pictures/cFxUN7ETpdREnlmlXwqZOuGr7rQ/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b252c9a8b729308448092.jpg",
-   "date": null,
-   "pubdate": "2026-12-18T17:44:42.404797+00:00"
-  },
-  {
-   "title": "Le Congrès américain adopte une loi interdisant les importations de véhicules chinois Aujourd'hui",
+   "title": "Le Congrès américain adopte une loi interdisant les importations de véhicules chinois Le texte interdit pour au moins 15 ans l'importation, la fabrication et la vente de véhicules liés à la Chine, ainsi que l'utilisation de technologies automobiles chinoises. Aujourd'hui",
    "link": "https://www.franceinfo.fr/monde/usa/le-congres-americain-adopte-une-loi-interdisant-les-importations-de-vehicules-chinois_8334420.html",
    "summary": "Le Congrès américain adopte une loi interdisant les importations de véhicules chinois",
    "image": "https://www.franceinfo.fr/pictures/CgWW0T2rIHQVA-qGvpJH59FVQD0/0x0:8256x4644/432x243/filters:format(jpg)/2026/12/18/6b2511ea4e3a2740046647.jpg",
@@ -80,7 +172,7 @@
    "pubdate": "2026-12-18T17:44:42.404797+00:00"
   },
   {
-   "title": "Le président algérien Abdelmadjid Tebboune relance la France sur l'indemnisation des victimes des essais nucléaires dans le Sahara Aujourd'hui",
+   "title": "Le président algérien Abdelmadjid Tebboune relance la France sur l'indemnisation des victimes des essais nucléaires dans le Sahara La France \"doit payer qu'elle le veuille ou non\", a estimé le dirigeant, au sujet des 17 essais menés dans les années 1960 dans le Sahara algérien. Aujourd'hui",
    "link": "https://www.franceinfo.fr/monde/afrique/algerie/le-president-algerien-abdelmadjid-tebboune-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires-dans-le-sahara_8334852.html",
    "summary": "Le président algérien Abdelmadjid Tebboune relance la France sur l'indemnisation des victimes des essais nucléaires dans le Sahara",
    "image": "https://www.franceinfo.fr/pictures/fpYyh98FvEVG24f_9_7GweNSDxM/0x0:5760x3240/432x243/filters:format(jpg)/2026/12/18/6b2506b0b835f806802719.jpg",
@@ -88,7 +180,7 @@
    "pubdate": "2026-12-18T17:44:42.404797+00:00"
   },
   {
-   "title": "Le gouvernement israélien valide la construction de 3 000 logements dans des colonies de Cisjordanie occupée, la France y voit un \"signal préoccupant\" Aujourd'hui",
+   "title": "Le gouvernement israélien valide la construction de 3 000 logements dans des colonies de Cisjordanie occupée, la France y voit un \"signal préoccupant\" Les projets prévoient notamment la construction de logements dans trois nouvelles colonies récemment établies dans le nord de la Cisjordanie occupée. Aujourd'hui",
    "link": "https://www.franceinfo.fr/monde/israel/le-gouvernement-israelien-valide-la-construction-de-3-000-logements-dans-des-colonies-de-cisjordanie-occupee-la-france-y-voit-un-signal-preoccupant_8334825.html",
    "summary": "Le gouvernement israélien valide la construction de 3 000 logements dans des colonies de Cisjordanie occupée, la France y voit un \"signal préoccupant\"",
    "image": "https://www.franceinfo.fr/pictures/DAQRcPaJ15UtK2NHuUsl2f6sN_s/0x768:7771x5139/432x243/filters:format(jpg)/2026/12/18/6b25051f4b043676302385.jpg",
@@ -96,7 +188,7 @@
    "pubdate": "2026-12-18T17:44:42.404797+00:00"
   },
   {
-   "title": "Les Japonaises vont pouvoir retourner à la mine Aujourd'hui 2:24 audio 2 minutes 24",
+   "title": "Les Japonaises vont pouvoir retourner à la mine Avec la chute des naissances, le Japon manque de main-d’œuvre, et le gouvernement cherche à faciliter l'embauche dans les secteurs les plus touchés. Il vient d’annoncer qu’il allait lever les dernières restrictions interdisant encore aux femmes d’exercer certains métiers. Aujourd'hui 2:24 audio 2 minutes 24",
    "link": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/les-japonaises-vont-pouvoir-retourner-a-la-mine_8313516.html",
    "summary": "Les Japonaises vont pouvoir retourner à la mine",
    "image": "https://www.franceinfo.fr/pictures/DVw-9cK9M6bchh-c7mICcBUvQSQ/0x53:1024x629/432x243/filters:format(jpg)/2026/12/18/6b24fb1c972ca373200467.jpg",
@@ -104,7 +196,7 @@
    "pubdate": "2026-12-18T17:44:42.404797+00:00"
   },
   {
-   "title": "L'Egypte va former la nouvelle police de Gaza, annonce le \"Conseil de paix\" de Donald Trump Aujourd'hui",
+   "title": "L'Egypte va former la nouvelle police de Gaza, annonce le \"Conseil de paix\" de Donald Trump Selon l'émissaire américain Jared Kushner, près de 300 000 Palestiniens ont postulé pour faire partie de cette police, dont la création est prévue dans le plan de paix de Donald Trump. Aujourd'hui",
    "link": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/l-egypte-va-former-la-nouvelle-police-de-gaza-annonce-le-conseil-de-paix_8334411.html",
    "summary": "L'Egypte va former la nouvelle police de Gaza, annonce le \"Conseil de paix\" de Donald Trump",
    "image": "https://www.franceinfo.fr/pictures/dRccY3kMYJu_Lf9XqNLW9sTGL5I/0x0:3000x1687/432x243/filters:format(jpg)/2026/12/18/6b24f9a44b3a3312436754.jpg",
@@ -168,46 +260,6 @@
    "pubdate": "2026-12-18T09:46:20.734223+00:00"
   },
   {
-   "title": "Le cacique Raoni a été inhumé par son peuple au cœur de l'Amazonie, qu'il avait défendue toute sa vie Raoni a été enterré à Piaraçu, village de sa famille en bordure du Xingu, un affluent de l'Amazone, dans l'Etat brésilien du Mato Grosso, en présence de dizaines de familles venus le veiller. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/ameriques/amazonie/le-cacique-raoni-a-ete-inhume-par-son-peuple-au-c-ur-de-l-amazonie-qu-il-avait-defendue-toute-sa-vie_8331279.html",
-   "summary": "Le cacique Raoni a été inhumé par son peuple au cœur de l'Amazonie, qu'il avait défendue toute sa vie",
-   "image": "https://www.franceinfo.fr/pictures/GhFNBfdKgaIGq-nOIFyKKW4icOI/0x177:3402x2090/432x243/filters:format(jpg)/2026/12/18/6b24c9808c233108915137.jpg",
-   "date": null,
-   "pubdate": "2026-12-18T09:46:20.734223+00:00"
-  },
-  {
-   "title": "Le Premier ministre israélien Gadi Eisenkot et le président ukrainien Volodymyr Zelensky ont convenu au téléphone de se rencontrer prochainement Lors de cet appel téléphonique, le dirigeant israélien \"a dit souhaiter poursuivre le développement des relations entre Israël et l'Ukraine et promouvoir la coopération entre les deux pays\", selon un communiqué de son cabinet. 17 décembre",
-   "link": "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-et-le-president-ukrainien-volodymyr-zelensky-ont-convenu-au-telephone-de-se-rencontrer-prochainement_8334213.html",
-   "summary": "Le Premier ministre israélien Gadi Eisenkot et le président ukrainien Volodymyr Zelensky ont convenu au téléphone de se rencontrer prochainement",
-   "image": "https://www.franceinfo.fr/pictures/1TrpiTcqJ52_gI0Iw5Jh1Olj200/0x62:1200x737/432x243/filters:format(jpg)/2026/12/17/6b24656ac16eb850677250.jpg",
-   "date": null,
-   "pubdate": "2026-12-18T00:43:48.398211+00:00"
-  },
-  {
-   "title": "Qu'est-ce que \"le répertoire de l'influence étrangère\", cette liste qui vaut à la Russe Xenia Fedorova d'être visée par une enquête pour ne pas s'y être inscrite ? Créé en 2024, il ne compte que 15 noms pour l'instant. Publié sur Internet, il peut être consulté par tout le monde et rassemble des personnes ou des entreprises qui essaient d'influencer la vie publique en France dans l'intérêt d'un pays ou d'une entreprise étrangère. 17 décembre",
-   "link": "https://www.franceinfo.fr/monde/russie/qu-est-ce-que-le-repertoire-de-l-influence-etrangere-cette-liste-qui-vaut-a-la-russe-xenia-fedorova-d-etre-visee-par-une-enquete-pour-ne-pas-s-y-etre-inscrite_8334042.html",
-   "summary": "Qu'est-ce que \"le répertoire de l'influence étrangère\", cette liste qui vaut à la Russe Xenia Fedorova d'être visée par une enquête pour ne pas s'y être inscrite ?",
-   "image": "https://www.franceinfo.fr/pictures/wrrn13cqsW1CplBPPxD_3EpCPjo/0x315:6048x3717/432x243/filters:format(jpg)/2026/12/17/6b24443055ddd490837819.jpg",
-   "date": null,
-   "pubdate": "2026-12-18T00:43:48.398211+00:00"
-  },
-  {
-   "title": "Affaire Epstein : le Congrès américain contourne à la quasi-unanimité le veto de Donald Trump, qui s'opposait à une loi visant plus de transparence Le président républicain avait bloqué le texte mercredi soir juste avant son entrée en vigueur, affirmant qu'il \"porterait préjudice aux victimes\" de Jeffrey Epstein et jugeant cette loi \"manifestement anticonstitutionnelle\". 17 décembre",
-   "link": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html",
-   "summary": "Affaire Epstein : le Congrès américain contourne à la quasi-unanimité le veto de Donald Trump, qui s'opposait à une loi visant plus de transparence",
-   "image": "https://www.franceinfo.fr/pictures/rsvHDHtRyhN6LIPZvO4R394hCyE/0x0:4032x2268/432x243/filters:format(jpg)/2026/12/16/6b22b9abef648735879235.jpg",
-   "date": null,
-   "pubdate": "2026-12-17T19:46:31.790358+00:00"
-  },
-  {
-   "title": "Un Français de 21 ans porté disparu depuis six jours en Allemagne, une information judiciaire ouverte contre X pour enlèvement et séquestration Cet habitant de Dieffenthal (Bas-Rhin) n'a plus donné de signe de vie depuis une sortie dans la ville allemande frontalière avec Strasbourg, dans la nuit du 11 au 12 décembre. 17 décembre",
-   "link": "https://www.franceinfo.fr/faits-divers/enlevements/un-francais-de-21-ans-porte-disparu-depuis-six-jours-en-allemagne-une-information-judiciaire-ouverte-contre-x-pour-enlevement-et-sequestration_8334027.html",
-   "summary": "Un Français de 21 ans porté disparu depuis six jours en Allemagne, une information judiciaire ouverte contre X pour enlèvement et séquestration",
-   "image": "https://www.franceinfo.fr/pictures/SxBHR7sMIZSr1vpnWs9gxMcXK0I/0x0:4999x2811/432x243/filters:format(jpg)/2026/12/17/6b2424ae51eb0220908811.jpg",
-   "date": null,
-   "pubdate": "2026-12-17T19:46:31.790358+00:00"
-  },
-  {
    "title": "\"Si ça commence à exploser, s'il te plaît, cours au garage\" : à Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes russes 9:13 vidéo 9 minutes 13",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html",
    "summary": "\"Si ça commence à exploser, s'il te plaît, cours au garage\" : à Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes russes",
@@ -222,22 +274,6 @@
    "image": "https://www.franceinfo.fr/pictures/FwOIe13u_pSbOf9tMdvorO-Ch7o/896x0:3199x2303/100x100/filters:format(jpg)/2026/12/08/6b182fbf4aebe412416105.jpg",
    "date": null,
    "pubdate": "2026-12-17T06:07:43.251149+00:00"
-  },
-  {
-   "title": ": Reportage \"Le nouveau gouvernement a hérité d'une situation économique catastrophique\" : la Syrie peine toujours à se reconstruire, deux ans après la chute de Bachar al-Assad : Reportage 4:52 audio 4 minutes 52",
-   "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-le-nouveau-gouvernement-a-herite-d-une-situation-economique-catastrophique-la-syrie-peine-toujours-a-se-reconstruire-deux-ans-apres-la-chute-de-bachar-al-assad_8296944.html",
-   "summary": "\"Le nouveau gouvernement a hérité d'une situation économique catastrophique\" : la Syrie peine toujours à se reconstruire, deux ans après la chute de Bachar al-Assad",
-   "image": "https://www.franceinfo.fr/pictures/onad7XVX4GkvmFkPtF24DrLROH8/302x0:2118x1816/100x100/filters:format(jpg)/2026/12/08/6b1811df3f734246451226.jpg",
-   "date": null,
-   "pubdate": "2026-12-17T00:15:09.078790+00:00"
-  },
-  {
-   "title": "\"Un coup de poker \" : après huit années au pouvoir en Espagne, le socialiste Pedro Sanchez défend son bilan lors d'élections législatives cruciales 8:00 article 8 minutes",
-   "link": "https://www.franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html",
-   "summary": "\"Un coup de poker \" : après huit années au pouvoir en Espagne, le socialiste Pedro Sanchez défend son bilan lors d'élections législatives cruciales",
-   "image": "https://www.franceinfo.fr/pictures/IYZCR-8dFG0DKsRU_yBBolQHyEI/858x0:4098x3240/100x100/filters:format(jpg)/2026/11/25/6b06ab9d524b9870931251.jpg",
-   "date": null,
-   "pubdate": "2026-12-17T00:15:09.078790+00:00"
   }
  ]
 }
