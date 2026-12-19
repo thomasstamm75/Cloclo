@@ -1,11 +1,10 @@
 {
- "etag": "\"6b51ee639c34e079e6cb5a249e70ac86-gzip\"",
+ "etag": "\"2277ca38e5976ea5292d7440584f774c-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/monde/usa/midterms-2018/midterms-2026-l-essentiel-des-elections-de-mi-mandat/": "2026-12-18T22:07:14.292356+00:00",
   "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/leon-xiv-en-france-retrouvez-l-essentiel/": "2026-12-18T22:07:14.292356+00:00",
   "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/l-essentiel-des-revelations-sur-l-affaire-epstein/": "2026-12-18T22:07:14.292356+00:00",
-  "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/tout-comprendre-a-la-guerre-au-moyen-orient/": "2026-12-18T22:07:14.292356+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-le-nouveau-gouvernement-a-herite-d-une-situation-economique-catastrophique-la-syrie-peine-toujours-a-se-reconstruire-deux-ans-apres-la-chute-de-bachar-al-assad_8296944.html": "2026-12-19T05:23:25.507627+00:00",
   "https://www.franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html": "2026-12-19T05:23:25.507627+00:00",
   "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/un-etudiant-a-reconstitue-grace-a-l-ia-des-documents-dechiquetes-de-l-affaire-epstein_8336280.html": "2026-12-19T12:24:29.013107+00:00",
@@ -30,15 +29,33 @@
   "https://www.franceinfo.fr/monde/europe/migrants/le-bilan-du-naufrage-d-une-embarcation-de-migrants-pres-de-lampedusa-atteint-19-morts_8336568.html": "2026-12-19T19:09:36.593063+00:00",
   "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html": "2026-12-19T19:09:36.593063+00:00",
   "https://www.franceinfo.fr/monde/palestine/gaza/le-hamas-denonce-un-mepris-flagrant-du-cessez-le-feu-a-gaza-apres-les-propos-de-gadi-eisenkot_8336553.html": "2026-12-19T19:09:36.593063+00:00",
-  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-compagnie-ferroviaire-publique-espagnole-annonce-avoir-ete-la-cible-d-une-cyberattaque_8336514.html": "2026-12-19T19:09:36.593063+00:00"
+  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-compagnie-ferroviaire-publique-espagnole-annonce-avoir-ete-la-cible-d-une-cyberattaque_8336514.html": "2026-12-19T19:09:36.593063+00:00",
+  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/attaques-de-navires-en-mer-noire-le-president-roumain-accuse-moscou_8336865.html": "2026-12-19T23:54:39.153914+00:00",
+  "https://www.franceinfo.fr/monde/cuba/il-faut-qu-on-resiste-c-est-tout-cuba-un-pays-asphyxie-par-la-crise_8336844.html": "2026-12-19T23:54:39.153914+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Au Liban, une frappe israélienne fait deux morts dans le sud du pays L'armée israélienne a affirmé samedi qu'elle avait visé deux membres du mouvement pro-iranien du Hezbollah. Aujourd'hui",
+   "title": "Attaques de navires en mer Noire : le président roumain accuse Moscou Par la voix de son président, la Roumanie accuse Moscou d'être responsable de plusieurs attaques de drones contre trois navires marchands en mer Noire. Nicusor Dan affirme, en réponse, être en lien direct avec l'OTAN. Aujourd'hui 1:27 vidéo 1 minute 27",
+   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/attaques-de-navires-en-mer-noire-le-president-roumain-accuse-moscou_8336865.html",
+   "summary": "Attaques de navires en mer Noire : le président roumain accuse Moscou",
+   "image": "https://www.franceinfo.fr/pictures/Q7v1R6W9OG1QZi1KiVny8CyFERI/174x0:1745x1080/432x297/filters:format(jpg)/2026/12/19/6b26e5fee5d3a366816163.jpg",
+   "date": null,
+   "pubdate": "2026-12-19T23:54:39.153914+00:00"
+  },
+  {
+   "title": "\"Il faut qu'on résiste, c'est tout\" : Cuba, un pays asphyxié par la crise Aujourd'hui 3:55 vidéo 3 minutes 55",
+   "link": "https://www.franceinfo.fr/monde/cuba/il-faut-qu-on-resiste-c-est-tout-cuba-un-pays-asphyxie-par-la-crise_8336844.html",
+   "summary": "\"Il faut qu'on résiste, c'est tout\" : Cuba, un pays asphyxié par la crise",
+   "image": "https://www.franceinfo.fr/pictures/rgpiQUwYdNrRx-PDaxY4Jm0uq4M/0x45:1422x844/432x243/filters:format(jpg)/2026/12/19/6b26e00b10473052506248.png",
+   "date": null,
+   "pubdate": "2026-12-19T23:54:39.153914+00:00"
+  },
+  {
+   "title": "Au Liban, une frappe israélienne fait deux morts dans le sud du pays Aujourd'hui",
    "link": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-une-frappe-israelienne-fait-deux-morts-dans-le-sud-du-pays_8336805.html",
    "summary": "Au Liban, une frappe israélienne fait deux morts dans le sud du pays",
-   "image": "https://www.franceinfo.fr/pictures/ZlsEKQRt-9fvwhwIPhXst_ifkx4/165x0:5472x3648/432x297/filters:format(jpg)/2026/12/19/6b26cdf6ed674870904176.jpg",
+   "image": "https://www.franceinfo.fr/pictures/mUwmEVX0at970TX4s5z_jIwlyQY/0x0:5472x3078/432x243/filters:format(jpg)/2026/12/19/6b26cdf6ed674870904176.jpg",
    "date": null,
    "pubdate": "2026-12-19T19:09:36.593063+00:00"
   },
@@ -99,7 +116,7 @@
    "pubdate": "2026-12-19T19:09:36.593063+00:00"
   },
   {
-   "title": "Le bilan du naufrage d'une embarcation de migrants près de Lampedusa atteint 19 morts Aujourd'hui",
+   "title": "Le bilan du naufrage d'une embarcation de migrants près de Lampedusa atteint 19 morts Un canot pneumatique a chaviré vendredi près de l'île italienne située au sud de la Sicile, non loin des côtes libyennes. Aujourd'hui",
    "link": "https://www.franceinfo.fr/monde/europe/migrants/le-bilan-du-naufrage-d-une-embarcation-de-migrants-pres-de-lampedusa-atteint-19-morts_8336568.html",
    "summary": "Le bilan du naufrage d'une embarcation de migrants près de Lampedusa atteint 19 morts",
    "image": "https://www.franceinfo.fr/pictures/2JrsPFxSXC8w_eF7Cz-VtlUeTY8/0x34:3072x1762/432x243/filters:format(jpg)/2026/12/19/6b2690fa984b9376960802.jpg",
@@ -107,7 +124,7 @@
    "pubdate": "2026-12-19T19:09:36.593063+00:00"
   },
   {
-   "title": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion Aujourd'hui",
+   "title": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion Ces restrictions visent à lutter contre un véritable problème de santé publique dans le pays, qui enregistre 56 000 décès liés à l’alcool chaque année. Aujourd'hui",
    "link": "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html",
    "summary": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion",
    "image": "https://www.franceinfo.fr/pictures/kPng4wwgtpbzzSq2Y7v5PtVPIhY/0x53:1024x629/432x243/filters:format(jpg)/2026/12/19/6b264e65bfdc4802847072.jpg",
@@ -255,14 +272,6 @@
    "link": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/l-essentiel-des-revelations-sur-l-affaire-epstein/",
    "summary": "L'essentiel des révélations sur l'affaire Epstein",
    "image": "https://www.franceinfo.fr/pictures/btENVL4vmQDLNvnJ4uUtTATvN9k/432x297/filters:format(jpg)/2026/02/12/000-96rl2gk-1-698def9a11d8a867290796.jpg",
-   "date": null,
-   "pubdate": "2026-12-18T22:07:14.292356+00:00"
-  },
-  {
-   "title": "Tout comprendre à la guerre au Moyen-Orient 27 contenus",
-   "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/tout-comprendre-a-la-guerre-au-moyen-orient/",
-   "summary": "Tout comprendre à la guerre au Moyen-Orient",
-   "image": "https://www.franceinfo.fr/pictures/1mjbL6KrEfhdf8kkM-fiwv8Aqs4/432x297/filters:format(jpg)/2026/03/01/075-nikoubazl-mourning260301-npgop-69a44a7350cd8738092334.jpg",
    "date": null,
    "pubdate": "2026-12-18T22:07:14.292356+00:00"
   }

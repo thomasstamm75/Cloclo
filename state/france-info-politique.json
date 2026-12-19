@@ -1,5 +1,5 @@
 {
- "etag": "\"71b4c90e30a4276f9280e0ee0b4ac790-gzip\"",
+ "etag": "\"6787977d3f942b66dbdee7d5f4ee1f82-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/elections/sondages/sondages-presidentielle-2027-suivez-les-intentions-de-vote-au-premier-et-au-second-tour-jour-apres-jour_8314005.html": "2026-12-10T09:46:57.263437+00:00",
@@ -7,7 +7,6 @@
   "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/ca-fait-pschitt-pourquoi-les-accusations-d-antisemitisme-visant-jordan-bardella-n-entament-pas-encore-la-popularite-du-rn_8303220.html": "2026-12-10T09:46:57.263437+00:00",
   "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/": "2026-12-17T06:07:40.828143+00:00",
   "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/": "2026-12-17T06:07:40.828143+00:00",
-  "https://www.franceinfo.fr/economie/transports/sncf/apres-le-deraillement-d-une-rame-d-essai-sur-la-ligne-paris-toulouse-jean-castex-parle-de-degats-tres-importants-sur-200-km-de-voies_8334219.html": "2026-12-18T00:43:45.579347+00:00",
   "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/audience-de-le-pen-devant-la-cour-de-cassation-c-est-une-ingerence-sur-la-vie-democratique-denonce-le-depute-rn-thomas-menage_8334741.html": "2026-12-18T09:46:18.533461+00:00",
   "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-arcom-presidentielle-le-8h30-franceinfo-de-charles-alloncle_8313513.html": "2026-12-18T09:46:18.533461+00:00",
   "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html": "2026-12-18T09:46:18.533461+00:00",
@@ -30,7 +29,8 @@
   "https://www.franceinfo.fr/replay-radio/le-brief-politique/comment-les-candidats-a-l-elysee-esperent-profiter-des-fetes-de-noel-pour-convaincre-des-electeurs_8315559.html": "2026-12-19T12:24:25.897775+00:00",
   "https://www.franceinfo.fr/politique/emmanuel-macron/le-patrimoine-du-president-de-la-republique-devoile_8336670.html": "2026-12-19T19:09:33.545415+00:00",
   "https://www.franceinfo.fr/replay-radio/le-rendez-vous-du-mediateur/quelle-place-donner-aux-sondages-politiques_8315586.html": "2026-12-19T19:09:33.545415+00:00",
-  "https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-patrimoine-d-emmanuel-macron-devoile-combien-possede-et-gagne-le-chef-de-l-etat_8336550.html": "2026-12-19T19:09:33.545415+00:00"
+  "https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-patrimoine-d-emmanuel-macron-devoile-combien-possede-et-gagne-le-chef-de-l-etat_8336550.html": "2026-12-19T19:09:33.545415+00:00",
+  "https://www.franceinfo.fr/elections/attaque-par-david-lisnard-francois-bayrou-accuse-le-candidat-nouvelle-energie-de-vouloir-donner-le-pouvoir-a-l-argent_8336820.html": "2026-12-19T23:54:36.942084+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
@@ -43,10 +43,18 @@
    "pubdate": "2027-03-04T11:00:00+00:00"
   },
   {
-   "title": "Le patrimoine du président de la République dévoilé Emmanuel Macron a perçu près de 975 000 euros de revenus au cours de son second mandat à l'Elysée, de mai 2022 à fin novembre 2026, selon sa déclaration de situation patrimoniale publiée samedi 19 décembre au Journal officiel. L'essentiel de ses revenus provient de ses indemnités présidentielles. Aujourd'hui 1:21 vidéo 1 minute 21",
+   "title": "Attaqué par David Lisnard, François Bayrou accuse le candidat Nouvelle Energie de vouloir donner le \"pouvoir\" à \"l'argent\" Le candidat à la présidentielle n'a pas apprécié que l'ancien Premier ministre l'accuse d'ouvrir \"la porte à une entente avec l'extrême droite\". Aujourd'hui",
+   "link": "https://www.franceinfo.fr/elections/attaque-par-david-lisnard-francois-bayrou-accuse-le-candidat-nouvelle-energie-de-vouloir-donner-le-pouvoir-a-l-argent_8336820.html",
+   "summary": "Attaqué par David Lisnard, François Bayrou accuse le candidat Nouvelle Energie de vouloir donner le \"pouvoir\" à \"l'argent\"",
+   "image": "https://www.franceinfo.fr/pictures/a7o1kw_cICamHuoVfrtaQwp2Rdo/0x0:4848x3333/432x297/filters:format(jpg)/2026/12/19/6b26daa838bde593245388.jpg",
+   "date": null,
+   "pubdate": "2026-12-19T23:54:36.942084+00:00"
+  },
+  {
+   "title": "Le patrimoine du président de la République dévoilé Aujourd'hui 1:21 vidéo 1 minute 21",
    "link": "https://www.franceinfo.fr/politique/emmanuel-macron/le-patrimoine-du-president-de-la-republique-devoile_8336670.html",
    "summary": "Le patrimoine du président de la République dévoilé",
-   "image": "https://www.franceinfo.fr/pictures/JLDfAKR3cEwHou6p8hdkeFxHSIU/0x0:1080x1920/fit-in/432x297/filters:upscale():fill(blur):format(jpg)/2026/12/19/6b26abb781b31511713400.jpg",
+   "image": "https://www.franceinfo.fr/pictures/fQquJhUEe7KgcTQPTxWaoIgcv68/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/19/6b26abb781b31511713400.jpg",
    "date": null,
    "pubdate": "2026-12-19T19:09:33.545415+00:00"
   },
@@ -115,7 +123,7 @@
    "pubdate": "2026-12-19T05:23:22.726943+00:00"
   },
   {
-   "title": "Le Rassemblement national déclenche une deuxième polémique après une chanson de Noël d'Aldebert diffusée dans une école en Sarthe 18 décembre",
+   "title": "Le Rassemblement national déclenche une deuxième polémique après une chanson de Noël d'Aldebert diffusée dans une école en Sarthe Ce sont les paroles de la musique qui posent problème à Romain Lemoigne, maire RN de La Flèche. Il a écrit au ministre de l'Éducation nationale pour \"faire la lumière sur les circonstances dans lesquelles cette chanson aurait été diffusée aux élèves\". 18 décembre",
    "link": "https://www.franceinfo.fr/decouverte/noel/le-rassemblement-national-declenche-une-deuxieme-polemique-apres-une-chanson-de-noel-d-aldebert-diffusee-dans-une-ecole-en-sarthe_8335788.html",
    "summary": "Le Rassemblement national déclenche une deuxième polémique après une chanson de Noël d'Aldebert diffusée dans une école en Sarthe",
    "image": "https://www.franceinfo.fr/pictures/8wsrXS0MvpcGcuOevP8f4m3W6xc/0x9:1800x1022/432x243/filters:format(jpg)/2026/12/18/6b259a6b0c355915233971.jpg",
@@ -217,14 +225,6 @@
    "image": "https://www.franceinfo.fr/pictures/TUHjJBJrgWmmNEpJpNVN84_5LCI/0x0:5021x2824/432x243/filters:format(jpg)/2026/12/16/6b22c9cfbf96a194640417.jpg",
    "date": null,
    "pubdate": "2026-12-18T09:46:18.533461+00:00"
-  },
-  {
-   "title": "Après le déraillement d'une rame d'essai sur la ligne Paris-Toulouse, Jean Castex parle de \"dégâts très importants\" sur 200 km de voies A l'attention des usagers exaspérés par ce nouvel incident, le PDG de la SNCF s'est dit \"extrêmement désolé de tout ce qui se passe sur cette ligne qui cumule les problèmes depuis des années\". 17 décembre",
-   "link": "https://www.franceinfo.fr/economie/transports/sncf/apres-le-deraillement-d-une-rame-d-essai-sur-la-ligne-paris-toulouse-jean-castex-parle-de-degats-tres-importants-sur-200-km-de-voies_8334219.html",
-   "summary": "Après le déraillement d'une rame d'essai sur la ligne Paris-Toulouse, Jean Castex parle de \"dégâts très importants\" sur 200 km de voies",
-   "image": "https://www.franceinfo.fr/pictures/iwAr3q5kRIvquLmU0J3NHF6BR1o/0x62:1200x737/432x243/filters:format(jpg)/2026/12/17/6b2468cae0381197476593.jpg",
-   "date": null,
-   "pubdate": "2026-12-18T00:43:45.579347+00:00"
   },
   {
    "title": "Soupçons de financement libyen : tout comprendre à l'affaire 29 contenus",
