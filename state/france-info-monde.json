@@ -1,72 +1,168 @@
 {
- "etag": "\"f651d90bafce943bb206fa043fc4d68e-gzip\"",
+ "etag": "\"73a131572ab0266293a7407763c6e63b-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-le-nouveau-gouvernement-a-herite-d-une-situation-economique-catastrophique-la-syrie-peine-toujours-a-se-reconstruire-deux-ans-apres-la-chute-de-bachar-al-assad_8296944.html": "2026-12-19T05:23:25.507627+00:00",
-  "https://www.franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html": "2026-12-19T05:23:25.507627+00:00",
-  "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/un-etudiant-a-reconstitue-grace-a-l-ia-des-documents-dechiquetes-de-l-affaire-epstein_8336280.html": "2026-12-19T12:24:29.013107+00:00",
-  "https://www.franceinfo.fr/monde/europe/attaque-au-camion-a-berlin/dix-ans-apres-l-attentat-contre-un-marche-de-noel-a-berlin-friedrich-merz-rend-hommage-aux-victimes_8336403.html": "2026-12-19T12:24:29.013107+00:00",
-  "https://www.franceinfo.fr/monde/venezuela/un-militaire-americain-reconnu-coupable-pour-des-paris-sur-la-chute-de-nicolas-maduro_8336382.html": "2026-12-19T12:24:29.013107+00:00",
-  "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/plusieurs-membres-d-une-meme-famille-tues-dans-une-frappe-israelienne-a-gaza_8336367.html": "2026-12-19T12:24:29.013107+00:00",
-  "https://www.franceinfo.fr/culture/musique/le-groupe-sud-coreen-bts-rend-hommage-au-cuisinier-chinois-tue-dans-le-metro-de-new-york_8336319.html": "2026-12-19T12:24:29.013107+00:00",
-  "https://www.franceinfo.fr/monde/israel/washington-autorise-pres-de-7-milliards-de-dollars-de-vente-d-armes-a-israel_8336205.html": "2026-12-19T12:24:29.013107+00:00",
-  "https://www.franceinfo.fr/culture/cinema/l-avant-premiere-officielle-de-dune-3-annulee-en-chine-apres-une-polemique-autour-d-un-costume-inspire-du-dalai-lama_8336250.html": "2026-12-19T12:24:29.013107+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html": "2026-12-19T12:24:29.013107+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-des-voyages-en-car-anti-vie-chere-en-espagne-99-de-nos-clients-viennent-de-france_8298561.html": "2026-12-19T12:24:29.013107+00:00",
-  "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/des-pluies-liees-au-phenomene-el-nino-font-11-morts-et-12-disparus-en-equateur_8336202.html": "2026-12-19T12:24:29.013107+00:00",
-  "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/une-reelle-faiblesse-le-contournement-du-veto-de-donald-trump-par-le-congres-signe-de-la-perte-d-influence-du-president-americain-sur-les-republicains_8334828.html": "2026-12-19T12:24:29.013107+00:00",
   "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-une-frappe-israelienne-fait-deux-morts-dans-le-sud-du-pays_8336805.html": "2026-12-19T19:09:36.593063+00:00",
   "https://www.franceinfo.fr/monde/ameriques/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-du-monde-apres-un-deversement-polluant_8336748.html": "2026-12-19T19:09:36.593063+00:00",
   "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-la-situation-est-catastrophique-les-pluies-torrentielles-causees-par-le-phenomene-el-nino-ravagent-l-ouest-de-l-equateur_8336571.html": "2026-12-19T19:09:36.593063+00:00",
   "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/la-tempete-diane-deferle-sur-le-littoral-atlantique-des-rafales-de-100-km-h-attendues-samedi-soir-sur-l-ouest-de-la-france_8336622.html": "2026-12-19T19:09:36.593063+00:00",
   "https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html": "2026-12-19T19:09:36.593063+00:00",
   "https://www.franceinfo.fr/monde/europe/trois-navires-marchands-attaques-par-des-drones-en-mer-noire-la-roumanie-accuse-moscou_8336589.html": "2026-12-19T19:09:36.593063+00:00",
-  "https://www.franceinfo.fr/replay-jt/france-2/13-heures/struffoli-mostaccioli-voyage-gourmand-a-naples-pour-noel_8336574.html": "2026-12-19T19:09:36.593063+00:00",
   "https://www.franceinfo.fr/culture/arts-expos/le-musee-guggenheim-de-new-york-reduit-ses-effectifs-apres-l-ouverture-de-celui-d-abou-dhabi_8336565.html": "2026-12-19T19:09:36.593063+00:00",
   "https://www.franceinfo.fr/monde/europe/migrants/le-bilan-du-naufrage-d-une-embarcation-de-migrants-pres-de-lampedusa-atteint-19-morts_8336568.html": "2026-12-19T19:09:36.593063+00:00",
   "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html": "2026-12-19T19:09:36.593063+00:00",
   "https://www.franceinfo.fr/monde/palestine/gaza/le-hamas-denonce-un-mepris-flagrant-du-cessez-le-feu-a-gaza-apres-les-propos-de-gadi-eisenkot_8336553.html": "2026-12-19T19:09:36.593063+00:00",
-  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-compagnie-ferroviaire-publique-espagnole-annonce-avoir-ete-la-cible-d-une-cyberattaque_8336514.html": "2026-12-19T19:09:36.593063+00:00",
-  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/attaques-de-navires-en-mer-noire-le-president-roumain-accuse-moscou_8336865.html": "2026-12-19T23:54:39.153914+00:00",
-  "https://www.franceinfo.fr/monde/cuba/il-faut-qu-on-resiste-c-est-tout-cuba-un-pays-asphyxie-par-la-crise_8336844.html": "2026-12-19T23:54:39.153914+00:00",
-  "https://www.franceinfo.fr/monde/la-koutia-une-dessert-typique-des-fetes-de-noel-ukrainienne_8335608.html": "2026-12-20T05:13:10.892596+00:00"
+  "https://www.franceinfo.fr/monde/asie/plus-de-120-migrants-decouverts-sur-une-ile-inhabitee-de-thailande-une-enquete-ouverte-pour-traite-d-etres-humains_8337447.html": "2026-12-20T12:31:06.679214+00:00",
+  "https://www.franceinfo.fr/monde/israel/une-manifestation-pro-netanyahou-degenere-43-policiers-blesses_8337381.html": "2026-12-20T12:31:06.679214+00:00",
+  "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/reportage-en-equateur-les-habitants-desempares-face-aux-inondations-provoquees-par-super-el-nino-et-inquiets-pour-l-avenir_8336712.html": "2026-12-20T12:31:06.679214+00:00",
+  "https://www.franceinfo.fr/monde/usa/le-vice-president-americain-jd-vance-interrompu-et-hue-lors-d-un-discours-en-arizona_8337360.html": "2026-12-20T12:31:06.679214+00:00",
+  "https://www.franceinfo.fr/monde/moyen-orient/neuf-personnes-executees-en-jordanie-dont-les-auteurs-de-l-attaque-d-une-eglise_8337201.html": "2026-12-20T12:31:06.679214+00:00",
+  "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/andy-burnham-a-un-plan-revolutionnaire-pour-le-royaume-uni_8337291.html": "2026-12-20T12:31:06.679214+00:00",
+  "https://www.franceinfo.fr/replay-radio/livre-actu/atlas-subjectif-du-monde-une-collection-exceptionnelle-de-cartes-de-propagande_8294300.html": "2026-12-20T12:31:06.679214+00:00",
+  "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/el-nino-fait-des-ravages-en-amerique-latine_8337288.html": "2026-12-20T12:31:06.679214+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-selon-un-responsable-russe_8337240.html": "2026-12-20T12:31:06.679214+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-on-s-accroche-a-nos-traditions-pour-tenir-bon-tous-ensemble-au-marche-de-noel-de-kiev-les-familles-s-offrent-un-moment-de-repit_8336892.html": "2026-12-20T12:31:06.679214+00:00",
+  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/interview-tout-appareil-connecte-a-internet-peut-servir-de-porte-d-entree-a-une-attaque-alerte-l-agence-europeenne-de-cybersecurite-avant-noel_8333991.html": "2026-12-20T12:31:06.679214+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-russe-endommage-une-alliance-francaise-dans-le-centre-de-l-ukraine_8337213.html": "2026-12-20T12:31:06.679214+00:00",
+  "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosion-dans-une-usine-en-serbie-le-renseignement-americain-pointe-la-russie-selon-le-new-york-times_8337198.html": "2026-12-20T12:31:06.679214+00:00",
+  "https://www.franceinfo.fr/monde/israel/une-manifestation-pro-netanyahou-degenere-en-israel-29-policiers-blesses_8337204.html": "2026-12-20T12:31:06.679214+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/comment-sont-pris-en-charge-les-prisonniers-de-guerre-ukrainiens-de-retour-de-captivite-en-russie_8334780.html": "2026-12-20T12:31:06.679214+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "La koutia, une dessert typique des fêtes de Noël ukrainienne En Ukraine, le réveillon de Noël se concentre autour de 12 plats. Et celui qui ouvre et ferme le repas c'est la koutia, un dessert à base de blé, pavot, noix et miel. Dans son restaurant @oranta.paris, Alina Wolf nous raconte ces traditions, qui ne sont d'ailleurs pas seulement culinaires. La veillée de Noël en Ukraine a d'ailleurs été inscrite cette année par l'UNESCO au patrimoine culturel immatériel de l’humanité (conjointement avec la Pologne et la Lituanie). Aujourd'hui 1:56 vidéo 1 minute 56",
-   "link": "https://www.franceinfo.fr/monde/la-koutia-une-dessert-typique-des-fetes-de-noel-ukrainienne_8335608.html",
-   "summary": "La koutia, une dessert typique des fêtes de Noël ukrainienne",
-   "image": "https://www.franceinfo.fr/pictures/clBB3Jfi7a0dlf2U2GivQETa_00/0x0:1080x1920/fit-in/432x297/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b2567c8eb0a3585211726.jpg",
+   "title": "Plus de 120 migrants découverts sur une île inhabitée de Thaïlande, une enquête ouverte pour traite d'êtres humains Aucun trafiquant présumé ni aucun captif n'a été trouvé pour l'heure, a ajouté la police. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/asie/plus-de-120-migrants-decouverts-sur-une-ile-inhabitee-de-thailande-une-enquete-ouverte-pour-traite-d-etres-humains_8337447.html",
+   "summary": "Plus de 120 migrants découverts sur une île inhabitée de Thaïlande, une enquête ouverte pour traite d'êtres humains",
+   "image": "https://www.franceinfo.fr/pictures/OJDf4Sjykc50L-ymgAbg_qb7F8s/0x0:2423x1666/432x297/filters:format(jpg)/2026/12/20/6b27c3dc75a1f575328655.jpg",
    "date": null,
-   "pubdate": "2026-12-20T05:13:10.892596+00:00"
+   "pubdate": "2026-12-20T12:31:06.679214+00:00"
   },
   {
-   "title": "Attaques de navires en mer Noire : le président roumain accuse Moscou 19 décembre 1:27 vidéo 1 minute 27",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/attaques-de-navires-en-mer-noire-le-president-roumain-accuse-moscou_8336865.html",
-   "summary": "Attaques de navires en mer Noire : le président roumain accuse Moscou",
-   "image": "https://www.franceinfo.fr/pictures/cIYNZBHuunx3Ws9AmoPV-PHzgvk/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/19/6b26e5fee5d3a366816163.jpg",
+   "title": "Une manifestation pro-Nétanyahou dégénère, 43 policiers blessés Aujourd'hui 1:18 vidéo 1 minute 18",
+   "link": "https://www.franceinfo.fr/monde/israel/une-manifestation-pro-netanyahou-degenere-43-policiers-blesses_8337381.html",
+   "summary": "Une manifestation pro-Nétanyahou dégénère, 43 policiers blessés",
+   "image": "https://www.franceinfo.fr/pictures/SrJgd5wu1nrs-Tr4QCEiUauczK0/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/20/6b27a55e3ed5d605703281.png",
    "date": null,
-   "pubdate": "2026-12-19T23:54:39.153914+00:00"
+   "pubdate": "2026-12-20T12:31:06.679214+00:00"
   },
   {
-   "title": "\"Il faut qu'on résiste, c'est tout\" : Cuba, un pays asphyxié par la crise 19 décembre 3:55 vidéo 3 minutes 55",
-   "link": "https://www.franceinfo.fr/monde/cuba/il-faut-qu-on-resiste-c-est-tout-cuba-un-pays-asphyxie-par-la-crise_8336844.html",
-   "summary": "\"Il faut qu'on résiste, c'est tout\" : Cuba, un pays asphyxié par la crise",
-   "image": "https://www.franceinfo.fr/pictures/rgpiQUwYdNrRx-PDaxY4Jm0uq4M/0x45:1422x844/432x243/filters:format(jpg)/2026/12/19/6b26e00b10473052506248.png",
+   "title": ": Reportage En Équateur, les habitants désemparés face aux inondations provoquées par \"super El Niño\" et inquiets pour l'avenir Aujourd'hui : Reportage",
+   "link": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/reportage-en-equateur-les-habitants-desempares-face-aux-inondations-provoquees-par-super-el-nino-et-inquiets-pour-l-avenir_8336712.html",
+   "summary": "En Équateur, les habitants désemparés face aux inondations provoquées par \"super El Niño\" et inquiets pour l'avenir",
+   "image": "https://www.franceinfo.fr/pictures/g1oXuxoWMvcS_P1v-D4t6cNYguw/0x20:3670x2084/432x243/filters:format(jpg)/2026/12/19/6b26bb6686bec400813270.jpg",
    "date": null,
-   "pubdate": "2026-12-19T23:54:39.153914+00:00"
+   "pubdate": "2026-12-20T12:31:06.679214+00:00"
   },
   {
-   "title": "Au Liban, une frappe israélienne fait deux morts dans le sud du pays 19 décembre",
+   "title": "Le vice-président américain, J.D. Vance, interrompu et hué lors d'un discours en Arizona Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/usa/le-vice-president-americain-jd-vance-interrompu-et-hue-lors-d-un-discours-en-arizona_8337360.html",
+   "summary": "Le vice-président américain, J.D. Vance, interrompu et hué lors d'un discours en Arizona",
+   "image": "https://www.franceinfo.fr/pictures/M1bjAPGE1aGqaBVKCzkR48Cq2Ro/0x0:4919x2766/432x243/filters:format(jpg)/2026/12/20/6b279f4ccceee863015508.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T12:31:06.679214+00:00"
+  },
+  {
+   "title": "Neuf personnes exécutées en Jordanie, dont les auteurs de l'attaque contre une église Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/moyen-orient/neuf-personnes-executees-en-jordanie-dont-les-auteurs-de-l-attaque-d-une-eglise_8337201.html",
+   "summary": "Neuf personnes exécutées en Jordanie, dont les auteurs de l'attaque contre une église",
+   "image": "https://www.franceinfo.fr/pictures/9ZNXUa_O-HDlAhbVeM8mByJRnU0/0x176:3000x1863/432x243/filters:format(jpg)/2026/12/20/6b278eb89c3f0703387514.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T12:31:06.679214+00:00"
+  },
+  {
+   "title": "Andy Burnham a un plan révolutionnaire pour le Royaume-Uni Aujourd'hui 1:41 vidéo 1 minute 41",
+   "link": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/andy-burnham-a-un-plan-revolutionnaire-pour-le-royaume-uni_8337291.html",
+   "summary": "Andy Burnham a un plan révolutionnaire pour le Royaume-Uni",
+   "image": "https://www.franceinfo.fr/pictures/n-S-J7ZX35hW8mL5WiMJOMwyFHc/175x0:1067x502/432x243/filters:format(jpg)/2026/12/20/6b278b85b05b2075239889.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T12:31:06.679214+00:00"
+  },
+  {
+   "title": "\"Atlas subjectif du monde\", une collection exceptionnelle de cartes de propagande Aujourd'hui 2:40 audio 2 minutes 40",
+   "link": "https://www.franceinfo.fr/replay-radio/livre-actu/atlas-subjectif-du-monde-une-collection-exceptionnelle-de-cartes-de-propagande_8294300.html",
+   "summary": "\"Atlas subjectif du monde\", une collection exceptionnelle de cartes de propagande",
+   "image": "https://www.franceinfo.fr/pictures/cXlQH7idN6r4_YyFT7WIPPkP31U/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/17/6b23b4a0d7c6f198560379.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T12:31:06.679214+00:00"
+  },
+  {
+   "title": "El Niño fait des ravages en Amérique latine Aujourd'hui 1:37 vidéo 1 minute 37",
+   "link": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/el-nino-fait-des-ravages-en-amerique-latine_8337288.html",
+   "summary": "El Niño fait des ravages en Amérique latine",
+   "image": "https://www.franceinfo.fr/pictures/A-XygSjI1PlOiKw9ppwjJpCOFcE/142x0:1103x541/432x243/filters:format(jpg)/2026/12/20/6b278499e69e6816074001.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T12:31:06.679214+00:00"
+  },
+  {
+   "title": "Le pont de Crimée de nouveau attaqué par l'Ukraine, selon un responsable russe Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-selon-un-responsable-russe_8337240.html",
+   "summary": "Le pont de Crimée de nouveau attaqué par l'Ukraine, selon un responsable russe",
+   "image": "https://www.franceinfo.fr/pictures/SA52Zc-RNUCPfrpnP6oPeOegK8c/0x365:9395x5650/432x243/filters:format(jpg)/2026/12/20/6b277ebc96824804139365.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T12:31:06.679214+00:00"
+  },
+  {
+   "title": ": Reportage \"On s'accroche à nos traditions pour tenir bon tous ensemble\" : au marché de Noël de Kiev, les familles s'offrent un moment de répit Aujourd'hui : Reportage",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-on-s-accroche-a-nos-traditions-pour-tenir-bon-tous-ensemble-au-marche-de-noel-de-kiev-les-familles-s-offrent-un-moment-de-repit_8336892.html",
+   "summary": "\"On s'accroche à nos traditions pour tenir bon tous ensemble\" : au marché de Noël de Kiev, les familles s'offrent un moment de répit",
+   "image": "https://www.franceinfo.fr/pictures/JOONoyofmTssrjIzw_6sRYpbi00/0x777:7439x4962/432x243/filters:format(jpg)/2026/12/19/6b26ebedee001903526420.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T12:31:06.679214+00:00"
+  },
+  {
+   "title": ": Interview \"Tout appareil connecté à internet peut servir de porte d'entrée à une attaque\", alerte l'Agence européenne de cybersécurité avant Noël : Interview 5:00 article 5 minutes",
+   "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/interview-tout-appareil-connecte-a-internet-peut-servir-de-porte-d-entree-a-une-attaque-alerte-l-agence-europeenne-de-cybersecurite-avant-noel_8333991.html",
+   "summary": "\"Tout appareil connecté à internet peut servir de porte d'entrée à une attaque\", alerte l'Agence européenne de cybersécurité avant Noël",
+   "image": "https://www.franceinfo.fr/pictures/Kw1vTGW6zfadRIT1h8EKSCP97-Y/301x0:1019x718/100x100/filters:format(jpg)/2026/12/18/6b2572f465f16578643324.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T12:31:06.679214+00:00"
+  },
+  {
+   "title": "Une frappe russe endommage une Alliance française dans le centre de l'Ukraine \"Heureusement, personne ne s'y trouvait au moment de l'attaque\", a précisé le ministre des Affaires étrangères ukrainien. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-russe-endommage-une-alliance-francaise-dans-le-centre-de-l-ukraine_8337213.html",
+   "summary": "Une frappe russe endommage une Alliance française dans le centre de l'Ukraine",
+   "image": "https://www.franceinfo.fr/pictures/hYft-JUymvHK6_45jsCpUSb8tzQ/0x350:5958x3701/432x243/filters:format(jpg)/2026/12/20/6b2779836b0c1107292893.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T12:31:06.679214+00:00"
+  },
+  {
+   "title": "Explosion dans une usine en Serbie : le renseignement américain pointe la Russie, selon le \"New York Times\" La Serbie entretient historiquement de bonnes relations avec la Russie, qui l'a toutefois accusée l'an dernier de vendre des munitions à l'Ukraine. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosion-dans-une-usine-en-serbie-le-renseignement-americain-pointe-la-russie-selon-le-new-york-times_8337198.html",
+   "summary": "Explosion dans une usine en Serbie : le renseignement américain pointe la Russie, selon le \"New York Times\"",
+   "image": "https://www.franceinfo.fr/pictures/xEO3oIMO1VTTa8I_bvASQXwL6y4/0x119:4608x2711/432x243/filters:format(jpg)/2026/12/20/6b2776f50e6e2470643737.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T12:31:06.679214+00:00"
+  },
+  {
+   "title": "Une manifestation pro-Nétanyahou dégénère en Israël, 43 policiers blessés Le Premier ministre, Gadi Eisenkot, a condamné les violences et appelé l'opposition à se montrer \"responsable\". Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/israel/une-manifestation-pro-netanyahou-degenere-en-israel-29-policiers-blesses_8337204.html",
+   "summary": "Une manifestation pro-Nétanyahou dégénère en Israël, 43 policiers blessés",
+   "image": "https://www.franceinfo.fr/pictures/3pJnfjBhEm19EPBOCiyKKkwQ-xw/0x540:5472x3618/432x243/filters:format(jpg)/2026/12/20/6b27744227574582476771.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T12:31:06.679214+00:00"
+  },
+  {
+   "title": "Comment sont pris en charge les prisonniers de guerre ukrainiens de retour de captivité en Russie ? Kiev et Moscou procèdent à d'importants échanges de prisonniers, à l'approche des trêves prévues pendant les fêtes. La plupart de ces soldats souffrent de lourds traumatismes et leurs cas nécessitent un accompagnement dans la durée. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/comment-sont-pris-en-charge-les-prisonniers-de-guerre-ukrainiens-de-retour-de-captivite-en-russie_8334780.html",
+   "summary": "Comment sont pris en charge les prisonniers de guerre ukrainiens de retour de captivité en Russie ?",
+   "image": "https://www.franceinfo.fr/pictures/58Sn9eZRVECKi4edgIew6ZD6-z0/0x0:1200x675/432x243/filters:format(jpg)/2026/12/18/6b24fc1ebf5f9568064865.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T12:31:06.679214+00:00"
+  },
+  {
+   "title": "Une frappe israélienne fait deux morts dans le sud du Liban L'armée israélienne a affirmé samedi qu'elle avait visé deux membres du mouvement pro-iranien Hezbollah. 19 décembre",
    "link": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-une-frappe-israelienne-fait-deux-morts-dans-le-sud-du-pays_8336805.html",
-   "summary": "Au Liban, une frappe israélienne fait deux morts dans le sud du pays",
+   "summary": "Une frappe israélienne fait deux morts dans le sud du Liban",
    "image": "https://www.franceinfo.fr/pictures/mUwmEVX0at970TX4s5z_jIwlyQY/0x0:5472x3078/432x243/filters:format(jpg)/2026/12/19/6b26cdf6ed674870904176.jpg",
    "date": null,
    "pubdate": "2026-12-19T19:09:36.593063+00:00"
   },
   {
-   "title": "Au Chili, la justice ordonne l'arrêt des activités dans l'une des plus grandes mines de cuivre du monde après un déversement polluant 19 décembre",
+   "title": "Au Chili, la justice ordonne l'arrêt des activités dans l'une des plus grandes mines de cuivre du monde après un déversement polluant La mine de Los Bronces, exploitée par le groupe britannique Anglo American, détient 2% des réserves mondiales de cuivre. 19 décembre",
    "link": "https://www.franceinfo.fr/monde/ameriques/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-du-monde-apres-un-deversement-polluant_8336748.html",
    "summary": "Au Chili, la justice ordonne l'arrêt des activités dans l'une des plus grandes mines de cuivre du monde après un déversement polluant",
    "image": "https://www.franceinfo.fr/pictures/2XfiYxtzdhkdjSjk9QRQQsAI0dk/0x329:4564x2896/432x243/filters:format(jpg)/2026/12/19/6b26c25c8b737772556915.jpg",
@@ -74,7 +170,7 @@
    "pubdate": "2026-12-19T19:09:36.593063+00:00"
   },
   {
-   "title": ": En images \"La situation est catastrophique\" : les pluies torrentielles causées par le phénomène El Niño ravagent l'ouest de l'Equateur 19 décembre : En images",
+   "title": ": En images \"La situation est catastrophique\" : les pluies torrentielles causées par le phénomène El Niño ravagent l'ouest de l'Equateur Le phénomène météorologique a fait au moins 11 morts dans le pays sud-américain. 19 décembre : En images",
    "link": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-la-situation-est-catastrophique-les-pluies-torrentielles-causees-par-le-phenomene-el-nino-ravagent-l-ouest-de-l-equateur_8336571.html",
    "summary": "\"La situation est catastrophique\" : les pluies torrentielles causées par le phénomène El Niño ravagent l'ouest de l'Equateur",
    "image": "https://www.franceinfo.fr/pictures/X4KrxHe7c7O0LgKmKb-NzdmTO_s/0x365:7008x4307/432x243/filters:format(jpg)/2026/12/19/6b26a5662d955413221308.jpg",
@@ -82,7 +178,7 @@
    "pubdate": "2026-12-19T19:09:36.593063+00:00"
   },
   {
-   "title": "La tempête Diane déferle sur le littoral atlantique, des rafales à 100 km/h attendues samedi soir sur l'ouest de la France 19 décembre",
+   "title": "La tempête Diane déferle sur le littoral atlantique, des rafales à 100 km/h attendues samedi soir sur l'ouest de la France Une dépression causera d'importantes précipitations sur une large partie de l'Hexagone ce week-end, tandis que le Portugal a émis une alerte rouge pour mer agitée, les vagues pouvant y atteindre 18 mètres samedi. 19 décembre",
    "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/la-tempete-diane-deferle-sur-le-littoral-atlantique-des-rafales-de-100-km-h-attendues-samedi-soir-sur-l-ouest-de-la-france_8336622.html",
    "summary": "La tempête Diane déferle sur le littoral atlantique, des rafales à 100 km/h attendues samedi soir sur l'ouest de la France",
    "image": "https://www.franceinfo.fr/pictures/Ur68p3df2PU0hOFvaZ-HZ6j2D-8/0x449:4300x2868/432x243/filters:format(jpg)/2026/12/19/6b26a5c1468f1841495228.jpg",
@@ -90,7 +186,7 @@
    "pubdate": "2026-12-19T19:09:36.593063+00:00"
   },
   {
-   "title": "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne ? 19 décembre",
+   "title": "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne ? Le jeune homme de 21 ans n'a plus donné signe de vie depuis le 12 décembre. Une information judiciaire pour enlèvement et séquestration a été ouverte tandis que, sur place, des battues s'organisent pour tenter de le retrouver. 19 décembre",
    "link": "https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html",
    "summary": "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne ?",
    "image": "https://www.franceinfo.fr/pictures/qU7hsothY0TQx2r1AZHrxeRNpj4/0x44:4000x2294/432x243/filters:format(jpg)/2026/12/19/6b26922e7260a129907841.jpg",
@@ -98,18 +194,10 @@
    "pubdate": "2026-12-19T19:09:36.593063+00:00"
   },
   {
-   "title": "Trois navires marchands attaqués par des drones en mer Noire, la Roumanie accuse Moscou 19 décembre",
+   "title": "Trois navires marchands attaqués par des drones en mer Noire, la Roumanie accuse Moscou Emmanuel Macron et le président du Conseil européen, Antonio Costa, ont condamné les frappes ayant touché trois bateaux près de la frontière ukrainienne, attribuées à la Russie par Bucarest. 19 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/trois-navires-marchands-attaques-par-des-drones-en-mer-noire-la-roumanie-accuse-moscou_8336589.html",
    "summary": "Trois navires marchands attaqués par des drones en mer Noire, la Roumanie accuse Moscou",
    "image": "https://www.franceinfo.fr/pictures/laTKHx3T_78HTpzysa_xHOsMlYI/0x32:1024x608/432x243/filters:format(jpg)/2026/12/19/6b26982b6cc5b366995412.jpg",
-   "date": null,
-   "pubdate": "2026-12-19T19:09:36.593063+00:00"
-  },
-  {
-   "title": "Struffoli, mostaccioli… Un Noël gourmand dans les rues de Naples 19 décembre 3:34 vidéo 3 minutes 34",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/struffoli-mostaccioli-voyage-gourmand-a-naples-pour-noel_8336574.html",
-   "summary": "Struffoli, mostaccioli… Un Noël gourmand dans les rues de Naples",
-   "image": "https://www.franceinfo.fr/pictures/dGBfv06i2DkMvj7irZHpLCN3gUg/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/19/6b26953bbcf5a249823972.jpg",
    "date": null,
    "pubdate": "2026-12-19T19:09:36.593063+00:00"
   },
@@ -146,14 +234,6 @@
    "pubdate": "2026-12-19T19:09:36.593063+00:00"
   },
   {
-   "title": "La compagnie ferroviaire publique espagnole annonce avoir été la cible d'une cyberattaque \"Un incident de cybersécurité a affecté certains systèmes d'information et compromis des données personnelles\" d'usagers, a fait savoir la Renfe. 19 décembre",
-   "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-compagnie-ferroviaire-publique-espagnole-annonce-avoir-ete-la-cible-d-une-cyberattaque_8336514.html",
-   "summary": "La compagnie ferroviaire publique espagnole annonce avoir été la cible d'une cyberattaque",
-   "image": "https://www.franceinfo.fr/pictures/GKx-dq_WmOgdLfcYC_5OBGNpgHA/0x47:1200x722/432x243/filters:format(jpg)/2026/12/19/6b267fbee300a737579037.jpg",
-   "date": null,
-   "pubdate": "2026-12-19T19:09:36.593063+00:00"
-  },
-  {
    "title": "\"Si ça commence à exploser, s'il te plaît, cours au garage\" : à Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes russes 9:13 vidéo 9 minutes 13",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html",
    "summary": "\"Si ça commence à exploser, s'il te plaît, cours au garage\" : à Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes russes",
@@ -170,90 +250,10 @@
    "pubdate": "2026-12-19T12:24:29.013107+00:00"
   },
   {
-   "title": "Un étudiant a reconstitué grâce à l'IA des documents déchiquetés de l'affaire Epstein Un nouveau modèle d'intelligence artificielle a permis de révéler 182 documents saisis par le FBI en 2019 sur l'île de Jeffrey Epstein, qui étaient restés inexploitables jusqu'à présent. 19 décembre",
-   "link": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/un-etudiant-a-reconstitue-grace-a-l-ia-des-documents-dechiquetes-de-l-affaire-epstein_8336280.html",
-   "summary": "Un étudiant a reconstitué grâce à l'IA des documents déchiquetés de l'affaire Epstein",
-   "image": "https://www.franceinfo.fr/pictures/T5r9xIO8m6x6P2RXUdG-Iu8wnXI/0x253:1719x1219/432x243/filters:format(jpg)/2026/12/19/6b26593d9c018143848747.png",
-   "date": null,
-   "pubdate": "2026-12-19T12:24:29.013107+00:00"
-  },
-  {
-   "title": "Dix ans après l'attentat contre le marché de Noël de Berlin, Friedrich Merz rend hommage aux victimes \"Les marchés de Noël font partie de notre culture. Nous faisons tout pour qu'ils restent sûrs\", a promis le chancelier, dix ans après l'attaque qui a fait 13 morts. 19 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/attaque-au-camion-a-berlin/dix-ans-apres-l-attentat-contre-un-marche-de-noel-a-berlin-friedrich-merz-rend-hommage-aux-victimes_8336403.html",
-   "summary": "Dix ans après l'attentat contre le marché de Noël de Berlin, Friedrich Merz rend hommage aux victimes",
-   "image": "https://www.franceinfo.fr/pictures/3lXrIiQDg_Yx1z1Zwu2GRGi_BMY/0x25:1024x601/432x243/filters:format(jpg)/2026/12/19/6b2663f779209729047521.jpg",
-   "date": null,
-   "pubdate": "2026-12-19T12:24:29.013107+00:00"
-  },
-  {
-   "title": "Un militaire américain reconnu coupable pour des paris sur la chute de Nicolas Maduro Gannon Van Dyke avait effectué des paris sur la plateforme de prédiction Polymarket en pleins préparatifs de l'arrestation du chef de l'Etat vénézuélien, auxquels il participait. 19 décembre",
-   "link": "https://www.franceinfo.fr/monde/venezuela/un-militaire-americain-reconnu-coupable-pour-des-paris-sur-la-chute-de-nicolas-maduro_8336382.html",
-   "summary": "Un militaire américain reconnu coupable pour des paris sur la chute de Nicolas Maduro",
-   "image": "https://www.franceinfo.fr/pictures/CDU7SnIYMliqNNN3h7bmGvic2R0/0x11:1024x587/432x243/filters:format(jpg)/2026/12/19/6b265f26d74d3886271112.jpg",
-   "date": null,
-   "pubdate": "2026-12-19T12:24:29.013107+00:00"
-  },
-  {
-   "title": "Plusieurs membres d'une même famille tués dans une frappe israélienne à Gaza Malgré un changement de ton du nouveau gouvernement de Gadi Eisenkot, l'armée israélienne poursuit ses frappes dans l'enclave palestinienne. 19 décembre",
-   "link": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/plusieurs-membres-d-une-meme-famille-tues-dans-une-frappe-israelienne-a-gaza_8336367.html",
-   "summary": "Plusieurs membres d'une même famille tués dans une frappe israélienne à Gaza",
-   "image": "https://www.franceinfo.fr/pictures/7ufEs7Uq0S8nmRQimcxfe_Bj8nc/0x0:1024x576/432x243/filters:format(jpg)/2026/12/19/6b265b35ed830007744131.jpg",
-   "date": null,
-   "pubdate": "2026-12-19T12:24:29.013107+00:00"
-  },
-  {
-   "title": "Le groupe sud-coréen BTS rend hommage au cuisinier chinois tué dans le métro de New York \"Jacky\" Liang Jiecai, 42 ans, a été passé à tabac dans la soirée du 25 novembre et est décédé le 4 décembre des suites de ses blessures. 19 décembre",
-   "link": "https://www.franceinfo.fr/culture/musique/le-groupe-sud-coreen-bts-rend-hommage-au-cuisinier-chinois-tue-dans-le-metro-de-new-york_8336319.html",
-   "summary": "Le groupe sud-coréen BTS rend hommage au cuisinier chinois tué dans le métro de New York",
-   "image": "https://www.franceinfo.fr/pictures/gI9FfGxp9G8i8vv7I37wIEklydU/0x42:3500x2010/432x243/filters:format(jpg)/2026/12/19/6b2652b11b890031714750.jpg",
-   "date": null,
-   "pubdate": "2026-12-19T12:24:29.013107+00:00"
-  },
-  {
-   "title": "Washington autorise près de 7 milliards de dollars de vente d'armes à Israël Le département d'Etat américain a confirmé 13 ventes d'armes à quatre pays, dont Israël, mais sans préciser le montant de chaque vente, révélé par le \"New York Times\" et une sénatrice démocrate. 19 décembre",
-   "link": "https://www.franceinfo.fr/monde/israel/washington-autorise-pres-de-7-milliards-de-dollars-de-vente-d-armes-a-israel_8336205.html",
-   "summary": "Washington autorise près de 7 milliards de dollars de vente d'armes à Israël",
-   "image": "https://www.franceinfo.fr/pictures/3gxij1WeNz6AVF_jytsmiaXgQoo/0x38:1200x713/432x243/filters:format(jpg)/2026/12/19/6b26437b0cb4b610982471.jpg",
-   "date": null,
-   "pubdate": "2026-12-19T12:24:29.013107+00:00"
-  },
-  {
-   "title": "L'avant-première officielle de \"Dune 3\" annulée en Chine, après une polémique autour d'un costume inspiré du dalaï-lama Le dirigeant bouddhiste tibétain est considéré comme un séparatiste par les autorités chinoises. 19 décembre",
-   "link": "https://www.franceinfo.fr/culture/cinema/l-avant-premiere-officielle-de-dune-3-annulee-en-chine-apres-une-polemique-autour-d-un-costume-inspire-du-dalai-lama_8336250.html",
-   "summary": "L'avant-première officielle de \"Dune 3\" annulée en Chine, après une polémique autour d'un costume inspiré du dalaï-lama",
-   "image": "https://www.franceinfo.fr/pictures/h_IOKOT66FSxoA9A7tNMI_2ND_I/0x0:1200x675/432x243/filters:format(jpg)/2026/12/19/6b26343f0b0c1668397227.jpg",
-   "date": null,
-   "pubdate": "2026-12-19T12:24:29.013107+00:00"
-  },
-  {
-   "title": "Des pluies liées au phénomène El Niño font 11 morts et 12 disparus en Equateur Le pays sud-américain a déclaré l'état d'urgence pour renforcer ses moyens face à ces intempéries. 19 décembre",
-   "link": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/des-pluies-liees-au-phenomene-el-nino-font-11-morts-et-12-disparus-en-equateur_8336202.html",
-   "summary": "Des pluies liées au phénomène El Niño font 11 morts et 12 disparus en Equateur",
-   "image": "https://www.franceinfo.fr/pictures/yTWPRz__O7SDJL9WSlzF0w1OlJ8/0x12:1024x588/432x243/filters:format(jpg)/2026/12/19/6b2625879db5c230859418.jpg",
-   "date": null,
-   "pubdate": "2026-12-19T12:24:29.013107+00:00"
-  },
-  {
-   "title": "\"Une réelle faiblesse\" : le contournement du veto de Donald Trump par le Congrès, signe de la perte d'influence du président américain sur les républicains Les élus républicains et démocrates ont décidé de faire fi du veto présidentiel pour faire passer une loi liée à l'affaire Epstein. Un événement rare dans la vie politique des Etats-Unis. 19 décembre",
-   "link": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/une-reelle-faiblesse-le-contournement-du-veto-de-donald-trump-par-le-congres-signe-de-la-perte-d-influence-du-president-americain-sur-les-republicains_8334828.html",
-   "summary": "\"Une réelle faiblesse\" : le contournement du veto de Donald Trump par le Congrès, signe de la perte d'influence du président américain sur les républicains",
-   "image": "https://www.franceinfo.fr/pictures/om7I4zFgl2q6hEOz91TkPmEQJ8g/0x237:2272x1515/432x243/filters:format(jpg)/2026/12/18/6b254d7d6912e755597681.jpg",
-   "date": null,
-   "pubdate": "2026-12-19T12:24:29.013107+00:00"
-  },
-  {
    "title": ": Reportage \"Le nouveau gouvernement a hérité d'une situation économique catastrophique\" : la Syrie peine toujours à se reconstruire, deux ans après la chute de Bachar al-Assad : Reportage 4:52 audio 4 minutes 52",
    "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-le-nouveau-gouvernement-a-herite-d-une-situation-economique-catastrophique-la-syrie-peine-toujours-a-se-reconstruire-deux-ans-apres-la-chute-de-bachar-al-assad_8296944.html",
    "summary": "\"Le nouveau gouvernement a hérité d'une situation économique catastrophique\" : la Syrie peine toujours à se reconstruire, deux ans après la chute de Bachar al-Assad",
    "image": "https://www.franceinfo.fr/pictures/onad7XVX4GkvmFkPtF24DrLROH8/302x0:2118x1816/100x100/filters:format(jpg)/2026/12/08/6b1811df3f734246451226.jpg",
-   "date": null,
-   "pubdate": "2026-12-19T05:23:25.507627+00:00"
-  },
-  {
-   "title": "\"Un coup de poker \" : après huit années au pouvoir en Espagne, le socialiste Pedro Sanchez défend son bilan lors d'élections législatives cruciales 8:00 article 8 minutes",
-   "link": "https://www.franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html",
-   "summary": "\"Un coup de poker \" : après huit années au pouvoir en Espagne, le socialiste Pedro Sanchez défend son bilan lors d'élections législatives cruciales",
-   "image": "https://www.franceinfo.fr/pictures/IYZCR-8dFG0DKsRU_yBBolQHyEI/858x0:4098x3240/100x100/filters:format(jpg)/2026/11/25/6b06ab9d524b9870931251.jpg",
    "date": null,
    "pubdate": "2026-12-19T05:23:25.507627+00:00"
   }

@@ -1,16 +1,11 @@
 {
- "etag": "\"39ca03e76f648c1699c7043966d432fa-gzip\"",
+ "etag": "\"4e9f157f9a902b4c2c875b4155bac887-gzip\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-ca-facilite-grandement-le-travail-de-nos-soldats-les-robots-de-combat-ukrainiens-deviennent-incontournables-sur-le-front-et-permettent-de-reprendre-du-terrain-aux-russes_8284292.html": "2026-11-27T23:30:20.906398+00:00",
   "https://www.franceinfo.fr/monde/europe/de-l-espagne-a-l-albanie-en-passant-par-la-france-une-jeunesse-europeenne-unie-par-des-causes-communes-descend-dans-la-rue_8290049.html": "2026-12-02T02:51:58.531973+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/temoignages-j-ai-vraiment-cru-que-j-allais-y-rester-le-recit-de-soldats-ukrainiens-qui-ont-survecu-a-l-enfer-de-la-guerre-souterraine_8277137.html": "2026-12-03T02:32:43.228376+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html": "2026-12-11T05:56:48.156967+00:00",
-  "https://www.franceinfo.fr/internet/reseaux-sociaux/tiktok/l-union-europeenne-inflige-une-amende-de-pres-de-2-milliards-a-tiktok-pour-atteinte-au-bien-etre-des-utilisateurs_8333604.html": "2026-12-17T13:20:23.723762+00:00",
-  "https://www.franceinfo.fr/sciences/espace/guerre-en-ukraine-concurrence-de-starlink-on-vous-explique-pourquoi-les-satellites-d-eutelsat-sont-presentes-comme-strategiques-pour-la-souverainete-europeenne_8332350.html": "2026-12-17T13:20:23.723762+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html": "2026-12-17T13:20:23.723762+00:00",
   "https://www.franceinfo.fr/faits-divers/enlevements/un-francais-de-21-ans-porte-disparu-depuis-six-jours-en-allemagne-une-information-judiciaire-ouverte-contre-x-pour-enlevement-et-sequestration_8334027.html": "2026-12-17T19:46:30.609190+00:00",
-  "https://www.franceinfo.fr/environnement/pollution/qualite-de-l-eau/la-france-condamnee-par-la-cour-de-justice-europeenne-pour-des-concentrations-trop-elevees-de-nitrates-dans-l-eau-potable_8333793.html": "2026-12-17T19:46:30.609190+00:00",
   "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-et-le-president-ukrainien-volodymyr-zelensky-ont-convenu-au-telephone-de-se-rencontrer-prochainement_8334213.html": "2026-12-18T00:43:46.691027+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-ukrainienne-a-fait-trois-morts-en-territoire-occupe-par-la-russie-affirment-les-autorites-prorusses-de-lougansk_8334645.html": "2026-12-18T09:46:19.648820+00:00",
   "https://www.franceinfo.fr/replay-radio/le-brief-eco/pourquoi-la-banque-centrale-europeenne-releve-pour-la-troisieme-fois-de-l-annee-ses-taux-d-interet_8313486.html": "2026-12-18T09:46:19.648820+00:00",
@@ -18,24 +13,84 @@
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/crimee/sans-electricite-eau-ni-internet-les-habitants-de-crimee-annexee-lancent-des-appels-collectifs-a-vladimir-poutine_8335392.html": "2026-12-18T17:44:41.296771+00:00",
   "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-disparition-du-francais-luka-gaugein-a-la-sortie-d-une-boite-de-nuit-en-allemagne_8335122.html": "2026-12-18T17:44:41.296771+00:00",
   "https://www.franceinfo.fr/monde/europe/migrants/huit-femmes-et-sept-enfants-meurent-dans-un-naufrage-a-lampedusa-apres-etre-partis-de-libye_8335209.html": "2026-12-18T17:44:41.296771+00:00",
-  "https://www.franceinfo.fr/monde/europe/naufrage-a-lampedusa/huit-femmes-et-sept-enfants-meurent-dans-un-naufrage-a-lampedusa_8335848.html": "2026-12-18T22:07:12.612504+00:00",
   "https://www.franceinfo.fr/monde/europe/attaque-au-camion-a-berlin/dix-ans-apres-l-attentat-contre-un-marche-de-noel-a-berlin-friedrich-merz-rend-hommage-aux-victimes_8336403.html": "2026-12-19T12:24:27.554409+00:00",
-  "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/belgique-deux-detenus-se-font-la-belle_8336253.html": "2026-12-19T12:24:27.554409+00:00",
-  "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/les-traversees-tragiques-des-migrants_8336241.html": "2026-12-19T12:24:27.554409+00:00",
   "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/la-tempete-diane-deferle-sur-le-littoral-atlantique-des-rafales-de-100-km-h-attendues-samedi-soir-sur-l-ouest-de-la-france_8336622.html": "2026-12-19T19:09:35.076336+00:00",
   "https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html": "2026-12-19T19:09:35.076336+00:00",
   "https://www.franceinfo.fr/monde/europe/trois-navires-marchands-attaques-par-des-drones-en-mer-noire-la-roumanie-accuse-moscou_8336589.html": "2026-12-19T19:09:35.076336+00:00",
   "https://www.franceinfo.fr/monde/europe/migrants/le-bilan-du-naufrage-d-une-embarcation-de-migrants-pres-de-lampedusa-atteint-19-morts_8336568.html": "2026-12-19T19:09:35.076336+00:00",
   "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html": "2026-12-19T19:09:35.076336+00:00",
-  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/attaques-de-navires-en-mer-noire-le-president-roumain-accuse-moscou_8336865.html": "2026-12-19T23:54:38.055397+00:00"
+  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/attaques-de-navires-en-mer-noire-le-president-roumain-accuse-moscou_8336865.html": "2026-12-19T23:54:38.055397+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-selon-un-responsable-russe_8337240.html": "2026-12-20T12:31:05.539109+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-on-s-accroche-a-nos-traditions-pour-tenir-bon-tous-ensemble-au-marche-de-noel-de-kiev-les-familles-s-offrent-un-moment-de-repit_8336892.html": "2026-12-20T12:31:05.539109+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-russe-endommage-une-alliance-francaise-dans-le-centre-de-l-ukraine_8337213.html": "2026-12-20T12:31:05.539109+00:00",
+  "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosion-dans-une-usine-en-serbie-le-renseignement-americain-pointe-la-russie-selon-le-new-york-times_8337198.html": "2026-12-20T12:31:05.539109+00:00",
+  "https://www.franceinfo.fr/politique/ingerence/video-cela-nous-a-fait-enormement-de-tort-en-slovenie-l-ombre-d-une-operation-d-ingerence-etrangere-sur-les-dernieres-elections-legislatives_8315157.html": "2026-12-20T12:31:05.539109+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/comment-sont-pris-en-charge-les-prisonniers-de-guerre-ukrainiens-de-retour-de-captivite-en-russie_8334780.html": "2026-12-20T12:31:05.539109+00:00",
+  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/interview-tout-appareil-connecte-a-internet-peut-servir-de-porte-d-entree-a-une-attaque-alerte-l-agence-europeenne-de-cybersecurite-avant-noel_8333991.html": "2026-12-20T12:31:05.539109+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Attaques de navires en mer Noire : le président roumain accuse Moscou Par la voix de son président, la Roumanie accuse Moscou d'être responsable de plusieurs attaques de drones contre trois navires marchands en mer Noire. Nicusor Dan affirme, en réponse, être en lien direct avec l'OTAN. 19 décembre 1:27 vidéo 1 minute 27",
+   "title": "Le pont de Crimée de nouveau attaqué par l'Ukraine, selon un responsable russe Les autorités russes avaient déjà fait état vendredi d'une attaque ukrainienne visant l'ouvrage, entraînant une suspension du trafic ferroviaire pendant plusieurs heures. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-selon-un-responsable-russe_8337240.html",
+   "summary": "Le pont de Crimée de nouveau attaqué par l'Ukraine, selon un responsable russe",
+   "image": "https://www.franceinfo.fr/pictures/6LgEh8gIAwljom7O2RBlkVzJnvg/0x0:8218x5650/432x297/filters:format(jpg)/2026/12/20/6b277ebc96824804139365.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T12:31:05.539109+00:00"
+  },
+  {
+   "title": ": Reportage \"On s'accroche à nos traditions pour tenir bon tous ensemble\" : au marché de Noël de Kiev, les familles s'offrent un moment de répit Aujourd'hui : Reportage",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-on-s-accroche-a-nos-traditions-pour-tenir-bon-tous-ensemble-au-marche-de-noel-de-kiev-les-familles-s-offrent-un-moment-de-repit_8336892.html",
+   "summary": "\"On s'accroche à nos traditions pour tenir bon tous ensemble\" : au marché de Noël de Kiev, les familles s'offrent un moment de répit",
+   "image": "https://www.franceinfo.fr/pictures/JOONoyofmTssrjIzw_6sRYpbi00/0x777:7439x4962/432x243/filters:format(jpg)/2026/12/19/6b26ebedee001903526420.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T12:31:05.539109+00:00"
+  },
+  {
+   "title": "Une frappe russe endommage une Alliance française dans le centre de l'Ukraine Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-russe-endommage-une-alliance-francaise-dans-le-centre-de-l-ukraine_8337213.html",
+   "summary": "Une frappe russe endommage une Alliance française dans le centre de l'Ukraine",
+   "image": "https://www.franceinfo.fr/pictures/hYft-JUymvHK6_45jsCpUSb8tzQ/0x350:5958x3701/432x243/filters:format(jpg)/2026/12/20/6b2779836b0c1107292893.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T12:31:05.539109+00:00"
+  },
+  {
+   "title": "Explosion dans une usine en Serbie : le renseignement américain pointe la Russie, selon le \"New York Times\" Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosion-dans-une-usine-en-serbie-le-renseignement-americain-pointe-la-russie-selon-le-new-york-times_8337198.html",
+   "summary": "Explosion dans une usine en Serbie : le renseignement américain pointe la Russie, selon le \"New York Times\"",
+   "image": "https://www.franceinfo.fr/pictures/xEO3oIMO1VTTa8I_bvASQXwL6y4/0x119:4608x2711/432x243/filters:format(jpg)/2026/12/20/6b2776f50e6e2470643737.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T12:31:05.539109+00:00"
+  },
+  {
+   "title": ": Vidéo \"Cela nous a fait énormément de tort\" : en Slovénie, l'ombre d'une opération d'ingérence étrangère sur les dernières élections législatives Aujourd'hui : Vidéo 3:14 vidéo 3 minutes 14",
+   "link": "https://www.franceinfo.fr/politique/ingerence/video-cela-nous-a-fait-enormement-de-tort-en-slovenie-l-ombre-d-une-operation-d-ingerence-etrangere-sur-les-dernieres-elections-legislatives_8315157.html",
+   "summary": "\"Cela nous a fait énormément de tort\" : en Slovénie, l'ombre d'une opération d'ingérence étrangère sur les dernières élections législatives",
+   "image": "https://www.franceinfo.fr/pictures/m_6qBYMkJxXRepHqsBvrVhRoy9Q/0x0:579x325/432x243/filters:format(jpg)/2026/12/15/6b2101978c60a741373955.png",
+   "date": null,
+   "pubdate": "2026-12-20T12:31:05.539109+00:00"
+  },
+  {
+   "title": "Comment sont pris en charge les prisonniers de guerre ukrainiens de retour de captivité en Russie ? Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/comment-sont-pris-en-charge-les-prisonniers-de-guerre-ukrainiens-de-retour-de-captivite-en-russie_8334780.html",
+   "summary": "Comment sont pris en charge les prisonniers de guerre ukrainiens de retour de captivité en Russie ?",
+   "image": "https://www.franceinfo.fr/pictures/58Sn9eZRVECKi4edgIew6ZD6-z0/0x0:1200x675/432x243/filters:format(jpg)/2026/12/18/6b24fc1ebf5f9568064865.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T12:31:05.539109+00:00"
+  },
+  {
+   "title": ": Interview \"Tout appareil connecté à internet peut servir de porte d'entrée à une attaque\", alerte l'Agence européenne de cybersécurité avant Noël : Interview 5:00 article 5 minutes",
+   "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/interview-tout-appareil-connecte-a-internet-peut-servir-de-porte-d-entree-a-une-attaque-alerte-l-agence-europeenne-de-cybersecurite-avant-noel_8333991.html",
+   "summary": "\"Tout appareil connecté à internet peut servir de porte d'entrée à une attaque\", alerte l'Agence européenne de cybersécurité avant Noël",
+   "image": "https://www.franceinfo.fr/pictures/Kw1vTGW6zfadRIT1h8EKSCP97-Y/301x0:1019x718/100x100/filters:format(jpg)/2026/12/18/6b2572f465f16578643324.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T12:31:05.539109+00:00"
+  },
+  {
+   "title": "Attaques de navires en mer Noire : le président roumain accuse Moscou 19 décembre 1:27 vidéo 1 minute 27",
    "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/attaques-de-navires-en-mer-noire-le-president-roumain-accuse-moscou_8336865.html",
    "summary": "Attaques de navires en mer Noire : le président roumain accuse Moscou",
-   "image": "https://www.franceinfo.fr/pictures/Q7v1R6W9OG1QZi1KiVny8CyFERI/174x0:1745x1080/432x297/filters:format(jpg)/2026/12/19/6b26e5fee5d3a366816163.jpg",
+   "image": "https://www.franceinfo.fr/pictures/cIYNZBHuunx3Ws9AmoPV-PHzgvk/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/19/6b26e5fee5d3a366816163.jpg",
    "date": null,
    "pubdate": "2026-12-19T23:54:38.055397+00:00"
   },
@@ -64,7 +119,7 @@
    "pubdate": "2026-12-19T19:09:35.076336+00:00"
   },
   {
-   "title": "Le bilan du naufrage d'une embarcation de migrants près de Lampedusa atteint 19 morts 19 décembre",
+   "title": "Le bilan du naufrage d'une embarcation de migrants près de Lampedusa atteint 19 morts Un canot pneumatique a chaviré vendredi près de l'île italienne située au sud de la Sicile, non loin des côtes libyennes. 19 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/migrants/le-bilan-du-naufrage-d-une-embarcation-de-migrants-pres-de-lampedusa-atteint-19-morts_8336568.html",
    "summary": "Le bilan du naufrage d'une embarcation de migrants près de Lampedusa atteint 19 morts",
    "image": "https://www.franceinfo.fr/pictures/2JrsPFxSXC8w_eF7Cz-VtlUeTY8/0x34:3072x1762/432x243/filters:format(jpg)/2026/12/19/6b2690fa984b9376960802.jpg",
@@ -72,7 +127,7 @@
    "pubdate": "2026-12-19T19:09:35.076336+00:00"
   },
   {
-   "title": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion 19 décembre",
+   "title": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion Ces restrictions visent à lutter contre un véritable problème de santé publique dans le pays, qui enregistre 56 000 décès liés à l’alcool chaque année. 19 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html",
    "summary": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion",
    "image": "https://www.franceinfo.fr/pictures/kPng4wwgtpbzzSq2Y7v5PtVPIhY/0x53:1024x629/432x243/filters:format(jpg)/2026/12/19/6b264e65bfdc4802847072.jpg",
@@ -80,36 +135,12 @@
    "pubdate": "2026-12-19T19:09:35.076336+00:00"
   },
   {
-   "title": "Dix ans après l'attentat contre le marché de Noël de Berlin, Friedrich Merz rend hommage aux victimes 19 décembre",
+   "title": "Dix ans après l'attentat contre le marché de Noël de Berlin, Friedrich Merz rend hommage aux victimes \"Les marchés de Noël font partie de notre culture. Nous faisons tout pour qu'ils restent sûrs\", a promis le chancelier, dix ans après l'attaque qui a fait 13 morts. 19 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/attaque-au-camion-a-berlin/dix-ans-apres-l-attentat-contre-un-marche-de-noel-a-berlin-friedrich-merz-rend-hommage-aux-victimes_8336403.html",
    "summary": "Dix ans après l'attentat contre le marché de Noël de Berlin, Friedrich Merz rend hommage aux victimes",
    "image": "https://www.franceinfo.fr/pictures/3lXrIiQDg_Yx1z1Zwu2GRGi_BMY/0x25:1024x601/432x243/filters:format(jpg)/2026/12/19/6b2663f779209729047521.jpg",
    "date": null,
    "pubdate": "2026-12-19T12:24:27.554409+00:00"
-  },
-  {
-   "title": "Belgique : deux détenus se font la belle 19 décembre 0:52 vidéo 52 secondes",
-   "link": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/belgique-deux-detenus-se-font-la-belle_8336253.html",
-   "summary": "Belgique : deux détenus se font la belle",
-   "image": "https://www.franceinfo.fr/pictures/uay5HS5ITnw58mO8FJFLsw5zuwA/144x0:1106x541/432x243/filters:format(jpg)/2026/12/19/6b263124f232b838859391.jpg",
-   "date": null,
-   "pubdate": "2026-12-19T12:24:27.554409+00:00"
-  },
-  {
-   "title": "Les traversées tragiques des migrants 19 décembre 1:34 vidéo 1 minute 34",
-   "link": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/les-traversees-tragiques-des-migrants_8336241.html",
-   "summary": "",
-   "image": "https://www.franceinfo.fr/pictures/CfaEzpcgJQN-5WYt91j4VIus5Zk/160x0:1336x661/432x243/filters:format(jpg)/2026/12/19/6b262bdf9a94f511448109.jpg",
-   "date": null,
-   "pubdate": "2026-12-19T12:24:27.554409+00:00"
-  },
-  {
-   "title": "Huit femmes et sept enfants meurent dans un naufrage à Lampedusa 18 décembre 0:37 vidéo 37 secondes",
-   "link": "https://www.franceinfo.fr/monde/europe/naufrage-a-lampedusa/huit-femmes-et-sept-enfants-meurent-dans-un-naufrage-a-lampedusa_8335848.html",
-   "summary": "Huit femmes et sept enfants meurent dans un naufrage à Lampedusa",
-   "image": "https://www.franceinfo.fr/pictures/OoOCaWj8aOONg9ByA9NvEypW0RY/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b25a8c124e26458710685.jpg",
-   "date": null,
-   "pubdate": "2026-12-18T22:07:12.612504+00:00"
   },
   {
    "title": "Sans électricité, ni eau, ni internet, les habitants de Crimée annexée lancent des appels collectifs à Vladimir Poutine Chauffages défaillants, problèmes d'électricité et d'eau, ou accès à Internet… En Crimée, des habitants adressent des appels à Vladimir Poutine et aux autorités d'occupation. Pour Refat Tchoubarov, président du Conseil du peuple tatar de Crimée, ces plaintes sont le signe d'un mécontentement croissant, comme le rapporte le média public ukrainien Suspilne. 18 décembre",
@@ -176,38 +207,6 @@
    "pubdate": "2026-12-17T19:46:30.609190+00:00"
   },
   {
-   "title": "La Cour de justice européenne juge que la France a \"manqué à ses obligations\" concernant les concentrations trop élevées de nitrates dans l'eau potable L'institution estime que la France n'a pas assuré la conformité des eaux destinées à la consommation humaine dans 102 unités de distribution d'eau potable sur les 107 concernées par les poursuites engagées par Bruxelles en 2024. 17 décembre",
-   "link": "https://www.franceinfo.fr/environnement/pollution/qualite-de-l-eau/la-france-condamnee-par-la-cour-de-justice-europeenne-pour-des-concentrations-trop-elevees-de-nitrates-dans-l-eau-potable_8333793.html",
-   "summary": "La Cour de justice européenne juge que la France a \"manqué à ses obligations\" concernant les concentrations trop élevées de nitrates dans l'eau potable",
-   "image": "https://www.franceinfo.fr/pictures/uuV-rvxbBTY0zPwiCvDC6JhgKhk/0x186:4800x2886/432x243/filters:format(jpg)/2026/12/17/6b2402c72de26105544996.jpg",
-   "date": null,
-   "pubdate": "2026-12-17T19:46:30.609190+00:00"
-  },
-  {
-   "title": "L'Union européenne inflige une amende de près de 2 milliards à TikTok pour atteinte au bien-être des utilisateurs \"Nous contestons fermement la décision de la Commission et la contesterons devant les juridictions de l'Union européenne\", a réagi un porte-parole de la plateforme, propriété du groupe chinois ByteDance. 17 décembre",
-   "link": "https://www.franceinfo.fr/internet/reseaux-sociaux/tiktok/l-union-europeenne-inflige-une-amende-de-pres-de-2-milliards-a-tiktok-pour-atteinte-au-bien-etre-des-utilisateurs_8333604.html",
-   "summary": "L'Union européenne inflige une amende de près de 2 milliards à TikTok pour atteinte au bien-être des utilisateurs",
-   "image": "https://www.franceinfo.fr/pictures/ouOVSeBtfDqyrvhTq67NomiN4GA/0x57:1024x633/432x243/filters:format(jpg)/2026/12/17/6b23e0ed7808d233563078.jpg",
-   "date": null,
-   "pubdate": "2026-12-17T13:20:23.723762+00:00"
-  },
-  {
-   "title": "Guerre en Ukraine, concurrence de Starlink... On vous explique pourquoi les satellites d'Eutelsat sont présentés comme stratégiques pour la souveraineté européenne L'opérateur européen de satellites de communication a annoncé début décembre le lancement d'une trentaine de satellites. Les premiers déployés dans le cadre du renouvellement de OneWeb, son offre de connexion internet. 17 décembre",
-   "link": "https://www.franceinfo.fr/sciences/espace/guerre-en-ukraine-concurrence-de-starlink-on-vous-explique-pourquoi-les-satellites-d-eutelsat-sont-presentes-comme-strategiques-pour-la-souverainete-europeenne_8332350.html",
-   "summary": "Guerre en Ukraine, concurrence de Starlink... On vous explique pourquoi les satellites d'Eutelsat sont présentés comme stratégiques pour la souveraineté européenne",
-   "image": "https://www.franceinfo.fr/pictures/K_la6j5wkWE89JNEZ09jhtrXJz0/0x11:6460x3645/432x243/filters:format(jpg)/2026/12/16/6b22ca84a8ca1022065623.jpg",
-   "date": null,
-   "pubdate": "2026-12-17T13:20:23.723762+00:00"
-  },
-  {
-   "title": "Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20 Les 27 ont fait un pas supplémentaire dans le très long processus qui pourrait conduire, à terme, à une adhésion de l'Ukraine à l'UE. 17 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html",
-   "summary": "Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20",
-   "image": "https://www.franceinfo.fr/pictures/br24TDBizpEoksK-JM7QumXMHsc/0x0:8037x4520/432x243/filters:format(jpg)/2026/12/17/6b23ad261b15c104638488.jpg",
-   "date": null,
-   "pubdate": "2026-12-17T13:20:23.723762+00:00"
-  },
-  {
    "title": "\"Si ça commence à exploser, s'il te plaît, cours au garage\" : à Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes russes 9:13 vidéo 9 minutes 13",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html",
    "summary": "\"Si ça commence à exploser, s'il te plaît, cours au garage\" : à Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes russes",
@@ -230,14 +229,6 @@
    "image": "https://www.franceinfo.fr/pictures/HfyGcLM64b1Zmf-Qbz00_MsZ44g/437x0:1562x1125/100x100/filters:format(jpg)/2026/11/19/6afef8f20352c032597013.jpg",
    "date": null,
    "pubdate": "2026-12-02T02:51:58.531973+00:00"
-  },
-  {
-   "title": ": Reportage \"Ça facilite grandement le travail de nos soldats\" : les robots de combat ukrainiens deviennent incontournables sur le front et permettent de reprendre du terrain aux Russes : Reportage 3:00 article 3 minutes",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-ca-facilite-grandement-le-travail-de-nos-soldats-les-robots-de-combat-ukrainiens-deviennent-incontournables-sur-le-front-et-permettent-de-reprendre-du-terrain-aux-russes_8284292.html",
-   "summary": "\"Ça facilite grandement le travail de nos soldats\" : les robots de combat ukrainiens deviennent incontournables sur le front et permettent de reprendre du terrain aux Russes",
-   "image": "https://www.franceinfo.fr/pictures/upUwpsnDgNwStx2akoLHLfgaoGg/240x0:1680x1440/100x100/filters:format(jpg)/2026/11/16/6afa9f046fea1146091106.png",
-   "date": null,
-   "pubdate": "2026-11-27T23:30:20.906398+00:00"
   }
  ]
 }
