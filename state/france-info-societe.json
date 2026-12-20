@@ -1,13 +1,11 @@
 {
- "etag": "\"2e98972e14fa9793461a98f09d137fff-gzip\"",
+ "etag": "\"2a6549745b415283afebd93e41696e0c-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/societe/manifestations/l-impact-du-17-octobre-a-ete-majeur-les-restaurateurs-parisiens-notent-une-baisse-de-la-frequentation-depuis-le-debut-de-la-mobilisation_8335674.html": "2026-12-19T12:24:23.611724+00:00",
   "https://www.franceinfo.fr/culture/arts-expos/musee-orsay/restitution-d-uvres-spoliees-pendant-la-guerre-ines-rotermund-reynard-enquete-pour-le-musee-d-orsay-dans-les-sombres-coulisses-de-l-histoire-de-l-art_8330166.html": "2026-12-19T12:24:23.611724+00:00",
   "https://www.franceinfo.fr/culture/musique/le-groupe-sud-coreen-bts-rend-hommage-au-cuisinier-chinois-tue-dans-le-metro-de-new-york_8336319.html": "2026-12-19T12:24:23.611724+00:00",
   "https://www.franceinfo.fr/monde/israel/washington-autorise-pres-de-7-milliards-de-dollars-de-vente-d-armes-a-israel_8336205.html": "2026-12-19T12:24:23.611724+00:00",
-  "https://www.franceinfo.fr/replay-radio/c-est-mon-budget/pour-les-fetes-les-virements-bancaires-classiques-marquent-une-pause_8315613.html": "2026-12-19T12:24:23.611724+00:00",
-  "https://www.franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html": "2026-12-19T12:24:23.611724+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-respecter-les-libertes-du-patient-et-du-personnel-comment-le-chu-de-rennes-s-organise-pour-mettre-en-place-l-aide-a-mourir_8315604.html": "2026-12-19T12:24:23.611724+00:00",
   "https://www.franceinfo.fr/societe/nos-jours-heureux/": "2026-12-19T12:24:23.611724+00:00",
   "https://www.franceinfo.fr/societe/euthanasie/comprendre-les-debats-sur-la-fin-de-vie/": "2026-12-19T12:24:23.611724+00:00",
@@ -24,29 +22,55 @@
   "https://www.franceinfo.fr/societe/manifestations/on-ne-veut-pas-etre-casses-on-a-peur-a-bordeaux-des-achats-de-noel-perturbes-par-la-mobilisation_8336862.html": "2026-12-19T23:54:34.715961+00:00",
   "https://www.franceinfo.fr/societe/manifestations/ca-fait-plus-de-10-ans-que-je-ne-suis-pas-parti-en-vacances-ces-francais-qui-ne-renoncent-pas-a-la-mobilisation_8336856.html": "2026-12-19T23:54:34.715961+00:00",
   "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-73-000-manifestants-en-france-selon-la-police-100-000-selon-un-syndicat-etudiant_8336841.html": "2026-12-19T23:54:34.715961+00:00",
-  "https://www.franceinfo.fr/societe/manifestations/mobilisations-du-19-decembre-des-corteges-sous-haute-surveillance-662-personnes-interpellees-en-france_8336835.html": "2026-12-19T23:54:34.715961+00:00",
   "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-c-est-un-triste-constat-pour-la-democratie-selon-la-coordination-nationale-des-gilets-jaunes_8336829.html": "2026-12-19T23:54:34.715961+00:00",
   "https://www.franceinfo.fr/societe/manifestations/la-crs-8-specialisee-dans-les-violences-urbaines-deployee-a-paris-au-lendemain-de-la-mobilisation-sociale_8337522.html": "2026-12-20T12:31:01.687604+00:00",
   "https://www.franceinfo.fr/societe/drogue/un-homme-tue-par-balles-et-deux-autres-blesses-pres-d-un-point-de-deal-a-lille_8337411.html": "2026-12-20T12:31:01.687604+00:00",
   "https://www.franceinfo.fr/sports/une-competition-d-hyrox-reservee-aux-enfants-de-8-a-15-ans-une-premiere-en-france_8337237.html": "2026-12-20T12:31:01.687604+00:00",
   "https://www.franceinfo.fr/economie/commerce/en-raison-de-la-mobilisation-du-19-decembre-les-centres-villes-ont-ete-desertes-par-les-consommateurs-regrette-la-confederation-des-commercants-de-france_8337282.html": "2026-12-20T12:31:01.687604+00:00",
   "https://www.franceinfo.fr/societe/loi-anti-casseurs/le-projet-de-loi-casseurs-payeurs-examine-en-fevrier-a-l-assemblee-annonce-sebastien-lecornu_8337210.html": "2026-12-20T12:31:01.687604+00:00",
-  "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-les-allumettes-sont-dans-la-cuisine-si-tu-veux-resouffler-tes-bougies-accessibles-parfois-des-cinq-ans-les-peluches-dotees-d-ia-se-multiplient-pour-noel-mais-avec-quels-garde-fous_8307708.html": "2026-12-20T12:31:01.687604+00:00"
+  "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-les-allumettes-sont-dans-la-cuisine-si-tu-veux-resouffler-tes-bougies-accessibles-parfois-des-cinq-ans-les-peluches-dotees-d-ia-se-multiplient-pour-noel-mais-avec-quels-garde-fous_8307708.html": "2026-12-20T12:31:01.687604+00:00",
+  "https://www.franceinfo.fr/faits-divers/police/violences-policieres/lyceen-eborgne-a-tours-les-propos-des-policiers-sont-inappropries-mais-il-y-a-des-moments-de-decompensation-dans-l-action-de-la-police-estime-laurent-nunez_8337579.html": "2026-12-20T19:22:56.113911+00:00",
+  "https://www.franceinfo.fr/faits-divers/pierre-palmade/j-ai-un-enorme-besoin-de-demander-pardon-aux-victimes-pierre-palmade-sort-du-silence-deux-ans-apres-sa-condamnation-pour-un-accident-de-la-route_8332302.html": "2026-12-20T19:22:56.113911+00:00",
+  "https://www.franceinfo.fr/decouverte/noel/infographies-millions-d-annonces-beaucoup-moins-cher-que-le-neuf-ventes-entre-particuliers-pourquoi-le-jouet-d-occasion-emballe-de-plus-en-plus-les-francais-pour-noel_8328516.html": "2026-12-20T19:22:56.113911+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "La CRS 8, spécialisée dans les violences urbaines, déployée à Paris au lendemain de la mobilisation sociale \"De nombreux appels aux pillages et à la violence ont été relayés sur les réseaux sociaux pour le week-end des 19 et 20 décembre\", a déclaré la préfecture de police. Aujourd'hui",
+   "title": "Lycéen éborgné à Tours : les propos des policiers \"sont inappropriés, mais il y a des moments de décompensation dans l'action de la police\", estime Laurent Nuñez Le ministre de l'Intérieur était l'invité samedi de l'émission \"Franc-jeu\" sur France 2 et France Inter. Il a réagi aux enregistrements des caméras-piétons qui montrent le tir de LBD qui a touché un lycéen de 16 ans en plein visage, à Tours, dans le cadre du mouvement lycéen. Aujourd'hui 2:51 vidéo 2 minutes 51",
+   "link": "https://www.franceinfo.fr/faits-divers/police/violences-policieres/lyceen-eborgne-a-tours-les-propos-des-policiers-sont-inappropries-mais-il-y-a-des-moments-de-decompensation-dans-l-action-de-la-police-estime-laurent-nunez_8337579.html",
+   "summary": "Lycéen éborgné à Tours : les propos des policiers \"sont inappropriés, mais il y a des moments de décompensation dans l'action de la police\", estime Laurent Nuñez",
+   "image": "https://www.franceinfo.fr/pictures/mg2aCw8TjJCfIYt8MTocq2vOBRE/28x0:5334x3648/432x297/filters:format(jpg)/2026/12/20/6b27d8167e628889333247.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T19:22:56.113911+00:00"
+  },
+  {
+   "title": ": Document franceinfo Pierre Palmade s'exprime pour la première fois, deux ans après sa condamnation pour un accident de la route, dans une interview accordée à Mireille Dumas : Document franceinfo 2:00 article 2 minutes",
+   "link": "https://www.franceinfo.fr/faits-divers/pierre-palmade/j-ai-un-enorme-besoin-de-demander-pardon-aux-victimes-pierre-palmade-sort-du-silence-deux-ans-apres-sa-condamnation-pour-un-accident-de-la-route_8332302.html",
+   "summary": "Pierre Palmade s'exprime pour la première fois, deux ans après sa condamnation pour un accident de la route, dans une interview accordée à Mireille Dumas",
+   "image": "https://www.franceinfo.fr/pictures/0PsJL65uzvEbPb6RxfPAjZKtxx8/535x0:1615x1080/100x100/filters:format(jpg)/2026/12/16/6b22cdbd772c4611509006.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T19:22:56.113911+00:00"
+  },
+  {
+   "title": ": Infographies Millions d'annonces, beaucoup moins cher que le neuf, ventes \"entre particuliers\"… Pourquoi le jouet d'occasion emballe de plus en plus les Français pour Noël : Infographies 5:00 article 5 minutes",
+   "link": "https://www.franceinfo.fr/decouverte/noel/infographies-millions-d-annonces-beaucoup-moins-cher-que-le-neuf-ventes-entre-particuliers-pourquoi-le-jouet-d-occasion-emballe-de-plus-en-plus-les-francais-pour-noel_8328516.html",
+   "summary": "Millions d'annonces, beaucoup moins cher que le neuf, ventes \"entre particuliers\"… Pourquoi le jouet d'occasion emballe de plus en plus les Français pour Noël",
+   "image": "https://www.franceinfo.fr/pictures/eBSIZb_mvhJX5SX_zF1futzliiw/716x0:3584x2868/100x100/filters:format(jpg)/2025/02/19/poupe-enfant-67b5fbe7444ef519358178.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T19:22:56.113911+00:00"
+  },
+  {
+   "title": "La CRS 8, spécialisée dans les violences urbaines, déployée à Paris au lendemain de la mobilisation sociale Aujourd'hui",
    "link": "https://www.franceinfo.fr/societe/manifestations/la-crs-8-specialisee-dans-les-violences-urbaines-deployee-a-paris-au-lendemain-de-la-mobilisation-sociale_8337522.html",
    "summary": "La CRS 8, spécialisée dans les violences urbaines, déployée à Paris au lendemain de la mobilisation sociale",
-   "image": "https://www.franceinfo.fr/pictures/ogApes-9tXdgNjRUhQd0h8V5V3A/0x0:4448x3058/432x297/filters:format(jpg)/2026/12/20/6b27c64397226824523478.jpg",
+   "image": "https://www.franceinfo.fr/pictures/roXmxLbNB_pg10PZlg93rRGpcKg/0x0:4448x2502/432x243/filters:format(jpg)/2026/12/20/6b27c64397226824523478.jpg",
    "date": null,
    "pubdate": "2026-12-20T12:31:01.687604+00:00"
   },
   {
-   "title": "Un homme tué par balles et deux autres blessés près d'un point de deal à Lille Aujourd'hui",
+   "title": "Deux hommes tués par balle et un autre blessé près d'un point de deal à Lille Aujourd'hui",
    "link": "https://www.franceinfo.fr/societe/drogue/un-homme-tue-par-balles-et-deux-autres-blesses-pres-d-un-point-de-deal-a-lille_8337411.html",
-   "summary": "Un homme tué par balles et deux autres blessés près d'un point de deal à Lille",
+   "summary": "Deux hommes tués par balle et un autre blessé près d'un point de deal à Lille",
    "image": "https://www.franceinfo.fr/pictures/KJ9VnoR6OZpIjSDfqbJKRorNCWA/0x695:6660x4442/432x243/filters:format(jpg)/2026/12/20/6b27aad779c4c914805903.jpg",
    "date": null,
    "pubdate": "2026-12-20T12:31:01.687604+00:00"
@@ -112,14 +136,6 @@
    "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-73-000-manifestants-en-france-selon-la-police-100-000-selon-un-syndicat-etudiant_8336841.html",
    "summary": "Mobilisation du 19 décembre : 73 000 manifestants en France selon la police, 100 000 selon un syndicat étudiant",
    "image": "https://www.franceinfo.fr/pictures/OKliRCQWXC4ShRt47kOezotFURU/0x255:6615x3976/432x243/filters:format(jpg)/2026/12/19/6b26c7b41c0d6644678027.jpg",
-   "date": null,
-   "pubdate": "2026-12-19T23:54:34.715961+00:00"
-  },
-  {
-   "title": "Manifestations du 19 décembre : des cortèges sous haute surveillance, 662 personnes interpellées en France 19 décembre 2:06 vidéo 2 minutes 6",
-   "link": "https://www.franceinfo.fr/societe/manifestations/mobilisations-du-19-decembre-des-corteges-sous-haute-surveillance-662-personnes-interpellees-en-france_8336835.html",
-   "summary": "Manifestations du 19 décembre : des cortèges sous haute surveillance, 662 personnes interpellées en France",
-   "image": "https://www.franceinfo.fr/pictures/wFI4tFM8jXLlMrpNOr6wIV0Dvsw/0x110:1522x967/432x243/filters:format(jpg)/2026/12/19/6b26dafec3bfd541858950.png",
    "date": null,
    "pubdate": "2026-12-19T23:54:34.715961+00:00"
   },
@@ -256,22 +272,6 @@
    "link": "https://www.franceinfo.fr/monde/israel/washington-autorise-pres-de-7-milliards-de-dollars-de-vente-d-armes-a-israel_8336205.html",
    "summary": "Washington autorise près de 7 milliards de dollars de vente d'armes à Israël",
    "image": "https://www.franceinfo.fr/pictures/3gxij1WeNz6AVF_jytsmiaXgQoo/0x38:1200x713/432x243/filters:format(jpg)/2026/12/19/6b26437b0cb4b610982471.jpg",
-   "date": null,
-   "pubdate": "2026-12-19T12:24:23.611724+00:00"
-  },
-  {
-   "title": "Pour les fêtes, les virements bancaires classiques marquent une pause Attention, durant quelques jours pendant les fêtes on ne pourra plus faire de virements bancaires. Une situation qui se reproduit chaque année. Voici quelques astuces pour ne pas se retrouver piégé. 19 décembre 2:13 audio 2 minutes 13",
-   "link": "https://www.franceinfo.fr/replay-radio/c-est-mon-budget/pour-les-fetes-les-virements-bancaires-classiques-marquent-une-pause_8315613.html",
-   "summary": "Pour les fêtes, les virements bancaires classiques marquent une pause",
-   "image": "https://www.franceinfo.fr/pictures/aAVVN0frXHqhYaNuce1lyRhW4RE/104x0:3539x1932/432x243/filters:format(jpg)/2026/12/17/6b23c72e54bc6714223135.jpg",
-   "date": null,
-   "pubdate": "2026-12-19T12:24:23.611724+00:00"
-  },
-  {
-   "title": "\"Un acte de résistance à LFI\" : à Colmar, Marine Le Pen organise un banquet de Noël aux airs de Canon français Près de 2 000 participants étaient réunis vendredi soir, autour de longues tablées. Certains, déjà familiers des banquets du Canon français, retrouvent dans ce rendez-vous l'occasion de célébrer les traditions françaises. 19 décembre",
-   "link": "https://www.franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html",
-   "summary": "\"Un acte de résistance à LFI\" : à Colmar, Marine Le Pen organise un banquet de Noël aux airs de Canon français",
-   "image": "https://www.franceinfo.fr/pictures/3GpV_JlyUnUywNYpr07CAGrGVb8/0x62:1200x737/432x243/filters:format(jpg)/2026/12/19/6b26278ac3757972452246.jpg",
    "date": null,
    "pubdate": "2026-12-19T12:24:23.611724+00:00"
   }

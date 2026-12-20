@@ -1,12 +1,10 @@
 {
- "etag": "\"4e9f157f9a902b4c2c875b4155bac887-gzip\"",
+ "etag": "\"7270f38bcd445a676e0cf99e595953f7-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/monde/europe/de-l-espagne-a-l-albanie-en-passant-par-la-france-une-jeunesse-europeenne-unie-par-des-causes-communes-descend-dans-la-rue_8290049.html": "2026-12-02T02:51:58.531973+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/temoignages-j-ai-vraiment-cru-que-j-allais-y-rester-le-recit-de-soldats-ukrainiens-qui-ont-survecu-a-l-enfer-de-la-guerre-souterraine_8277137.html": "2026-12-03T02:32:43.228376+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html": "2026-12-11T05:56:48.156967+00:00",
-  "https://www.franceinfo.fr/faits-divers/enlevements/un-francais-de-21-ans-porte-disparu-depuis-six-jours-en-allemagne-une-information-judiciaire-ouverte-contre-x-pour-enlevement-et-sequestration_8334027.html": "2026-12-17T19:46:30.609190+00:00",
-  "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-et-le-president-ukrainien-volodymyr-zelensky-ont-convenu-au-telephone-de-se-rencontrer-prochainement_8334213.html": "2026-12-18T00:43:46.691027+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-ukrainienne-a-fait-trois-morts-en-territoire-occupe-par-la-russie-affirment-les-autorites-prorusses-de-lougansk_8334645.html": "2026-12-18T09:46:19.648820+00:00",
   "https://www.franceinfo.fr/replay-radio/le-brief-eco/pourquoi-la-banque-centrale-europeenne-releve-pour-la-troisieme-fois-de-l-annee-ses-taux-d-interet_8313486.html": "2026-12-18T09:46:19.648820+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vos-questions-sur-l-effort-de-guerre-de-la-france/": "2026-12-18T09:46:19.648820+00:00",
@@ -19,22 +17,57 @@
   "https://www.franceinfo.fr/monde/europe/trois-navires-marchands-attaques-par-des-drones-en-mer-noire-la-roumanie-accuse-moscou_8336589.html": "2026-12-19T19:09:35.076336+00:00",
   "https://www.franceinfo.fr/monde/europe/migrants/le-bilan-du-naufrage-d-une-embarcation-de-migrants-pres-de-lampedusa-atteint-19-morts_8336568.html": "2026-12-19T19:09:35.076336+00:00",
   "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html": "2026-12-19T19:09:35.076336+00:00",
-  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/attaques-de-navires-en-mer-noire-le-president-roumain-accuse-moscou_8336865.html": "2026-12-19T23:54:38.055397+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-selon-un-responsable-russe_8337240.html": "2026-12-20T12:31:05.539109+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-on-s-accroche-a-nos-traditions-pour-tenir-bon-tous-ensemble-au-marche-de-noel-de-kiev-les-familles-s-offrent-un-moment-de-repit_8336892.html": "2026-12-20T12:31:05.539109+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-russe-endommage-une-alliance-francaise-dans-le-centre-de-l-ukraine_8337213.html": "2026-12-20T12:31:05.539109+00:00",
   "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosion-dans-une-usine-en-serbie-le-renseignement-americain-pointe-la-russie-selon-le-new-york-times_8337198.html": "2026-12-20T12:31:05.539109+00:00",
   "https://www.franceinfo.fr/politique/ingerence/video-cela-nous-a-fait-enormement-de-tort-en-slovenie-l-ombre-d-une-operation-d-ingerence-etrangere-sur-les-dernieres-elections-legislatives_8315157.html": "2026-12-20T12:31:05.539109+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/comment-sont-pris-en-charge-les-prisonniers-de-guerre-ukrainiens-de-retour-de-captivite-en-russie_8334780.html": "2026-12-20T12:31:05.539109+00:00",
-  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/interview-tout-appareil-connecte-a-internet-peut-servir-de-porte-d-entree-a-une-attaque-alerte-l-agence-europeenne-de-cybersecurite-avant-noel_8333991.html": "2026-12-20T12:31:05.539109+00:00"
+  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/interview-tout-appareil-connecte-a-internet-peut-servir-de-porte-d-entree-a-une-attaque-alerte-l-agence-europeenne-de-cybersecurite-avant-noel_8333991.html": "2026-12-20T12:31:05.539109+00:00",
+  "https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/la-menace-russe-est-reelle-affirme-benjamin-haddad-ministre-delegue-charge-de-l-europe_8337837.html": "2026-12-20T19:23:00.997347+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-maire-de-sloviansk-exhorte-les-familles-a-evacuer-la-ville-pendant-la-treve-de-noel-entre-kiev-et-moscou_8337657.html": "2026-12-20T19:23:00.997347+00:00",
+  "https://www.franceinfo.fr/replay-jt/france-2/13-heures/explosion-en-serbie-la-russie-pointee-du-doigt-par-le-renseignement-americain_8337588.html": "2026-12-20T19:23:00.997347+00:00",
+  "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/les-etats-unis-pointent-la-russie-apres-l-explosion-d-une-usine-d-armement-en-serbie_8337576.html": "2026-12-20T19:23:00.997347+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Le pont de Crimée de nouveau attaqué par l'Ukraine, selon un responsable russe Les autorités russes avaient déjà fait état vendredi d'une attaque ukrainienne visant l'ouvrage, entraînant une suspension du trafic ferroviaire pendant plusieurs heures. Aujourd'hui",
+   "title": "\"La menace russe est réelle\", affirme Benjamin Haddad, ministre délégué chargé de l'Europe Benjamin Haddad, ministre délégué chargé de l'Europe, était l'invité du Grand Enjeu sur franceinfo, dimanche 20 décembre. Il est notamment revenu sur la menace russe, les capacités de défense des pays européens et l'engagement de la France auprès de ses alliés de l'Otan. Aujourd'hui 45:14 vidéo 45 minutes 14",
+   "link": "https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/la-menace-russe-est-reelle-affirme-benjamin-haddad-ministre-delegue-charge-de-l-europe_8337837.html",
+   "summary": "\"La menace russe est réelle\", affirme Benjamin Haddad, ministre délégué chargé de l'Europe",
+   "image": "https://www.franceinfo.fr/pictures/2cpDfXzESxUKhaA9CGyNJXzjTEk/174x0:1745x1080/432x297/filters:format(jpg)/2026/12/20/6b2820f7e254d433650996.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T19:23:00.997347+00:00"
+  },
+  {
+   "title": "En Ukraine, le maire de Sloviansk exhorte les familles à évacuer la ville pendant la trêve de Noël entre Kiev et Moscou Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-maire-de-sloviansk-exhorte-les-familles-a-evacuer-la-ville-pendant-la-treve-de-noel-entre-kiev-et-moscou_8337657.html",
+   "summary": "En Ukraine, le maire de Sloviansk exhorte les familles à évacuer la ville pendant la trêve de Noël entre Kiev et Moscou",
+   "image": "https://www.franceinfo.fr/pictures/HC0l6C0v2_HQ7j064mp3GBihqaM/0x0:5000x2812/432x243/filters:format(jpg)/2026/12/20/6b27fbf41f45d741098539.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T19:23:00.997347+00:00"
+  },
+  {
+   "title": "Explosion en Serbie : la Russie pointée du doigt par le renseignement américain Aujourd'hui 1:33 vidéo 1 minute 33",
+   "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/explosion-en-serbie-la-russie-pointee-du-doigt-par-le-renseignement-americain_8337588.html",
+   "summary": "Explosion en Serbie : la Russie pointée du doigt par le renseignement américain",
+   "image": "https://www.franceinfo.fr/pictures/6GqGZETHALgVziBtBiSM3_UAF-s/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/20/6b27da701eba9242720749.jpg",
+   "date": null,
+   "pubdate": "2026-12-20T19:23:00.997347+00:00"
+  },
+  {
+   "title": "Les États-Unis pointent la Russie après l'explosion d'une usine d'armement en Serbie Aujourd'hui 1:33 vidéo 1 minute 33",
+   "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/les-etats-unis-pointent-la-russie-apres-l-explosion-d-une-usine-d-armement-en-serbie_8337576.html",
+   "summary": "Les États-Unis pointent la Russie après l'explosion d'une usine d'armement en Serbie",
+   "image": "https://www.franceinfo.fr/pictures/3D-f6AXBtPakJyjSuaOnv4iabFs/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/20/6b27d3ed45693758672569.png",
+   "date": null,
+   "pubdate": "2026-12-20T19:23:00.997347+00:00"
+  },
+  {
+   "title": "Le pont de Crimée de nouveau attaqué par l'Ukraine, selon un responsable russe Aujourd'hui",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-selon-un-responsable-russe_8337240.html",
    "summary": "Le pont de Crimée de nouveau attaqué par l'Ukraine, selon un responsable russe",
-   "image": "https://www.franceinfo.fr/pictures/6LgEh8gIAwljom7O2RBlkVzJnvg/0x0:8218x5650/432x297/filters:format(jpg)/2026/12/20/6b277ebc96824804139365.jpg",
+   "image": "https://www.franceinfo.fr/pictures/SA52Zc-RNUCPfrpnP6oPeOegK8c/0x365:9395x5650/432x243/filters:format(jpg)/2026/12/20/6b277ebc96824804139365.jpg",
    "date": null,
    "pubdate": "2026-12-20T12:31:05.539109+00:00"
   },
@@ -87,15 +120,7 @@
    "pubdate": "2026-12-20T12:31:05.539109+00:00"
   },
   {
-   "title": "Attaques de navires en mer Noire : le président roumain accuse Moscou 19 décembre 1:27 vidéo 1 minute 27",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/attaques-de-navires-en-mer-noire-le-president-roumain-accuse-moscou_8336865.html",
-   "summary": "Attaques de navires en mer Noire : le président roumain accuse Moscou",
-   "image": "https://www.franceinfo.fr/pictures/cIYNZBHuunx3Ws9AmoPV-PHzgvk/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/19/6b26e5fee5d3a366816163.jpg",
-   "date": null,
-   "pubdate": "2026-12-19T23:54:38.055397+00:00"
-  },
-  {
-   "title": "La tempête Diane déferle sur le littoral atlantique, des rafales à 100 km/h attendues samedi soir sur l'ouest de la France 19 décembre",
+   "title": "La tempête Diane déferle sur le littoral atlantique, des rafales à 100 km/h attendues samedi soir sur l'ouest de la France Une dépression causera d'importantes précipitations sur une large partie de l'Hexagone ce week-end, tandis que le Portugal a émis une alerte rouge pour mer agitée, les vagues pouvant y atteindre 18 mètres samedi. 19 décembre",
    "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/la-tempete-diane-deferle-sur-le-littoral-atlantique-des-rafales-de-100-km-h-attendues-samedi-soir-sur-l-ouest-de-la-france_8336622.html",
    "summary": "La tempête Diane déferle sur le littoral atlantique, des rafales à 100 km/h attendues samedi soir sur l'ouest de la France",
    "image": "https://www.franceinfo.fr/pictures/Ur68p3df2PU0hOFvaZ-HZ6j2D-8/0x449:4300x2868/432x243/filters:format(jpg)/2026/12/19/6b26a5c1468f1841495228.jpg",
@@ -103,7 +128,7 @@
    "pubdate": "2026-12-19T19:09:35.076336+00:00"
   },
   {
-   "title": "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne ? 19 décembre",
+   "title": "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne ? Le jeune homme de 21 ans n'a plus donné signe de vie depuis le 12 décembre. Une information judiciaire pour enlèvement et séquestration a été ouverte tandis que, sur place, des battues s'organisent pour tenter de le retrouver. 19 décembre",
    "link": "https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html",
    "summary": "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne ?",
    "image": "https://www.franceinfo.fr/pictures/qU7hsothY0TQx2r1AZHrxeRNpj4/0x44:4000x2294/432x243/filters:format(jpg)/2026/12/19/6b26922e7260a129907841.jpg",
@@ -111,7 +136,7 @@
    "pubdate": "2026-12-19T19:09:35.076336+00:00"
   },
   {
-   "title": "Trois navires marchands attaqués par des drones en mer Noire, la Roumanie accuse Moscou 19 décembre",
+   "title": "Trois navires marchands attaqués par des drones en mer Noire, la Roumanie accuse Moscou Emmanuel Macron et le président du Conseil européen, Antonio Costa, ont condamné les frappes ayant touché trois bateaux près de la frontière ukrainienne, attribuées à la Russie par Bucarest. 19 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/trois-navires-marchands-attaques-par-des-drones-en-mer-noire-la-roumanie-accuse-moscou_8336589.html",
    "summary": "Trois navires marchands attaqués par des drones en mer Noire, la Roumanie accuse Moscou",
    "image": "https://www.franceinfo.fr/pictures/laTKHx3T_78HTpzysa_xHOsMlYI/0x32:1024x608/432x243/filters:format(jpg)/2026/12/19/6b26982b6cc5b366995412.jpg",
@@ -189,22 +214,6 @@
    "image": "https://www.franceinfo.fr/pictures/oF_gJ9PDy4RCM72qCYHkQJW2rb0/0x0:1200x675/432x243/filters:format(jpg)/2026/12/18/6b24d8cc9f7da969630381.jpg",
    "date": null,
    "pubdate": "2026-12-18T09:46:19.648820+00:00"
-  },
-  {
-   "title": "Le Premier ministre israélien Gadi Eisenkot et le président ukrainien Volodymyr Zelensky ont convenu au téléphone de se rencontrer prochainement Lors de cet appel téléphonique, le dirigeant israélien \"a dit souhaiter poursuivre le développement des relations entre Israël et l'Ukraine et promouvoir la coopération entre les deux pays\", selon un communiqué de son cabinet. 17 décembre",
-   "link": "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-et-le-president-ukrainien-volodymyr-zelensky-ont-convenu-au-telephone-de-se-rencontrer-prochainement_8334213.html",
-   "summary": "Le Premier ministre israélien Gadi Eisenkot et le président ukrainien Volodymyr Zelensky ont convenu au téléphone de se rencontrer prochainement",
-   "image": "https://www.franceinfo.fr/pictures/1TrpiTcqJ52_gI0Iw5Jh1Olj200/0x62:1200x737/432x243/filters:format(jpg)/2026/12/17/6b24656ac16eb850677250.jpg",
-   "date": null,
-   "pubdate": "2026-12-18T00:43:46.691027+00:00"
-  },
-  {
-   "title": "Un Français de 21 ans porté disparu depuis six jours en Allemagne, une information judiciaire ouverte contre X pour enlèvement et séquestration Cet habitant de Dieffenthal (Bas-Rhin) n'a plus donné de signe de vie depuis une sortie dans la ville allemande frontalière avec Strasbourg, dans la nuit du 11 au 12 décembre. 17 décembre",
-   "link": "https://www.franceinfo.fr/faits-divers/enlevements/un-francais-de-21-ans-porte-disparu-depuis-six-jours-en-allemagne-une-information-judiciaire-ouverte-contre-x-pour-enlevement-et-sequestration_8334027.html",
-   "summary": "Un Français de 21 ans porté disparu depuis six jours en Allemagne, une information judiciaire ouverte contre X pour enlèvement et séquestration",
-   "image": "https://www.franceinfo.fr/pictures/SxBHR7sMIZSr1vpnWs9gxMcXK0I/0x0:4999x2811/432x243/filters:format(jpg)/2026/12/17/6b2424ae51eb0220908811.jpg",
-   "date": null,
-   "pubdate": "2026-12-17T19:46:30.609190+00:00"
   },
   {
    "title": "\"Si ça commence à exploser, s'il te plaît, cours au garage\" : à Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes russes 9:13 vidéo 9 minutes 13",
