@@ -1,9 +1,8 @@
 {
- "etag": "W/\"1797787591\"",
- "last_modified": "Sun, 20 Dec 2026 17:26:31 GMT",
+ "etag": "W/\"1797869124\"",
+ "last_modified": "Mon, 21 Dec 2026 16:05:24 GMT",
  "first_seen": {
   "https://www.ccomptes.fr/fr/publications/note-thematique-les-moyens-de-la-politique-de-defense": "2026-12-01T11:00:00+00:00",
-  "https://www.ccomptes.fr/fr/publications/groupement-de-cooperation-sanitaire-gcs-logistique-de-lorne": "2026-12-01T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/note-thematique-lenseignement-scolaire": "2026-12-02T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/note-thematique-la-politique-en-faveur-de-la-recherche-et-de-linnovation": "2026-12-02T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/le-livret-de-developpement-durable-et-solidaire": "2026-12-04T11:00:00+00:00",
@@ -11,10 +10,19 @@
   "https://www.ccomptes.fr/fr/publications/etablissement-dhebergement-pour-personnes-agees-dependantes-ehpad-les-jardins-1": "2026-12-11T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/les-sous-prefectures": "2026-12-16T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/institut-hospitalo-universitaire-ihu-de-strasbourg": "2026-12-17T11:00:00+00:00",
-  "https://www.ccomptes.fr/fr/publications/lindemnisation-des-intermittents-du-spectacle": "2026-12-18T11:00:00+00:00"
+  "https://www.ccomptes.fr/fr/publications/lindemnisation-des-intermittents-du-spectacle": "2026-12-18T11:00:00+00:00",
+  "https://www.ccomptes.fr/fr/publications/note-thematique-la-politique-de-lenseignement-superieur": "2026-12-21T11:00:00+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "Note thématique - La politique de l’enseignement supérieur",
+   "link": "https://www.ccomptes.fr/fr/publications/note-thematique-la-politique-de-lenseignement-superieur",
+   "summary": "Activer de nouveaux leviers pour former les talents de demainAlors que l’orientation des étudiants, les conditions d’accès à l’enseignement supérieur et le financement des universités sont au cœur du débat public, la Cour des comptes, dans le cadre de sa série de notes sur les enjeux structurels pou...",
+   "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2025-02/Les-contrats-dobjectifs-de-moyens-et-de-performance-COMP-182x98.jpg?itok=pL83Rfjh",
+   "date": "2026-12-21T11:00:00+00:00",
+   "pubdate": "2026-12-21T11:00:00+00:00"
+  },
   {
    "title": "L'indemnisation des intermittents du spectacle",
    "link": "https://www.ccomptes.fr/fr/publications/lindemnisation-des-intermittents-du-spectacle",
@@ -84,14 +92,6 @@
    "link": "https://www.ccomptes.fr/fr/publications/note-thematique-les-moyens-de-la-politique-de-defense",
    "summary": "Comment faire face au changement d’échelle ?Dans un contexte de nécessaire redressement des finances publiques, la Cour des comptes poursuit la publication de ses notes de synthèse sectorielles. Fondées sur des travaux antérieurs dont elles actualisent et mettent en perspective les principaux consta...",
    "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2026-09/Notes%20structurelles-182x98.jpg?itok=s2UZMOhh",
-   "date": "2026-12-01T11:00:00+00:00",
-   "pubdate": "2026-12-01T11:00:00+00:00"
-  },
-  {
-   "title": "Groupement de coopération sanitaire (GCS) Logistique de l’Orne",
-   "link": "https://www.ccomptes.fr/fr/publications/groupement-de-cooperation-sanitaire-gcs-logistique-de-lorne",
-   "summary": "La procureure générale près la Cour des comptes avait renvoyé devant celle-ci l’administratrice du groupement de coopération sanitaire (GCS) Logistique de l’Orne pour qu’il soit statué sur sa responsabilité au regard des infractions relatives au défaut de production des comptes (1° de l’article L. 1...",
-   "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2024-07/balance-182x98.jpg?itok=LL1Wvw-F",
    "date": "2026-12-01T11:00:00+00:00",
    "pubdate": "2026-12-01T11:00:00+00:00"
   }
