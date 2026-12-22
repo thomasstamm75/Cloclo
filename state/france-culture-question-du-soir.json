@@ -1,8 +1,7 @@
 {
- "etag": "\"fflhsg\"",
+ "etag": "\"1qbedft\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/comment-les-milliardaires-pesent-ils-sur-la-democratie-3733738": "2026-11-25T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/la-baltique-nouveau-front-de-la-guerre-russo-ukrainienne-6924225": "2026-11-26T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/la-probite-est-elle-une-exigence-democratique-1626579": "2026-11-27T23:30:30.055369+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/espagne-une-bascule-historique-4286741": "2026-11-30T11:00:00+00:00",
@@ -20,10 +19,19 @@
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/hommage-a-ginette-kolinka-l-impossible-normalisation-du-rn-9261549": "2026-12-17T00:15:17.652882+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/le-bon-sens-est-il-democratique-2945660": "2026-12-17T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/l-onu-est-elle-dans-l-impasse-7602219": "2026-12-18T11:00:00+00:00",
-  "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/faut-il-nationaliser-les-autoroutes-7833540": "2026-12-21T11:00:00+00:00"
+  "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/faut-il-nationaliser-les-autoroutes-7833540": "2026-12-21T11:00:00+00:00",
+  "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/peut-on-vivre-dans-une-economie-sans-croissance-9408683": "2026-12-22T19:26:14.263288+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "Peut-on vivre dans une économie sans croissance ?",
+   "link": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/peut-on-vivre-dans-une-economie-sans-croissance-9408683",
+   "summary": "Alors que la politique de l'offre menée par Emmanuel Macron au cours de ses deux quinquennats semble avoir montré ses limites et que la France est officiellement entrée en récession en cette fin d'année 2026, la question de la décroissance se pose dans des termes nouveaux : nos invités en discutent.",
+   "image": "https://www.radiofrance.fr/pikapi/images/910ded80-e1c9-49f4-91ad-a297045c801e/2048",
+   "date": null,
+   "pubdate": "2026-12-22T19:26:14.263288+00:00"
+  },
   {
    "title": "Faut-il nationaliser les autoroutes ?",
    "link": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/faut-il-nationaliser-les-autoroutes-7833540",
@@ -167,14 +175,6 @@
    "image": "https://www.radiofrance.fr/pikapi/images/f5361d56-4a13-43d0-a7f4-0d3a054c2c70/2048",
    "date": null,
    "pubdate": "2026-11-26T11:00:00+00:00"
-  },
-  {
-   "title": "Comment les milliardaires pèsent-ils sur la démocratie ?",
-   "link": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/comment-les-milliardaires-pesent-ils-sur-la-democratie-3733738",
-   "summary": "L'omniprésence des milliardaires dans les sphères médiatiques pose de plus en plus de questions sur le pluralisme et les ingérences susceptibles d'influencer l'information et la vie politique. Nous en discutons ce soir, aux côtés d'Emilie Lanez et de Vincent Beaufils.",
-   "image": "https://www.radiofrance.fr/pikapi/images/dac56e1c-4f12-496a-a881-8af9661ec04e/2048",
-   "date": "2026-11-25T11:00:00+00:00",
-   "pubdate": "2026-11-25T11:00:00+00:00"
   }
  ]
 }
