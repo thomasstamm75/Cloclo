@@ -1,5 +1,5 @@
 {
- "etag": "\"a44d85cc6682c17e09543811c4e1f3f3-gzip\"",
+ "etag": "\"58aea60f74c236d7ee43f8900c39f196-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html": "2026-12-19T12:24:29.013107+00:00",
@@ -9,71 +9,150 @@
   "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/l-essentiel-des-revelations-sur-l-affaire-epstein/": "2026-12-20T19:23:02.879132+00:00",
   "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/tout-comprendre-a-la-guerre-au-moyen-orient/": "2026-12-20T19:23:02.879132+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-cher-mais-ca-fonctionne-bien-a-la-decouverte-du-systeme-neerlandais-de-securite-sociale-vante-par-david-lisnard_8314608.html": "2026-12-21T10:47:01.926357+00:00",
-  "https://www.franceinfo.fr/societe/harcelement-sexuel/soumission-chimique-un-ex-elu-britannique-condamne-a-la-prison-a-vie_8339168.html": "2026-12-21T21:07:37.399418+00:00",
-  "https://www.franceinfo.fr/societe/justice/soumission-chimique-un-britannique-condamne-a-perpetuite_8339123.html": "2026-12-21T21:07:37.399418+00:00",
-  "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/un-etudiant-reconstitue-des-documents-lies-a-l-affaire-epstein-grace-a-l-ia_8338658.html": "2026-12-21T21:07:37.399418+00:00",
   "https://www.franceinfo.fr/monde/proche-orient/irak/en-irak-un-chef-des-kataeb-hezbollah-et-trois-iraniens-tues-dans-une-frappe_8339120.html": "2026-12-21T21:07:37.399418+00:00",
-  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/au-liban-les-casques-bleus-francais-preparent-leur-retrait_8339105.html": "2026-12-21T21:07:37.399418+00:00",
   "https://www.franceinfo.fr/societe/religion/pedophilie-de-l-eglise/des-victimes-de-violences-sexuelles-demandent-au-pape-de-ne-pas-nommer-cardinal-l-archeveque-de-paris_8339111.html": "2026-12-21T21:07:37.399418+00:00",
   "https://www.franceinfo.fr/politique/emmanuel-macron/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_8339099.html": "2026-12-21T21:07:37.399418+00:00",
-  "https://www.franceinfo.fr/monde/proche-orient/liban/explosions-a-beyrouth/aucun-responsable-ne-sera-protege-six-ans-apres-l-explosion-meurtriere-au-port-de-beyrouth-le-premier-ministre-libanais-salue-une-etape-essentielle-vers-la-justice_8338868.html": "2026-12-21T21:07:37.399418+00:00",
-  "https://www.franceinfo.fr/faits-divers/affaire-des-viols-de-mazan/philip-young-condamne-a-la-prison-a-vie-pour-avoir-drogue-viole-et-livre-sa-femme-joanne-a-des-inconnus-pendant-treize-ans_8338802.html": "2026-12-21T21:07:37.399418+00:00",
-  "https://www.franceinfo.fr/monde/espagne/la-police-espagnole-demande-a-la-population-de-l-aider-a-interpeller-les-dix-fugitifs-les-plus-recherches-du-pays_8338742.html": "2026-12-21T21:07:37.399418+00:00",
-  "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/le-chef-de-mission-de-medecins-sans-frontieres-pour-la-palestine-espere-que-la-visite-de-jean-noel-barrot-a-gaza-va-depasser-le-stade-du-symbole_8338766.html": "2026-12-21T21:07:37.399418+00:00",
-  "https://www.franceinfo.fr/monde/groenland/le-groenland-au-c-ur-d-un-bras-de-fer-geopolitique/le-premier-ministre-du-groenland-s-etait-prepare-a-un-possible-enlevement-par-les-etats-unis_8338754.html": "2026-12-21T21:07:37.399418+00:00",
-  "https://www.franceinfo.fr/monde/inde/plus-d-une-semaine-apres-l-explosion-d-une-mine-en-inde-ayant-fait-au-moins-42-morts-les-chances-de-retrouver-les-derniers-survivants-s-amenuisent_8338427.html": "2026-12-21T21:07:37.399418+00:00",
-  "https://www.franceinfo.fr/monde/palestine/gaza/c-est-insuffisant-alerte-medecins-du-monde-malgre-l-arrivee-de-sept-camions-d-aide-humanitaire-a-gaza_8338670.html": "2026-12-21T21:07:37.399418+00:00",
-  "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/au-moins-huit-morts-et-vingt-blesses-dans-des-frappes-israeliennes-sur-la-bande-de-gaza-selon-les-secours_8338691.html": "2026-12-21T21:07:37.399418+00:00",
-  "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosion-meurtriere-dans-une-usine-en-serbie-l-union-europeenne-se-dit-profondement-preoccupee-par-les-informations-evoquant-l-implication-de-la-russie_8338667.html": "2026-12-21T21:07:37.399418+00:00",
-  "https://www.franceinfo.fr/monde/israel/israel-nomme-pour-la-premiere-fois-un-ambassadeur-au-maroc_8338619.html": "2026-12-21T21:07:37.399418+00:00",
   "https://www.franceinfo.fr/monde/usa/elon-musk-et-spacex-dotent-les-comptes-trump-pour-les-enfants-americains-de-20-milliards-d-euros-en-actions_8339210.html": "2026-12-22T02:43:01.729586+00:00",
   "https://www.franceinfo.fr/monde/usa/le-congres-americain-restreint-l-exportation-de-puces-informatiques-l-ue-regrette-cette-decision-et-la-chine-promet-une-reponse-vigoureuse_8339198.html": "2026-12-22T02:43:01.729586+00:00",
   "https://www.franceinfo.fr/monde/onu/la-diplomate-du-guyana-catherine-pollard-recommandee-par-le-conseil-de-securite-pour-diriger-l-onu-par-interim_8339192.html": "2026-12-22T02:43:01.729586+00:00",
-  "https://www.franceinfo.fr/monde/usa/tempete-de-neige-aux-etats-unis/une-tempete-de-neige-frappe-le-nord-ouest-des-etats-unis_8339138.html": "2026-12-22T02:43:01.729586+00:00",
-  "https://www.franceinfo.fr/monde/afrique/egypte/une-decouverte-magnifique-les-tombes-d-une-epouse-de-ramses-ii-et-de-son-fils-retrouvees-au-sud-du-caire_8339183.html": "2026-12-22T02:43:01.729586+00:00",
-  "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-des-voyages-en-car-anti-vie-chere-en-espagne-99-de-nos-clients-viennent-de-france_8298561.html": "2026-12-22T02:43:01.729586+00:00"
+  "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-des-voyages-en-car-anti-vie-chere-en-espagne-99-de-nos-clients-viennent-de-france_8298561.html": "2026-12-22T02:43:01.729586+00:00",
+  "https://www.franceinfo.fr/replay-radio/histoire-du-jour/un-collectif-de-victimes-demande-au-pape-de-renoncer-a-nommer-cardinal-l-archeveque-de-paris_8319885.html": "2026-12-22T10:24:20.850073+00:00",
+  "https://www.franceinfo.fr/culture/patrimoine/archeologie/decouverte-exceptionnelle-d-une-tombe-de-la-famille-de-ramses-ii-en-egypte_8339795.html": "2026-12-22T10:24:20.850073+00:00",
+  "https://www.franceinfo.fr/monde/proche-orient/liban/explosions-a-beyrouth/plusieurs-hauts-responsables-libanais-dont-un-ancien-premier-ministre-vises-par-des-mandats-d-arret-apres-l-explosion-au-port-de-beyrouth_8339681.html": "2026-12-22T10:24:20.850073+00:00",
+  "https://www.franceinfo.fr/replay-radio/le-brief-eco/automobile-les-pays-de-l-ue-echouent-a-se-mettre-d-accord-sur-une-definition-du-made-in-europe_8314554.html": "2026-12-22T10:24:20.850073+00:00",
+  "https://www.franceinfo.fr/monde/chine/la-chine-promet-de-defendre-fermement-ses-interets-devant-l-omc-apres-la-procedure-engagee-par-l-ue-contre-les-droits-de-douane-sur-ses-produits-laitiers_8339711.html": "2026-12-22T10:24:20.850073+00:00",
+  "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/guerre-en-ukraine-un-noel-sous-la-menace-des-bombes-a-zaporijjia_8339663.html": "2026-12-22T10:24:20.850073+00:00",
+  "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/creations-historiques-d-ambassades-entre-israel-et-le-maroc_8314683.html": "2026-12-22T10:24:20.850073+00:00",
+  "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/explosion-du-port-de-beyrouth-des-arrestations-en-serie_8339660.html": "2026-12-22T10:24:20.850073+00:00",
+  "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/depuis-le-liban-emmanuel-macron-lance-un-appel-a-israel_8339657.html": "2026-12-22T10:24:20.850073+00:00",
+  "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-le-dernier-repas-noel-d-emmanuel-macron-avec-les-troupes_8314698.html": "2026-12-22T10:24:20.850073+00:00",
+  "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-perou-une-coulee-de-boue-a-fait-au-moins-25-morts-selon-un-nouveau-bilan-apres-cinq-jours-de-recherches_8339534.html": "2026-12-22T10:24:20.850073+00:00",
+  "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html": "2026-12-22T10:24:20.850073+00:00",
+  "https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-aux-etats-unis-l-iran-principal-sujet-a-l-ordre-du-jour_8339531.html": "2026-12-22T10:24:20.850073+00:00",
+  "https://www.franceinfo.fr/monde/proche-orient/guerre/il-ne-faut-pas-sous-estimer-le-risque-de-vide-securitaire-que-va-t-il-se-passer-dans-le-sud-du-liban-avec-le-depart-progressif-de-la-finul_8338634.html": "2026-12-22T10:24:20.850073+00:00",
+  "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/comment-la-destruction-d-une-usine-d-explosifs-en-serbie-met-en-lumiere-les-vulnerabilites-europeennes-en-matiere-d-armement_8338406.html": "2026-12-22T10:24:20.850073+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Elon Musk et SpaceX dotent les \"comptes Trump\" pour les enfants américains de 20 milliards d'euros en actions Donald Trump a annoncé lundi que chaque \"compte Trump\", un portefeuille d'investissement destiné aux mineurs des Etats-Unis, se voit doté de deux actions de l'entreprise spatiale américaine. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/usa/elon-musk-et-spacex-dotent-les-comptes-trump-pour-les-enfants-americains-de-20-milliards-d-euros-en-actions_8339210.html",
-   "summary": "Elon Musk et SpaceX dotent les \"comptes Trump\" pour les enfants américains de 20 milliards d'euros en actions",
-   "image": "https://www.franceinfo.fr/pictures/pSpavKyYz3minxy5-MXJW506gHs/0x0:8005x5504/432x297/filters:format(jpg)/2026/12/21/6b29ad4150946401449316.jpg",
+   "title": "Un collectif de victimes demande au pape de renoncer à nommer cardinal l'archevêque de Paris Le collectif des victimes de l'ex-prêtre Jacques Delfosse ne veut pas voir l'archevêque de Paris nommé cardinal par le pape. Il accuse Laurent Ulrich d'avoir failli dans sa gestion de l'affaire du religieux condamné pour deux viols. Aujourd'hui 2:55 audio 2 minutes 55",
+   "link": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/un-collectif-de-victimes-demande-au-pape-de-renoncer-a-nommer-cardinal-l-archeveque-de-paris_8319885.html",
+   "summary": "Un collectif de victimes demande au pape de renoncer à nommer cardinal l'archevêque de Paris",
+   "image": "https://www.franceinfo.fr/pictures/LesBeoHbXy9hBen8RY_TTXzCgX0/54x0:1800x1200/432x297/filters:format(jpg)/2026/12/22/6b2a4cbb32d2f485281917.jpg",
    "date": null,
-   "pubdate": "2026-12-22T02:43:01.729586+00:00"
+   "pubdate": "2026-12-22T10:24:20.850073+00:00"
   },
   {
-   "title": "Le Congrès américain restreint l'exportation de puces informatiques, l'UE \"regrette\" cette décision et la Chine promet une réponse \"vigoureuse\" Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/usa/le-congres-americain-restreint-l-exportation-de-puces-informatiques-l-ue-regrette-cette-decision-et-la-chine-promet-une-reponse-vigoureuse_8339198.html",
-   "summary": "Le Congrès américain restreint l'exportation de puces informatiques, l'UE \"regrette\" cette décision et la Chine promet une réponse \"vigoureuse\"",
-   "image": "https://www.franceinfo.fr/pictures/49c6YzMIigevMAmdlQ0dg7vhKKQ/0x0:8256x4644/432x243/filters:format(jpg)/2026/12/21/6b29a6cce6e42676373297.jpg",
+   "title": "Découverte \"exceptionnelle\" d'une tombe de la famille de Ramsès II en Egypte Aujourd'hui",
+   "link": "https://www.franceinfo.fr/culture/patrimoine/archeologie/decouverte-exceptionnelle-d-une-tombe-de-la-famille-de-ramses-ii-en-egypte_8339795.html",
+   "summary": "Découverte \"exceptionnelle\" d'une tombe de la famille de Ramsès II en Egypte",
+   "image": "https://www.franceinfo.fr/pictures/eq6Xc--K2i6uiYHlU49890fy-gE/0x311:3200x2111/432x243/filters:format(jpg)/2026/12/22/6b2a48f08d16a023739581.jpg",
    "date": null,
-   "pubdate": "2026-12-22T02:43:01.729586+00:00"
+   "pubdate": "2026-12-22T10:24:20.850073+00:00"
   },
   {
-   "title": "La diplomate du Guyana Catherine Pollard recommandée par le Conseil de sécurité pour diriger l'ONU par intérim Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/onu/la-diplomate-du-guyana-catherine-pollard-recommandee-par-le-conseil-de-securite-pour-diriger-l-onu-par-interim_8339192.html",
-   "summary": "La diplomate du Guyana Catherine Pollard recommandée par le Conseil de sécurité pour diriger l'ONU par intérim",
-   "image": "https://www.franceinfo.fr/pictures/1mYfws8itwl9GPcrCVeUbLAxy0M/0x116:3000x1803/432x243/filters:format(jpg)/2026/12/21/6b29a2194fac0574118332.jpg",
+   "title": "Plusieurs hauts responsables libanais, dont un ancien Premier ministre, visés par des mandats d'arrêt après l'explosion au port de Beyrouth Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/proche-orient/liban/explosions-a-beyrouth/plusieurs-hauts-responsables-libanais-dont-un-ancien-premier-ministre-vises-par-des-mandats-d-arret-apres-l-explosion-au-port-de-beyrouth_8339681.html",
+   "summary": "Plusieurs hauts responsables libanais, dont un ancien Premier ministre, visés par des mandats d'arrêt après l'explosion au port de Beyrouth",
+   "image": "https://www.franceinfo.fr/pictures/s_KyxHBl_LxmNE_ULzjEYjvKegM/0x700:6720x4480/432x243/filters:format(jpg)/2026/12/22/6b2a2e0f4bf75675212300.jpg",
    "date": null,
-   "pubdate": "2026-12-22T02:43:01.729586+00:00"
+   "pubdate": "2026-12-22T10:24:20.850073+00:00"
   },
   {
-   "title": "Une tempête de neige frappe le nord-ouest des États-Unis Aujourd'hui 1:39 vidéo 1 minute 39",
-   "link": "https://www.franceinfo.fr/monde/usa/tempete-de-neige-aux-etats-unis/une-tempete-de-neige-frappe-le-nord-ouest-des-etats-unis_8339138.html",
-   "summary": "Une tempête de neige frappe le nord-ouest des États-Unis",
-   "image": "https://www.franceinfo.fr/pictures/rW4tO5tapD144QcJYywEfex_lTg/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b29900ec1631040278829.jpg",
+   "title": "Automobile : les pays de l’UE échouent à se mettre d’accord sur une définition du \"made in Europe\" Aujourd'hui 2:39 audio 2 minutes 39",
+   "link": "https://www.franceinfo.fr/replay-radio/le-brief-eco/automobile-les-pays-de-l-ue-echouent-a-se-mettre-d-accord-sur-une-definition-du-made-in-europe_8314554.html",
+   "summary": "Automobile : les pays de l’UE échouent à se mettre d’accord sur une définition du \"made in Europe\"",
+   "image": "https://www.franceinfo.fr/pictures/9-ChucvA-xooKmN2-pxtLbO9-lE/0x53:1024x629/432x243/filters:format(jpg)/2025/05/07/000-34vk6qz-681af17d86e29792559817.jpg",
    "date": null,
-   "pubdate": "2026-12-22T02:43:01.729586+00:00"
+   "pubdate": "2026-12-22T10:24:20.850073+00:00"
   },
   {
-   "title": "\"Une découverte magnifique\" : les tombes d'une épouse de Ramsès II et de son fils retrouvées au sud du Caire Aujourd'hui 1:31 vidéo 1 minute 31",
-   "link": "https://www.franceinfo.fr/monde/afrique/egypte/une-decouverte-magnifique-les-tombes-d-une-epouse-de-ramses-ii-et-de-son-fils-retrouvees-au-sud-du-caire_8339183.html",
-   "summary": "\"Une découverte magnifique\" : les tombes d'une épouse de Ramsès II et de son fils retrouvées au sud du Caire",
-   "image": "https://www.franceinfo.fr/pictures/M86t37OtXCsoytfIT6PFuYZRn7s/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/21/6b299e4e8cfae746788986.jpg",
+   "title": "La Chine promet de \"défendre fermement\" ses intérêts devant l'OMC après la procédure engagée par l'UE contre les droits de douane sur ses produits laitiers Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/chine/la-chine-promet-de-defendre-fermement-ses-interets-devant-l-omc-apres-la-procedure-engagee-par-l-ue-contre-les-droits-de-douane-sur-ses-produits-laitiers_8339711.html",
+   "summary": "La Chine promet de \"défendre fermement\" ses intérêts devant l'OMC après la procédure engagée par l'UE contre les droits de douane sur ses produits laitiers",
+   "image": "https://www.franceinfo.fr/pictures/hiFtkT-u9sUE-H1NLjF9OhSa4Go/0x0:6000x3375/432x243/filters:format(jpg)/2026/12/22/6b2a2e3addfdc864864058.jpg",
    "date": null,
-   "pubdate": "2026-12-22T02:43:01.729586+00:00"
+   "pubdate": "2026-12-22T10:24:20.850073+00:00"
+  },
+  {
+   "title": "Guerre en Ukraine : un Noël sous la menace des bombes à Zaporijjia Aujourd'hui 1:56 vidéo 1 minute 56",
+   "link": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/guerre-en-ukraine-un-noel-sous-la-menace-des-bombes-a-zaporijjia_8339663.html",
+   "summary": "Guerre en Ukraine : un Noël sous la menace des bombes à Zaporijjia",
+   "image": "https://www.franceinfo.fr/pictures/lXTuH1HFEiVXuBy5ueq4zhThVdA/144x0:1335x670/432x243/filters:format(jpg)/2026/12/22/6b2a246e91e68474860700.png",
+   "date": null,
+   "pubdate": "2026-12-22T10:24:20.850073+00:00"
+  },
+  {
+   "title": "Créations historiques d'ambassades entre Israël et le Maroc Aujourd'hui 3:09 audio 3 minutes 9",
+   "link": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/creations-historiques-d-ambassades-entre-israel-et-le-maroc_8314683.html",
+   "summary": "Créations historiques d'ambassades entre Israël et le Maroc",
+   "image": "https://www.franceinfo.fr/pictures/Z5SlUZR-FDbjn-bZ6M1imFP-pcI/0x0:4252x2391/432x243/filters:format(jpg)/2026/12/22/6b2a22f7566fa597477177.jpg",
+   "date": null,
+   "pubdate": "2026-12-22T10:24:20.850073+00:00"
+  },
+  {
+   "title": "Explosion du port de Beyrouth : des arrestations en série Aujourd'hui 1:41 vidéo 1 minute 41",
+   "link": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/explosion-du-port-de-beyrouth-des-arrestations-en-serie_8339660.html",
+   "summary": "Explosion du port de Beyrouth : des arrestations en série",
+   "image": "https://www.franceinfo.fr/pictures/UanXsMORuyOZYrHp2u6bVH7i_Kk/167x0:1352x667/432x243/filters:format(jpg)/2026/12/22/6b2a1f0f5ddea016924110.png",
+   "date": null,
+   "pubdate": "2026-12-22T10:24:20.850073+00:00"
+  },
+  {
+   "title": "Depuis le Liban, Emmanuel Macron lance un appel à Israël Aujourd'hui 1:32 vidéo 1 minute 32",
+   "link": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/depuis-le-liban-emmanuel-macron-lance-un-appel-a-israel_8339657.html",
+   "summary": "Depuis le Liban, Emmanuel Macron lance un appel à Israël",
+   "image": "https://www.franceinfo.fr/pictures/x0x5PwdPxXdUbJ9NwkUj88v-Unw/161x0:1355x672/432x243/filters:format(jpg)/2026/12/22/6b2a1e72f26a1346128713.png",
+   "date": null,
+   "pubdate": "2026-12-22T10:24:20.850073+00:00"
+  },
+  {
+   "title": ": Édito Le dernier repas de Noël d’Emmanuel Macron avec les troupes Aujourd'hui : Édito 2:38 audio 2 minutes 38",
+   "link": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-le-dernier-repas-noel-d-emmanuel-macron-avec-les-troupes_8314698.html",
+   "summary": "Le dernier repas de Noël d’Emmanuel Macron avec les troupes",
+   "image": "https://www.franceinfo.fr/pictures/_tVDDqOJPxcIt4dQol3u6sKa2qg/0x38:1200x713/432x243/filters:format(jpg)/2026/12/22/6b2a1740b26d3726820128.jpg",
+   "date": null,
+   "pubdate": "2026-12-22T10:24:20.850073+00:00"
+  },
+  {
+   "title": "Au Pérou, une coulée de boue a fait au moins 25 morts, selon un nouveau bilan après cinq jours de recherches Les secours ont retrouvé les deux derniers corps des personnes portées disparues, mettant ainsi fin aux recherches menées parmi les décombres et les maisons détruites. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-perou-une-coulee-de-boue-a-fait-au-moins-25-morts-selon-un-nouveau-bilan-apres-cinq-jours-de-recherches_8339534.html",
+   "summary": "Au Pérou, une coulée de boue a fait au moins 25 morts, selon un nouveau bilan après cinq jours de recherches",
+   "image": "https://www.franceinfo.fr/pictures/uXBOs9YJAcL6-EKdvutRJynVAgs/0x0:6960x3915/432x243/filters:format(jpg)/2026/12/22/6b2a183179cb5585758404.jpg",
+   "date": null,
+   "pubdate": "2026-12-22T10:24:20.850073+00:00"
+  },
+  {
+   "title": "• Direct Emmanuel Macron au Liban : le chef de l'Etat rend hommage aux soldats français tués dans le pays, avant une rencontre avec le président Joseph Aoun Lundi, Emmanuel Macron a rencontré les Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul), qui doivent entamer un retrait progressif à partir du 31 décembre. Aujourd'hui • Direct",
+   "link": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html",
+   "summary": "Emmanuel Macron au Liban : le chef de l'Etat rend hommage aux soldats français tués dans le pays, avant une rencontre avec le président Joseph Aoun",
+   "image": "https://www.franceinfo.fr/pictures/kIQHyW_64PivoFYp0YbAiA04Hko/0x0:5274x2966/432x243/filters:format(jpg)/2026/12/22/6b2a44a26a1e1463722881.jpg",
+   "date": null,
+   "pubdate": "2026-12-22T10:24:20.850073+00:00"
+  },
+  {
+   "title": "Le nouveau Premier ministre israélien Gadi Eisenkot va rencontrer Donald Trump aux Etats-Unis, l'Iran \"principal sujet à l'ordre du jour\" Il effectuera une visite éclair dans la résidence du président américain à Mar-a-Lago, en Floride. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-aux-etats-unis-l-iran-principal-sujet-a-l-ordre-du-jour_8339531.html",
+   "summary": "Le nouveau Premier ministre israélien Gadi Eisenkot va rencontrer Donald Trump aux Etats-Unis, l'Iran \"principal sujet à l'ordre du jour\"",
+   "image": "https://www.franceinfo.fr/pictures/7UV-V7NvjKQ2TNP4X3QJTidgJ9w/0x90:4835x2810/432x243/filters:format(jpg)/2026/12/22/6b2a0946a761b026099681.jpg",
+   "date": null,
+   "pubdate": "2026-12-22T10:24:20.850073+00:00"
+  },
+  {
+   "title": "\"Il ne faut pas sous-estimer le risque de vide sécuritaire\" : que va-t-il se passer dans le sud du Liban avec le départ progressif de la Finul ? Après le 31 décembre, les Casques bleus doivent entamer leur désengagement du terrain, faisant craindre une intensification du conflit entre Israël et le Hezbollah. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/proche-orient/guerre/il-ne-faut-pas-sous-estimer-le-risque-de-vide-securitaire-que-va-t-il-se-passer-dans-le-sud-du-liban-avec-le-depart-progressif-de-la-finul_8338634.html",
+   "summary": "\"Il ne faut pas sous-estimer le risque de vide sécuritaire\" : que va-t-il se passer dans le sud du Liban avec le départ progressif de la Finul ?",
+   "image": "https://www.franceinfo.fr/pictures/xC2I1womqcyOVIUPliuXYt7zA7I/0x489:5315x3478/432x243/filters:format(jpg)/2026/12/21/6b293e0b2c994026754961.jpg",
+   "date": null,
+   "pubdate": "2026-12-22T10:24:20.850073+00:00"
+  },
+  {
+   "title": "Comment la destruction d'une usine d'explosifs en Serbie met en lumière les vulnérabilités européennes en matière d'armement L'usine Prva Iskra, localisée à Baric, avait un rôle crucial dans la fourniture de TNT au reste de l'Europe. Sa destruction risque de poser des problèmes logistiques sur le continent. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/comment-la-destruction-d-une-usine-d-explosifs-en-serbie-met-en-lumiere-les-vulnerabilites-europeennes-en-matiere-d-armement_8338406.html",
+   "summary": "Comment la destruction d'une usine d'explosifs en Serbie met en lumière les vulnérabilités européennes en matière d'armement",
+   "image": "https://www.franceinfo.fr/pictures/N4AZUksP3VoUIfT-g3poOywKk88/0x62:1200x737/432x243/filters:format(jpg)/2026/12/21/6b29158b32a14594747637.jpg",
+   "date": null,
+   "pubdate": "2026-12-22T10:24:20.850073+00:00"
   },
   {
    "title": ": Reportage Des voyages en car \"anti-vie chère\" en Espagne : \"99% de nos clients viennent de France !\" : Reportage 4:39 audio 4 minutes 39",
@@ -84,31 +163,31 @@
    "pubdate": "2026-12-22T02:43:01.729586+00:00"
   },
   {
-   "title": "Soumission chimique : un ex-élu britannique condamné à la prison à vie Aujourd'hui 1:42 vidéo 1 minute 42",
-   "link": "https://www.franceinfo.fr/societe/harcelement-sexuel/soumission-chimique-un-ex-elu-britannique-condamne-a-la-prison-a-vie_8339168.html",
-   "summary": "Soumission chimique : un ex-élu britannique condamné à la prison à vie",
-   "image": "https://www.franceinfo.fr/pictures/Nrtk5aKXfAJrA8DN_175fLMG5fM/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b2993d7841d8571748351.jpg",
+   "title": "Elon Musk et SpaceX dotent les \"comptes Trump\" pour les enfants américains de 20 milliards d'euros en actions Donald Trump a annoncé lundi que chaque \"compte Trump\", un portefeuille d'investissement destiné aux mineurs des Etats-Unis, se voit doté de deux actions de l'entreprise spatiale américaine. 21 décembre",
+   "link": "https://www.franceinfo.fr/monde/usa/elon-musk-et-spacex-dotent-les-comptes-trump-pour-les-enfants-americains-de-20-milliards-d-euros-en-actions_8339210.html",
+   "summary": "Elon Musk et SpaceX dotent les \"comptes Trump\" pour les enfants américains de 20 milliards d'euros en actions",
+   "image": "https://www.franceinfo.fr/pictures/OCIabMnKvqYobi2tAKTey4eJPas/0x860:8256x5504/432x243/filters:format(jpg)/2026/12/21/6b29ad4150946401449316.jpg",
    "date": null,
-   "pubdate": "2026-12-21T21:07:37.399418+00:00"
+   "pubdate": "2026-12-22T02:43:01.729586+00:00"
   },
   {
-   "title": "Soumission chimique : un Britannique condamné à perpétuité Aujourd'hui 1:47 vidéo 1 minute 47",
-   "link": "https://www.franceinfo.fr/societe/justice/soumission-chimique-un-britannique-condamne-a-perpetuite_8339123.html",
-   "summary": "Soumission chimique : un Britannique condamné à perpétuité",
-   "image": "https://www.franceinfo.fr/pictures/eZVql35FyJdn0I52svAqErPiXzY/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b298ee71010f437144488.jpg",
+   "title": "Le Congrès américain restreint l'exportation de puces informatiques, l'UE \"regrette\" cette décision et la Chine promet une réponse \"vigoureuse\" Le texte adopté lundi par les parlementaires des Etats-Unis doit encore être promulgué par le président Donald Trump. 21 décembre",
+   "link": "https://www.franceinfo.fr/monde/usa/le-congres-americain-restreint-l-exportation-de-puces-informatiques-l-ue-regrette-cette-decision-et-la-chine-promet-une-reponse-vigoureuse_8339198.html",
+   "summary": "Le Congrès américain restreint l'exportation de puces informatiques, l'UE \"regrette\" cette décision et la Chine promet une réponse \"vigoureuse\"",
+   "image": "https://www.franceinfo.fr/pictures/49c6YzMIigevMAmdlQ0dg7vhKKQ/0x0:8256x4644/432x243/filters:format(jpg)/2026/12/21/6b29a6cce6e42676373297.jpg",
    "date": null,
-   "pubdate": "2026-12-21T21:07:37.399418+00:00"
+   "pubdate": "2026-12-22T02:43:01.729586+00:00"
   },
   {
-   "title": "Un étudiant reconstitue des documents liés à l'affaire Epstein grâce à l'IA Aujourd'hui 1:55 vidéo 1 minute 55",
-   "link": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/un-etudiant-reconstitue-des-documents-lies-a-l-affaire-epstein-grace-a-l-ia_8338658.html",
-   "summary": "Un étudiant reconstitue des documents liés à l'affaire Epstein grâce à l'IA",
-   "image": "https://www.franceinfo.fr/pictures/2qKXTIxw6X501E0opgFMWj7Fqb4/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b2925e72d297904243273.png",
+   "title": "La diplomate du Guyana Catherine Pollard recommandée par le Conseil de sécurité pour diriger l'ONU par intérim Le mandat de l'actuel secrétaire général des Nations unies, le Portugais Antonio Guterres, s'arrête le 31 décembre. 21 décembre",
+   "link": "https://www.franceinfo.fr/monde/onu/la-diplomate-du-guyana-catherine-pollard-recommandee-par-le-conseil-de-securite-pour-diriger-l-onu-par-interim_8339192.html",
+   "summary": "La diplomate du Guyana Catherine Pollard recommandée par le Conseil de sécurité pour diriger l'ONU par intérim",
+   "image": "https://www.franceinfo.fr/pictures/1mYfws8itwl9GPcrCVeUbLAxy0M/0x116:3000x1803/432x243/filters:format(jpg)/2026/12/21/6b29a2194fac0574118332.jpg",
    "date": null,
-   "pubdate": "2026-12-21T21:07:37.399418+00:00"
+   "pubdate": "2026-12-22T02:43:01.729586+00:00"
   },
   {
-   "title": "En Irak, un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe Aujourd'hui",
+   "title": "En Irak, un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe Le Premier ministre irakien Ali al-Zaïdi a dénoncé lundi une \"attaque criminelle violant la souveraineté de l'Irak\"et ordonné une \"enquête immédiate\" pour déterminer les responsables. 21 décembre",
    "link": "https://www.franceinfo.fr/monde/proche-orient/irak/en-irak-un-chef-des-kataeb-hezbollah-et-trois-iraniens-tues-dans-une-frappe_8339120.html",
    "summary": "En Irak, un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe",
    "image": "https://www.franceinfo.fr/pictures/nUPfDLPFpNT42xT2cduQ5DysiPk/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/21/6b29909b05201959250186.jpg",
@@ -116,15 +195,7 @@
    "pubdate": "2026-12-21T21:07:37.399418+00:00"
   },
   {
-   "title": "Au Liban, les Casques bleus français préparent leur retrait Aujourd'hui 2:17 vidéo 2 minutes 17",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/au-liban-les-casques-bleus-francais-preparent-leur-retrait_8339105.html",
-   "summary": "Au Liban, les Casques bleus français préparent leur retrait",
-   "image": "https://www.franceinfo.fr/pictures/wUrsUEIPVCyM2Y5ihdfHeAPF41g/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/21/6b298b91a3830818335851.jpg",
-   "date": null,
-   "pubdate": "2026-12-21T21:07:37.399418+00:00"
-  },
-  {
-   "title": "Des victimes de violences sexuelles demandent au pape de ne pas nommer cardinal l'archevêque de Paris Un collectif accuse Laurent Ulrich d'avoir maintenu dans l'Eglise un prêtre condamné pour viols sur mineures. Aujourd'hui",
+   "title": "Des victimes de violences sexuelles demandent au pape de ne pas nommer cardinal l'archevêque de Paris Un collectif accuse Laurent Ulrich d'avoir maintenu dans l'Eglise un prêtre condamné pour viols sur mineures. 21 décembre",
    "link": "https://www.franceinfo.fr/societe/religion/pedophilie-de-l-eglise/des-victimes-de-violences-sexuelles-demandent-au-pape-de-ne-pas-nommer-cardinal-l-archeveque-de-paris_8339111.html",
    "summary": "Des victimes de violences sexuelles demandent au pape de ne pas nommer cardinal l'archevêque de Paris",
    "image": "https://www.franceinfo.fr/pictures/w5CoiWn-DBI96Hl6Du-COKmOQbY/0x0:4048x2277/432x243/filters:format(jpg)/2026/12/21/6b298c566fefb044819791.jpg",
@@ -132,90 +203,10 @@
    "pubdate": "2026-12-21T21:07:37.399418+00:00"
   },
   {
-   "title": "Au Liban, Emmanuel Macron appelle au déploiement d'une \"nouvelle mission multinationale\" après la Finul Le chef de l'Etat s'est rendu lundi sur la base militaire de Deir Kifa, au Liban, pour partager un dîner de Noël avec les des Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul). Aujourd'hui",
+   "title": "Au Liban, Emmanuel Macron appelle au déploiement d'une \"nouvelle mission multinationale\" après la Finul Le chef de l'Etat s'est rendu lundi sur la base militaire de Deir Kifa, au Liban, pour partager un dîner de Noël avec les des Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul). 21 décembre",
    "link": "https://www.franceinfo.fr/politique/emmanuel-macron/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_8339099.html",
    "summary": "Au Liban, Emmanuel Macron appelle au déploiement d'une \"nouvelle mission multinationale\" après la Finul",
    "image": "https://www.franceinfo.fr/pictures/uDmn1efOec5w0csee92u9JUoHc8/0x0:4731x2661/432x243/filters:format(jpg)/2026/12/21/6b29894a7e58f197741983.jpg",
-   "date": null,
-   "pubdate": "2026-12-21T21:07:37.399418+00:00"
-  },
-  {
-   "title": "\"Aucun responsable ne sera protégé\" : six ans après l'explosion meurtrière au port de Beyrouth, le Premier ministre libanais salue \"une étape essentielle vers la justice\" Il n'y aura \"pas de compromis au prix de la justice\", a assuré Nawaf Salam, après que le juge en charge de l'enquête a délivré un mandat d'arrêt par contumace contre plusieurs hauts responsables politiques de l'époque. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/proche-orient/liban/explosions-a-beyrouth/aucun-responsable-ne-sera-protege-six-ans-apres-l-explosion-meurtriere-au-port-de-beyrouth-le-premier-ministre-libanais-salue-une-etape-essentielle-vers-la-justice_8338868.html",
-   "summary": "\"Aucun responsable ne sera protégé\" : six ans après l'explosion meurtrière au port de Beyrouth, le Premier ministre libanais salue \"une étape essentielle vers la justice\"",
-   "image": "https://www.franceinfo.fr/pictures/LZiW3qwi877e_PWNqpTO_SZsrx0/0x139:3064x1862/432x243/filters:format(jpg)/2026/12/21/6b2951710c886904277979.jpg",
-   "date": null,
-   "pubdate": "2026-12-21T21:07:37.399418+00:00"
-  },
-  {
-   "title": "Philip Young condamné à la prison à vie pour avoir drogué, violé et livré sa femme Joanne à des inconnus pendant treize ans Cet ancien élu conservateur administrait de fortes doses de médicaments à son ex-femme et recrutait en ligne des hommes pour l'agresser. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/faits-divers/affaire-des-viols-de-mazan/philip-young-condamne-a-la-prison-a-vie-pour-avoir-drogue-viole-et-livre-sa-femme-joanne-a-des-inconnus-pendant-treize-ans_8338802.html",
-   "summary": "Philip Young condamné à la prison à vie pour avoir drogué, violé et livré sa femme Joanne à des inconnus pendant treize ans",
-   "image": "https://www.franceinfo.fr/pictures/w33IUcll9gxuDCEixItjVlhd9Uk/0x0:4692x2639/432x243/filters:format(jpg)/2026/12/21/6b29489d4c757767951098.jpg",
-   "date": null,
-   "pubdate": "2026-12-21T21:07:37.399418+00:00"
-  },
-  {
-   "title": "La police espagnole demande à la population de l'aider à interpeller les dix fugitifs les plus recherchés du pays Les personnes recherchées sont accusées de crimes graves, dont des meurtres, des agressions sexuelles, du trafic de drogue et de la traite d'êtres humains, explique la RTVE. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/espagne/la-police-espagnole-demande-a-la-population-de-l-aider-a-interpeller-les-dix-fugitifs-les-plus-recherches-du-pays_8338742.html",
-   "summary": "La police espagnole demande à la population de l'aider à interpeller les dix fugitifs les plus recherchés du pays",
-   "image": "https://www.franceinfo.fr/pictures/WqX_vui39Zxnpb1pqp6PfBmHyqk/0x0:2999x1687/432x243/filters:format(jpg)/2026/12/21/6b2938a3b3304311239530.jpg",
-   "date": null,
-   "pubdate": "2026-12-21T21:07:37.399418+00:00"
-  },
-  {
-   "title": "Le chef de mission de Médecins sans frontières pour la Palestine \"espère\" que la visite de Jean-Noël Barrot à Gaza \"va dépasser le stade du symbole\" Tandis qu'1,4 millions de Palestiniens survivent \"sous tente\" et que 600 000 autres vivent \"dans des bâtiments qui tiennent à peine debout\", délivrer l'aide humanitaire dans la bande de Gaza reste \"l'absolue priorité\", selon Filipe Ribeiro. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/le-chef-de-mission-de-medecins-sans-frontieres-pour-la-palestine-espere-que-la-visite-de-jean-noel-barrot-a-gaza-va-depasser-le-stade-du-symbole_8338766.html",
-   "summary": "Le chef de mission de Médecins sans frontières pour la Palestine \"espère\" que la visite de Jean-Noël Barrot à Gaza \"va dépasser le stade du symbole\"",
-   "image": "https://www.franceinfo.fr/pictures/wFFopfQa1UWAU8B1fZvPl6oTvtU/0x0:5760x3240/432x243/filters:format(jpg)/2026/12/21/6b29412b5fd03477238546.jpg",
-   "date": null,
-   "pubdate": "2026-12-21T21:07:37.399418+00:00"
-  },
-  {
-   "title": "Le Premier ministre du Groenland s'était préparé à un possible enlèvement par les Etats-Unis Ces craintes ont émergé début janvier, alors que le président américain martelait qu'il allait s'emparer du territoire autonome danois et n'excluait alors pas l'usage de la force. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/groenland/le-groenland-au-c-ur-d-un-bras-de-fer-geopolitique/le-premier-ministre-du-groenland-s-etait-prepare-a-un-possible-enlevement-par-les-etats-unis_8338754.html",
-   "summary": "Le Premier ministre du Groenland s'était préparé à un possible enlèvement par les Etats-Unis",
-   "image": "https://www.franceinfo.fr/pictures/PupZjMis6gb_ezTx5_H-HoRTUmA/0x292:5612x3448/432x243/filters:format(jpg)/2026/12/21/6b293e5da7f02614067034.jpg",
-   "date": null,
-   "pubdate": "2026-12-21T21:07:37.399418+00:00"
-  },
-  {
-   "title": "Plus d'une semaine après l'explosion d'une mine en Inde ayant fait au moins 42 morts, les chances de retrouver les derniers survivants s'amenuisent L'explosion a eu lieu le 13 décembre, dans la mine de Chinakuri. Causé par une accumulation de méthane, l'accident a piégé dans la mine au moins 58 travailleurs enregistrés ce jour-là. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/inde/plus-d-une-semaine-apres-l-explosion-d-une-mine-en-inde-ayant-fait-au-moins-42-morts-les-chances-de-retrouver-les-derniers-survivants-s-amenuisent_8338427.html",
-   "summary": "Plus d'une semaine après l'explosion d'une mine en Inde ayant fait au moins 42 morts, les chances de retrouver les derniers survivants s'amenuisent",
-   "image": "https://www.franceinfo.fr/pictures/98Y7GcweKy-9BwTfwPSnGbhrkKE/0x192:6000x3567/432x243/filters:format(jpg)/2026/12/21/6b28f8a36a2af090928059.jpg",
-   "date": null,
-   "pubdate": "2026-12-21T21:07:37.399418+00:00"
-  },
-  {
-   "title": "\"C'est insuffisant\", alerte Médecins du monde malgré l'arrivée de sept camions d'aide humanitaire à Gaza Bloquée par Israël, l’aide humanitaire entre au compte-goutte depuis trois ans dans l’enclave palestinienne, tandis que les Gazaouis sont en détresse et que la majorité des hôpitaux sont détruits. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/palestine/gaza/c-est-insuffisant-alerte-medecins-du-monde-malgre-l-arrivee-de-sept-camions-d-aide-humanitaire-a-gaza_8338670.html",
-   "summary": "\"C'est insuffisant\", alerte Médecins du monde malgré l'arrivée de sept camions d'aide humanitaire à Gaza",
-   "image": "https://www.franceinfo.fr/pictures/l9WQRlLW4r2YMguFkXBCUNB1BsA/0x0:5083x2859/432x243/filters:format(jpg)/2026/12/21/6b293a49ac75b112824607.jpg",
-   "date": null,
-   "pubdate": "2026-12-21T21:07:37.399418+00:00"
-  },
-  {
-   "title": "Au moins huit morts et 20 blessés dans des frappes israéliennes sur la bande de Gaza, selon les secours L'armée israélienne poursuit ses frappes dans la bande de Gaza, malgré le cessez-le-feu conclu avec le Hamas en octobre 2025 et la récente entrée en fonction du gouvernement de Gadi Eisenkot. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/au-moins-huit-morts-et-vingt-blesses-dans-des-frappes-israeliennes-sur-la-bande-de-gaza-selon-les-secours_8338691.html",
-   "summary": "Au moins huit morts et 20 blessés dans des frappes israéliennes sur la bande de Gaza, selon les secours",
-   "image": "https://www.franceinfo.fr/pictures/We-QzM2hgaF9tzIDEbFG9ZZmCy0/0x376:5760x3616/432x243/filters:format(jpg)/2026/12/21/6b29309970380505820103.jpg",
-   "date": null,
-   "pubdate": "2026-12-21T21:07:37.399418+00:00"
-  },
-  {
-   "title": "Explosion meurtrière dans une usine en Serbie : l'Union européenne se dit \"profondément préoccupée\" par les informations évoquant l'implication de la Russie De son côté, la Russie a dit souhaiter être associé à l'enquête, tout en dénonçant des \"insinuations\" de \"certains médias occidentaux\". Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosion-meurtriere-dans-une-usine-en-serbie-l-union-europeenne-se-dit-profondement-preoccupee-par-les-informations-evoquant-l-implication-de-la-russie_8338667.html",
-   "summary": "Explosion meurtrière dans une usine en Serbie : l'Union européenne se dit \"profondément préoccupée\" par les informations évoquant l'implication de la Russie",
-   "image": "https://www.franceinfo.fr/pictures/H-0o1zchnu7q5BvRhwoFQE8St9E/0x728:7000x4666/432x243/filters:format(jpg)/2026/12/21/6b292b47c09cf777678676.jpg",
-   "date": null,
-   "pubdate": "2026-12-21T21:07:37.399418+00:00"
-  },
-  {
-   "title": "Israël nomme pour la première fois un ambassadeur au Maroc Cette décision historique intervient une semaine après une mesure similaire de la part du Maroc. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/monde/israel/israel-nomme-pour-la-premiere-fois-un-ambassadeur-au-maroc_8338619.html",
-   "summary": "Israël nomme pour la première fois un ambassadeur au Maroc",
-   "image": "https://www.franceinfo.fr/pictures/yBJUAKBU7yXh8wr_yEtqgvgvS9Q/0x34:6312x3584/432x243/filters:format(jpg)/2026/12/21/6b29253b83aa9401836944.jpg",
    "date": null,
    "pubdate": "2026-12-21T21:07:37.399418+00:00"
   },

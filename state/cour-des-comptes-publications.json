@@ -1,8 +1,7 @@
 {
- "etag": "W/\"1797894327\"",
- "last_modified": "Mon, 21 Dec 2026 23:05:27 GMT",
+ "etag": "W/\"1797931783\"",
+ "last_modified": "Tue, 22 Dec 2026 09:29:43 GMT",
  "first_seen": {
-  "https://www.ccomptes.fr/fr/publications/note-thematique-les-moyens-de-la-politique-de-defense": "2026-12-01T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/note-thematique-lenseignement-scolaire": "2026-12-02T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/note-thematique-la-politique-en-faveur-de-la-recherche-et-de-linnovation": "2026-12-02T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/le-livret-de-developpement-durable-et-solidaire": "2026-12-04T11:00:00+00:00",
@@ -11,10 +10,19 @@
   "https://www.ccomptes.fr/fr/publications/les-sous-prefectures": "2026-12-16T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/institut-hospitalo-universitaire-ihu-de-strasbourg": "2026-12-17T11:00:00+00:00",
   "https://www.ccomptes.fr/fr/publications/lindemnisation-des-intermittents-du-spectacle": "2026-12-18T11:00:00+00:00",
-  "https://www.ccomptes.fr/fr/publications/note-thematique-la-politique-de-lenseignement-superieur": "2026-12-21T11:00:00+00:00"
+  "https://www.ccomptes.fr/fr/publications/note-thematique-la-politique-de-lenseignement-superieur": "2026-12-21T11:00:00+00:00",
+  "https://www.ccomptes.fr/fr/publications/note-thematique-les-interventions-economiques-et-sociales-de-letat-specifiques-aux": "2026-12-22T11:00:00+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "Note thématique - Les interventions économiques et sociales de l’État spécifiques aux outre-mer",
+   "link": "https://www.ccomptes.fr/fr/publications/note-thematique-les-interventions-economiques-et-sociales-de-letat-specifiques-aux",
+   "summary": "Dans un contexte de redressement nécessaire des finances publiques, les notes structurelles de la Cour des comptes actualisent et mettent en perspective les principaux constats de ses travaux antérieurs. Elles visent à nourrir le débat public et à éclairer les voies de réforme possibles, tout en pré...",
+   "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2026-09/Notes%20structurelles-182x98.jpg?itok=s2UZMOhh",
+   "date": "2026-12-22T11:00:00+00:00",
+   "pubdate": "2026-12-22T11:00:00+00:00"
+  },
   {
    "title": "Note thématique - La politique de l’enseignement supérieur",
    "link": "https://www.ccomptes.fr/fr/publications/note-thematique-la-politique-de-lenseignement-superieur",
@@ -86,14 +94,6 @@
    "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2025-08/Tracer-cadre-fiscal-et-social-pluriannuel%20pour-industrie-fran%C3%A7aise-182x98.jpg?itok=n3Pl1h8K",
    "date": "2026-12-02T11:00:00+00:00",
    "pubdate": "2026-12-02T11:00:00+00:00"
-  },
-  {
-   "title": "Note thématique - Les moyens de la politique de défense",
-   "link": "https://www.ccomptes.fr/fr/publications/note-thematique-les-moyens-de-la-politique-de-defense",
-   "summary": "Comment faire face au changement d’échelle ?Dans un contexte de nécessaire redressement des finances publiques, la Cour des comptes poursuit la publication de ses notes de synthèse sectorielles. Fondées sur des travaux antérieurs dont elles actualisent et mettent en perspective les principaux consta...",
-   "image": "https://www.ccomptes.fr/sites/default/files/styles/teaser_182x98/public/2026-09/Notes%20structurelles-182x98.jpg?itok=s2UZMOhh",
-   "date": "2026-12-01T11:00:00+00:00",
-   "pubdate": "2026-12-01T11:00:00+00:00"
   }
  ]
 }

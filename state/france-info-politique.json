@@ -1,5 +1,5 @@
 {
- "etag": "\"dc5e5728a55fc40c9432e73cff7b07be-gzip\"",
+ "etag": "\"5a8571c389bcf9188cc5063ae11010da-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/elections/sondages/sondages-presidentielle-2027-suivez-les-intentions-de-vote-au-premier-et-au-second-tour-jour-apres-jour_8314005.html": "2026-12-10T09:46:57.263437+00:00",
@@ -7,40 +7,104 @@
   "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/": "2026-12-17T06:07:40.828143+00:00",
   "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/": "2026-12-17T06:07:40.828143+00:00",
   "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/direct-sebastien-lecornu-moine-soldat-ou-tonton-flingueur-regardez-le-documentaire-de-franceinfo-consacre-a-la-strategie-de-communication-du-premier-ministre_8333634.html": "2026-12-18T17:44:39.951897+00:00",
-  "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-attendu-lundi-au-liban-pour-une-visite-officielle_8337612.html": "2026-12-20T19:22:59.274754+00:00",
-  "https://www.franceinfo.fr/faits-divers/terrorisme/projet-d-attaque-terroriste-certains-jeunes-n-ont-plus-besoin-de-justification-ideologique-pour-recourir-a-la-violence-explique-une-psychologue_8337843.html": "2026-12-21T00:27:20.442975+00:00",
   "https://www.franceinfo.fr/faits-divers/terrorisme/le-nihilisme-violent-est-une-mouvance-transnationale-et-essentiellement-numerique-explique-une-specialiste_8338335.html": "2026-12-21T10:46:59.610897+00:00",
   "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-les-larmes-de-crocodile-de-m-melenchon-ne-vont-emouvoir-personne-affirme-le-depute-rn-julien-odoul_8338293.html": "2026-12-21T10:46:59.610897+00:00",
   "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-lundi-21-decembre-2026_8307786.html": "2026-12-21T10:46:59.610897+00:00",
   "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/attaque-terroriste-dejouee-pourvoi-en-cassation-de-marine-le-pen-david-lisnard-le-8h30-franceinfo-de-julien-odoul_8314641.html": "2026-12-21T10:46:59.610897+00:00",
   "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html": "2026-12-21T10:46:59.610897+00:00",
   "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-le-nouveau-coup-de-pression-de-marine-le-pen-sur-la-justice_8314701.html": "2026-12-21T10:46:59.610897+00:00",
-  "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html": "2026-12-21T10:46:59.610897+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-cher-mais-ca-fonctionne-bien-a-la-decouverte-du-systeme-neerlandais-de-securite-sociale-vante-par-david-lisnard_8314608.html": "2026-12-21T10:46:59.610897+00:00",
-  "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-il-y-a-eu-un-manque-dans-cette-affaire-estime-l-insoumis-eric-coquerel_8338251.html": "2026-12-21T10:46:59.610897+00:00",
-  "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-lutte-contre-le-racisme-et-l-antisemitisme-quels-textes-reste-t-il-a-examiner-avant-la-presidentielle_8336586.html": "2026-12-21T10:46:59.610897+00:00",
   "https://www.franceinfo.fr/politique/projet-d-attentat-dejoue-ce-que-l-on-sait-des-deux-jeunes-suspects-arretes_8339108.html": "2026-12-21T21:07:35.169259+00:00",
   "https://www.franceinfo.fr/politique/emmanuel-macron/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_8339099.html": "2026-12-21T21:07:35.169259+00:00",
-  "https://www.franceinfo.fr/politique/projet-d-attentat-terroriste-visant-notamment-lfi-il-faut-prendre-ca-au-serieux-estime-eric-michoux-depute-udr_8339090.html": "2026-12-21T21:07:35.169259+00:00",
   "https://www.franceinfo.fr/economie/soldes/les-soldes-d-hiver-seront-prolonges-d-une-semaine-pour-soutenir-les-commercants-annonce-le-premier-ministre_8339024.html": "2026-12-21T21:07:35.169259+00:00",
   "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html": "2026-12-21T21:07:35.169259+00:00",
-  "https://www.franceinfo.fr/monde/proche-orient/liban/les-casques-bleus-francais-se-preparent-a-quitter-le-sud-du-liban_8338814.html": "2026-12-21T21:07:35.169259+00:00",
-  "https://www.franceinfo.fr/monde/europe/allemagne/allemagne-en-saxe-anhalt-l-afd-veut-soutenir-un-art-patriote_8338709.html": "2026-12-21T21:07:35.169259+00:00",
   "https://www.franceinfo.fr/monde/proche-orient/liban/pourquoi-emmanuel-macron-se-rend-il-au-liban-a-la-rencontre-des-soldats-francais-de-la-finul_8338254.html": "2026-12-21T21:07:35.169259+00:00",
-  "https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html": "2026-12-21T21:07:35.169259+00:00"
+  "https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html": "2026-12-21T21:07:35.169259+00:00",
+  "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/narcotrafic-prix-des-carburants-dates-de-la-presidentielle-david-lisnard-le-8h30-franceinfo-de-mathieu-lefevre_8314638.html": "2026-12-22T11:00:00+00:00",
+  "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html": "2026-12-22T10:24:18.566251+00:00",
+  "https://www.franceinfo.fr/politique/front-national/projet-d-attaque-terroriste-dejoue-pas-d-instrumentalisation-comme-a-pu-le-faire-la-france-insoumise-reagit-laurent-jacobelli_8339702.html": "2026-12-22T10:24:18.566251+00:00",
+  "https://www.franceinfo.fr/politique/projet-d-attentat-contre-des-cibles-politiques-c-est-la-demonstration-que-le-ministre-de-l-interieur-et-le-gouvernement-n-ont-pas-ete-a-la-hauteur-estime-edwige-diaz_8339714.html": "2026-12-22T10:24:18.566251+00:00",
+  "https://www.franceinfo.fr/politique/intermittents/reportage-je-suis-le-lutin-clic-clac-pour-les-intermittents-du-spectacle-noel-est-une-periode-de-travail-intense-et-precieuse_8339651.html": "2026-12-22T10:24:18.566251+00:00",
+  "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/depuis-le-liban-emmanuel-macron-lance-un-appel-a-israel_8339657.html": "2026-12-22T10:24:18.566251+00:00",
+  "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-le-dernier-repas-noel-d-emmanuel-macron-avec-les-troupes_8314698.html": "2026-12-22T10:24:18.566251+00:00",
+  "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html": "2026-12-22T10:24:18.566251+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Projet d'attentat déjoué : ce que l'on sait des deux jeunes suspects arrêtés Deux adolescents de 17 et 18 ans ont été arrêtés dans le cadre d'une enquête pour un attentat déjoué. Selon le parquet national antiterroriste, ils auraient ciblé plusieurs lieux, dont le siège de La France insoumise, des mosquées et des synagogues. Ils pourraient appartenir à la mouvance du nihilisme violent. Aujourd'hui 2:01 vidéo 2 minutes 1",
+   "title": "Narcotrafic, prix des carburants, dates de la présidentielle, David Lisnard... Le \"8h30 franceinfo\" de Mathieu Lefèvre Mathieu Lefèvre, porte-parole du gouvernement et ministre délégué chargé de la Transition écologique, est l'invité du \"8h30 franceinfo\", le 22 décembre 2026. Aujourd'hui 20:03 audio 20 minutes 3",
+   "link": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/narcotrafic-prix-des-carburants-dates-de-la-presidentielle-david-lisnard-le-8h30-franceinfo-de-mathieu-lefevre_8314638.html",
+   "summary": "Narcotrafic, prix des carburants, dates de la présidentielle, David Lisnard... Le \"8h30 franceinfo\" de Mathieu Lefèvre",
+   "image": "https://www.franceinfo.fr/pictures/MZBjXwWIhzMdTpYc6fD7mYQMYts/215x0:1039x566/432x297/filters:format(jpg)/2026/12/22/6b2a3b59f1b36612019477.jpg",
+   "date": "2026-12-22T11:00:00+00:00",
+   "pubdate": "2026-12-22T11:00:00+00:00"
+  },
+  {
+   "title": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard Aujourd'hui",
+   "link": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html",
+   "summary": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
+   "image": "https://www.franceinfo.fr/pictures/EPN7ZjvzAi08W4-qSqAGaBHwYGg/0x0:6000x3375/432x243/filters:format(jpg)/2026/12/22/6b2a3a4b2d6ef672024132.jpg",
+   "date": null,
+   "pubdate": "2026-12-22T10:24:18.566251+00:00"
+  },
+  {
+   "title": "Projet d'attaque terroriste déjoué : \"Pas d'instrumentalisation comme a pu le faire La France insoumise\", réagit Laurent Jacobelli Aujourd'hui",
+   "link": "https://www.franceinfo.fr/politique/front-national/projet-d-attaque-terroriste-dejoue-pas-d-instrumentalisation-comme-a-pu-le-faire-la-france-insoumise-reagit-laurent-jacobelli_8339702.html",
+   "summary": "Projet d'attaque terroriste déjoué : \"Pas d'instrumentalisation comme a pu le faire La France insoumise\", réagit Laurent Jacobelli",
+   "image": "https://www.franceinfo.fr/pictures/7AEshPkIxaKimGe--GT4v0uaJnk/53x0:975x519/432x243/filters:format(jpg)/2026/12/22/6b2a2969247dc701738271.png",
+   "date": null,
+   "pubdate": "2026-12-22T10:24:18.566251+00:00"
+  },
+  {
+   "title": "Projet d'attentat contre des cibles politiques :\"C'est la démonstration que le ministre de l'Intérieur et le gouvernement n'ont pas été à la hauteur\", estime Edwige Diaz Aujourd'hui 7:31 vidéo 7 minutes 31",
+   "link": "https://www.franceinfo.fr/politique/projet-d-attentat-contre-des-cibles-politiques-c-est-la-demonstration-que-le-ministre-de-l-interieur-et-le-gouvernement-n-ont-pas-ete-a-la-hauteur-estime-edwige-diaz_8339714.html",
+   "summary": "Projet d'attentat contre des cibles politiques :\"C'est la démonstration que le ministre de l'Intérieur et le gouvernement n'ont pas été à la hauteur\", estime Edwige Diaz",
+   "image": "https://www.franceinfo.fr/pictures/lIPNOu4UltWH8dFxh25VrFDhq1o/0x0:1477x830/432x243/filters:format(jpg)/2026/12/22/6b2a2f9a1abf6149751844.jpg",
+   "date": null,
+   "pubdate": "2026-12-22T10:24:18.566251+00:00"
+  },
+  {
+   "title": ": Reportage \"Je suis le lutin Clic-Clac\" : pour les intermittents du spectacle, Noël est une période de travail intense et précieuse Aujourd'hui : Reportage",
+   "link": "https://www.franceinfo.fr/politique/intermittents/reportage-je-suis-le-lutin-clic-clac-pour-les-intermittents-du-spectacle-noel-est-une-periode-de-travail-intense-et-precieuse_8339651.html",
+   "summary": "\"Je suis le lutin Clic-Clac\" : pour les intermittents du spectacle, Noël est une période de travail intense et précieuse",
+   "image": "https://www.franceinfo.fr/pictures/zShbnsri4rMQAgvz1jJLA39NOtw/0x126:1600x1026/432x243/filters:format(jpg)/2026/12/22/6b2a222dad89c733753623.jpg",
+   "date": null,
+   "pubdate": "2026-12-22T10:24:18.566251+00:00"
+  },
+  {
+   "title": "Depuis le Liban, Emmanuel Macron lance un appel à Israël Aujourd'hui 1:32 vidéo 1 minute 32",
+   "link": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/depuis-le-liban-emmanuel-macron-lance-un-appel-a-israel_8339657.html",
+   "summary": "Depuis le Liban, Emmanuel Macron lance un appel à Israël",
+   "image": "https://www.franceinfo.fr/pictures/x0x5PwdPxXdUbJ9NwkUj88v-Unw/161x0:1355x672/432x243/filters:format(jpg)/2026/12/22/6b2a1e72f26a1346128713.png",
+   "date": null,
+   "pubdate": "2026-12-22T10:24:18.566251+00:00"
+  },
+  {
+   "title": ": Édito Le dernier repas de Noël d’Emmanuel Macron avec les troupes Aujourd'hui : Édito 2:38 audio 2 minutes 38",
+   "link": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-le-dernier-repas-noel-d-emmanuel-macron-avec-les-troupes_8314698.html",
+   "summary": "Le dernier repas de Noël d’Emmanuel Macron avec les troupes",
+   "image": "https://www.franceinfo.fr/pictures/_tVDDqOJPxcIt4dQol3u6sKa2qg/0x38:1200x713/432x243/filters:format(jpg)/2026/12/22/6b2a1740b26d3726820128.jpg",
+   "date": null,
+   "pubdate": "2026-12-22T10:24:18.566251+00:00"
+  },
+  {
+   "title": "• Direct Emmanuel Macron au Liban : le chef de l'Etat rend hommage aux soldats français tués dans le pays, avant une rencontre avec le président Joseph Aoun Aujourd'hui • Direct",
+   "link": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html",
+   "summary": "Emmanuel Macron au Liban : le chef de l'Etat rend hommage aux soldats français tués dans le pays, avant une rencontre avec le président Joseph Aoun",
+   "image": "https://www.franceinfo.fr/pictures/kIQHyW_64PivoFYp0YbAiA04Hko/0x0:5274x2966/432x243/filters:format(jpg)/2026/12/22/6b2a44a26a1e1463722881.jpg",
+   "date": null,
+   "pubdate": "2026-12-22T10:24:18.566251+00:00"
+  },
+  {
+   "title": "Projet d'attentat déjoué : ce que l'on sait des deux jeunes suspects arrêtés 21 décembre 2:01 vidéo 2 minutes 1",
    "link": "https://www.franceinfo.fr/politique/projet-d-attentat-dejoue-ce-que-l-on-sait-des-deux-jeunes-suspects-arretes_8339108.html",
    "summary": "Projet d'attentat déjoué : ce que l'on sait des deux jeunes suspects arrêtés",
-   "image": "https://www.franceinfo.fr/pictures/lmuuYn05UjsdSae5smmVhdvQIsM/174x0:1745x1080/432x297/filters:format(jpg)/2026/12/21/6b298c729dd62386196858.jpg",
+   "image": "https://www.franceinfo.fr/pictures/yHHZ73Huf0AjFoIKKbZAF7QRAZA/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/21/6b298c729dd62386196858.jpg",
    "date": null,
    "pubdate": "2026-12-21T21:07:35.169259+00:00"
   },
   {
-   "title": "Au Liban, Emmanuel Macron appelle au déploiement d'une \"nouvelle mission multinationale\" après la Finul Aujourd'hui",
+   "title": "Au Liban, Emmanuel Macron appelle au déploiement d'une \"nouvelle mission multinationale\" après la Finul 21 décembre",
    "link": "https://www.franceinfo.fr/politique/emmanuel-macron/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_8339099.html",
    "summary": "Au Liban, Emmanuel Macron appelle au déploiement d'une \"nouvelle mission multinationale\" après la Finul",
    "image": "https://www.franceinfo.fr/pictures/uDmn1efOec5w0csee92u9JUoHc8/0x0:4731x2661/432x243/filters:format(jpg)/2026/12/21/6b29894a7e58f197741983.jpg",
@@ -48,15 +112,7 @@
    "pubdate": "2026-12-21T21:07:35.169259+00:00"
   },
   {
-   "title": "Projet d'attentat terroriste visant notamment LFI : \"Il faut prendre ça au sérieux\", estime Éric Michoux, député UDR Aujourd'hui 16:53 vidéo 16 minutes 53",
-   "link": "https://www.franceinfo.fr/politique/projet-d-attentat-terroriste-visant-notamment-lfi-il-faut-prendre-ca-au-serieux-estime-eric-michoux-depute-udr_8339090.html",
-   "summary": "Projet d'attentat terroriste visant notamment LFI : \"Il faut prendre ça au sérieux\", estime Éric Michoux, député UDR",
-   "image": "https://www.franceinfo.fr/pictures/zSxm6voMcUIwpgF9l_HmukCRVLM/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/21/6b2987df1b402007885631.jpg",
-   "date": null,
-   "pubdate": "2026-12-21T21:07:35.169259+00:00"
-  },
-  {
-   "title": "Les soldes d'hiver seront prolongés d'une semaine pour soutenir les commerçants, annonce le Premier ministre Aujourd'hui",
+   "title": "Les soldes d'hiver seront prolongés d'une semaine pour soutenir les commerçants, annonce le Premier ministre Le gouvernement prendra avant Noël un arrêté pour que la période des promotions d'hiver, qui s'ouvre le 6 janvier, dure cinq semaines au lieu de quatre. 21 décembre",
    "link": "https://www.franceinfo.fr/economie/soldes/les-soldes-d-hiver-seront-prolonges-d-une-semaine-pour-soutenir-les-commercants-annonce-le-premier-ministre_8339024.html",
    "summary": "Les soldes d'hiver seront prolongés d'une semaine pour soutenir les commerçants, annonce le Premier ministre",
    "image": "https://www.franceinfo.fr/pictures/Srp4ttw0Vi7X9W7Zk4unk13qnr8/0x417:4000x2667/432x243/filters:format(jpg)/2026/12/21/6b296c622d198869519476.jpg",
@@ -64,31 +120,15 @@
    "pubdate": "2026-12-21T21:07:35.169259+00:00"
   },
   {
-   "title": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec La France insoumise Aujourd'hui",
+   "title": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec La France insoumise \"Notre parti a fait le choix de rejoindre une coalition politique avec Jean-Luc Mélenchon et LFI. Je respecte cette décision collective, mais je ne peux ni la partager ni l'incarner\", explique le militant anti-narcotrafic. 21 décembre",
    "link": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html",
    "summary": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec La France insoumise",
-   "image": "https://www.franceinfo.fr/pictures/nLHTQ4QysbzlnTNAWFK6L6QmlzU/0x181:4000x2431/432x243/filters:format(jpg)/2026/12/21/6b2954fec44ff478575581.jpg",
+   "image": "https://www.franceinfo.fr/pictures/TeZfUROcrDbJckErohu3a9C5oYk/0x235:4000x2485/432x243/filters:format(jpg)/2026/12/21/6b2954fec44ff478575581.jpg",
    "date": null,
    "pubdate": "2026-12-21T21:07:35.169259+00:00"
   },
   {
-   "title": "Les Casques bleus français se préparent à quitter le sud du Liban Aujourd'hui 1:49 vidéo 1 minute 49",
-   "link": "https://www.franceinfo.fr/monde/proche-orient/liban/les-casques-bleus-francais-se-preparent-a-quitter-le-sud-du-liban_8338814.html",
-   "summary": "Les Casques bleus français se préparent à quitter le sud du Liban",
-   "image": "https://www.franceinfo.fr/pictures/3mXEgV9zZr_dg6vSSm_kBA7r2ro/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b29450c9e43d315794029.jpg",
-   "date": null,
-   "pubdate": "2026-12-21T21:07:35.169259+00:00"
-  },
-  {
-   "title": "Allemagne : en Saxe-Anhalt, l’AfD veut soutenir un art \"patriote\" Aujourd'hui 2:30 vidéo 2 minutes 30",
-   "link": "https://www.franceinfo.fr/monde/europe/allemagne/allemagne-en-saxe-anhalt-l-afd-veut-soutenir-un-art-patriote_8338709.html",
-   "summary": "Allemagne : en Saxe-Anhalt, l’AfD veut soutenir un art \"patriote\"",
-   "image": "https://www.franceinfo.fr/pictures/tUiJJooR6dWzzMbrQZujo-FPyNs/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b2932653f6a5967864646.jpg",
-   "date": null,
-   "pubdate": "2026-12-21T21:07:35.169259+00:00"
-  },
-  {
-   "title": "Pourquoi Emmanuel Macron se rend-il au Liban à la rencontre des soldats français de la Finul ? Aujourd'hui",
+   "title": "Pourquoi Emmanuel Macron se rend-il au Liban à la rencontre des soldats français de la Finul ? Le président de la République est attendu lundi pour célébrer les fêtes de fin d'année auprès des Casques bleus français déployés dans le sud du Liban, près de la frontière avec Israël, alors qu'ils préparent leur départ et que le contexte libanais est tendu. 21 décembre",
    "link": "https://www.franceinfo.fr/monde/proche-orient/liban/pourquoi-emmanuel-macron-se-rend-il-au-liban-a-la-rencontre-des-soldats-francais-de-la-finul_8338254.html",
    "summary": "Pourquoi Emmanuel Macron se rend-il au Liban à la rencontre des soldats français de la Finul ?",
    "image": "https://www.franceinfo.fr/pictures/15Mnzn230mxORZNMnleO2UyfzD0/0x0:4383x2465/432x243/filters:format(jpg)/2026/12/21/6b28d8c0b1b47144848839.jpg",
@@ -96,7 +136,7 @@
    "pubdate": "2026-12-21T21:07:35.169259+00:00"
   },
   {
-   "title": "Emmanuel Macron appelle \"au retrait de l'armée israélienne du territoire libanais\", lors d'un discours devant les Casques bleus français déployés au Liban Aujourd'hui",
+   "title": "Emmanuel Macron appelle \"au retrait de l'armée israélienne du territoire libanais\", lors d'un discours devant les Casques bleus français déployés au Liban Si les Etats-Unis et Israël voulaient le départ de cette force de l'ONU, Paris s'est battu pour obtenir un prolongement de certaines de ses missions jusqu'à la fin 2027. 21 décembre",
    "link": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html",
    "summary": "Emmanuel Macron appelle \"au retrait de l'armée israélienne du territoire libanais\", lors d'un discours devant les Casques bleus français déployés au Liban",
    "image": "https://www.franceinfo.fr/pictures/Kquwchnz1JQ052jrJON1ZDrpKkE/0x601:5778x3852/432x243/filters:format(jpg)/2026/12/21/6b296fe1a0468658722003.jpg",
@@ -104,7 +144,7 @@
    "pubdate": "2026-12-21T21:07:35.169259+00:00"
   },
   {
-   "title": "Attaque terroriste déjouée, pourvoi en cassation de Marine Le Pen, David Lisnard... \"Le 8h30 franceinfo\" de Julien Odoul Julien Odoul, député RN de l'Yonne, porte-parole du RN, est l'invité du \"8h30 franceinfo\", le 21 décembre 2026. Aujourd'hui 19:44 audio 19 minutes 44",
+   "title": "Attaque terroriste déjouée, pourvoi en cassation de Marine Le Pen, David Lisnard... \"Le 8h30 franceinfo\" de Julien Odoul Julien Odoul, député RN de l'Yonne, porte-parole du RN, est l'invité du \"8h30 franceinfo\", le 21 décembre 2026. 21 décembre 19:44 audio 19 minutes 44",
    "link": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/attaque-terroriste-dejouee-pourvoi-en-cassation-de-marine-le-pen-david-lisnard-le-8h30-franceinfo-de-julien-odoul_8314641.html",
    "summary": "Attaque terroriste déjouée, pourvoi en cassation de Marine Le Pen, David Lisnard... \"Le 8h30 franceinfo\" de Julien Odoul",
    "image": "https://www.franceinfo.fr/pictures/xBkPWvJmYc3bQHn1iEZ0PqwFvYs/0x0:1280x720/432x243/filters:format(jpg)/2026/12/21/6b28e3296f7a5771202746.jpg",
@@ -112,15 +152,15 @@
    "pubdate": "2026-12-21T11:00:00+00:00"
   },
   {
-   "title": "\"C'est cher mais ça fonctionne bien\" : comment fonctionne le système néerlandais de sécurité sociale, vanté par David Lisnard ? Aujourd'hui",
+   "title": ": Reportage \"C'est cher mais ça fonctionne bien\" : à la découverte du système néerlandais de sécurité sociale, vanté par David Lisnard : Reportage 5:09 audio 5 minutes 9",
    "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-cher-mais-ca-fonctionne-bien-a-la-decouverte-du-systeme-neerlandais-de-securite-sociale-vante-par-david-lisnard_8314608.html",
-   "summary": "\"C'est cher mais ça fonctionne bien\" : comment fonctionne le système néerlandais de sécurité sociale, vanté par David Lisnard ?",
-   "image": "https://www.franceinfo.fr/pictures/FaEClAU0Cvl4xeDOIVbvaPWlqho/432x243/filters:format(jpg)/2026/12/08/6b178f032a632024370650.jpg",
+   "summary": "\"C'est cher mais ça fonctionne bien\" : à la découverte du système néerlandais de sécurité sociale, vanté par David Lisnard",
+   "image": "https://www.franceinfo.fr/pictures/mS3DYPQZXfHuoi81vD8EgXwRf4Y/2201x0:7705x5504/100x100/filters:format(jpg)/2026/12/20/6b280792c0983611890329.jpg",
    "date": null,
    "pubdate": "2026-12-21T10:46:59.610897+00:00"
   },
   {
-   "title": "Projet d'attentat déjoué : le nihilisme violent est une \"mouvance transnationale\" et \"essentiellement numérique\", explique une spécialiste Deux jeunes hommes soupçonnés d'avoir préparé un attentat sont suspectés d'appartenir à la mouvance du nihilisme violent. Laurence Bindner, associée fondatrice de JOS Project, revient pour franceinfo sur la définition de cette mouvance extrémiste qui recrute des jeunes en ligne et prône l'ultraviolence. Aujourd'hui",
+   "title": "Projet d'attentat déjoué : le nihilisme violent est une \"mouvance transnationale\" et \"essentiellement numérique\", explique une spécialiste Deux jeunes hommes soupçonnés d'avoir préparé un attentat sont suspectés d'appartenir à la mouvance du nihilisme violent. Laurence Bindner, associée fondatrice de JOS Project, revient pour franceinfo sur la définition de cette mouvance extrémiste qui recrute des jeunes en ligne et prône l'ultraviolence. 21 décembre",
    "link": "https://www.franceinfo.fr/faits-divers/terrorisme/le-nihilisme-violent-est-une-mouvance-transnationale-et-essentiellement-numerique-explique-une-specialiste_8338335.html",
    "summary": "Projet d'attentat déjoué : le nihilisme violent est une \"mouvance transnationale\" et \"essentiellement numérique\", explique une spécialiste",
    "image": "https://www.franceinfo.fr/pictures/zER1AmeOCIyVEArFC5mKBfQidkc/0x0:1024x576/432x243/filters:format(jpg)/2026/12/21/6b28e948c7289184311997.jpg",
@@ -128,7 +168,7 @@
    "pubdate": "2026-12-21T10:46:59.610897+00:00"
   },
   {
-   "title": "Projet d'attaque terroriste déjoué : \"Les larmes de crocodile de M. Mélenchon ne vont émouvoir personne\", affirme le député RN Julien Odoul Selon le député du parti d'extrême droite, invité sur franceinfo lundi, la France insoumise \"fait de la violence son carburant\", alors que le parti de Jean-Luc Mélenchon a été la cible d'un projet d'attaque terroriste. Aujourd'hui",
+   "title": "Projet d'attaque terroriste déjoué : \"Les larmes de crocodile de M. Mélenchon ne vont émouvoir personne\", affirme le député RN Julien Odoul Selon le député du parti d'extrême droite, invité sur franceinfo lundi, la France insoumise \"fait de la violence son carburant\", alors que le parti de Jean-Luc Mélenchon a été la cible d'un projet d'attaque terroriste. 21 décembre",
    "link": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-les-larmes-de-crocodile-de-m-melenchon-ne-vont-emouvoir-personne-affirme-le-depute-rn-julien-odoul_8338293.html",
    "summary": "Projet d'attaque terroriste déjoué : \"Les larmes de crocodile de M. Mélenchon ne vont émouvoir personne\", affirme le député RN Julien Odoul",
    "image": "https://www.franceinfo.fr/pictures/QG7xXFozNTt_tld7Dm8LxQr5Z5c/0x0:1280x720/432x243/filters:format(jpg)/2026/12/21/6b28dbbda376d118372714.jpg",
@@ -136,7 +176,7 @@
    "pubdate": "2026-12-21T10:46:59.610897+00:00"
   },
   {
-   "title": "Projet d'attentat déjoué : \"Jean-Luc Mélenchon devrait être plutôt reconnaissant envers ceux qui l'ont protégé\", estime la ministre Éléonore Caroit Interrogée ce lundi 21 décembre sur les révélations concernant un attentat déjoué contre des cibles politiques, dont le siège de LFI, la ministre déléguée auprès du ministre de l'Europe et des Affaires étrangères déplore \"un climat délétère\", et une \"violence verbale qui va inéluctablement à des formes de violence physique.\" Aujourd'hui 11:52 vidéo 11 minutes 52",
+   "title": "Projet d'attentat déjoué : \"Jean-Luc Mélenchon devrait être plutôt reconnaissant envers ceux qui l'ont protégé\", estime la ministre Éléonore Caroit Interrogée ce lundi 21 décembre sur les révélations concernant un attentat déjoué contre des cibles politiques, dont le siège de LFI, la ministre déléguée auprès du ministre de l'Europe et des Affaires étrangères déplore \"un climat délétère\", et une \"violence verbale qui va inéluctablement à des formes de violence physique.\" 21 décembre 11:52 vidéo 11 minutes 52",
    "link": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-lundi-21-decembre-2026_8307786.html",
    "summary": "Projet d'attentat déjoué : \"Jean-Luc Mélenchon devrait être plutôt reconnaissant envers ceux qui l'ont protégé\", estime la ministre Éléonore Caroit",
    "image": "https://www.franceinfo.fr/pictures/t1bdqE94QWvtkrLhxaNN2ihvN9I/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/21/6b293756baa9f228372774.jpg",
@@ -144,60 +184,20 @@
    "pubdate": "2026-12-21T10:46:59.610897+00:00"
   },
   {
-   "title": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre \"C'est la première fois depuis trois ans qu'est levé le blocus qu'avait imposé le gouvernement Nétanyahou\", a salué le chef de la diplomatie française, qui a annoncé l'entrée d'aide humanitaire dans l'enclave palestinienne dévastée par la guerre. Aujourd'hui",
+   "title": "Jean-Noël Barrot annonce être brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre \"C'est la première fois depuis trois ans qu'est levé le blocus qu'avait imposé le gouvernement Nétanyahou\", a salué le chef de la diplomatie française, qui a annoncé l'entrée d'aide humanitaire dans l'enclave palestinienne dévastée par la guerre. 21 décembre",
    "link": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html",
-   "summary": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
+   "summary": "Jean-Noël Barrot annonce être brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
    "image": "https://www.franceinfo.fr/pictures/nFdqkt-MvF3on7ZQ5UYOCythgWc/0x0:3840x2160/432x243/filters:format(jpg)/2026/12/21/6b28e10c68a7a317925280.jpg",
    "date": null,
    "pubdate": "2026-12-21T10:46:59.610897+00:00"
   },
   {
-   "title": ": Édito Le nouveau coup de pression de Marine Le Pen sur la justice Après le rejet de ses questions prioritaires de constitutionnalité la semaine dernière, la candidate du RN veut maintenant que la Cour de cassation dévoile son jeu. Aujourd'hui : Édito 2:31 audio 2 minutes 31",
+   "title": ": Édito Le nouveau coup de pression de Marine Le Pen sur la justice Après le rejet de ses questions prioritaires de constitutionnalité la semaine dernière, la candidate du RN veut maintenant que la Cour de cassation dévoile son jeu. 21 décembre : Édito 2:31 audio 2 minutes 31",
    "link": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-le-nouveau-coup-de-pression-de-marine-le-pen-sur-la-justice_8314701.html",
    "summary": "Le nouveau coup de pression de Marine Le Pen sur la justice",
    "image": "https://www.franceinfo.fr/pictures/H5VeSDv8EaRHo3JZQymF0wuNapY/0x54:1200x729/432x243/filters:format(jpg)/2026/12/21/6b28dced532a0330921851.jpg",
    "date": null,
    "pubdate": "2026-12-21T10:46:59.610897+00:00"
-  },
-  {
-   "title": "Le projet d'attentat visant notamment LFI n'était pas \"imminent\", mais \"envisageable à relativement court terme\", selon le procureur national antiterroriste Olivier Christen précise sur franceinfo, lundi, que le projet d'attaque terroriste déjoué visant LFI et des personnalités d'autres bords politiques était envisageable à court terme, avec des \"éléments de préparation qui pouvaient laisser penser\" à un \"passage à l'acte\". Aujourd'hui",
-   "link": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html",
-   "summary": "Le projet d'attentat visant notamment LFI n'était pas \"imminent\", mais \"envisageable à relativement court terme\", selon le procureur national antiterroriste",
-   "image": "https://www.franceinfo.fr/assets/common/images/logos/placeholder-4e7f49f2.png",
-   "date": null,
-   "pubdate": "2026-12-21T10:46:59.610897+00:00"
-  },
-  {
-   "title": "Projet d'attaque terroriste déjoué visant notamment LFI : \"Il y a eu un manque dans cette affaire\", estime l'insoumis Eric Coquerel Le député insoumis dit sur France Inter lundi \"avoir été prévenu par la presse\", du projet d'attaque terroriste déjoué ayant notamment visé la France insoumise. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-il-y-a-eu-un-manque-dans-cette-affaire-estime-l-insoumis-eric-coquerel_8338251.html",
-   "summary": "Projet d'attaque terroriste déjoué visant notamment LFI : \"Il y a eu un manque dans cette affaire\", estime l'insoumis Eric Coquerel",
-   "image": "https://www.franceinfo.fr/pictures/dULvgMpeLKQQ2AxgJ_9HCgTwsjY/39x0:955x515/432x243/filters:format(jpg)/2026/12/21/6b28cf2a0926f596572106.png",
-   "date": null,
-   "pubdate": "2026-12-21T10:46:59.610897+00:00"
-  },
-  {
-   "title": "Interdiction des réseaux sociaux aux moins de 15 ans, lutte contre le racisme et l'antisémitisme… Quels textes reste-t-il à examiner avant la présidentielle ? Le gouvernement de Sébastien Lecornu a inscrit plusieurs projets de loi à l'agenda de l'Assemblée nationale après avoir réussi à faire adopter le budget sans être censuré. Le calendrier est cependant restreint avec la présidentielle qui se profile. Aujourd'hui",
-   "link": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-lutte-contre-le-racisme-et-l-antisemitisme-quels-textes-reste-t-il-a-examiner-avant-la-presidentielle_8336586.html",
-   "summary": "Interdiction des réseaux sociaux aux moins de 15 ans, lutte contre le racisme et l'antisémitisme… Quels textes reste-t-il à examiner avant la présidentielle ?",
-   "image": "https://www.franceinfo.fr/pictures/7hccB6wLxZhVZhdIR-sH2nfj1EY/0x37:6947x3945/432x243/filters:format(jpg)/2026/12/19/6b26a2d188b53137407470.jpg",
-   "date": null,
-   "pubdate": "2026-12-21T10:46:59.610897+00:00"
-  },
-  {
-   "title": "Projet d'attaque terroriste : \"Certains jeunes n'ont plus besoin de justification idéologique pour recourir à la violence\", explique une psychologue Deux jeunes, dont un mineur, ont été mis en examen pour un projet d'attentat visant \"des personnalités de La France insoumise et de tout autre bord politique\", a annoncé le ministre de l'Intérieur. 20 décembre",
-   "link": "https://www.franceinfo.fr/faits-divers/terrorisme/projet-d-attaque-terroriste-certains-jeunes-n-ont-plus-besoin-de-justification-ideologique-pour-recourir-a-la-violence-explique-une-psychologue_8337843.html",
-   "summary": "Projet d'attaque terroriste : \"Certains jeunes n'ont plus besoin de justification idéologique pour recourir à la violence\", explique une psychologue",
-   "image": "https://www.franceinfo.fr/pictures/CkIZiqocoC5pdMo_z9rwj2Pflzc/0x543:5194x3465/432x243/filters:format(jpg)/2026/12/20/6b28265615172976605551.jpg",
-   "date": null,
-   "pubdate": "2026-12-21T00:27:20.442975+00:00"
-  },
-  {
-   "title": "Emmanuel Macron attendu lundi au Liban pour une visite officielle Le président français avait salué vendredi le vote d'une résolution autorisant la Force intérimaire des Nations unies au Liban (Finul) à poursuivre certaines missions au-delà de 2026. 20 décembre",
-   "link": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-attendu-lundi-au-liban-pour-une-visite-officielle_8337612.html",
-   "summary": "Emmanuel Macron attendu lundi au Liban pour une visite officielle",
-   "image": "https://www.franceinfo.fr/pictures/GhNkVB7LuxwnyAQ9fzAdWjab_Ug/0x0:4868x2738/432x243/filters:format(jpg)/2026/12/20/6b27ff94824fa012383892.jpg",
-   "date": null,
-   "pubdate": "2026-12-20T19:22:59.274754+00:00"
   },
   {
    "title": ": Replay \"Sébastien Lecornu, moine-soldat ou tonton flingueur ?\" : regardez le documentaire de franceinfo consacré à la stratégie de communication du Premier ministre : Replay 30:00 vidéo 30 minutes",
