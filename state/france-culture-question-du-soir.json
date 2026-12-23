@@ -1,8 +1,7 @@
 {
- "etag": "\"1qbedft\"",
+ "etag": "\"10oashp\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/la-baltique-nouveau-front-de-la-guerre-russo-ukrainienne-6924225": "2026-11-26T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/la-probite-est-elle-une-exigence-democratique-1626579": "2026-11-27T23:30:30.055369+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/espagne-une-bascule-historique-4286741": "2026-11-30T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/nvidia-jensen-huang-est-il-plus-puissant-que-donald-trump-2646283": "2026-12-02T02:52:08.670732+00:00",
@@ -20,10 +19,19 @@
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/le-bon-sens-est-il-democratique-2945660": "2026-12-17T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/l-onu-est-elle-dans-l-impasse-7602219": "2026-12-18T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/faut-il-nationaliser-les-autoroutes-7833540": "2026-12-21T11:00:00+00:00",
-  "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/peut-on-vivre-dans-une-economie-sans-croissance-9408683": "2026-12-22T19:26:14.263288+00:00"
+  "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/peut-on-vivre-dans-une-economie-sans-croissance-9408683": "2026-12-22T19:26:14.263288+00:00",
+  "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/qu-est-ce-qu-un-bon-president-3517098": "2026-12-23T11:00:00+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "Qu'est-ce qu'un bon président ?",
+   "link": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/qu-est-ce-qu-un-bon-president-3517098",
+   "summary": "Trente-huit personnalités se déclarent candidates à l'élection présidentielle. Elles prétendent à une fonction remise en cause de toutes part, suscitant défiance et désillusion du côté des citoyens. Dans ce contexte, nos invités débattent et s'interrogent : qu'est-ce qui fait un bon président ?",
+   "image": "https://www.radiofrance.fr/pikapi/images/609d4a06-30c1-4ac4-b5f2-6b97aac1d314/2048",
+   "date": "2026-12-23T11:00:00+00:00",
+   "pubdate": "2026-12-23T11:00:00+00:00"
+  },
   {
    "title": "Peut-on vivre dans une économie sans croissance ?",
    "link": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/peut-on-vivre-dans-une-economie-sans-croissance-9408683",
@@ -167,14 +175,6 @@
    "image": "https://www.radiofrance.fr/pikapi/images/8611983d-698d-45d2-8cba-d73027b43e8d/2048",
    "date": null,
    "pubdate": "2026-11-27T23:30:30.055369+00:00"
-  },
-  {
-   "title": "La Baltique : nouveau front de la guerre russo-ukrainienne ?",
-   "link": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/la-baltique-nouveau-front-de-la-guerre-russo-ukrainienne-6924225",
-   "summary": "Nos trois invitées nous expliquent en quoi la guerre en Ukraine concerne l'ensemble des pays européens et analysent les conséquences de l'apparition d'un nouveau front de guerre dans la région baltique, dans un contexte de division parmi les Etats-membres et d'affaiblissement de la Russie.",
-   "image": "https://www.radiofrance.fr/pikapi/images/f5361d56-4a13-43d0-a7f4-0d3a054c2c70/2048",
-   "date": null,
-   "pubdate": "2026-11-26T11:00:00+00:00"
   }
  ]
 }
