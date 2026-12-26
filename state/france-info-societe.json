@@ -1,14 +1,10 @@
 {
- "etag": "\"e7603cfb0c554a6eab1cee498d6df235-gzip\"",
+ "etag": "\"29d43ca158ee137f549a862282c343cd-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/faits-divers/pierre-palmade/j-ai-un-enorme-besoin-de-demander-pardon-aux-victimes-pierre-palmade-sort-du-silence-deux-ans-apres-sa-condamnation-pour-un-accident-de-la-route_8332302.html": "2026-12-20T19:22:56.113911+00:00",
   "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/enquete-on-ne-peut-pas-les-obliger-a-rester-loin-d-un-ordinateur-entre-prevention-et-sanction-la-france-tente-d-empecher-les-mineurs-de-basculer-dans-la-cybercriminalite_8320209.html": "2026-12-22T10:24:16.284163+00:00",
   "https://www.franceinfo.fr/societe/justice/un-medecin-breton-condamne-a-15-ans-de-prison-pour-viols-en-cavale-depuis-2024-arrete-a-lille_8343380.html": "2026-12-24T18:52:25.266523+00:00",
-  "https://www.franceinfo.fr/societe/racisme/a-lisieux-un-homme-place-en-detention-provisoire-apres-une-agression-raciste-d-enfants_8343374.html": "2026-12-24T18:52:25.266523+00:00",
-  "https://www.franceinfo.fr/societe/solitude-et-isolement/on-se-fait-de-nouveaux-amis-les-etudiants-isoles-pendant-les-fetes-se-rencontrent-pour-faire-du-sport_8342777.html": "2026-12-24T18:52:25.266523+00:00",
-  "https://www.franceinfo.fr/societe/harcelement/l-enseignant-derriere-le-compte-marcel-porte-plainte-pour-menaces-de-mort_8342870.html": "2026-12-24T18:52:25.266523+00:00",
-  "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/certains-vont-croire-que-le-loup-est-vegan-des-eleveurs-ovins-d-auvergne-rhone-alpes-denoncent-la-nouvelle-publicite-d-intermarche-avec-le-loup-mal-aime_8342732.html": "2026-12-24T18:52:25.266523+00:00",
   "https://www.franceinfo.fr/societe/pour-ses-100-ans-une-residente-d-un-ehpad-a-toulouse-recoit-plus-de-500-cartes-de-v-ux_8344166.html": "2026-12-25T10:43:31.126445+00:00",
   "https://www.franceinfo.fr/societe/lgbt/reportage-ma-famille-n-est-pas-du-tout-prete-a-m-accepter-pour-noel-le-centre-lgbtqi-de-paris-organise-un-reveillon-solidaire-pour-les-personnes-exclues-par-leur-famille_8343935.html": "2026-12-25T10:43:31.126445+00:00",
   "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/les-chretiens-de-plus-en-plus-rares-au-proche-orient_8314455.html": "2026-12-25T10:43:31.126445+00:00",
@@ -18,28 +14,87 @@
   "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/periscolaire-parisien-c-est-difficile-a-digerer-reagit-le-pere-d-un-eleve-apres-la-remise-en-liberte-d-un-animateur-accuse-de-viol_8343941.html": "2026-12-25T10:43:31.126445+00:00",
   "https://www.franceinfo.fr/societe/nos-jours-heureux/": "2026-12-25T10:43:31.126445+00:00",
   "https://www.franceinfo.fr/societe/euthanasie/comprendre-les-debats-sur-la-fin-de-vie/": "2026-12-25T10:43:31.126445+00:00",
-  "https://www.franceinfo.fr/societe/avoir-30-ans-il-y-a-30-ans-et-aujourd-hui_8343221.html": "2026-12-25T18:46:22.483081+00:00",
   "https://www.franceinfo.fr/internet/objets-connectes/les-lunettes-connectees-meta-dans-le-viseur-des-justices-europeennes_8344358.html": "2026-12-25T18:46:22.483081+00:00",
-  "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/scandale-du-periscolaire-un-animateur-accuse-de-viol-libere-sous-bracelet-electronique_8344346.html": "2026-12-25T18:46:22.483081+00:00",
   "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/en-californie-l-arrestation-d-un-automobiliste-au-volant-d-un-vehicule-recouvert-de-lumieres-de-noel-fait-jaser_8314452.html": "2026-12-25T18:46:22.483081+00:00",
   "https://www.franceinfo.fr/societe/prostitution/un-reseau-de-prostitution-demantele-a-lyon-quatre-personnes-ecrouees_8344181.html": "2026-12-25T18:46:22.483081+00:00",
   "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repandra-sur-toute-la-terre_8344010.html": "2026-12-25T18:46:22.483081+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-respecter-les-libertes-du-patient-et-du-personnel-comment-le-chu-de-rennes-s-organise-pour-mettre-en-place-l-aide-a-mourir_8315604.html": "2026-12-25T18:46:22.483081+00:00",
-  "https://www.franceinfo.fr/marseille/on-a-l-impression-de-revivre-a-marseille-la-cite-de-la-paternelle-renait-apres-des-annees-de-trafic-de-drogue_8344676.html": "2026-12-26T01:16:06.349138+00:00",
-  "https://www.franceinfo.fr/monde/royaume-uni/roi-charles-iii/pour-son-discours-de-noel-charles-iii-rompt-avec-la-tradition-et-met-en-garde-contre-les-dangers-de-l-intelligence-artificielle_8344670.html": "2026-12-26T01:16:06.349138+00:00",
   "https://www.franceinfo.fr/societe/justice/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-a-un-juge-d-instruction_8345075.html": "2026-12-26T10:12:44.240995+00:00",
   "https://www.franceinfo.fr/environnement/meteo/neige/pneus-neige-pour-la-premiere-fois-des-automobilistes-mal-equipes-peuvent-etre-verbalises-dans-deux-departements-des-alpes_8344976.html": "2026-12-26T10:12:44.240995+00:00",
   "https://www.franceinfo.fr/replay-radio/l-il-de-julie/les-sujets-qui-ont-marque-l-annee-sur-les-reseaux-sociaux-la-skibidi-tentafruit_8314317.html": "2026-12-26T10:12:44.240995+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-met-des-heures-a-parcourir-la-meme-distance-pourquoi-le-tir-d-un-missile-balistique-fp-7-est-important-pour-l-ukraine-face-a-la-russie_8341664.html": "2026-12-26T10:12:44.240995+00:00",
-  "https://www.franceinfo.fr/monde/estonie-des-cours-de-drone-dans-les-lycees_8343254.html": "2026-12-26T10:12:44.240995+00:00"
+  "https://www.franceinfo.fr/monde/estonie-des-cours-de-drone-dans-les-lycees_8343254.html": "2026-12-26T10:12:44.240995+00:00",
+  "https://www.franceinfo.fr/replay-radio/l-info-de-l-histoire/quand-la-couleur-or-inonde-les-periodes-festives_8314296.html": "2026-12-26T17:43:10.757304+00:00",
+  "https://www.franceinfo.fr/societe/justice/le-rappeur-maes-interpelle-au-maroc-la-justice-francaise-le-soupconne-d-avoir-commandite-des-assassinats_8345303.html": "2026-12-26T17:43:10.757304+00:00",
+  "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html": "2026-12-26T17:43:10.757304+00:00",
+  "https://www.franceinfo.fr/societe/racisme/la-justice-demande-le-blocage-du-site-ou-va-ma-france-en-raison-de-son-contenu-provoquant-a-la-haine-et-a-la-discrimination-raciale_8345162.html": "2026-12-26T17:43:10.757304+00:00",
+  "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/reportage-il-faut-qu-on-s-aime-apres-800-km-parcourus-la-marche-marseille-trappes-contre-le-racisme-touche-a-sa-fin_8345012.html": "2026-12-26T17:43:10.757304+00:00",
+  "https://www.franceinfo.fr/decouverte/noel/infographies-millions-d-annonces-beaucoup-moins-cher-que-le-neuf-ventes-entre-particuliers-pourquoi-le-jouet-d-occasion-emballe-de-plus-en-plus-les-francais-pour-noel_8328516.html": "2026-12-26T17:43:10.757304+00:00",
+  "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html": "2026-12-26T17:43:10.757304+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté à un juge d'instruction Pantin : l’homme suspecté d’avoir défenestré deux bébés à Pantin mercredi 23 décembre sera présenté ce samedi à un juge d’instruction. Le suspect nie les faits “en dépit des témoignages convergents le mettant formellement en cause”, selon le procureur. Aujourd'hui 1:08 vidéo 1 minute 8",
+   "title": "Quand la couleur or inonde les périodes festives Vous vous interrogez peut-être, cette semaine, sur une couleur qui est partout en ce moment : le doré. Quelle est l'origine de cette tradition pour marquer les fêtes ? Aujourd'hui 4:30 audio 4 minutes 30",
+   "link": "https://www.franceinfo.fr/replay-radio/l-info-de-l-histoire/quand-la-couleur-or-inonde-les-periodes-festives_8314296.html",
+   "summary": "Quand la couleur or inonde les périodes festives",
+   "image": "https://www.franceinfo.fr/pictures/16KexHsjColz2w13Q6IHC-nGoLE/84x0:5488x3715/432x297/filters:format(jpg)/2026/12/25/6b2e6cc961ad0638008268.jpg",
+   "date": null,
+   "pubdate": "2026-12-26T17:43:10.757304+00:00"
+  },
+  {
+   "title": "Le rappeur Maes interpellé au Maroc, la justice française le soupçonne d'avoir commandité des assassinats Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/justice/le-rappeur-maes-interpelle-au-maroc-la-justice-francaise-le-soupconne-d-avoir-commandite-des-assassinats_8345303.html",
+   "summary": "Le rappeur Maes interpellé au Maroc, la justice française le soupçonne d'avoir commandité des assassinats",
+   "image": "https://www.franceinfo.fr/pictures/uuKFrQo08Hq3RMwW_x2kOsCw-tg/0x0:5393x3033/432x243/filters:format(jpg)/2026/12/26/6b2fe2d94d4fb209926892.jpg",
+   "date": null,
+   "pubdate": "2026-12-26T17:43:10.757304+00:00"
+  },
+  {
+   "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin mis en examen et écroué pour meurtre et tentatives de meurtre Aujourd'hui",
+   "link": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html",
+   "summary": "L'homme suspecté d'avoir défenestré deux bébés à Pantin mis en examen et écroué pour meurtre et tentatives de meurtre",
+   "image": "https://www.franceinfo.fr/pictures/aV2Po2xbYNRJsOzZOQqxnfImjBA/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/26/6b2fc9197ac6c870420780.jpg",
+   "date": null,
+   "pubdate": "2026-12-26T17:43:10.757304+00:00"
+  },
+  {
+   "title": "La justice demande le blocage du site \"Où va ma France ?\" en raison de son contenu provoquant \"à la haine et à la discrimination raciale\" Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/racisme/la-justice-demande-le-blocage-du-site-ou-va-ma-france-en-raison-de-son-contenu-provoquant-a-la-haine-et-a-la-discrimination-raciale_8345162.html",
+   "summary": "La justice demande le blocage du site \"Où va ma France ?\" en raison de son contenu provoquant \"à la haine et à la discrimination raciale\"",
+   "image": "https://www.franceinfo.fr/pictures/cBTrmqAWl2w4Koy5tGGezQAsM-s/0x0:4000x2250/432x243/filters:format(jpg)/2026/06/04/6a2164e372eee754008743.jpg",
+   "date": null,
+   "pubdate": "2026-12-26T17:43:10.757304+00:00"
+  },
+  {
+   "title": ": Reportage \"Il faut qu'on s'aime\" : après 800 km parcourus, la marche Marseille-Trappes contre le racisme touche à sa fin Aujourd'hui : Reportage",
+   "link": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/reportage-il-faut-qu-on-s-aime-apres-800-km-parcourus-la-marche-marseille-trappes-contre-le-racisme-touche-a-sa-fin_8345012.html",
+   "summary": "\"Il faut qu'on s'aime\" : après 800 km parcourus, la marche Marseille-Trappes contre le racisme touche à sa fin",
+   "image": "https://www.franceinfo.fr/pictures/JNQbRX71V-mUv-sEKP94wC4slT8/0x300:5780x3552/432x243/filters:format(jpg)/2026/12/26/6b2f7fab33003878601910.jpg",
+   "date": null,
+   "pubdate": "2026-12-26T17:43:10.757304+00:00"
+  },
+  {
+   "title": ": Infographies Millions d'annonces, beaucoup moins cher que le neuf, ventes \"entre particuliers\"… Pourquoi le jouet d'occasion emballe de plus en plus les Français pour Noël : Infographies 5:00 article 5 minutes",
+   "link": "https://www.franceinfo.fr/decouverte/noel/infographies-millions-d-annonces-beaucoup-moins-cher-que-le-neuf-ventes-entre-particuliers-pourquoi-le-jouet-d-occasion-emballe-de-plus-en-plus-les-francais-pour-noel_8328516.html",
+   "summary": "Millions d'annonces, beaucoup moins cher que le neuf, ventes \"entre particuliers\"… Pourquoi le jouet d'occasion emballe de plus en plus les Français pour Noël",
+   "image": "https://www.franceinfo.fr/pictures/eBSIZb_mvhJX5SX_zF1futzliiw/716x0:3584x2868/100x100/filters:format(jpg)/2025/02/19/poupe-enfant-67b5fbe7444ef519358178.jpg",
+   "date": null,
+   "pubdate": "2026-12-26T17:43:10.757304+00:00"
+  },
+  {
+   "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen L'une des jumelles, âgées d'à peine 3 mois, est morte. L'autre se trouve toujours en réanimation avec un pronostic vital engagé. Le suspect nie les faits \"en dépit des témoignages convergents le mettant formellement en cause\", selon le procureur. 25 décembre",
+   "link": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html",
+   "summary": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen",
+   "image": "https://www.franceinfo.fr/pictures/L_ViAET_U2xNuUK11c8w0D2262s/0x125:1200x800/432x243/filters:format(jpg)/2026/12/25/6b2edb16043ef884324317.jpg",
+   "date": null,
+   "pubdate": "2026-12-26T17:43:10.757304+00:00"
+  },
+  {
+   "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté à un juge d'instruction Aujourd'hui 1:08 vidéo 1 minute 8",
    "link": "https://www.franceinfo.fr/societe/justice/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-a-un-juge-d-instruction_8345075.html",
    "summary": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté à un juge d'instruction",
-   "image": "https://www.franceinfo.fr/pictures/mVaLJ1EbVx-TO2YlH9HZvSerHAk/85x165:1072x1920/fit-in/432x297/filters:upscale():fill(blur):format(jpg)/2026/12/26/6b2f8e9a94b3e711979427.jpg",
+   "image": "https://www.franceinfo.fr/pictures/DZdBS8_VhOAx0rsGmZmGFbKS6Ys/85x165:1072x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/26/6b2f8e9a94b3e711979427.jpg",
    "date": null,
    "pubdate": "2026-12-26T10:12:44.240995+00:00"
   },
@@ -76,50 +131,18 @@
    "pubdate": "2026-12-26T10:12:44.240995+00:00"
   },
   {
-   "title": "\"On a l'impression de revivre\" : à Marseille, la cité de la Paternelle renaît après des années de trafic de drogue 25 décembre 4:54 vidéo 4 minutes 54",
-   "link": "https://www.franceinfo.fr/marseille/on-a-l-impression-de-revivre-a-marseille-la-cite-de-la-paternelle-renait-apres-des-annees-de-trafic-de-drogue_8344676.html",
-   "summary": "\"On a l'impression de revivre\" : à Marseille, la cité de la Paternelle renaît après des années de trafic de drogue",
-   "image": "https://www.franceinfo.fr/pictures/jHJI-bgLgxUTEuCjPW9rJvl9hcE/0x51:1030x630/432x243/filters:format(jpg)/2026/12/25/6b2ed8be1c24d390152912.jpg",
-   "date": null,
-   "pubdate": "2026-12-26T01:16:06.349138+00:00"
-  },
-  {
-   "title": "Pour son discours de Noël, Charles III rompt avec la tradition et met en garde contre les dangers de l'intelligence artificielle 25 décembre 1:47 vidéo 1 minute 47",
-   "link": "https://www.franceinfo.fr/monde/royaume-uni/roi-charles-iii/pour-son-discours-de-noel-charles-iii-rompt-avec-la-tradition-et-met-en-garde-contre-les-dangers-de-l-intelligence-artificielle_8344670.html",
-   "summary": "Pour son discours de Noël, Charles III rompt avec la tradition et met en garde contre les dangers de l'intelligence artificielle",
-   "image": "https://www.franceinfo.fr/pictures/FcPqioSVYGzSTGc1Sk_4zL6zKLg/0x16:1010x584/432x243/filters:format(jpg)/2026/12/25/6b2ed3b8cf16d987993188.jpg",
-   "date": null,
-   "pubdate": "2026-12-26T01:16:06.349138+00:00"
-  },
-  {
-   "title": "Avoir 30 ans il y a 30 ans et aujourd'hui 25 décembre 2:43 vidéo 2 minutes 43",
-   "link": "https://www.franceinfo.fr/societe/avoir-30-ans-il-y-a-30-ans-et-aujourd-hui_8343221.html",
-   "summary": "Avoir 30 ans il y a 30 ans et aujourd'hui",
-   "image": "https://www.franceinfo.fr/pictures/It6oH8GAnmcfdSt0q_zRV_pk1sU/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/24/6b2d4436c2c84914437765.jpg",
-   "date": null,
-   "pubdate": "2026-12-25T18:46:22.483081+00:00"
-  },
-  {
-   "title": "Les lunettes connectées Meta dans le viseur des justices européennes 25 décembre",
-   "link": "https://www.franceinfo.fr/internet/objets-connectes/les-lunettes-connectees-meta-dans-le-viseur-des-justices-europeennes_8344358.html",
-   "summary": "Les lunettes connectées Meta dans le viseur des justices européennes",
-   "image": "https://www.franceinfo.fr/pictures/Hv2sz2Gi8iOAOJLtHWKA02m2aEc/0x123:5305x3107/432x243/filters:format(jpg)/2026/12/25/6b2e8a195fba7696734016.jpg",
-   "date": null,
-   "pubdate": "2026-12-25T18:46:22.483081+00:00"
-  },
-  {
-   "title": "Scandale du périscolaire : un animateur accusé de viol libéré sous bracelet électronique 25 décembre 1:41 vidéo 1 minute 41",
-   "link": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/scandale-du-periscolaire-un-animateur-accuse-de-viol-libere-sous-bracelet-electronique_8344346.html",
-   "summary": "Scandale du périscolaire : un animateur accusé de viol libéré sous bracelet électronique",
-   "image": "https://www.franceinfo.fr/pictures/uWDLiOknv_x1Xxu6fzx1NarWBFc/0x76:1472x904/432x243/filters:format(jpg)/2026/12/25/6b2e74d117be5695654419.png",
-   "date": null,
-   "pubdate": "2026-12-25T18:46:22.483081+00:00"
-  },
-  {
    "title": ": Reportage \"Respecter les libertés du patient et du personnel\" : comment le CHU de Rennes s'organise pour mettre en place l'aide à mourir : Reportage 5:16 audio 5 minutes 16",
    "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-respecter-les-libertes-du-patient-et-du-personnel-comment-le-chu-de-rennes-s-organise-pour-mettre-en-place-l-aide-a-mourir_8315604.html",
    "summary": "\"Respecter les libertés du patient et du personnel\" : comment le CHU de Rennes s'organise pour mettre en place l'aide à mourir",
    "image": "https://www.franceinfo.fr/pictures/K5rO91tb2v8TNdE6GWPTlkLeX3Q/652x0:3348x2696/100x100/filters:format(jpg)/2026/12/18/6b2568a2a080c684029688.jpg",
+   "date": null,
+   "pubdate": "2026-12-25T18:46:22.483081+00:00"
+  },
+  {
+   "title": "Les lunettes connectées Meta dans le viseur des justices européennes La justice néerlandaise a décidé ce vendredi d'interdire la vente des lunettes connectées Meta aux Pays-Bas. Le tribunal a estimé qu'elles permettent trop facilement de filmer ou de photographier des personnes à leur insu. 25 décembre",
+   "link": "https://www.franceinfo.fr/internet/objets-connectes/les-lunettes-connectees-meta-dans-le-viseur-des-justices-europeennes_8344358.html",
+   "summary": "Les lunettes connectées Meta dans le viseur des justices européennes",
+   "image": "https://www.franceinfo.fr/pictures/Hv2sz2Gi8iOAOJLtHWKA02m2aEc/0x123:5305x3107/432x243/filters:format(jpg)/2026/12/25/6b2e8a195fba7696734016.jpg",
    "date": null,
    "pubdate": "2026-12-25T18:46:22.483081+00:00"
   },
@@ -224,38 +247,6 @@
    "link": "https://www.franceinfo.fr/societe/justice/un-medecin-breton-condamne-a-15-ans-de-prison-pour-viols-en-cavale-depuis-2024-arrete-a-lille_8343380.html",
    "summary": "Un médecin breton condamné à 15 ans de prison pour viols, en cavale depuis 2024, arrêté à Lille",
    "image": "https://www.franceinfo.fr/pictures/c_X8qxmqYdlk3NKbyoe8Nq6lGrI/0x198:4499x2726/432x243/filters:format(jpg)/2025/07/10/000-9t87yp-686fd7fcf2f52721697975.jpg",
-   "date": null,
-   "pubdate": "2026-12-24T18:52:25.266523+00:00"
-  },
-  {
-   "title": "A Lisieux, un homme placé en détention provisoire après une agression raciste d'enfants Le trentenaire, \"sans antécédents judiciaires\", est aussi suspecté d'avoir proféré des menaces de mort racistes sur un couple le 17 novembre. 24 décembre",
-   "link": "https://www.franceinfo.fr/societe/racisme/a-lisieux-un-homme-place-en-detention-provisoire-apres-une-agression-raciste-d-enfants_8343374.html",
-   "summary": "A Lisieux, un homme placé en détention provisoire après une agression raciste d'enfants",
-   "image": "https://www.franceinfo.fr/pictures/lMDk5hOm30iaHkE3DDZQb5_GU-g/428x223:1024x558/432x243/filters:format(jpg)/2026/12/24/6b2d6991266c6036385424.jpg",
-   "date": null,
-   "pubdate": "2026-12-24T18:52:25.266523+00:00"
-  },
-  {
-   "title": "\"On se fait de nouveaux amis\" : les étudiants isolés pendant les fêtes se rencontrent pour faire du sport Un nouveau dispositif gratuit autour du sport permet de rompre l'isolement des jeunes pendant les fêtes. 24 décembre",
-   "link": "https://www.franceinfo.fr/societe/solitude-et-isolement/on-se-fait-de-nouveaux-amis-les-etudiants-isoles-pendant-les-fetes-se-rencontrent-pour-faire-du-sport_8342777.html",
-   "summary": "\"On se fait de nouveaux amis\" : les étudiants isolés pendant les fêtes se rencontrent pour faire du sport",
-   "image": "https://www.franceinfo.fr/pictures/kwVfOwZ7VwiS1HqD67DI8WCfQ7A/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/24/6b2d1dd969c60487716962.jpg",
-   "date": null,
-   "pubdate": "2026-12-24T18:52:25.266523+00:00"
-  },
-  {
-   "title": "L'enseignant derrière le compte \"Marcel\", engagé auprès de la gauche radicale, porte plainte pour menaces de mort L'identité et le lieu de travail de l'enseignant, actif sur le réseau social X, ont été dévoilés en ligne mi-novembre par un compte pro-israélien. 24 décembre",
-   "link": "https://www.franceinfo.fr/societe/harcelement/l-enseignant-derriere-le-compte-marcel-porte-plainte-pour-menaces-de-mort_8342870.html",
-   "summary": "L'enseignant derrière le compte \"Marcel\", engagé auprès de la gauche radicale, porte plainte pour menaces de mort",
-   "image": "https://www.franceinfo.fr/pictures/MZzGsLqDvCm-qXoYJaGe54Y0BLU/0x421:4045x2697/432x243/filters:format(jpg)/2026/12/24/6b2d11d3954c3971489034.jpg",
-   "date": null,
-   "pubdate": "2026-12-24T18:52:25.266523+00:00"
-  },
-  {
-   "title": "\"Certains vont croire que le loup est vegan\", des éleveurs ovins d'Auvergne-Rhône-Alpes dénoncent la nouvelle publicité d'Intermarché avec le loup \"Mal Aimé\" Les Jeunes Agriculteurs et la Fédération régionale des syndicats d'exploitants agricoles estiment, dans une lettre consultée jeudi par ICI Drôme Ardèche, que cette nouvelle publicité est basée \"sur des idées complètement fausses\". 24 décembre",
-   "link": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/certains-vont-croire-que-le-loup-est-vegan-des-eleveurs-ovins-d-auvergne-rhone-alpes-denoncent-la-nouvelle-publicite-d-intermarche-avec-le-loup-mal-aime_8342732.html",
-   "summary": "\"Certains vont croire que le loup est vegan\", des éleveurs ovins d'Auvergne-Rhône-Alpes dénoncent la nouvelle publicité d'Intermarché avec le loup \"Mal Aimé\"",
-   "image": "https://www.franceinfo.fr/pictures/yLkzzCdhmREwDGdNaT-A0dPIaVw/0x0:4800x2700/432x243/filters:format(jpg)/2026/12/24/6b2cf797be4bb981883930.jpg",
    "date": null,
    "pubdate": "2026-12-24T18:52:25.266523+00:00"
   },
