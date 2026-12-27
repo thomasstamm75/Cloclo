@@ -1,10 +1,9 @@
 {
- "etag": "\"f8a95c0abfa46dba7a2cee4bb285b53b-gzip\"",
+ "etag": "\"e503a8e02e511940535bb036e9f54b60-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/interview-tout-appareil-connecte-a-internet-peut-servir-de-porte-d-entree-a-une-attaque-alerte-l-agence-europeenne-de-cybersecurite-avant-noel_8333991.html": "2026-12-24T01:31:37.304585+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html": "2026-12-24T01:31:37.304585+00:00",
-  "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-veut-retablir-la-pratique-des-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou_8344619.html": "2026-12-26T01:16:11.315716+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-cher-mais-ca-fonctionne-bien-a-la-decouverte-du-systeme-neerlandais-de-securite-sociale-vante-par-david-lisnard_8314608.html": "2026-12-26T01:16:11.315716+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-des-voyages-en-car-anti-vie-chere-en-espagne-99-de-nos-clients-viennent-de-france_8298561.html": "2026-12-26T01:16:11.315716+00:00",
   "https://www.franceinfo.fr/monde/bresil/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_8345045.html": "2026-12-26T10:12:49.787681+00:00",
@@ -16,7 +15,6 @@
   "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html": "2026-12-26T17:43:16.303203+00:00",
   "https://www.franceinfo.fr/monde/israel/benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-contre-le-nouveau-gouvernement-israelien_8345264.html": "2026-12-26T17:43:16.303203+00:00",
   "https://www.franceinfo.fr/monde/coree-du-nord/kim-jong-un-et-sa-fille-inaugurent-une-nouvelle-station-de-ski-en-coree-du-nord_8345267.html": "2026-12-26T17:43:16.303203+00:00",
-  "https://www.franceinfo.fr/replay-jt/france-2/13-heures/danemark-le-hygge-ou-l-art-de-cultiver-le-bonheur-chez-soi_8345234.html": "2026-12-26T17:43:16.303203+00:00",
   "https://www.franceinfo.fr/sports/hockey-sur-glace/le-canada-refuse-de-delivrer-des-visas-aux-athletes-russes-pour-le-championnat-du-monde-junior-de-hockey-sur-glace_8345192.html": "2026-12-26T17:43:16.303203+00:00",
   "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/a-gaza-quatre-personnes-ont-ete-tuees-dans-des-tirs-israeliens-selon-les-secours_8345183.html": "2026-12-26T17:43:16.303203+00:00",
   "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-perou-equateur-paraguay-bolivie-l-amerique-latine-frappee-par-des-intemperies-meurtrieres-aggravees-par-le-phenomene-el-nino_8345024.html": "2026-12-26T17:43:16.303203+00:00",
@@ -30,20 +28,29 @@
   "https://www.franceinfo.fr/monde/cuba/notre-preparation-a-ete-intensive-alors-que-la-pression-americaine-s-intensifie-cuba-se-dit-pret-a-resister_8345492.html": "2026-12-26T21:58:16.334198+00:00",
   "https://www.franceinfo.fr/economie/commerce/ils-n-auront-jamais-le-gout-qu-on-a-ici-les-fromages-americains-porteront-ils-bientot-les-appellations-francaises_8345459.html": "2026-12-26T21:58:16.334198+00:00",
   "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html": "2026-12-26T21:58:16.334198+00:00",
-  "https://www.franceinfo.fr/sante/maladie/ebola/l-epidemie-d-ebola-a-fait-plus-de-7-000-morts-en-republique-democratique-du-congo_8345450.html": "2026-12-26T21:58:16.334198+00:00"
+  "https://www.franceinfo.fr/sante/maladie/ebola/l-epidemie-d-ebola-a-fait-plus-de-7-000-morts-en-republique-democratique-du-congo_8345450.html": "2026-12-26T21:58:16.334198+00:00",
+  "https://www.franceinfo.fr/monde/chine/125-hectares-de-batiments-en-glace-en-chine-le-festival-de-harbin-dresse-un-village-enchante-aux-airs-de-conte-de-fees_8345522.html": "2026-12-27T05:55:25.073712+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "À Mossoul, Français et Irakiens s'entraident pour faire revivre le patrimoine détruit par Daesh En 2015, des djihadistes de Daesh saccageaient le musée de Mossoul, en Irak. Des trésors du patrimoine mésopotamien avaient été pulvérisés à coups de masse. Près de 12 ans plus tard, le musée s'apprête à rouvrir ses portes, notamment grâce au travail long et minutieux de plusieurs experts français. Aujourd'hui 3:44 vidéo 3 minutes 44",
+   "title": "125 hectares de bâtiments en glace : en Chine, le festival de Harbin dresse un village enchanté aux airs de conte de fées Imaginez des toboggans géants, des palais ou encore des sculptures entièrement composés de glace… En Chine, le festival de sculptures sur glace et de neige de Harbin vient d'ouvrir ses portes. Découvrez le chantier titanesque derrière ce décor féerique. 26 décembre 2:02 vidéo 2 minutes 2",
+   "link": "https://www.franceinfo.fr/monde/chine/125-hectares-de-batiments-en-glace-en-chine-le-festival-de-harbin-dresse-un-village-enchante-aux-airs-de-conte-de-fees_8345522.html",
+   "summary": "125 hectares de bâtiments en glace : en Chine, le festival de Harbin dresse un village enchanté aux airs de conte de fées",
+   "image": "https://www.franceinfo.fr/pictures/TXh9jwd_F60Pv5AlxzuqwDxoRHo/174x0:1745x1080/432x297/filters:format(jpg)/2026/12/26/6b3036918cdf0736406009.jpg",
+   "date": null,
+   "pubdate": "2026-12-27T05:55:25.073712+00:00"
+  },
+  {
+   "title": "À Mossoul, Français et Irakiens s'entraident pour faire revivre le patrimoine détruit par Daesh 26 décembre 3:44 vidéo 3 minutes 44",
    "link": "https://www.franceinfo.fr/monde/proche-orient/irak/a-mossoul-francais-et-irakiens-s-entraident-pour-faire-revivre-le-patrimoine-detruit-par-daesh_8345510.html",
    "summary": "À Mossoul, Français et Irakiens s'entraident pour faire revivre le patrimoine détruit par Daesh",
-   "image": "https://www.franceinfo.fr/pictures/2lozhxAEJhnW25-cXyvyxl9Ie-k/25x0:1169x786/432x297/filters:format(jpg)/2026/12/26/6b3032cfee103305084705.jpg",
+   "image": "https://www.franceinfo.fr/pictures/fjOf95XPvlBzRB0ABw_DvPm0Vfg/0x56:1195x729/432x243/filters:format(jpg)/2026/12/26/6b3032cfee103305084705.jpg",
    "date": null,
    "pubdate": "2026-12-26T21:58:16.334198+00:00"
   },
   {
-   "title": "Pourquoi le pont de Crimée est devenu un des enjeux stratégiques de la guerre en Ukraine ? Aujourd'hui 2:44 vidéo 2 minutes 44",
+   "title": "Pourquoi le pont de Crimée est devenu un des enjeux stratégiques de la guerre en Ukraine ? 26 décembre 2:44 vidéo 2 minutes 44",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/pourquoi-le-pont-de-crimee-est-devenu-un-des-enjeux-strategiques-de-la-guerre-en-ukraine_8345501.html",
    "summary": "Pourquoi le pont de Crimée est devenu un des enjeux stratégiques de la guerre en Ukraine ?",
    "image": "https://www.franceinfo.fr/pictures/1795UfSasbhOAreHaYRxrprumzo/6x0:1471x824/432x243/filters:format(jpg)/2026/12/26/6b302b55534b5864460526.jpg",
@@ -51,7 +58,7 @@
    "pubdate": "2026-12-26T21:58:16.334198+00:00"
   },
   {
-   "title": "\"Notre préparation a été intensive\" : alors que la pression américaine s'intensifie, Cuba se dit prêt à résister Aujourd'hui 1:59 vidéo 1 minute 59",
+   "title": "\"Notre préparation a été intensive\" : alors que la pression américaine s'intensifie, Cuba se dit prêt à résister 26 décembre 1:59 vidéo 1 minute 59",
    "link": "https://www.franceinfo.fr/monde/cuba/notre-preparation-a-ete-intensive-alors-que-la-pression-americaine-s-intensifie-cuba-se-dit-pret-a-resister_8345492.html",
    "summary": "\"Notre préparation a été intensive\" : alors que la pression américaine s'intensifie, Cuba se dit prêt à résister",
    "image": "https://www.franceinfo.fr/pictures/_anVPLkxIIC4i-OeB4nl56E5pWY/0x26:1203x702/432x243/filters:format(jpg)/2026/12/26/6b3025cc0df2e947013835.jpg",
@@ -59,7 +66,7 @@
    "pubdate": "2026-12-26T21:58:16.334198+00:00"
   },
   {
-   "title": "\"Ils n'auront jamais le goût qu'on a ici\" : les fromages américains porteront-ils bientôt les appellations françaises ? Aujourd'hui 1:55 vidéo 1 minute 55",
+   "title": "\"Ils n'auront jamais le goût qu'on a ici\" : les fromages américains porteront-ils bientôt les appellations françaises ? 26 décembre 1:55 vidéo 1 minute 55",
    "link": "https://www.franceinfo.fr/economie/commerce/ils-n-auront-jamais-le-gout-qu-on-a-ici-les-fromages-americains-porteront-ils-bientot-les-appellations-francaises_8345459.html",
    "summary": "\"Ils n'auront jamais le goût qu'on a ici\" : les fromages américains porteront-ils bientôt les appellations françaises ?",
    "image": "https://www.franceinfo.fr/pictures/WIngrEt0n9wPLpW1ebvRqBuT2O4/0x56:1148x701/432x243/filters:format(jpg)/2026/12/26/6b301908b8c11433598077.jpg",
@@ -67,7 +74,7 @@
    "pubdate": "2026-12-26T21:58:16.334198+00:00"
   },
   {
-   "title": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou Aujourd'hui",
+   "title": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou 26 décembre",
    "link": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html",
    "summary": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou",
    "image": "https://www.franceinfo.fr/pictures/97B-jEwrBjCL6TPWsfBAjuxd9RU/0x485:4656x3104/432x243/filters:format(jpg)/2026/12/26/6b301e28539ec967367082.jpg",
@@ -75,7 +82,7 @@
    "pubdate": "2026-12-26T21:58:16.334198+00:00"
   },
   {
-   "title": "L'épidémie d'Ebola a fait plus de 7 000 morts en Republique démocratique du Congo Aujourd'hui",
+   "title": "L'épidémie d'Ebola a fait plus de 7 000 morts en Republique démocratique du Congo 26 décembre",
    "link": "https://www.franceinfo.fr/sante/maladie/ebola/l-epidemie-d-ebola-a-fait-plus-de-7-000-morts-en-republique-democratique-du-congo_8345450.html",
    "summary": "L'épidémie d'Ebola a fait plus de 7 000 morts en Republique démocratique du Congo",
    "image": "https://www.franceinfo.fr/pictures/LCNzEleA7m_UFvWMtlukdHvIbG0/0x300:5760x3540/432x243/filters:format(jpg)/2026/12/26/6b301246305b9958978844.jpg",
@@ -83,7 +90,7 @@
    "pubdate": "2026-12-26T21:58:16.334198+00:00"
   },
   {
-   "title": "Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais Aujourd'hui",
+   "title": "Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais 26 décembre",
    "link": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html",
    "summary": "Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais",
    "image": "https://www.franceinfo.fr/pictures/nbuxUdmBr01lHYpBneHBfBDa20g/0x534:5413x3578/432x243/filters:format(jpg)/2026/12/26/6b2fdeff39b8a119734819.jpg",
@@ -91,7 +98,7 @@
    "pubdate": "2026-12-26T17:43:16.303203+00:00"
   },
   {
-   "title": "En Israël, Benyamin Nétanyahou appelle à une nouvelle manifestation contre le gouvernement de Gadi Eisenkot Aujourd'hui",
+   "title": "En Israël, Benyamin Nétanyahou appelle à une nouvelle manifestation contre le gouvernement de Gadi Eisenkot 26 décembre",
    "link": "https://www.franceinfo.fr/monde/israel/benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-contre-le-nouveau-gouvernement-israelien_8345264.html",
    "summary": "En Israël, Benyamin Nétanyahou appelle à une nouvelle manifestation contre le gouvernement de Gadi Eisenkot",
    "image": "https://www.franceinfo.fr/pictures/XC47Kun_XdrmJZLlxDNepDihL3g/0x428:8192x5036/432x243/filters:format(jpg)/2026/12/26/6b301a93aa7f6531065499.jpg",
@@ -99,18 +106,10 @@
    "pubdate": "2026-12-26T17:43:16.303203+00:00"
   },
   {
-   "title": "Kim Jong-un et sa fille inaugurent une nouvelle station de ski en Corée du Nord Aujourd'hui 0:37 vidéo 37 secondes",
+   "title": "Kim Jong-un et sa fille inaugurent une nouvelle station de ski en Corée du Nord 26 décembre 0:37 vidéo 37 secondes",
    "link": "https://www.franceinfo.fr/monde/coree-du-nord/kim-jong-un-et-sa-fille-inaugurent-une-nouvelle-station-de-ski-en-coree-du-nord_8345267.html",
    "summary": "Kim Jong-un et sa fille inaugurent une nouvelle station de ski en Corée du Nord",
    "image": "https://www.franceinfo.fr/pictures/aRTafmlmXU27Igbq7ijIXtQ8vwg/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/26/6b2fd7c7cdeae205204807.jpg",
-   "date": null,
-   "pubdate": "2026-12-26T17:43:16.303203+00:00"
-  },
-  {
-   "title": "Danemark : le hygge ou l'art de cultiver le bonheur chez soi Aujourd'hui 3:01 vidéo 3 minutes 1",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/danemark-le-hygge-ou-l-art-de-cultiver-le-bonheur-chez-soi_8345234.html",
-   "summary": "Danemark : le hygge ou l'art de cultiver le bonheur chez soi",
-   "image": "https://www.franceinfo.fr/pictures/Wlp15sKaJSt4OFoXUw4Fi6ncqMo/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/26/6b2fd1cc8297f411990951.jpg",
    "date": null,
    "pubdate": "2026-12-26T17:43:16.303203+00:00"
   },
@@ -147,7 +146,7 @@
    "pubdate": "2026-12-26T17:43:16.303203+00:00"
   },
   {
-   "title": "Le Canada refuse de délivrer des visas aux athlètes russes pour le championnat du monde junior de hockey sur glace Alors que la Russie a réintégré le giron du hockey international, le Canada a refusé l'entrée des athlètes russes sur son territoire. Aujourd'hui",
+   "title": "Le Canada refuse de délivrer des visas aux athlètes russes pour le championnat du monde junior de hockey sur glace Alors que la Russie a réintégré le giron du hockey international, le Canada a refusé l'entrée des athlètes russes sur son territoire. 26 décembre",
    "link": "https://www.franceinfo.fr/sports/hockey-sur-glace/le-canada-refuse-de-delivrer-des-visas-aux-athletes-russes-pour-le-championnat-du-monde-junior-de-hockey-sur-glace_8345192.html",
    "summary": "Le Canada refuse de délivrer des visas aux athlètes russes pour le championnat du monde junior de hockey sur glace",
    "image": "https://www.franceinfo.fr/pictures/bx2U6pooUppLq4U-dacrRn0a_C4/0x0:4859x2733/432x243/filters:format(jpg)/2026/12/26/6b2fba3e25f7b038216329.jpg",
@@ -155,7 +154,7 @@
    "pubdate": "2026-12-26T17:43:16.303203+00:00"
   },
   {
-   "title": "A Gaza, quatre personnes ont été tuées dans des tirs israéliens, selon les secours Selon la défense civile, deux personnes ont péri à l'ouest de Beit Lahia. Deux autres ont été tuées dans une frappe aérienne dans le camp de réfugiés d'Al-Chati, dans l'ouest de la ville de Gaza. Un responsable de l'hôpital Al-Chifa a confirmé la réception des quatre corps. Aujourd'hui",
+   "title": "A Gaza, quatre personnes ont été tuées dans des tirs israéliens, selon les secours Selon la défense civile, deux personnes ont péri à l'ouest de Beit Lahia. Deux autres ont été tuées dans une frappe aérienne dans le camp de réfugiés d'Al-Chati, dans l'ouest de la ville de Gaza. Un responsable de l'hôpital Al-Chifa a confirmé la réception des quatre corps. 26 décembre",
    "link": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/a-gaza-quatre-personnes-ont-ete-tuees-dans-des-tirs-israeliens-selon-les-secours_8345183.html",
    "summary": "A Gaza, quatre personnes ont été tuées dans des tirs israéliens, selon les secours",
    "image": "https://www.franceinfo.fr/pictures/PG6FFXSyhDn_o1LfaimyTuUDbHQ/0x0:5143x2892/432x243/filters:format(jpg)/2026/12/26/6b2fb633392d1703724462.jpg",
@@ -163,7 +162,7 @@
    "pubdate": "2026-12-26T17:43:16.303203+00:00"
   },
   {
-   "title": ": En images Pérou, Equateur, Paraguay, Bolivie... L'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El Niño Des pluies diluviennes, des inondations et des glissements de terrain ont fait plus d'une centaine de morts dans plusieurs pays du continent sud-américain. Aujourd'hui : En images",
+   "title": ": En images Pérou, Equateur, Paraguay, Bolivie... L'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El Niño Des pluies diluviennes, des inondations et des glissements de terrain ont fait plus d'une centaine de morts dans plusieurs pays du continent sud-américain. 26 décembre : En images",
    "link": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-perou-equateur-paraguay-bolivie-l-amerique-latine-frappee-par-des-intemperies-meurtrieres-aggravees-par-le-phenomene-el-nino_8345024.html",
    "summary": "Pérou, Equateur, Paraguay, Bolivie... L'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El Niño",
    "image": "https://www.franceinfo.fr/pictures/r8Xr2ttFGalHR4AP5yMD_QxJEL8/0x0:5640x3172/432x243/filters:format(jpg)/2026/12/26/6b2f94232d62f394704816.jpg",
@@ -171,7 +170,7 @@
    "pubdate": "2026-12-26T17:43:16.303203+00:00"
   },
   {
-   "title": "Chaleur, sécheresse, incendies… Le phénomène El Niño provoque des records de température en Colombie Depuis début décembre, la Colombie fait face à des records historiques de chaleur. Alors que le phénomène El Niño risque de se prolonger jusqu'au premier trimestre 2027, les baisses de précipitations inquiètent les autorités locales. Aujourd'hui",
+   "title": "Chaleur, sécheresse, incendies… Le phénomène El Niño provoque des records de température en Colombie Depuis début décembre, la Colombie fait face à des records historiques de chaleur. Alors que le phénomène El Niño risque de se prolonger jusqu'au premier trimestre 2027, les baisses de précipitations inquiètent les autorités locales. 26 décembre",
    "link": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/chaleur-secheresse-incendies-le-phenomene-el-nino-provoque-des-records-de-temperature-en-colombie_8345054.html",
    "summary": "Chaleur, sécheresse, incendies… Le phénomène El Niño provoque des records de température en Colombie",
    "image": "https://www.franceinfo.fr/pictures/CbGx2tpjmVx3l0mFbEcBrTLEVW4/0x208:4000x2458/432x243/filters:format(jpg)/2026/12/26/6b2f98fa09ec8764668153.jpg",
@@ -179,7 +178,7 @@
    "pubdate": "2026-12-26T17:43:16.303203+00:00"
   },
   {
-   "title": "Au Brésil, au moins 14 morts dans l'incendie d'une maison de retraite La commune de Porto Belo, localité portuaire située dans le sud du Brésil où se trouvait la maison de retraite, a immédiatement déclaré sept jours de deuil après ce qui a été qualifié de tragédie. Aujourd'hui",
+   "title": "Au Brésil, au moins 14 morts dans l'incendie d'une maison de retraite La commune de Porto Belo, localité portuaire située dans le sud du Brésil où se trouvait la maison de retraite, a immédiatement déclaré sept jours de deuil après ce qui a été qualifié de tragédie. 26 décembre",
    "link": "https://www.franceinfo.fr/monde/bresil/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_8345045.html",
    "summary": "Au Brésil, au moins 14 morts dans l'incendie d'une maison de retraite",
    "image": "https://www.franceinfo.fr/pictures/XjiLRHmaDboVcvGlz1YPM8ik5uQ/0x225:1200x900/432x243/filters:format(jpg)/2026/12/26/6b2f8872d3ed3144663762.jpg",
@@ -187,7 +186,7 @@
    "pubdate": "2026-12-26T10:12:49.787681+00:00"
   },
   {
-   "title": "Nouvel An en Italie : à Naples, la salade de renfort avec le chef Stefano Marano Pour le 31 décembre, un indispensable sur la table du chef italien Stefano Marano : une salade dans laquelle on ajoute des ingrédients jusqu'au 31. Et ce n'est pas la seule tradition. Aujourd'hui 2:42 audio 2 minutes 42",
+   "title": "Nouvel An en Italie : à Naples, la salade de renfort avec le chef Stefano Marano Pour le 31 décembre, un indispensable sur la table du chef italien Stefano Marano : une salade dans laquelle on ajoute des ingrédients jusqu'au 31. Et ce n'est pas la seule tradition. 26 décembre 2:42 audio 2 minutes 42",
    "link": "https://www.franceinfo.fr/replay-radio/cuisiniers-d-ailleurs/nouvel-an-en-italie-a-naples-la-salade-de-renfort-avec-le-chef-stefano-marano_8314323.html",
    "summary": "Nouvel An en Italie : à Naples, la salade de renfort avec le chef Stefano Marano",
    "image": "https://www.franceinfo.fr/pictures/nM2zRlcbOHcW8uoYdilrMoA21ZE/0x378:4032x2646/432x243/filters:format(jpg)/2026/12/23/6b2b9fd72740f402156891.jpg",
@@ -195,7 +194,7 @@
    "pubdate": "2026-12-26T10:12:49.787681+00:00"
   },
   {
-   "title": "Au Tchad, 56 militaires tués dans des combats avec Boko Haram, selon l'armée D'après le bilan de l'armée tchadienne, plus de 200 combattants de Boko Haram, dont quatre hauts responsables du groupe jihadiste, ont été tués et 79 autres blessés. Aujourd'hui",
+   "title": "Au Tchad, 56 militaires tués dans des combats avec Boko Haram, selon l'armée D'après le bilan de l'armée tchadienne, plus de 200 combattants de Boko Haram, dont quatre hauts responsables du groupe jihadiste, ont été tués et 79 autres blessés. 26 décembre",
    "link": "https://www.franceinfo.fr/monde/afrique/tchad/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-selon-l-armee_8345003.html",
    "summary": "Au Tchad, 56 militaires tués dans des combats avec Boko Haram, selon l'armée",
    "image": "https://www.franceinfo.fr/pictures/ERI_780qepeC2KcxFW0YXqVxfvQ/0x0:1800x1012/432x243/filters:format(jpg)/2026/12/26/6b2f6e2a3438f047478576.jpg",
@@ -203,7 +202,7 @@
    "pubdate": "2026-12-26T10:12:49.787681+00:00"
   },
   {
-   "title": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien Le ministère de la Défense finlandais a annoncé vendredi qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien du pays, au large de Porvoo dans le golfe de Finlande. Aujourd'hui",
+   "title": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien Le ministère de la Défense finlandais a annoncé vendredi qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien du pays, au large de Porvoo dans le golfe de Finlande. 26 décembre",
    "link": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html",
    "summary": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
    "image": "https://www.franceinfo.fr/pictures/OKd8Z7gE0jIaWRxZNK4NglHsRN0/0x6:1200x681/432x243/filters:format(jpg)/2026/12/26/6b2f61456cb8e591580961.jpg",
@@ -211,7 +210,7 @@
    "pubdate": "2026-12-26T10:12:49.787681+00:00"
   },
   {
-   "title": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia A Kiev, une personne est morte à l'hôpital des suites de ses blessures dans cette attaque qui a fait 14 autres blessés dont quatre graves, selon le maire. Au moins 3 000 immeubles sont privés de chauffage. Aujourd'hui",
+   "title": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia A Kiev, une personne est morte à l'hôpital des suites de ses blessures dans cette attaque qui a fait 14 autres blessés dont quatre graves, selon le maire. Au moins 3 000 immeubles sont privés de chauffage. 26 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html",
    "summary": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
    "image": "https://www.franceinfo.fr/pictures/HY7HTePZ3H0jmX8oDi9XgHcM_Ds/0x520:5000x3333/432x243/filters:format(jpg)/2026/12/26/6b2f835bb986c572011834.jpg",
@@ -219,7 +218,7 @@
    "pubdate": "2026-12-26T10:12:49.787681+00:00"
   },
   {
-   "title": "\"Un drone met des heures à parcourir la même distance\" : pourquoi le tir d'un missile balistique FP-7 est important pour l'Ukraine face à la Russie Volodymyr Zelensky a affirmé mardi que son armée avait réussi son premier tir opérationnel de ce missile conçu et fabriqué sur son territoire. Kiev entend ainsi renforcer son autonomie militaire et frapper des cibles russes éloignées du front. Aujourd'hui",
+   "title": "\"Un drone met des heures à parcourir la même distance\" : pourquoi le tir d'un missile balistique FP-7 est important pour l'Ukraine face à la Russie Volodymyr Zelensky a affirmé mardi que son armée avait réussi son premier tir opérationnel de ce missile conçu et fabriqué sur son territoire. Kiev entend ainsi renforcer son autonomie militaire et frapper des cibles russes éloignées du front. 26 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-met-des-heures-a-parcourir-la-meme-distance-pourquoi-le-tir-d-un-missile-balistique-fp-7-est-important-pour-l-ukraine-face-a-la-russie_8341664.html",
    "summary": "\"Un drone met des heures à parcourir la même distance\" : pourquoi le tir d'un missile balistique FP-7 est important pour l'Ukraine face à la Russie",
    "image": "https://www.franceinfo.fr/pictures/500CauAkJDg_SZvr-XbaZpyKtRM/24x0:1648x913/432x243/filters:format(jpg)/2026/12/24/6b2cf63a1cd02310348714.jpg",
@@ -239,14 +238,6 @@
    "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-des-voyages-en-car-anti-vie-chere-en-espagne-99-de-nos-clients-viennent-de-france_8298561.html",
    "summary": "Des voyages en car \"anti-vie chère\" en Espagne : \"99% de nos clients viennent de France !\"",
    "image": "https://www.franceinfo.fr/pictures/FwOIe13u_pSbOf9tMdvorO-Ch7o/896x0:3199x2303/100x100/filters:format(jpg)/2026/12/08/6b182fbf4aebe412416105.jpg",
-   "date": null,
-   "pubdate": "2026-12-26T01:16:11.315716+00:00"
-  },
-  {
-   "title": "En Israël, Gadi Eisenkot veut rétablir la pratique des réunions régulières avec le chef de l'opposition, Benyamin Nétanyahou Ce changement de position au sommet de l'Etat intervient à la veille d'une nouvelle manifestation contre le gouvernement, appelée par l'ex-Premier ministre. 25 décembre",
-   "link": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-veut-retablir-la-pratique-des-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou_8344619.html",
-   "summary": "En Israël, Gadi Eisenkot veut rétablir la pratique des réunions régulières avec le chef de l'opposition, Benyamin Nétanyahou",
-   "image": "https://www.franceinfo.fr/pictures/09RhJlYTWpwmKqYuQ3qro4NOqVc/0x824:7914x5276/432x243/filters:format(jpg)/2026/12/25/6b2ebf1c64790768499832.jpg",
    "date": null,
    "pubdate": "2026-12-26T01:16:11.315716+00:00"
   },
