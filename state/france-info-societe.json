@@ -1,11 +1,10 @@
 {
- "etag": "\"e8891456e49061d90ac7da6efc5f3bc2-gzip\"",
+ "etag": "\"5e689fb93765f00ac964a9f5b6f12257-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/enquete-on-ne-peut-pas-les-obliger-a-rester-loin-d-un-ordinateur-entre-prevention-et-sanction-la-france-tente-d-empecher-les-mineurs-de-basculer-dans-la-cybercriminalite_8320209.html": "2026-12-22T10:24:16.284163+00:00",
   "https://www.franceinfo.fr/societe/nos-jours-heureux/": "2026-12-25T10:43:31.126445+00:00",
   "https://www.franceinfo.fr/societe/euthanasie/comprendre-les-debats-sur-la-fin-de-vie/": "2026-12-25T10:43:31.126445+00:00",
-  "https://www.franceinfo.fr/internet/objets-connectes/les-lunettes-connectees-meta-dans-le-viseur-des-justices-europeennes_8344358.html": "2026-12-25T18:46:22.483081+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-respecter-les-libertes-du-patient-et-du-personnel-comment-le-chu-de-rennes-s-organise-pour-mettre-en-place-l-aide-a-mourir_8315604.html": "2026-12-25T18:46:22.483081+00:00",
   "https://www.franceinfo.fr/environnement/meteo/neige/pneus-neige-pour-la-premiere-fois-des-automobilistes-mal-equipes-peuvent-etre-verbalises-dans-deux-departements-des-alpes_8344976.html": "2026-12-26T10:12:44.240995+00:00",
   "https://www.franceinfo.fr/replay-radio/l-il-de-julie/les-sujets-qui-ont-marque-l-annee-sur-les-reseaux-sociaux-la-skibidi-tentafruit_8314317.html": "2026-12-26T10:12:44.240995+00:00",
@@ -19,25 +18,49 @@
   "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html": "2026-12-26T17:43:10.757304+00:00",
   "https://www.franceinfo.fr/replay-radio/l-il-de-julie/les-sujets-qui-ont-marque-l-annee-sur-les-reseaux-sociaux-le-retour-de-2016_8305248.html": "2026-12-27T13:30:09.148156+00:00",
   "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/quelles-sont-les-opportunites-pour-les-cadres-du-prive-dans-le-secteur-de-la-defense_8305245.html": "2026-12-27T13:30:09.148156+00:00",
-  "https://www.franceinfo.fr/societe/la-marche-contre-le-racisme-arrive-a-son-terme-apres-800-km_8346224.html": "2026-12-27T19:51:02.739167+00:00",
   "https://www.franceinfo.fr/faits-divers/pierre-palmade/j-ai-un-enorme-besoin-de-demander-pardon-aux-victimes-pierre-palmade-sort-du-silence-deux-ans-apres-sa-condamnation-pour-un-accident-de-la-route_8332302.html": "2026-12-27T19:51:02.739167+00:00",
-  "https://www.franceinfo.fr/france/ile-de-france/yvelines/comprendre-que-le-vivre-ensemble-est-primordial-800-km-plus-tard-la-marche-contre-le-racisme-est-arrivee-a-trappes_8346356.html": "2026-12-28T01:16:44.225873+00:00",
-  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/stationnement-en-double-file-une-pratique-dangereuse-qui-agace-automobilistes-cyclistes-et-pietons_8346320.html": "2026-12-28T01:16:44.225873+00:00",
   "https://www.franceinfo.fr/societe/securite-routiere/on-est-sur-un-sujet-de-securite-routiere-les-places-de-parking-interdites-a-moins-de-5-metres-d-un-passage-pieton_8346812.html": "2026-12-28T11:44:49.243009+00:00",
   "https://www.franceinfo.fr/sports/basket/la-basketteuse-francaise-gabby-williams-icone-de-la-communaute-lgbt_8346815.html": "2026-12-28T11:44:49.243009+00:00",
   "https://www.franceinfo.fr/societe/drogue/cannabis-cocaine-les-laboratoires-clandestins-se-multiplient-dans-les-communes-rurales-en-france_8346794.html": "2026-12-28T11:44:49.243009+00:00",
   "https://www.franceinfo.fr/societe/securite-routiere/c-est-le-pieton-qui-est-victime-a-lyon-ces-places-de-stationnement-trop-proches-des-passages-pietons-vont-bientot-devenir-illegales_8346149.html": "2026-12-28T11:44:49.243009+00:00",
   "https://www.franceinfo.fr/replay-radio/l-il-de-marion/fin-des-vlogs-d-aout-rupture-amoureuse-en-2026-lena-situations-a-marque-la-fin-d-une-epoque-pour-la-generation-youtube_8314776.html": "2026-12-28T11:44:49.243009+00:00",
   "https://www.franceinfo.fr/societe/si-on-ne-peut-donner-que-5-euros-la-tradition-des-etrennes-est-elle-en-train-de-se-perdre_8346068.html": "2026-12-28T11:44:49.243009+00:00",
-  "https://www.franceinfo.fr/monde/la-capture-de-nicolas-maduro-les-incendies-dans-le-sud-ouest-les-concerts-de-celine-dion-le-choc-du-17-octobre-les-26-evenements-marquants-de-2026-en-images_8339969.html": "2026-12-28T11:44:49.243009+00:00"
+  "https://www.franceinfo.fr/monde/la-capture-de-nicolas-maduro-les-incendies-dans-le-sud-ouest-les-concerts-de-celine-dion-le-choc-du-17-octobre-les-26-evenements-marquants-de-2026-en-images_8339969.html": "2026-12-28T11:44:49.243009+00:00",
+  "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html": "2026-12-28T22:36:44.236570+00:00",
+  "https://www.franceinfo.fr/societe/justice/le-narcotrafiquant-mouez-kattoursi-remis-en-liberte-a-la-suite-d-une-erreur-de-la-justice-a-disparu_8347511.html": "2026-12-28T22:36:44.236570+00:00",
+  "https://www.franceinfo.fr/france/centre-val-de-loire/eure-et-loir/aujourd-hui-les-milieux-ruraux-sont-aussi-des-endroits-ou-beaucoup-de-drogue-circule-un-laboratoire-de-stupefiants-demantele-dans-un-bourg-en-eure-et-loir_8347199.html": "2026-12-28T22:36:44.236570+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "\"On est sur un sujet de sécurité routière\" : les places de parking interdites à moins de 5 mètres d'un passage piéton Dès le 1er janvier, il sera interdit de stationner à moins de 5 mètres d'un passage piéton. Pour améliorer la visibilité et limiter les accidents, les communes doivent supprimer les places concernées. Certaines villes n'auront pas terminé les travaux à temps et leur responsabilité pénale pourrait être engagée en cas d'accident. Aujourd'hui 1:06 vidéo 1 minute 6",
+   "title": "Avec l'adoption du budget, 173 000 étudiants vont devoir choisir entre les aides au logement ou un avantage fiscal pour leurs parents à la rentrée 2027 Cette mesure concerne les foyers où les parents gagnent au moins 30 000 euros de revenu par part, et représenterait environ 60 millions d'euros d'économie selon le gouvernement. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html",
+   "summary": "Avec l'adoption du budget, 173 000 étudiants vont devoir choisir entre les aides au logement ou un avantage fiscal pour leurs parents à la rentrée 2027",
+   "image": "https://www.franceinfo.fr/pictures/G4-gt0GS-dRM7Bxao30IDGKllM8/68x0:4187x2832/432x297/filters:format(jpg)/2026/12/28/6b32b798ee5a0341951325.jpg",
+   "date": null,
+   "pubdate": "2026-12-28T22:36:44.236570+00:00"
+  },
+  {
+   "title": "Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d'une erreur des magistrats, a disparu Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/justice/le-narcotrafiquant-mouez-kattoursi-remis-en-liberte-a-la-suite-d-une-erreur-de-la-justice-a-disparu_8347511.html",
+   "summary": "Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d'une erreur des magistrats, a disparu",
+   "image": "https://www.franceinfo.fr/pictures/EjMeGt3Rw7BmtNQoTzvA3j0Pgy0/0x246:4926x3015/432x243/filters:format(jpg)/2022/02/12/phpgONJCN.jpg",
+   "date": null,
+   "pubdate": "2026-12-28T22:36:44.236570+00:00"
+  },
+  {
+   "title": "\"Aujourd'hui, les milieux ruraux sont aussi des endroits où beaucoup de drogue circule\" : un laboratoire de stupéfiants démantelé dans un bourg en Eure-et-Loir Aujourd'hui 1:51 vidéo 1 minute 51",
+   "link": "https://www.franceinfo.fr/france/centre-val-de-loire/eure-et-loir/aujourd-hui-les-milieux-ruraux-sont-aussi-des-endroits-ou-beaucoup-de-drogue-circule-un-laboratoire-de-stupefiants-demantele-dans-un-bourg-en-eure-et-loir_8347199.html",
+   "summary": "\"Aujourd'hui, les milieux ruraux sont aussi des endroits où beaucoup de drogue circule\" : un laboratoire de stupéfiants démantelé dans un bourg en Eure-et-Loir",
+   "image": "https://www.franceinfo.fr/pictures/33ABM9sZoBCqyLfOH8ecwe4Gu0Q/0x121:1384x900/432x243/filters:format(jpg)/2026/12/28/6b3270615de07347681733.png",
+   "date": null,
+   "pubdate": "2026-12-28T22:36:44.236570+00:00"
+  },
+  {
+   "title": "\"On est sur un sujet de sécurité routière\" : les places de parking interdites à moins de 5 mètres d'un passage piéton Aujourd'hui 1:06 vidéo 1 minute 6",
    "link": "https://www.franceinfo.fr/societe/securite-routiere/on-est-sur-un-sujet-de-securite-routiere-les-places-de-parking-interdites-a-moins-de-5-metres-d-un-passage-pieton_8346812.html",
    "summary": "\"On est sur un sujet de sécurité routière\" : les places de parking interdites à moins de 5 mètres d'un passage piéton",
-   "image": "https://www.franceinfo.fr/pictures/SkeKoWF5RKmr_k_3cujJMcgRDHU/174x0:1745x1080/432x297/filters:format(jpg)/2026/12/28/6b3220f4221c3309667975.jpg",
+   "image": "https://www.franceinfo.fr/pictures/EGCNpQK0Mi8BHqRZZ81uPMuJzME/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/28/6b3220f4221c3309667975.jpg",
    "date": null,
    "pubdate": "2026-12-28T11:44:49.243009+00:00"
   },
@@ -88,30 +111,6 @@
    "image": "https://www.franceinfo.fr/pictures/TxJnB8_EkbxepONUmfeEqECX2Bo/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/23/6b2bb2bfdc6ee219215235.png",
    "date": null,
    "pubdate": "2026-12-28T11:44:49.243009+00:00"
-  },
-  {
-   "title": "\"Comprendre que le vivre-ensemble est primordial\" : 800 km plus tard, la marche contre le racisme est arrivée à Trappes 27 décembre 1:39 vidéo 1 minute 39",
-   "link": "https://www.franceinfo.fr/france/ile-de-france/yvelines/comprendre-que-le-vivre-ensemble-est-primordial-800-km-plus-tard-la-marche-contre-le-racisme-est-arrivee-a-trappes_8346356.html",
-   "summary": "\"Comprendre que le vivre-ensemble est primordial\" : 800 km plus tard, la marche contre le racisme est arrivée à Trappes",
-   "image": "https://www.franceinfo.fr/pictures/rZefDucQENy-1XPcX4JM1w9lQx0/0x98:1359x863/432x243/filters:format(jpg)/2026/12/27/6b3183c78e119580598366.jpg",
-   "date": null,
-   "pubdate": "2026-12-28T01:16:44.225873+00:00"
-  },
-  {
-   "title": "Stationnement en double file : une pratique dangereuse qui agace automobilistes, cyclistes et piétons 27 décembre 2:49 vidéo 2 minutes 49",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/stationnement-en-double-file-une-pratique-dangereuse-qui-agace-automobilistes-cyclistes-et-pietons_8346320.html",
-   "summary": "Stationnement en double file : une pratique dangereuse qui agace automobilistes, cyclistes et piétons",
-   "image": "https://www.franceinfo.fr/pictures/fw6zKEZKW0gyW_yK0IKJHNz6DKY/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/27/6b317442c1c65746789812.jpg",
-   "date": null,
-   "pubdate": "2026-12-28T01:16:44.225873+00:00"
-  },
-  {
-   "title": "La marche contre le racisme arrive à son terme après 800 km 27 décembre vidéo",
-   "link": "https://www.franceinfo.fr/societe/la-marche-contre-le-racisme-arrive-a-son-terme-apres-800-km_8346224.html",
-   "summary": "La marche contre le racisme arrive à son terme après 800 km",
-   "image": "https://www.franceinfo.fr/pictures/VG78vhpE0bNuzxBrAqkJ3TYPXp8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/27/6b3144ad89b21160529634.jpg",
-   "date": null,
-   "pubdate": "2026-12-27T19:51:02.739167+00:00"
   },
   {
    "title": ": Document franceinfo Pierre Palmade s'exprime pour la première fois, deux ans après sa condamnation pour un accident de la route, dans une interview accordée à Mireille Dumas : Document franceinfo 2:00 article 2 minutes",
@@ -222,14 +221,6 @@
    "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-respecter-les-libertes-du-patient-et-du-personnel-comment-le-chu-de-rennes-s-organise-pour-mettre-en-place-l-aide-a-mourir_8315604.html",
    "summary": "\"Respecter les libertés du patient et du personnel\" : comment le CHU de Rennes s'organise pour mettre en place l'aide à mourir",
    "image": "https://www.franceinfo.fr/pictures/K5rO91tb2v8TNdE6GWPTlkLeX3Q/652x0:3348x2696/100x100/filters:format(jpg)/2026/12/18/6b2568a2a080c684029688.jpg",
-   "date": null,
-   "pubdate": "2026-12-25T18:46:22.483081+00:00"
-  },
-  {
-   "title": "Les lunettes connectées Meta dans le viseur des justices européennes La justice néerlandaise a décidé ce vendredi d'interdire la vente des lunettes connectées Meta aux Pays-Bas. Le tribunal a estimé qu'elles permettent trop facilement de filmer ou de photographier des personnes à leur insu. 25 décembre",
-   "link": "https://www.franceinfo.fr/internet/objets-connectes/les-lunettes-connectees-meta-dans-le-viseur-des-justices-europeennes_8344358.html",
-   "summary": "Les lunettes connectées Meta dans le viseur des justices européennes",
-   "image": "https://www.franceinfo.fr/pictures/Hv2sz2Gi8iOAOJLtHWKA02m2aEc/0x123:5305x3107/432x243/filters:format(jpg)/2026/12/25/6b2e8a195fba7696734016.jpg",
    "date": null,
    "pubdate": "2026-12-25T18:46:22.483081+00:00"
   },
