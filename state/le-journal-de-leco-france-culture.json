@@ -1,8 +1,7 @@
 {
- "etag": "\"1j4yvbe\"",
+ "etag": "\"it1pjq\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-livret-a-a-t-il-perdu-la-preference-des-epargnants-francais-2925810": "2026-12-01T11:00:00+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-journal-de-l-eco-du-mercredi-02-decembre-2026-9905521": "2026-12-03T02:33:40.644858+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/metaux-critiques-et-terres-rares-comment-reduire-notre-dependance-1228700": "2026-12-04T04:28:16.662966+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/voitures-electriques-comment-le-chinois-byd-entend-conquerir-le-marche-europeen-9953336": "2026-12-04T14:58:39.740231+00:00",
@@ -20,10 +19,19 @@
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/sous-le-sol-avec-nos-dechets-les-plus-dangereux-5181155": "2026-12-22T10:24:27.591585+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/l-etat-actionnaire-au-coeur-d-un-paradoxe-fondamental-du-capitalisme-francais-3273207": "2026-12-23T10:20:06.140140+00:00",
   "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/la-guerre-aux-pauvres-est-en-train-de-prendre-la-place-de-la-lutte-contre-la-pauvrete-olivier-de-shutter-1770848": "2026-12-24T10:35:59.522510+00:00",
-  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/des-villes-en-mieux-dix-ans-a-inventer-de-nouveaux-lieux-8797221": "2026-12-25T11:00:00+00:00"
+  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/des-villes-en-mieux-dix-ans-a-inventer-de-nouveaux-lieux-8797221": "2026-12-25T11:00:00+00:00",
+  "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/la-semaine-des-propositions-repenser-la-tarification-de-l-electricite-3419196": "2026-12-28T11:00:00+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
+  {
+   "title": "La semaine des propositions : repenser la tarification de l'électricité",
+   "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/la-semaine-des-propositions-repenser-la-tarification-de-l-electricite-3419196",
+   "summary": "Toute cette semaine nous vous présentons une idée, une proposition concrète portée par des acteurs de leur secteur respectif, pour alimenter les débats de la campagne présidentielle à venir. Premier épisode : réformer le tarif réglementé de l'électricité.",
+   "image": "https://www.radiofrance.fr/pikapi/images/eefc7b38-c120-4a9d-8fa4-0954b3e0ac9f/2048",
+   "date": "2026-12-28T11:00:00+00:00",
+   "pubdate": "2026-12-28T11:00:00+00:00"
+  },
   {
    "title": "Des villes en mieux : dix ans à inventer de nouveaux lieux",
    "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/des-villes-en-mieux-dix-ans-a-inventer-de-nouveaux-lieux-8797221",
@@ -167,14 +175,6 @@
    "image": "https://www.radiofrance.fr/pikapi/images/1d44f9c3-803f-442f-b734-2c7432eebb69/2048",
    "date": null,
    "pubdate": "2026-12-03T02:33:40.644858+00:00"
-  },
-  {
-   "title": "Le Livret A a-t-il perdu la préférence des épargnants français ?",
-   "link": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/le-livret-a-a-t-il-perdu-la-preference-des-epargnants-francais-2925810",
-   "summary": "Depuis janvier 2026, le Livret A affiche une collecte négative de - 10 milliards d'euros. La faute à un taux d'intérêt plus bas que l'inflation, et un mauvais signal alors que le gouvernement mise sur cette épargne pour garantir de grands investissements publics.",
-   "image": "https://www.radiofrance.fr/pikapi/images/cbfa92ac-5de5-466c-8117-6c124b42079f/2048",
-   "date": "2026-12-01T11:00:00+00:00",
-   "pubdate": "2026-12-01T11:00:00+00:00"
   }
  ]
 }
