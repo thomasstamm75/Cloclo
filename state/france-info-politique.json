@@ -1,14 +1,11 @@
 {
- "etag": "\"0905baf008f5abacd102333b412ba301-gzip\"",
+ "etag": "\"c621b8b9ceebbc83cc61736ec4561b0b-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/elections/sondages/sondages-presidentielle-2027-suivez-les-intentions-de-vote-au-premier-et-au-second-tour-jour-apres-jour_8314005.html": "2026-12-10T09:46:57.263437+00:00",
   "https://www.franceinfo.fr/politique/francois-hollande/direct-francois-hollande-re-lui-president-regardez-le-documentaire-de-franceinfo-consacre-a-l-ex-chef-de-l-etat-qui-maintient-le-suspense-sur-ses-ambitions-pour-2027_8312727.html": "2026-12-10T09:46:57.263437+00:00",
-  "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/": "2026-12-17T06:07:40.828143+00:00",
-  "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/": "2026-12-17T06:07:40.828143+00:00",
   "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/direct-sebastien-lecornu-moine-soldat-ou-tonton-flingueur-regardez-le-documentaire-de-franceinfo-consacre-a-la-strategie-de-communication-du-premier-ministre_8333634.html": "2026-12-18T17:44:39.951897+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-cher-mais-ca-fonctionne-bien-a-la-decouverte-du-systeme-neerlandais-de-securite-sociale-vante-par-david-lisnard_8314608.html": "2026-12-21T10:46:59.610897+00:00",
-  "https://www.franceinfo.fr/monde/russie/la-russie-consacre-7-milliards-d-euros-pour-des-operations-de-propagande-et-de-desinformation_8341805.html": "2026-12-23T19:04:42.197018+00:00",
   "https://www.franceinfo.fr/politique/emmanuel-macron/le-dernier-noel-d-emmanuel-macron-au-fort-de-bregancon_8342606.html": "2026-12-24T10:35:01.485349+00:00",
   "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-dates-de-l-election-presidentielle-emmanuel-macron-avait-il-vraiment-le-choix_8314692.html": "2026-12-24T10:35:01.485349+00:00",
   "https://www.franceinfo.fr/politique/marine-le-pen/les-adhesions-a-la-ligue-des-droits-de-l-homme-explosent-depuis-qu-elle-a-ete-critiquee-par-marine-le-pen_8342513.html": "2026-12-24T10:35:01.485349+00:00",
@@ -18,7 +15,6 @@
   "https://www.franceinfo.fr/politique/ce-serait-beaucoup-mieux-avec-50-000-euros-de-budget-en-plus-pour-la-commune-des-maires-refusent-la-prime-que-leur-verse-l-etat_8342783.html": "2026-12-24T18:52:27.463317+00:00",
   "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/un-francais-sur-cinq-est-il-mal-ou-non-inscrit-sur-les-listes-electorales-comme-l-affirme-la-deputee-lfi-aurelie-trouve_8314464.html": "2026-12-25T18:46:25.293636+00:00",
   "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html": "2026-12-25T18:46:25.293636+00:00",
-  "https://www.franceinfo.fr/politique/c-est-benjamin-en-boite-de-nuit-a-kirrwiller_8343065.html": "2026-12-26T10:12:46.850095+00:00",
   "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html": "2026-12-26T10:12:46.850095+00:00",
   "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html": "2026-12-27T19:51:05.452679+00:00",
   "https://www.franceinfo.fr/sports/judo/teddy-riner/je-veux-une-france-qui-n-oublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting_8345795.html": "2026-12-27T19:51:05.452679+00:00",
@@ -27,7 +23,10 @@
   "https://www.franceinfo.fr/elections/procurations-parrainages-plafond-des-depenses-de-campagne-que-changent-les-nouvelles-dates-de-l-election-presidentielle_8341868.html": "2026-12-28T22:36:47.108655+00:00",
   "https://www.franceinfo.fr/politique/parti-communiste-francais/la-question-de-la-soumission-face-aux-etats-unis-est-un-des-axes-majeurs-dans-les-prochains-mois-apres-les-frappes-a-cuba-ces-militants-de-gauche-s-interrogent-avant-la-presidentielle-en-france_8348168.html": "2026-12-29T07:18:54.825672+00:00",
   "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-apres-les-frappes-americaines-a-cuba-emmanuel-macron-pris-entre-deux-feux-de-critiques_8314842.html": "2026-12-29T07:18:54.825672+00:00",
-  "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/la-preuve-que-notre-reaction-n-est-pas-si-anodine-apres-les-critiques-de-donald-trump-l-entourage-d-emmanuel-macron-defend-une-position-tres-claire-sur-cuba_8348234.html": "2026-12-29T07:18:54.825672+00:00"
+  "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/la-preuve-que-notre-reaction-n-est-pas-si-anodine-apres-les-critiques-de-donald-trump-l-entourage-d-emmanuel-macron-defend-une-position-tres-claire-sur-cuba_8348234.html": "2026-12-29T07:18:54.825672+00:00",
+  "https://www.franceinfo.fr/politique/les-reactions-politiques-francaises-aux-frappes-americaines-a-cuba_8348708.html": "2026-12-29T17:21:23.412224+00:00",
+  "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html": "2026-12-29T17:21:23.412224+00:00",
+  "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/frappes-americaines-a-cuba-presidentielle-2027-le-8h30-franceinfo-d-aleksandar-nikolic_8314809.html": "2026-12-29T17:21:23.412224+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
@@ -40,10 +39,34 @@
    "pubdate": "2027-04-25T11:00:00+00:00"
   },
   {
-   "title": ": Reportage \"Un des axes majeurs dans les prochains mois\" : après les frappes à Cuba, ces militants de gauche craignent la \"soumission\" de la France face aux Etats-Unis avant la présidentielle Plus de 5 000 personnes étaient présentes sur la place de la République, à Paris, d'après le Parti communiste français, à l'initiative d'une mobilisation, lundi, aux côtés de la France insoumise. Dans la foule, des Cubains, mais aussi beaucoup de Français qui se sentaient directement concernés. Aujourd'hui : Reportage",
+   "title": "Les réactions politiques françaises aux frappes américaines à Cuba En appelant à la retenue et au respect du droit international après l’attaque contre Cuba, Emmanuel Macron s’est attiré les foudres de Donald Trump. En France, ses opposants lui reprochent au contraire son manque de fermeté. Aujourd'hui 2:13 vidéo 2 minutes 13",
+   "link": "https://www.franceinfo.fr/politique/les-reactions-politiques-francaises-aux-frappes-americaines-a-cuba_8348708.html",
+   "summary": "Les réactions politiques françaises aux frappes américaines à Cuba",
+   "image": "https://www.franceinfo.fr/pictures/UiWSECROuX3C3r8EY9JTPLXVT9Q/0x0:1080x1920/fit-in/432x297/filters:upscale():fill(blur):format(jpg)/2026/12/29/6b33caac1a12a102199730.png",
+   "date": null,
+   "pubdate": "2026-12-29T17:21:23.412224+00:00"
+  },
+  {
+   "title": "L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle Aujourd'hui",
+   "link": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html",
+   "summary": "L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
+   "image": "https://www.franceinfo.fr/pictures/3FdNWhmRiHkerGpOxdbDMN0WUos/0x0:3460x1946/432x243/filters:format(jpg)/2026/12/29/6b33817be844b303485986.jpg",
+   "date": null,
+   "pubdate": "2026-12-29T17:21:23.412224+00:00"
+  },
+  {
+   "title": "Frappes américaines à Cuba, présidentielle 2027... Le 8h30 franceinfo d'Aleksandar Nikolic Aujourd'hui 18:08 audio 18 minutes 8",
+   "link": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/frappes-americaines-a-cuba-presidentielle-2027-le-8h30-franceinfo-d-aleksandar-nikolic_8314809.html",
+   "summary": "Frappes américaines à Cuba, présidentielle 2027... Le 8h30 franceinfo d'Aleksandar Nikolic",
+   "image": "https://www.franceinfo.fr/pictures/yn8RtmR-suvu_b9LzgnMYNJg3gU/118x0:1136x572/432x243/filters:format(jpg)/2026/12/29/6b336d5c0116c865508380.jpg",
+   "date": null,
+   "pubdate": "2026-12-29T17:21:23.412224+00:00"
+  },
+  {
+   "title": ": Reportage \"Un des axes majeurs dans les prochains mois\" : après les frappes à Cuba, ces militants de gauche craignent la \"soumission\" de la France face aux Etats-Unis avant la présidentielle Aujourd'hui : Reportage",
    "link": "https://www.franceinfo.fr/politique/parti-communiste-francais/la-question-de-la-soumission-face-aux-etats-unis-est-un-des-axes-majeurs-dans-les-prochains-mois-apres-les-frappes-a-cuba-ces-militants-de-gauche-s-interrogent-avant-la-presidentielle-en-france_8348168.html",
    "summary": "\"Un des axes majeurs dans les prochains mois\" : après les frappes à Cuba, ces militants de gauche craignent la \"soumission\" de la France face aux Etats-Unis avant la présidentielle",
-   "image": "https://www.franceinfo.fr/pictures/N7uBUEo6mgsu-d8GCzOLw6MthIc/37x0:2462x1667/432x297/filters:format(jpg)/2026/12/29/6b3349fe77fd3650693110.jpg",
+   "image": "https://www.franceinfo.fr/pictures/65GIz2nrdgXZt5xb9gjnhqcmn4Y/0x130:2500x1536/432x243/filters:format(jpg)/2026/12/29/6b3349fe77fd3650693110.jpg",
    "date": null,
    "pubdate": "2026-12-29T07:18:54.825672+00:00"
   },
@@ -59,7 +82,7 @@
    "title": "\"La preuve que notre réaction n'est pas si anodine\" : après les critiques de Donald Trump, l'entourage d'Emmanuel Macron défend une position \"très claire\" sur Cuba Aujourd'hui",
    "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/la-preuve-que-notre-reaction-n-est-pas-si-anodine-apres-les-critiques-de-donald-trump-l-entourage-d-emmanuel-macron-defend-une-position-tres-claire-sur-cuba_8348234.html",
    "summary": "\"La preuve que notre réaction n'est pas si anodine\" : après les critiques de Donald Trump, l'entourage d'Emmanuel Macron défend une position \"très claire\" sur Cuba",
-   "image": "https://www.franceinfo.fr/pictures/-DCioUNJg3HYzZPFIhz-o7F9Jlg/0x430:8256x5074/432x243/filters:format(jpg)/2026/12/29/6b334e25dfc19094851156.jpg",
+   "image": "https://www.franceinfo.fr/pictures/EgWhKuCNCJHREXyujRsE8J5doxM/432x243/filters:format(jpg)/2026/09/21/6ab120ef8a290707390162.jpg",
    "date": null,
    "pubdate": "2026-12-29T07:18:54.825672+00:00"
   },
@@ -104,15 +127,7 @@
    "pubdate": "2026-12-27T19:51:05.452679+00:00"
   },
   {
-   "title": "C'est Benjamin... en boîte de nuit à Kirrwiller 26 décembre 2:14 vidéo 2 minutes 14",
-   "link": "https://www.franceinfo.fr/politique/c-est-benjamin-en-boite-de-nuit-a-kirrwiller_8343065.html",
-   "summary": "C'est Benjamin... en boîte de nuit à Kirrwiller",
-   "image": "https://www.franceinfo.fr/pictures/7MX5Sv8DhxBldPGILDXq1D881jA/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/24/6b2d32509f2fc103777404.jpg",
-   "date": null,
-   "pubdate": "2026-12-26T10:12:46.850095+00:00"
-  },
-  {
-   "title": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle 26 décembre",
+   "title": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle Au fur et à mesure de sa vie publique, le candidat libéral à l'Elysée s'est constitué un réseau d'amis solide et dévoué, qui va devoir s'ouvrir aux récents soutiens, parmi lesquels on trouve, en dehors de la sphère politique, Patrick Sébastien. 26 décembre",
    "link": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html",
    "summary": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
    "image": "https://www.franceinfo.fr/pictures/tx8_oiHjBVZ_FtN1md-nEmzeMEQ/0x32:5976x3393/432x243/filters:format(jpg)/2026/12/21/6b290c9dc2643050704173.jpg",
@@ -120,7 +135,7 @@
    "pubdate": "2026-12-26T10:12:46.850095+00:00"
   },
   {
-   "title": "Un Français sur cinq est-il mal ou non inscrit sur les listes électorales, comme l'affirme la députée LFI Aurélie Trouvé ? 25 décembre 2:29 audio 2 minutes 29",
+   "title": "Un Français sur cinq est-il mal ou non inscrit sur les listes électorales, comme l'affirme la députée LFI Aurélie Trouvé ? Selon la députée LFI Aurélie Trouvé, un Français sur cinq est mal ou non inscrit sur les listes électorales. Cette affirmation est vraie. 25 décembre 2:29 audio 2 minutes 29",
    "link": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/un-francais-sur-cinq-est-il-mal-ou-non-inscrit-sur-les-listes-electorales-comme-l-affirme-la-deputee-lfi-aurelie-trouve_8314464.html",
    "summary": "Un Français sur cinq est-il mal ou non inscrit sur les listes électorales, comme l'affirme la députée LFI Aurélie Trouvé ?",
    "image": "https://www.franceinfo.fr/pictures/NY8HCEG5OuGNqmn_oOr9_x-RimM/0x0:8192x4608/432x243/filters:format(jpg)/2026/12/25/6b2e98f05147f848839221.jpg",
@@ -184,14 +199,6 @@
    "pubdate": "2026-12-24T10:35:01.485349+00:00"
   },
   {
-   "title": "La Russie consacre 7 milliards d’euros pour des opérations de propagande et de désinformation La Russie a dépensé environ 7 milliards d’euros en 2026 pour des opérations de propagande et de désinformation, selon un rapport du Centre européen d’excellence pour la lutte contre les menaces hybrides. 23 décembre",
-   "link": "https://www.franceinfo.fr/monde/russie/la-russie-consacre-7-milliards-d-euros-pour-des-operations-de-propagande-et-de-desinformation_8341805.html",
-   "summary": "La Russie consacre 7 milliards d’euros pour des opérations de propagande et de désinformation",
-   "image": "https://www.franceinfo.fr/pictures/t5zE5H10XI7zkF2cn98y-sBlTjs/0x0:3409x1917/432x243/filters:format(jpg)/2026/12/23/6b2bf81d28ca7376828321.jpg",
-   "date": null,
-   "pubdate": "2026-12-23T19:04:42.197018+00:00"
-  },
-  {
    "title": ": Reportage \"C'est cher mais ça fonctionne bien\" : à la découverte du système néerlandais de sécurité sociale, vanté par David Lisnard : Reportage 5:09 audio 5 minutes 9",
    "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-cher-mais-ca-fonctionne-bien-a-la-decouverte-du-systeme-neerlandais-de-securite-sociale-vante-par-david-lisnard_8314608.html",
    "summary": "\"C'est cher mais ça fonctionne bien\" : à la découverte du système néerlandais de sécurité sociale, vanté par David Lisnard",
@@ -206,22 +213,6 @@
    "image": "https://www.franceinfo.fr/pictures/QqUyOf6CdIZwp3xI0c2_eEZP2zU/227x0:861x634/100x100/filters:format(jpg)/2026/12/18/6b24fcf5ae5d3998628234.png",
    "date": null,
    "pubdate": "2026-12-18T17:44:39.951897+00:00"
-  },
-  {
-   "title": "Soupçons de financement libyen : tout comprendre à l'affaire 29 contenus",
-   "link": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/",
-   "summary": "Soupçons de financement libyen : tout comprendre à l'affaire",
-   "image": "https://www.franceinfo.fr/pictures/v8aRR1aSuiF4ZIj9DIPv2bzZJf8/432x297/filters:format(jpg)/2025/10/22/sarkozymontage-68f8fa8dd58da459326159.jpg",
-   "date": null,
-   "pubdate": "2026-12-17T06:07:40.828143+00:00"
-  },
-  {
-   "title": "Tout comprendre au procès des assistants parlementaires FN 20 contenus",
-   "link": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/",
-   "summary": "Tout comprendre au procès des assistants parlementaires FN",
-   "image": "https://www.franceinfo.fr/pictures/iHJ4ZCCHTABB8-X6GO7CrL-9zcI/432x297/filters:format(jpg)/2026/01/28/marine-le-pen-a-son-proces-en-appel-697a50d594f91234092099.jpg",
-   "date": null,
-   "pubdate": "2026-12-17T06:07:40.828143+00:00"
   },
   {
    "title": ": Sondage Présidentielle 2027 : suivez les intentions de vote au premier et au second tour, jour après jour : Sondage 3:00 article 3 minutes",

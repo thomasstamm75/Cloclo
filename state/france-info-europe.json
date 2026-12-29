@@ -1,5 +1,5 @@
 {
- "etag": "\"251c7a7dac36c8d88d1d7ed3d19118c1-gzip\"",
+ "etag": "\"6459bb7c65f2673b077d1cd62ec58888-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/temoignages-j-ai-vraiment-cru-que-j-allais-y-rester-le-recit-de-soldats-ukrainiens-qui-ont-survecu-a-l-enfer-de-la-guerre-souterraine_8277137.html": "2026-12-03T02:32:43.228376+00:00",
@@ -7,10 +7,6 @@
   "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/interview-tout-appareil-connecte-a-internet-peut-servir-de-porte-d-entree-a-une-attaque-alerte-l-agence-europeenne-de-cybersecurite-avant-noel_8333991.html": "2026-12-20T12:31:05.539109+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vos-questions-sur-l-effort-de-guerre-de-la-france/": "2026-12-22T19:25:16.406733+00:00",
   "https://www.franceinfo.fr/monde/europe/de-l-espagne-a-l-albanie-en-passant-par-la-france-une-jeunesse-europeenne-unie-par-des-causes-communes-descend-dans-la-rue_8290049.html": "2026-12-24T10:35:02.609806+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-il-n-y-a-pas-de-repos-pour-un-soldat-a-kherson-les-militaires-ukrainiens-chassent-les-drones-malgre-la-treve-de-noel_8344022.html": "2026-12-25T10:43:34.709967+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html": "2026-12-25T18:46:27.026388+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-quelles-sont-les-violations-de-la-treve-de-noel-denoncees-par-moscou-et-kiev_8344262.html": "2026-12-25T18:46:27.026388+00:00",
-  "https://www.franceinfo.fr/monde/russie/l-engin-volant-abattu-mercredi-en-finlande-etait-probablement-un-missile-russe-avec-des-explosifs-selon-le-president-du-pays_8344289.html": "2026-12-25T18:46:27.026388+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html": "2026-12-26T10:12:48.528773+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-met-des-heures-a-parcourir-la-meme-distance-pourquoi-le-tir-d-un-missile-balistique-fp-7-est-important-pour-l-ukraine-face-a-la-russie_8341664.html": "2026-12-26T10:12:48.528773+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_8345939.html": "2026-12-27T13:30:15.222002+00:00",
@@ -23,27 +19,80 @@
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/dire-que-la-france-pourrait-continuer-a-maintenir-ses-aides-financieres-a-destination-de-l-ukraine-c-est-tout-simplement-mentir-affirme-gaetan-dussausaye-porte-parole-de-la-campagne-du-rn_8346875.html": "2026-12-28T11:44:52.952442+00:00",
   "https://www.franceinfo.fr/monde/europe/allemagne/un-immeuble-s-effondre-en-allemagne-onze-personnes-portees-disparues_8346791.html": "2026-12-28T11:44:52.952442+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-trois-morts-dans-une-frappe-russe-a-zaporijjia_8346758.html": "2026-12-28T11:44:52.952442+00:00",
-  "https://www.franceinfo.fr/monde/europe/radomir-saicic-candidat-de-la-liste-etudiante-elu-president-de-la-serbie-au-premier-tour_8346698.html": "2026-12-28T11:44:52.952442+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-une-frappe-russe-fait-quatre-morts-dans-la-region-de-kharkiv_8347544.html": "2026-12-28T22:36:48.241170+00:00",
   "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html": "2026-12-28T22:36:48.241170+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-morts-dans-des-frappes-russes-dans-le-nord-est-de-l-ukraine_8348231.html": "2026-12-29T07:18:56.928453+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-et-la-russie-annoncent-un-echange-de-700-prisonniers-fin-decembre_8348213.html": "2026-12-29T07:18:56.928453+00:00",
-  "https://www.franceinfo.fr/monde/europe/allemagne/la-cuisine-allemande-a-aussi-de-quoi-faire-rever_8347505.html": "2026-12-29T07:18:56.928453+00:00"
+  "https://www.franceinfo.fr/monde/europe/allemagne/la-cuisine-allemande-a-aussi-de-quoi-faire-rever_8347505.html": "2026-12-29T07:18:56.928453+00:00",
+  "https://www.franceinfo.fr/monde/europe/migrants/plus-de-5-700-migrants-sont-morts-en-2026-en-tentant-de-rejoindre-l-espagne_8348633.html": "2026-12-29T17:21:24.536924+00:00",
+  "https://www.franceinfo.fr/environnement/crise-climatique/des-maisons-completement-inhabitables-le-changement-climatique-fait-grimper-le-prix-des-assurances-habitations_8348672.html": "2026-12-29T17:21:24.536924+00:00",
+  "https://www.franceinfo.fr/monde/cuba/apres-l-attaque-americaine-contre-cuba-la-prudence-des-allemands-vis-a-vis-de-l-allie-americain_8348372.html": "2026-12-29T17:21:24.536924+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-nouvelle-attaque-russe-fait-trois-morts-a-zaporijjia-dans-le-sud-de-l-ukraine_8348477.html": "2026-12-29T17:21:24.536924+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/apres-le-survol-d-un-missile-russe-la-finlande-va-acheter-un-systeme-radar-antidrones_8348363.html": "2026-12-29T17:21:24.536924+00:00",
+  "https://www.franceinfo.fr/monde/europe/estonie-des-cours-de-drone-dans-les-lycees_8347454.html": "2026-12-29T17:21:24.536924+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Trois morts dans des frappes russes sur le nord-est de l'Ukraine Plus tôt lundi, les autorités ukrainiennes avaient déjà fait état d'une frappe russe ayant fait quatre morts à Barvinkové, dans la région de Kharkiv. Aujourd'hui",
+   "title": "Plus de 5 700 exilés sont morts en 2026 en tentant de rejoindre l'Espagne Au cours du seul mois de novembre, près de 16 000 personnes ont rejoint l'archipel des Canaries, un chiffre record. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/migrants/plus-de-5-700-migrants-sont-morts-en-2026-en-tentant-de-rejoindre-l-espagne_8348633.html",
+   "summary": "Plus de 5 700 exilés sont morts en 2026 en tentant de rejoindre l'Espagne",
+   "image": "https://www.franceinfo.fr/pictures/UpKFC4J5i8_U38UcTl0qZ-IOBIY/120x0:4000x2667/432x297/filters:format(jpg)/2026/12/29/6b33e8961ff25308432129.jpg",
+   "date": null,
+   "pubdate": "2026-12-29T17:21:24.536924+00:00"
+  },
+  {
+   "title": "\"Des maisons complètement inhabitables\" : le changement climatique fait grimper le prix des assurances habitations Aujourd'hui",
+   "link": "https://www.franceinfo.fr/environnement/crise-climatique/des-maisons-completement-inhabitables-le-changement-climatique-fait-grimper-le-prix-des-assurances-habitations_8348672.html",
+   "summary": "\"Des maisons complètement inhabitables\" : le changement climatique fait grimper le prix des assurances habitations",
+   "image": "https://www.franceinfo.fr/pictures/s84yvaiCGj29ZJTa7zc803uLMGs/0x357:5341x3362/432x243/filters:format(jpg)/2026/12/29/6b33cacdee48c378638380.jpg",
+   "date": null,
+   "pubdate": "2026-12-29T17:21:24.536924+00:00"
+  },
+  {
+   "title": "Après l'attaque américaine contre Cuba, la prudence des Allemands vis-à-vis de l'allié américain Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/cuba/apres-l-attaque-americaine-contre-cuba-la-prudence-des-allemands-vis-a-vis-de-l-allie-americain_8348372.html",
+   "summary": "Après l'attaque américaine contre Cuba, la prudence des Allemands vis-à-vis de l'allié américain",
+   "image": "https://www.franceinfo.fr/pictures/opA_JpO2PahiftZ6nXkphM3rs1Y/0x260:4998x3071/432x243/filters:format(jpg)/2026/12/29/6b3384156bb8d793305428.jpg",
+   "date": null,
+   "pubdate": "2026-12-29T17:21:24.536924+00:00"
+  },
+  {
+   "title": "Une nouvelle attaque russe fait trois morts à Zaporijjia, dans le sud de l'Ukraine Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-nouvelle-attaque-russe-fait-trois-morts-a-zaporijjia-dans-le-sud-de-l-ukraine_8348477.html",
+   "summary": "Une nouvelle attaque russe fait trois morts à Zaporijjia, dans le sud de l'Ukraine",
+   "image": "https://www.franceinfo.fr/pictures/ttwVqNgmvrFEYZWd-Z_08_59-1A/0x80:4300x2499/432x243/filters:format(jpg)/2026/12/29/6b33920902cfe198073385.jpg",
+   "date": null,
+   "pubdate": "2026-12-29T17:21:24.536924+00:00"
+  },
+  {
+   "title": "Après le survol d'un missile russe, la Finlande va acheter un système radar antidrones Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/apres-le-survol-d-un-missile-russe-la-finlande-va-acheter-un-systeme-radar-antidrones_8348363.html",
+   "summary": "Après le survol d'un missile russe, la Finlande va acheter un système radar antidrones",
+   "image": "https://www.franceinfo.fr/pictures/gWhAYp7XY6dyytlVBPgK0SbZSOo/0x86:1200x761/432x243/filters:format(jpg)/2026/12/29/6b337c930106b468688565.jpg",
+   "date": null,
+   "pubdate": "2026-12-29T17:21:24.536924+00:00"
+  },
+  {
+   "title": "Estonie : des cours de drone dans les lycées Aujourd'hui 2:43 vidéo 2 minutes 43",
+   "link": "https://www.franceinfo.fr/monde/europe/estonie-des-cours-de-drone-dans-les-lycees_8347454.html",
+   "summary": "Estonie : des cours de drone dans les lycées",
+   "image": "https://www.franceinfo.fr/pictures/zR-QO0WpCOkIIPLJcI6Wvlmfo-w/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/28/6b32949d1121a686663471.jpg",
+   "date": null,
+   "pubdate": "2026-12-29T17:21:24.536924+00:00"
+  },
+  {
+   "title": "Trois morts dans des frappes russes sur le nord-est de l'Ukraine Aujourd'hui",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-morts-dans-des-frappes-russes-dans-le-nord-est-de-l-ukraine_8348231.html",
    "summary": "Trois morts dans des frappes russes sur le nord-est de l'Ukraine",
-   "image": "https://www.franceinfo.fr/pictures/dEd6u8iYhTVR_JehlFxrrjCyRnI/0x0:5306x3648/432x297/filters:format(jpg)/2026/12/29/6b335432a4a83015979591.jpg",
+   "image": "https://www.franceinfo.fr/pictures/0xOAqpFibL_3Dn2DJYNTtDqi8lM/0x175:5472x3253/432x243/filters:format(jpg)/2026/12/29/6b335432a4a83015979591.jpg",
    "date": null,
    "pubdate": "2026-12-29T07:18:56.928453+00:00"
   },
   {
-   "title": "L'Ukraine et la Russie annoncent un échange de 700 prisonniers fin décembre Aujourd'hui",
+   "title": "Donald Trump confirme un échange de 1 400 prisonniers russes et ukrainiens les 30 et 31 décembre, dans le cadre de la trêve du Nouvel An entre les deux pays Aujourd'hui",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-et-la-russie-annoncent-un-echange-de-700-prisonniers-fin-decembre_8348213.html",
-   "summary": "L'Ukraine et la Russie annoncent un échange de 700 prisonniers fin décembre",
+   "summary": "Donald Trump confirme un échange de 1 400 prisonniers russes et ukrainiens les 30 et 31 décembre, dans le cadre de la trêve du Nouvel An entre les deux pays",
    "image": "https://www.franceinfo.fr/pictures/We52DtfiJSps5rsUHmzlxtzG88Y/0x186:7326x4307/432x243/filters:format(jpg)/2026/12/29/6b33501c160e0698204954.jpg",
    "date": null,
    "pubdate": "2026-12-29T07:18:56.928453+00:00"
@@ -65,7 +114,7 @@
    "pubdate": "2026-12-28T22:36:48.241170+00:00"
   },
   {
-   "title": "Vladimir Poutine reconnaît qu'un missile russe a bien violé l'espace aérien de la Finlande et défend la thèse d'une \"défaillance technique\" 28 décembre",
+   "title": "Vladimir Poutine reconnaît qu'un missile russe a bien violé l'espace aérien de la Finlande et défend la thèse d'une \"défaillance technique\" L'incident, inédit depuis la Seconde Guerre mondiale, avait été largement condamné par l'Otan et les pays de l'Union européenne. Le président finlandais a de nouveau souligné lundi la \"gravité\" de l'intrusion aérienne et prévenu son homologue russe \"qu'une telle situation ne devait plus jamais se reproduire\". 28 décembre",
    "link": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html",
    "summary": "Vladimir Poutine reconnaît qu'un missile russe a bien violé l'espace aérien de la Finlande et défend la thèse d'une \"défaillance technique\"",
    "image": "https://www.franceinfo.fr/pictures/PYLPs9MEEwiDFzc07UTKREnOa80/0x0:4888x2749/432x243/filters:format(jpg)/2026/12/28/6b3288f103933068455593.jpg",
@@ -73,7 +122,7 @@
    "pubdate": "2026-12-28T22:36:48.241170+00:00"
   },
   {
-   "title": "Dire que \"la France pourrait continuer à maintenir ses aides financières à destination de l'Ukraine, c'est tout simplement mentir\" affirme Gaëtan Dussausaye, porte-parole de la campagne du RN 28 décembre",
+   "title": "Dire que \"la France pourrait continuer à maintenir ses aides financières à destination de l'Ukraine, c'est tout simplement mentir\" affirme Gaëtan Dussausaye, porte-parole de la campagne du RN Si Marine Le Pen est élue présidente, la France soutiendra Kiev \"par d'autres voies qui existent : les voies diplomatiques, les voies de formation militaire, les voies de logistique\", assure le député RN des Vosges, lundi sur France Inter. 28 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/dire-que-la-france-pourrait-continuer-a-maintenir-ses-aides-financieres-a-destination-de-l-ukraine-c-est-tout-simplement-mentir-affirme-gaetan-dussausaye-porte-parole-de-la-campagne-du-rn_8346875.html",
    "summary": "Dire que \"la France pourrait continuer à maintenir ses aides financières à destination de l'Ukraine, c'est tout simplement mentir\" affirme Gaëtan Dussausaye, porte-parole de la campagne du RN",
    "image": "https://www.franceinfo.fr/pictures/X8aDv4RQmsQ0uUAzOg_Vlj4PM5o/0x87:1024x663/432x243/filters:format(jpg)/2026/12/28/6b3229f9e37ba758967498.jpg",
@@ -81,7 +130,7 @@
    "pubdate": "2026-12-28T11:44:52.952442+00:00"
   },
   {
-   "title": "Deux morts et plusieurs personnes disparues dans l'effondrement d'un immeuble en Allemagne 28 décembre",
+   "title": "Deux morts et plusieurs personnes disparues dans l'effondrement d'un immeuble en Allemagne \"Nous ne pouvons absolument rien dire sur la cause\" de l'explosion à ce stade, a déclaré le maire de la ville de Leverkusen, dans l'ouest du pays. 28 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/allemagne/un-immeuble-s-effondre-en-allemagne-onze-personnes-portees-disparues_8346791.html",
    "summary": "Deux morts et plusieurs personnes disparues dans l'effondrement d'un immeuble en Allemagne",
    "image": "https://www.franceinfo.fr/pictures/1M8okIAJ5GUrgSQyEhHtOnvV3H4/0x0:8192x4608/432x243/filters:format(jpg)/2026/12/28/6b3218f4ae78f138341481.jpg",
@@ -89,7 +138,7 @@
    "pubdate": "2026-12-28T11:44:52.952442+00:00"
   },
   {
-   "title": "En Ukraine, trois morts dans une frappe russe à Zaporijjia 28 décembre",
+   "title": "En Ukraine, trois morts dans une frappe russe à Zaporijjia La frappe a détruit une maison et en a endommagé plusieurs autres, déclenchant un incendie qui a pu être éteint. 28 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-trois-morts-dans-une-frappe-russe-a-zaporijjia_8346758.html",
    "summary": "En Ukraine, trois morts dans une frappe russe à Zaporijjia",
    "image": "https://www.franceinfo.fr/pictures/ctvqI3PsKpNWeF11P4bjtac9vNk/0x448:4300x2867/432x243/filters:format(jpg)/2026/12/28/6b3215968a130362934747.jpg",
@@ -97,15 +146,7 @@
    "pubdate": "2026-12-28T11:44:52.952442+00:00"
   },
   {
-   "title": "Radomir Saičić, candidat de la liste étudiante, élu président de la Serbie au premier tour 28 décembre 1:33 vidéo 1 minute 33",
-   "link": "https://www.franceinfo.fr/monde/europe/radomir-saicic-candidat-de-la-liste-etudiante-elu-president-de-la-serbie-au-premier-tour_8346698.html",
-   "summary": "Radomir Saičić, candidat de la liste étudiante, élu président de la Serbie au premier tour",
-   "image": "https://www.franceinfo.fr/pictures/-u43lKjKWv1a7cO-RUgARlvpITw/39x0:1367x747/432x243/filters:format(jpg)/2026/12/28/6b320920ef830429038029.jpg",
-   "date": null,
-   "pubdate": "2026-12-28T11:44:52.952442+00:00"
-  },
-  {
-   "title": "Le candidat du mouvement étudiant, Radomir Saicic, remporte la présidentielle en Serbie 27 décembre",
+   "title": "Le candidat du mouvement étudiant, Radomir Saicic, remporte la présidentielle en Serbie Novice en politique, ce professeur de chimie de 65 ans représentait une liste de la société civile, devenue majoritaire au Parlement en novembre. 27 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/le-mouvement-etudiant-revendique-la-victoire-de-son-candidat-radomir-saicic-a-la-presidentielle-serbe_8346332.html",
    "summary": "Le candidat du mouvement étudiant, Radomir Saicic, remporte la présidentielle en Serbie",
    "image": "https://www.franceinfo.fr/pictures/py3-a8hCF5gmZ0sIHeyzyG1na5A/0x283:5441x3343/432x243/filters:format(jpg)/2026/12/27/6b31770dbcdcb816287751.jpg",
@@ -175,38 +216,6 @@
    "image": "https://www.franceinfo.fr/pictures/500CauAkJDg_SZvr-XbaZpyKtRM/24x0:1648x913/432x243/filters:format(jpg)/2026/12/24/6b2cf63a1cd02310348714.jpg",
    "date": null,
    "pubdate": "2026-12-26T10:12:48.528773+00:00"
-  },
-  {
-   "title": "Ce que l'on sait de l'engin volant abattu en Finlande, décrit comme étant \"très probablement un missile de croisière russe\" transportant des explosifs La ministre des Affaires étrangères finlandaise a déclaré sur X avoir convoqué l'ambassadeur russe vendredi \"et a réitéré sa demande auprès des autorités russes de fournir des explications sur la grave et exceptionnelle violation de l'espace aérien\". 25 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html",
-   "summary": "Ce que l'on sait de l'engin volant abattu en Finlande, décrit comme étant \"très probablement un missile de croisière russe\" transportant des explosifs",
-   "image": "https://www.franceinfo.fr/pictures/wUvP1smuHqdQ0tvMxI0WuBJIwew/0x223:2599x1685/432x243/filters:format(jpg)/2026/12/25/6b2e86685707e607674515.jpg",
-   "date": null,
-   "pubdate": "2026-12-25T18:46:27.026388+00:00"
-  },
-  {
-   "title": "Guerre en Ukraine : quelles sont les violations de la trêve de Noël dénoncées par Moscou et Kiev ? Le premier des trois cessez-le-feu de quarante-huit heures décidés pour les fêtes de fin d'année s'achève vendredi soir et a été émaillé de quelques violations de part et d'autre. 25 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-quelles-sont-les-violations-de-la-treve-de-noel-denoncees-par-moscou-et-kiev_8344262.html",
-   "summary": "Guerre en Ukraine : quelles sont les violations de la trêve de Noël dénoncées par Moscou et Kiev ?",
-   "image": "https://www.franceinfo.fr/pictures/kmIwfRpN7jKdMBamiAQX7DNHzU4/0x0:4300x2418/432x243/filters:format(jpg)/2026/12/25/6b2e6753d2365706061277.jpg",
-   "date": null,
-   "pubdate": "2026-12-25T18:46:27.026388+00:00"
-  },
-  {
-   "title": "La Finlande convoque l'ambassadeur de la Russie après la \"grave et exceptionnelle violation\" de son espace aérien avec \"très probablement un missile de croisière russe\" Le chef de l'Otan a dénoncé de son côté un \"nouvel incident dangereux\", tandis que la cheffe de la diplomatie européenne a fustigé une \"nouvelle provocation irresponsable\" de Moscou. 25 décembre",
-   "link": "https://www.franceinfo.fr/monde/russie/l-engin-volant-abattu-mercredi-en-finlande-etait-probablement-un-missile-russe-avec-des-explosifs-selon-le-president-du-pays_8344289.html",
-   "summary": "La Finlande convoque l'ambassadeur de la Russie après la \"grave et exceptionnelle violation\" de son espace aérien avec \"très probablement un missile de croisière russe\"",
-   "image": "https://www.franceinfo.fr/pictures/IqPsYbwh3P57ZjfA06i-7GBQgtw/0x0:6144x3456/432x243/filters:format(jpg)/2026/12/25/6b2e7091f3255390166793.jpg",
-   "date": null,
-   "pubdate": "2026-12-25T18:46:27.026388+00:00"
-  },
-  {
-   "title": ": Reportage \"Il n'y a pas de repos pour un soldat\" : à Kherson, les militaires ukrainiens chassent les drones malgré la trêve de Noël Alors qu'un cessez-le-feu a été conclu pour Noël entre la Russie et l'Ukraine, les soldats ukrainiens restent toujours à l'affût des attaques russes. franceinfo a suivi une patrouille de l’armée ukrainienne à Kherson. 25 décembre : Reportage",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-il-n-y-a-pas-de-repos-pour-un-soldat-a-kherson-les-militaires-ukrainiens-chassent-les-drones-malgre-la-treve-de-noel_8344022.html",
-   "summary": "\"Il n'y a pas de repos pour un soldat\" : à Kherson, les militaires ukrainiens chassent les drones malgré la trêve de Noël",
-   "image": "https://www.franceinfo.fr/pictures/BBY3Y8gfEIFcfBuZNRNe0eC-phE/0x341:6872x4206/432x243/filters:format(jpg)/2026/12/25/6b2e1cbc51684389585648.jpg",
-   "date": null,
-   "pubdate": "2026-12-25T10:43:34.709967+00:00"
   },
   {
    "title": "De l'Espagne à l'Albanie en passant par la France, une jeunesse européenne unie par des causes communes descend dans la rue 9:00 article 9 minutes",
