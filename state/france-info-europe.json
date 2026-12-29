@@ -1,5 +1,5 @@
 {
- "etag": "\"6459bb7c65f2673b077d1cd62ec58888-gzip\"",
+ "etag": "\"6c8a9d8e0fe1b3f16923996955e6406f-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/temoignages-j-ai-vraiment-cru-que-j-allais-y-rester-le-recit-de-soldats-ukrainiens-qui-ont-survecu-a-l-enfer-de-la-guerre-souterraine_8277137.html": "2026-12-03T02:32:43.228376+00:00",
@@ -7,8 +7,6 @@
   "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/interview-tout-appareil-connecte-a-internet-peut-servir-de-porte-d-entree-a-une-attaque-alerte-l-agence-europeenne-de-cybersecurite-avant-noel_8333991.html": "2026-12-20T12:31:05.539109+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vos-questions-sur-l-effort-de-guerre-de-la-france/": "2026-12-22T19:25:16.406733+00:00",
   "https://www.franceinfo.fr/monde/europe/de-l-espagne-a-l-albanie-en-passant-par-la-france-une-jeunesse-europeenne-unie-par-des-causes-communes-descend-dans-la-rue_8290049.html": "2026-12-24T10:35:02.609806+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html": "2026-12-26T10:12:48.528773+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-met-des-heures-a-parcourir-la-meme-distance-pourquoi-le-tir-d-un-missile-balistique-fp-7-est-important-pour-l-ukraine-face-a-la-russie_8341664.html": "2026-12-26T10:12:48.528773+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_8345939.html": "2026-12-27T13:30:15.222002+00:00",
   "https://www.franceinfo.fr/monde/russie/un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_8345831.html": "2026-12-27T13:30:15.222002+00:00",
   "https://www.franceinfo.fr/monde/europe/en-serbie-le-mouvement-etudiant-favori-de-la-presidentielle-dans-un-pays-encore-marque-par-les-explosions-meurtrieres-dans-une-usine_8345288.html": "2026-12-27T13:30:15.222002+00:00",
@@ -23,21 +21,38 @@
   "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html": "2026-12-28T22:36:48.241170+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-morts-dans-des-frappes-russes-dans-le-nord-est-de-l-ukraine_8348231.html": "2026-12-29T07:18:56.928453+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-et-la-russie-annoncent-un-echange-de-700-prisonniers-fin-decembre_8348213.html": "2026-12-29T07:18:56.928453+00:00",
-  "https://www.franceinfo.fr/monde/europe/allemagne/la-cuisine-allemande-a-aussi-de-quoi-faire-rever_8347505.html": "2026-12-29T07:18:56.928453+00:00",
   "https://www.franceinfo.fr/monde/europe/migrants/plus-de-5-700-migrants-sont-morts-en-2026-en-tentant-de-rejoindre-l-espagne_8348633.html": "2026-12-29T17:21:24.536924+00:00",
   "https://www.franceinfo.fr/environnement/crise-climatique/des-maisons-completement-inhabitables-le-changement-climatique-fait-grimper-le-prix-des-assurances-habitations_8348672.html": "2026-12-29T17:21:24.536924+00:00",
   "https://www.franceinfo.fr/monde/cuba/apres-l-attaque-americaine-contre-cuba-la-prudence-des-allemands-vis-a-vis-de-l-allie-americain_8348372.html": "2026-12-29T17:21:24.536924+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-nouvelle-attaque-russe-fait-trois-morts-a-zaporijjia-dans-le-sud-de-l-ukraine_8348477.html": "2026-12-29T17:21:24.536924+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/apres-le-survol-d-un-missile-russe-la-finlande-va-acheter-un-systeme-radar-antidrones_8348363.html": "2026-12-29T17:21:24.536924+00:00",
-  "https://www.franceinfo.fr/monde/europe/estonie-des-cours-de-drone-dans-les-lycees_8347454.html": "2026-12-29T17:21:24.536924+00:00"
+  "https://www.franceinfo.fr/monde/europe/estonie-des-cours-de-drone-dans-les-lycees_8347454.html": "2026-12-29T17:21:24.536924+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html": "2026-12-29T23:44:48.473094+00:00",
+  "https://www.franceinfo.fr/monde/nouvel-an-2026/guerre-en-ukraine-le-philharmonique-de-vienne-defend-le-choix-controverse-d-un-chef-d-orchestre-russe-pour-son-concert-du-nouvel-an_8348933.html": "2026-12-29T23:44:48.473094+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Plus de 5 700 exilés sont morts en 2026 en tentant de rejoindre l'Espagne Au cours du seul mois de novembre, près de 16 000 personnes ont rejoint l'archipel des Canaries, un chiffre record. Aujourd'hui",
+   "title": "Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An Un nouveau cessez-le-feu est prévu du 31 décembre au 2 janvier pour le Nouvel An. Mais avant son entrée en vigueur, le président ukrainien affirme que Moscou a préparé \"environ 70 missiles\" pour frapper son voisin. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html",
+   "summary": "Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An",
+   "image": "https://www.franceinfo.fr/pictures/onilrDaceULierSmSCTlo6DH-6A/33x0:4614x3149/432x297/filters:format(jpg)/2026/12/29/6b342fd1bbf70192449811.jpg",
+   "date": null,
+   "pubdate": "2026-12-29T23:44:48.473094+00:00"
+  },
+  {
+   "title": "Guerre en Ukraine : le Philharmonique de Vienne défend le choix controversé d'un chef d'orchestre russe pour son concert du Nouvel An Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/nouvel-an-2026/guerre-en-ukraine-le-philharmonique-de-vienne-defend-le-choix-controverse-d-un-chef-d-orchestre-russe-pour-son-concert-du-nouvel-an_8348933.html",
+   "summary": "Guerre en Ukraine : le Philharmonique de Vienne défend le choix controversé d'un chef d'orchestre russe pour son concert du Nouvel An",
+   "image": "https://www.franceinfo.fr/pictures/SOgXXC_I7PGpVah6O5_sKJuvRWc/0x346:8368x5053/432x243/filters:format(jpg)/2026/12/29/6b3423e9d028e629148461.jpg",
+   "date": null,
+   "pubdate": "2026-12-29T23:44:48.473094+00:00"
+  },
+  {
+   "title": "Plus de 5 700 exilés sont morts en 2026 en tentant de rejoindre l'Espagne Aujourd'hui",
    "link": "https://www.franceinfo.fr/monde/europe/migrants/plus-de-5-700-migrants-sont-morts-en-2026-en-tentant-de-rejoindre-l-espagne_8348633.html",
    "summary": "Plus de 5 700 exilés sont morts en 2026 en tentant de rejoindre l'Espagne",
-   "image": "https://www.franceinfo.fr/pictures/UpKFC4J5i8_U38UcTl0qZ-IOBIY/120x0:4000x2667/432x297/filters:format(jpg)/2026/12/29/6b33e8961ff25308432129.jpg",
+   "image": "https://www.franceinfo.fr/pictures/ZdYqmEQ9lC6XY2mHwdNZtyPh9sU/0x417:4000x2667/432x243/filters:format(jpg)/2026/12/29/6b33e8961ff25308432129.jpg",
    "date": null,
    "pubdate": "2026-12-29T17:21:24.536924+00:00"
   },
@@ -98,15 +113,7 @@
    "pubdate": "2026-12-29T07:18:56.928453+00:00"
   },
   {
-   "title": "La cuisine allemande a (aussi) de quoi faire rêver Aujourd'hui 2:51 vidéo 2 minutes 51",
-   "link": "https://www.franceinfo.fr/monde/europe/allemagne/la-cuisine-allemande-a-aussi-de-quoi-faire-rever_8347505.html",
-   "summary": "La cuisine allemande a (aussi) de quoi faire rêver",
-   "image": "https://www.franceinfo.fr/pictures/QOUJI1S-xrWBeuST3aNvcNrR6C0/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/28/6b329d296f42b890555116.png",
-   "date": null,
-   "pubdate": "2026-12-29T07:18:56.928453+00:00"
-  },
-  {
-   "title": "En Ukraine, une frappe russe fait quatre morts dans la région de Kharkiv 28 décembre",
+   "title": "En Ukraine, une frappe russe fait quatre morts dans la région de Kharkiv L'attaque a touché deux véhicules civils en circulation, qui ont pris feu. Selon les autorités ukrainiennes, la Russie a fait usage de \"drones à réaction\", plus difficiles à intercepter. 28 décembre",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-une-frappe-russe-fait-quatre-morts-dans-la-region-de-kharkiv_8347544.html",
    "summary": "En Ukraine, une frappe russe fait quatre morts dans la région de Kharkiv",
    "image": "https://www.franceinfo.fr/pictures/cbhAH-XgVAQtV242Ls59NBAILnM/0x0:6387x3592/432x243/filters:format(jpg)/2026/12/28/6b32a9d23cdfb092615102.jpg",
@@ -200,22 +207,6 @@
    "image": "https://www.franceinfo.fr/pictures/CWQKnj2BwNwJfyke0pR9vFNyN54/0x0:4500x2531/432x243/filters:format(jpg)/2026/12/26/6b2fed7f7b473396180107.jpg",
    "date": null,
    "pubdate": "2026-12-27T13:30:15.222002+00:00"
-  },
-  {
-   "title": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia A Kiev, une personne est morte à l'hôpital des suites de ses blessures dans cette attaque qui a fait 14 autres blessés dont quatre graves, selon le maire. Au moins 3 000 immeubles sont privés de chauffage. 26 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html",
-   "summary": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
-   "image": "https://www.franceinfo.fr/pictures/HY7HTePZ3H0jmX8oDi9XgHcM_Ds/0x520:5000x3333/432x243/filters:format(jpg)/2026/12/26/6b2f835bb986c572011834.jpg",
-   "date": null,
-   "pubdate": "2026-12-26T10:12:48.528773+00:00"
-  },
-  {
-   "title": "\"Un drone met des heures à parcourir la même distance\" : pourquoi le tir d'un missile balistique FP-7 est important pour l'Ukraine face à la Russie Volodymyr Zelensky a affirmé mardi que son armée avait réussi son premier tir opérationnel de ce missile conçu et fabriqué sur son territoire. Kiev entend ainsi renforcer son autonomie militaire et frapper des cibles russes éloignées du front. 26 décembre",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-met-des-heures-a-parcourir-la-meme-distance-pourquoi-le-tir-d-un-missile-balistique-fp-7-est-important-pour-l-ukraine-face-a-la-russie_8341664.html",
-   "summary": "\"Un drone met des heures à parcourir la même distance\" : pourquoi le tir d'un missile balistique FP-7 est important pour l'Ukraine face à la Russie",
-   "image": "https://www.franceinfo.fr/pictures/500CauAkJDg_SZvr-XbaZpyKtRM/24x0:1648x913/432x243/filters:format(jpg)/2026/12/24/6b2cf63a1cd02310348714.jpg",
-   "date": null,
-   "pubdate": "2026-12-26T10:12:48.528773+00:00"
   },
   {
    "title": "De l'Espagne à l'Albanie en passant par la France, une jeunesse européenne unie par des causes communes descend dans la rue 9:00 article 9 minutes",
