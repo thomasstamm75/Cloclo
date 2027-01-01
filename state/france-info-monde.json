@@ -1,9 +1,7 @@
 {
- "etag": "\"ba513842cbaac60370c15872a3917618-gzip\"",
+ "etag": "\"4c37684fd62f44df06d406a469560d14-gzip\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/en-images-australie-thailande-inde-le-monde-bascule-peu-a-peu-en-2027_8351408.html": "2026-12-31T17:17:45.113417+00:00",
-  "https://www.franceinfo.fr/monde/europe/reportage-je-remplis-la-piste-en-une-minute-a-82-ans-dj-gloria-fait-danser-les-seniors-en-suede_8351354.html": "2026-12-31T17:17:45.113417+00:00",
   "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html": "2026-12-31T23:41:01.887713+00:00",
   "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html": "2026-12-31T23:41:01.887713+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-je-n-arrive-pas-a-croire-qu-on-recule-a-ce-point-aux-etats-unis-la-defiance-vaccinale-favorise-le-retour-de-la-rougeole_8318085.html": "2026-12-31T23:41:01.887713+00:00",
@@ -28,15 +26,33 @@
   "https://www.franceinfo.fr/replay-radio/salut-l-info/podcast-pour-ou-contre-le-vote-des-enfants-attaque-contre-cuba-et-des-cartes-pokemon-chez-le-dentiste_8344697.html": "2027-01-01T17:32:39.480778+00:00",
   "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_8352269.html": "2027-01-01T17:32:39.480778+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html": "2027-01-01T17:32:39.480778+00:00",
-  "https://www.franceinfo.fr/monde/cuba/reportage-nous-vivons-dans-une-prison-une-semaine-apres-les-frappes-americaines-sur-cuba-des-habitants-epuises-par-leurs-conditions-de-vie_8352209.html": "2027-01-01T17:32:39.480778+00:00"
+  "https://www.franceinfo.fr/monde/cuba/reportage-nous-vivons-dans-une-prison-une-semaine-apres-les-frappes-americaines-sur-cuba-des-habitants-epuises-par-leurs-conditions-de-vie_8352209.html": "2027-01-01T17:32:39.480778+00:00",
+  "https://www.franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html": "2027-01-01T23:49:14.013177+00:00",
+  "https://www.franceinfo.fr/monde/nouvel-an-2026/temoignage-ils-ont-tout-detruit-en-trois-heures-denonce-une-proprietaire-des-yvelines-apres-le-saccage-de-ses-logements-loues-pour-le-nouvel-an_8352836.html": "2027-01-01T23:49:14.013177+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Cuba reconnaît avoir fabriqué des drones \"défensifs\" sur les installations bombardées par les Etats-Unis \"Nous ne travaillons pas avec un armement offensif\", a assuré le directeur de l'entreprise militaire industrielle Granma, située dans le quartier Casablanca de La Havane, vendredi, lors d'une visite ouverte à la presse. Aujourd'hui",
+   "title": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran Il s'agit d'une mesure de \"précaution\", a fait savoir, vendredi, le ministère des Affaires étrangères britannique. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html",
+   "summary": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+   "image": "https://www.franceinfo.fr/pictures/yfl20d35ErEe4R1_4CWGOQ0gUdw/119x0:7740x5240/432x297/filters:format(jpg)/2027/01/01/6b3806f3c6d35182873762.jpg",
+   "date": null,
+   "pubdate": "2027-01-01T23:49:14.013177+00:00"
+  },
+  {
+   "title": ": Témoignage \"Ils ont tout détruit en trois heures\", dénonce une propriétaire des Yvelines après le saccage de ses logements loués pour le Nouvel An Aujourd'hui : Témoignage",
+   "link": "https://www.franceinfo.fr/monde/nouvel-an-2026/temoignage-ils-ont-tout-detruit-en-trois-heures-denonce-une-proprietaire-des-yvelines-apres-le-saccage-de-ses-logements-loues-pour-le-nouvel-an_8352836.html",
+   "summary": "\"Ils ont tout détruit en trois heures\", dénonce une propriétaire des Yvelines après le saccage de ses logements loués pour le Nouvel An",
+   "image": "https://www.franceinfo.fr/pictures/nWIR0_VnkrZXpIsvTa1rKYjrZyk/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b38008bedbd8547003999.png",
+   "date": null,
+   "pubdate": "2027-01-01T23:49:14.013177+00:00"
+  },
+  {
+   "title": "Cuba reconnaît avoir fabriqué des drones \"défensifs\" sur les installations bombardées par les Etats-Unis Aujourd'hui",
    "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-bombardees-par-les-etats-unis_8352701.html",
    "summary": "Cuba reconnaît avoir fabriqué des drones \"défensifs\" sur les installations bombardées par les Etats-Unis",
-   "image": "https://www.franceinfo.fr/pictures/VwFSQ2QvL-cYpljguGeYcIBzqfA/0x0:4129x2839/432x297/filters:format(jpg)/2027/01/01/6b37da7a0fe3c679637504.jpg",
+   "image": "https://www.franceinfo.fr/pictures/NWKvgUdN8TJeq-ENgalf5XojH8w/0x0:4267x2400/432x243/filters:format(jpg)/2027/01/01/6b37da7a0fe3c679637504.jpg",
    "date": null,
    "pubdate": "2027-01-01T17:32:39.480778+00:00"
   },
@@ -97,7 +113,7 @@
    "pubdate": "2027-01-01T17:32:39.480778+00:00"
   },
   {
-   "title": ": Reportage \"On aurait dit une bombe\" : dans l'Oise, les habitants de Montataire choqués après l'explosion durant un traditionnel feu du Nouvel An Aujourd'hui : Reportage",
+   "title": ": Reportage \"On aurait dit une bombe\" : dans l'Oise, les habitants de Montataire choqués après l'explosion durant un traditionnel feu du Nouvel An Beaucoup d'interrogations persistent après ce drame survenu dans la nuit du 31 décembre dans cette petite ville de 16 000 habitants près de Creil. Des dizaines de personnes ont été blessées mais le bilan aurait pu être plus lourd au vu des dégâts extrêmement impressionnants. Aujourd'hui : Reportage",
    "link": "https://www.franceinfo.fr/faits-divers/accident/reportage-on-aurait-dit-une-bombe-dans-l-oise-les-habitants-de-montataire-choques-apres-l-explosion-durant-un-traditionnel-feu-du-nouvel-an_8352413.html",
    "summary": "\"On aurait dit une bombe\" : dans l'Oise, les habitants de Montataire choqués après l'explosion durant un traditionnel feu du Nouvel An",
    "image": "https://www.franceinfo.fr/pictures/N-vXkQDR1e41hEtPPlWq5Ul-9DQ/0x1:1196x673/432x243/filters:format(jpg)/2027/01/01/6b37ab0ec4096068304454.jpg",
@@ -105,7 +121,7 @@
    "pubdate": "2027-01-01T17:32:39.480778+00:00"
   },
   {
-   "title": "L'Union européenne met fin progressivement à ses importations de GNL russe Aujourd'hui",
+   "title": "L'Union européenne met fin progressivement à ses importations de GNL russe Cette nouvelle étape s'inscrit dans un vaste plan de l'UE visant à se sevrer totalement des hydrocarbures russes, RePowerEU. Aujourd'hui",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-union-europeenne-met-fin-progressivement-a-ses-importations-de-gnl-russe_8352461.html",
    "summary": "L'Union européenne met fin progressivement à ses importations de GNL russe",
    "image": "https://www.franceinfo.fr/pictures/WiOg1pwSOF9ayMLnV2X1_v97iZE/0x285:5489x3373/432x243/filters:format(jpg)/2027/01/01/6b37a360a6edd543081136.jpg",
@@ -229,22 +245,6 @@
    "link": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html",
    "summary": "\"En dix ans, nous avons changé de monde\" : revivez les derniers vœux du Nouvel An d'Emmanuel Macron",
    "image": "https://www.franceinfo.fr/pictures/6sMkOzsP6LTi85c0xhap5fMwqpg/0x110:1200x785/432x243/filters:format(jpg)/2026/12/31/6b36963963a7a945717598.jpg",
-   "date": "2026-12-31T11:00:00+00:00",
-   "pubdate": "2026-12-31T11:00:00+00:00"
-  },
-  {
-   "title": ": En images Australie, Thaïlande, Inde... Le monde bascule peu à peu en 2027 Avant l'Afrique, l'Europe et l'Amérique, les continents océanien et asiatique ont déjà commencé à célébrer le passage à la nouvelle année. Tour d'horizon des festivités à travers le monde. 31 décembre 2026 : En images",
-   "link": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/en-images-australie-thailande-inde-le-monde-bascule-peu-a-peu-en-2027_8351408.html",
-   "summary": "Australie, Thaïlande, Inde... Le monde bascule peu à peu en 2027",
-   "image": "https://www.franceinfo.fr/pictures/CyonUJtkwOd2hxXbItyfGZGg-mE/0x0:6150x3459/432x243/filters:format(jpg)/2026/12/31/6b3662c064b9a279083787.jpg",
-   "date": "2026-12-31T11:00:00+00:00",
-   "pubdate": "2026-12-31T11:00:00+00:00"
-  },
-  {
-   "title": ": Reportage \"Je remplis la piste en une minute\" : à 82 ans, DJ Gloria fait danser les seniors en Suède Cette octogénaire fait carton plein pour le plaisir des plus de 50 ans qui ne demandent qu'à s'apprêter et passer un moment festif. Franceinfo s'est rendu à l'une de ses soirées qui a rassemblé plus de 750 personnes. 31 décembre 2026 : Reportage",
-   "link": "https://www.franceinfo.fr/monde/europe/reportage-je-remplis-la-piste-en-une-minute-a-82-ans-dj-gloria-fait-danser-les-seniors-en-suede_8351354.html",
-   "summary": "\"Je remplis la piste en une minute\" : à 82 ans, DJ Gloria fait danser les seniors en Suède",
-   "image": "https://www.franceinfo.fr/pictures/rK6GJtoiY7BP8oPta7COK4Nlj3Q/0x394:7577x4656/432x243/filters:format(jpg)/2026/12/31/6b3655f1429a9024852205.jpg",
    "date": "2026-12-31T11:00:00+00:00",
    "pubdate": "2026-12-31T11:00:00+00:00"
   }

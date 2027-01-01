@@ -1,5 +1,5 @@
 {
- "etag": "\"ff428a1b6e2d7b4d1ffd2b666b18a7b7-gzip\"",
+ "etag": "\"91d76ceece0f8ba4cfbb8330741a74b2-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-respecter-les-libertes-du-patient-et-du-personnel-comment-le-chu-de-rennes-s-organise-pour-mettre-en-place-l-aide-a-mourir_8315604.html": "2026-12-25T18:46:22.483081+00:00",
@@ -8,16 +8,12 @@
   "https://www.franceinfo.fr/societe/armee-securite-defense/nucleaire-militaire/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_8350448.html": "2026-12-30T20:12:35.068018+00:00",
   "https://www.franceinfo.fr/societe/drogue/les-tirs-qui-ont-tue-un-pere-de-famille-a-valence-visaient-a-intimider-la-population-sur-fond-de-narcotrafic_8350403.html": "2026-12-30T20:12:35.068018+00:00",
   "https://www.franceinfo.fr/societe/drogue/l-inspection-generale-de-la-justice-saisie-apres-la-remise-en-liberte-par-erreur-d-un-narcotrafiquant-annonce-le-garde-des-sceaux-gerald-darmanin_8350268.html": "2026-12-30T20:12:35.068018+00:00",
-  "https://www.franceinfo.fr/societe/justice/le-dermatologue-de-perigueux-accuse-d-agressions-sexuelles-de-nouveau-condamne-en-appel_8350229.html": "2026-12-30T20:12:35.068018+00:00",
-  "https://www.franceinfo.fr/societe/justice/meurtre-de-marie-therese-bonfanti-le-parquet-de-grenoble-requiert-un-non-lieu-malgre-les-aveux-du-suspect_8350181.html": "2026-12-30T20:12:35.068018+00:00",
-  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/deux-francais-inculpes-aux-etats-unis-soupconnes-d-avoir-massivement-revendu-des-donnees-derobees-lors-de-cyberattaques_8350160.html": "2026-12-30T20:12:35.068018+00:00",
   "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/enquete-on-ne-peut-pas-les-obliger-a-rester-loin-d-un-ordinateur-entre-prevention-et-sanction-la-france-tente-d-empecher-les-mineurs-de-basculer-dans-la-cybercriminalite_8320209.html": "2026-12-30T20:12:35.068018+00:00",
   "https://www.franceinfo.fr/monde/israel/une-formation-arabe-israelienne-reclame-une-enquete-de-la-fifa-apres-des-chants-racistes-venus-de-supporters-de-foot_8350490.html": "2026-12-30T23:42:24.670118+00:00",
   "https://www.franceinfo.fr/economie/entreprises/affaire-des-actions-hermes-lvmh-annonce-la-fin-des-procedures-judiciaires-avec-l-heritier-nicolas-puech_8350427.html": "2026-12-30T23:42:24.670118+00:00",
   "https://www.franceinfo.fr/marseille/il-faut-qu-on-retrouve-une-dynamique-une-tombola-geante-a-marseille-a-offert-65-000-euros-de-cadeaux-pour-relancer-la-frequentation-des-magasins_8350886.html": "2026-12-31T06:39:46.266640+00:00",
   "https://www.franceinfo.fr/societe/prisons/la-france-atteint-un-nouveau-record-de-surpopulation-carcerale-avec-91-606-detenus-au-1er-decembre_8351705.html": "2026-12-31T17:17:39.236286+00:00",
   "https://www.franceinfo.fr/societe/education/blocage-des-lycees/des-enquetes-ouvertes-apres-des-menaces-de-mort-contre-un-leader-du-mouvement-lyceen_8351570.html": "2026-12-31T17:17:39.236286+00:00",
-  "https://www.franceinfo.fr/societe/drogue/protoxyde-d-azote-les-routes-sous-haute-surveillance-en-ce-soir-de-reveillon_8351567.html": "2026-12-31T17:17:39.236286+00:00",
   "https://www.franceinfo.fr/monde/europe/en-hongrie-le-premier-ministre-appelle-au-calme-apres-le-meurtre-horrible-d-une-fillette-rom_8351456.html": "2026-12-31T17:17:39.236286+00:00",
   "https://www.franceinfo.fr/societe/immigration/budget-2027-la-creation-d-un-delai-de-carence-pour-que-les-etrangers-touchent-des-aides-est-un-appel-du-pied-a-l-extreme-droite-juge-la-federation-des-acteurs-de-la-solidarite_8351360.html": "2026-12-31T17:17:39.236286+00:00",
   "https://www.franceinfo.fr/societe/armee-securite-defense/nucleaire-militaire/la-validation-par-le-conseil-constitutionnel-de-l-elargissement-de-l-indemnisation-des-victimes-des-essais-nucleaires-francais-est-une-bonne-nouvelle-salue-un-depute_8351351.html": "2026-12-31T17:17:39.236286+00:00",
@@ -29,15 +25,42 @@
   "https://www.franceinfo.fr/societe/justice/le-suspect-interpelle-apres-l-assassinat-de-joseph-menconi-reste-silencieux-en-garde-a-vue_8352728.html": "2027-01-01T17:32:28.348531+00:00",
   "https://www.franceinfo.fr/societe/education/blocage-des-lycees/face-a-la-persistance-de-debordements-et-de-blocages-la-prefecture-de-police-de-paris-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi_8352614.html": "2027-01-01T17:32:28.348531+00:00",
   "https://www.franceinfo.fr/monde/royaume-uni/six-ans-apres-leur-sortie-les-etudiants-britanniques-font-leur-retour-dans-le-programme-erasmus_8351738.html": "2027-01-01T17:32:28.348531+00:00",
-  "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html": "2026-12-31T11:00:00+00:00"
+  "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html": "2026-12-31T11:00:00+00:00",
+  "https://www.franceinfo.fr/faits-divers/une-femme-tuee-a-l-arme-blanche-chez-elle-en-haute-savoie-la-nuit-du-nouvel-an-son-conjoint-place-en-garde-a-vue_8352950.html": "2027-01-01T23:49:06.671880+00:00",
+  "https://www.franceinfo.fr/societe/securite-routiere/securite-routiere-en-belgique-des-tests-salivaires-pour-detecter-la-fatigue_8352926.html": "2027-01-01T23:49:06.671880+00:00",
+  "https://www.franceinfo.fr/monde/nouvel-an-2026/temoignage-ils-ont-tout-detruit-en-trois-heures-denonce-une-proprietaire-des-yvelines-apres-le-saccage-de-ses-logements-loues-pour-le-nouvel-an_8352836.html": "2027-01-01T23:49:06.671880+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Le suspect interpellé après l'assassinat de Joseph Menconi reste silencieux en garde à vue Le tireur présumé, âgé de 57 ans, est déjà connu de la justice. Son dossier ne comporte pour autant \"aucun antécédent de violences ou d'armes\". Plusieurs sources évoquent la piste d'un différend commercial, ont appris vendredi franceinfo et ICI RCFM. Aujourd'hui",
+   "title": "Une femme tuée à l'arme blanche chez elle en Haute-Savoie la nuit du Nouvel An, son conjoint placé en garde à vue Les faits ont eu lieu après minuit dans l'appartement de la victime à Annemasse (Haute-Savoie), où elle se trouvait avec son conjoint. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/faits-divers/une-femme-tuee-a-l-arme-blanche-chez-elle-en-haute-savoie-la-nuit-du-nouvel-an-son-conjoint-place-en-garde-a-vue_8352950.html",
+   "summary": "Une femme tuée à l'arme blanche chez elle en Haute-Savoie la nuit du Nouvel An, son conjoint placé en garde à vue",
+   "image": "https://www.franceinfo.fr/pictures/xs6qh_MDh2HOdx-kmJyE60GgFd4/330x0:3737x2342/432x297/filters:format(jpg)/2027/01/01/6b381dac1f9d5885827754.jpg",
+   "date": null,
+   "pubdate": "2027-01-01T23:49:06.671880+00:00"
+  },
+  {
+   "title": "Sécurité routière : en Belgique, des tests salivaires pour détecter la fatigue Aujourd'hui 2:00 vidéo 2 minutes",
+   "link": "https://www.franceinfo.fr/societe/securite-routiere/securite-routiere-en-belgique-des-tests-salivaires-pour-detecter-la-fatigue_8352926.html",
+   "summary": "Sécurité routière : en Belgique, des tests salivaires pour détecter la fatigue",
+   "image": "https://www.franceinfo.fr/pictures/b0ouAzR85NERTwh78XrG6aPDfgs/0x56:1434x863/432x243/filters:format(jpg)/2027/01/01/6b38125fcafa1489369335.png",
+   "date": null,
+   "pubdate": "2027-01-01T23:49:06.671880+00:00"
+  },
+  {
+   "title": ": Témoignage \"Ils ont tout détruit en trois heures\", dénonce une propriétaire des Yvelines après le saccage de ses logements loués pour le Nouvel An Aujourd'hui : Témoignage",
+   "link": "https://www.franceinfo.fr/monde/nouvel-an-2026/temoignage-ils-ont-tout-detruit-en-trois-heures-denonce-une-proprietaire-des-yvelines-apres-le-saccage-de-ses-logements-loues-pour-le-nouvel-an_8352836.html",
+   "summary": "\"Ils ont tout détruit en trois heures\", dénonce une propriétaire des Yvelines après le saccage de ses logements loués pour le Nouvel An",
+   "image": "https://www.franceinfo.fr/pictures/nWIR0_VnkrZXpIsvTa1rKYjrZyk/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b38008bedbd8547003999.png",
+   "date": null,
+   "pubdate": "2027-01-01T23:49:06.671880+00:00"
+  },
+  {
+   "title": "Le suspect interpellé après l'assassinat de Joseph Menconi reste silencieux en garde à vue Aujourd'hui",
    "link": "https://www.franceinfo.fr/societe/justice/le-suspect-interpelle-apres-l-assassinat-de-joseph-menconi-reste-silencieux-en-garde-a-vue_8352728.html",
    "summary": "Le suspect interpellé après l'assassinat de Joseph Menconi reste silencieux en garde à vue",
-   "image": "https://www.franceinfo.fr/pictures/cJ_mbPxyaJL834POzs53-uhFbIg/333x0:2594x1554/432x297/filters:format(jpg)/2027/01/01/6b37e0fb418a7914983618.jpg",
+   "image": "https://www.franceinfo.fr/pictures/KaqhM9HAdVKsbwEfjzhTtZXWGyM/82x0:2845x1554/432x243/filters:format(jpg)/2027/01/01/6b37e0fb418a7914983618.jpg",
    "date": null,
    "pubdate": "2027-01-01T17:32:28.348531+00:00"
   },
@@ -98,7 +121,7 @@
    "pubdate": "2026-12-31T11:00:00+00:00"
   },
   {
-   "title": "Des enquêtes ouvertes après des menaces de mort contre un leader du mouvement lycéen 31 décembre 2026",
+   "title": "Des enquêtes ouvertes après des menaces de mort contre un leader du mouvement lycéen Le parquet de Paris a confirmé l'information du journal \"Le Monde\" selon laquelle \"trois enquêtes ont été ouvertes (...) au préjudice de Nathanaël Combary\". 31 décembre 2026",
    "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/des-enquetes-ouvertes-apres-des-menaces-de-mort-contre-un-leader-du-mouvement-lyceen_8351570.html",
    "summary": "Des enquêtes ouvertes après des menaces de mort contre un leader du mouvement lycéen",
    "image": "https://www.franceinfo.fr/pictures/BZHU0Q-heYB5XGIKhZzbX_wgO0s/0x0:1200x675/432x243/filters:format(jpg)/2026/12/31/6b367fc0f2561648784187.jpg",
@@ -106,15 +129,7 @@
    "pubdate": "2026-12-31T11:00:00+00:00"
   },
   {
-   "title": "Protoxyde d'azote : les routes sous haute surveillance en ce soir de Réveillon 31 décembre 2026 2:13 vidéo 2 minutes 13",
-   "link": "https://www.franceinfo.fr/societe/drogue/protoxyde-d-azote-les-routes-sous-haute-surveillance-en-ce-soir-de-reveillon_8351567.html",
-   "summary": "Protoxyde d'azote : les routes sous haute surveillance en ce soir de Réveillon",
-   "image": "https://www.franceinfo.fr/pictures/EqEULskE3IfmIuvTxPVB6QSWE5U/0x87:1174x748/432x243/filters:format(jpg)/2026/12/31/6b3677c0b3565748006410.png",
-   "date": "2026-12-31T11:00:00+00:00",
-   "pubdate": "2026-12-31T11:00:00+00:00"
-  },
-  {
-   "title": "Cris \"Allah akbar\" dans des églises à Strasbourg : les gardes à vue ont été levées, aucun lien entre les deux affaires 31 décembre 2026",
+   "title": "Cris \"Allah akbar\" dans des églises à Strasbourg : les gardes à vue ont été levées, aucun lien entre les deux affaires Une équipe de déminage est sur place, après l'interpellation de l'individu jeudi. Ce dernier est connu des services de police. 31 décembre 2026",
    "link": "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html",
    "summary": "Cris \"Allah akbar\" dans des églises à Strasbourg : les gardes à vue ont été levées, aucun lien entre les deux affaires",
    "image": "https://www.franceinfo.fr/pictures/DXZCavH21z52dKj1Rp6yuNNieEI/0x544:5914x3871/432x243/filters:format(jpg)/2026/12/31/6b366cb3170f4768452778.jpg",
@@ -206,30 +221,6 @@
    "link": "https://www.franceinfo.fr/societe/drogue/les-tirs-qui-ont-tue-un-pere-de-famille-a-valence-visaient-a-intimider-la-population-sur-fond-de-narcotrafic_8350403.html",
    "summary": "Les tirs qui ont tué un père de famille à Valence visaient à \"intimider la population\" sur fond de narcotrafic",
    "image": "https://www.franceinfo.fr/pictures/xxkkMuhXAhZgRS_suVrjRXsBEoc/0x270:5184x3186/432x243/filters:format(jpg)/2026/12/30/6b355015f2643881037930.jpg",
-   "date": "2026-12-30T11:00:00+00:00",
-   "pubdate": "2026-12-30T11:00:00+00:00"
-  },
-  {
-   "title": "Le dermatologue de Périgueux accusé d'agressions sexuelles de nouveau condamné en appel Plus d'un an après la condamnation en première instance, le dermatologue de Périgueux (Dordogne) est de nouveau reconnu coupable. Il a été condamné à trois ans de prison dont un an ferme, indique mercredi ICI Périgord. 30 décembre 2026",
-   "link": "https://www.franceinfo.fr/societe/justice/le-dermatologue-de-perigueux-accuse-d-agressions-sexuelles-de-nouveau-condamne-en-appel_8350229.html",
-   "summary": "Le dermatologue de Périgueux accusé d'agressions sexuelles de nouveau condamné en appel",
-   "image": "https://www.franceinfo.fr/pictures/_54d4mto1sqjOHz3qDfst-glpks/0x326:5000x3139/432x243/filters:format(jpg)/2026/12/30/6b352bd8e133b000609887.jpg",
-   "date": "2026-12-30T11:00:00+00:00",
-   "pubdate": "2026-12-30T11:00:00+00:00"
-  },
-  {
-   "title": "Meurtre de Marie-Thérèse Bonfanti : le parquet de Grenoble requiert un non-lieu, malgré les aveux du suspect Les juges d'instructions se prononceront sur ces réquisitions la semaine prochaine. Le procureur de la République de Grenoble reconnaît mercredi \"de la frustration\", mais le dossier \"n'a pas été vain malgré tout\". 30 décembre 2026",
-   "link": "https://www.franceinfo.fr/societe/justice/meurtre-de-marie-therese-bonfanti-le-parquet-de-grenoble-requiert-un-non-lieu-malgre-les-aveux-du-suspect_8350181.html",
-   "summary": "Meurtre de Marie-Thérèse Bonfanti : le parquet de Grenoble requiert un non-lieu, malgré les aveux du suspect",
-   "image": "https://www.franceinfo.fr/pictures/JQ1P2ktJoN-0gSOxLCvN3C4XNEo/0x0:600x337/432x243/filters:format(jpg)/2026/12/30/6b3525c92e22c576845472.jpg",
-   "date": "2026-12-30T11:00:00+00:00",
-   "pubdate": "2026-12-30T11:00:00+00:00"
-  },
-  {
-   "title": "Deux Français inculpés aux États-Unis, soupçonnés d’avoir massivement revendu des données dérobées lors de cyberattaques Ils sont aussi accusés d’avoir créé et exploité un forum qui figure parmi les principales plateformes consacrées aux activités cybercriminelles. 30 décembre 2026",
-   "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/deux-francais-inculpes-aux-etats-unis-soupconnes-d-avoir-massivement-revendu-des-donnees-derobees-lors-de-cyberattaques_8350160.html",
-   "summary": "Deux Français inculpés aux États-Unis, soupçonnés d’avoir massivement revendu des données dérobées lors de cyberattaques",
-   "image": "https://www.franceinfo.fr/pictures/z1TuAMyx9efjmIbYT3Xkd2fXDvQ/0x0:5568x3132/432x243/filters:format(jpg)/2026/12/30/6b3522f0b5505476084964.jpg",
    "date": "2026-12-30T11:00:00+00:00",
    "pubdate": "2026-12-30T11:00:00+00:00"
   },
