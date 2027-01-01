@@ -1,14 +1,11 @@
 {
- "etag": "\"c157e29b84dab8a00bd0e72a4f15a896-gzip\"",
+ "etag": "\"7dfe7679a783a35193fb409f041f05d0-gzip\"",
  "last_modified": "",
  "first_seen": {
   "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/interview-tout-appareil-connecte-a-internet-peut-servir-de-porte-d-entree-a-une-attaque-alerte-l-agence-europeenne-de-cybersecurite-avant-noel_8333991.html": "2026-12-20T12:31:05.539109+00:00",
   "https://www.franceinfo.fr/monde/europe/de-l-espagne-a-l-albanie-en-passant-par-la-france-une-jeunesse-europeenne-unie-par-des-causes-communes-descend-dans-la-rue_8290049.html": "2026-12-24T10:35:02.609806+00:00",
   "https://www.franceinfo.fr/monde/europe/migrants/plus-de-5-700-migrants-sont-morts-en-2026-en-tentant-de-rejoindre-l-espagne_8348633.html": "2026-12-29T17:21:24.536924+00:00",
   "https://www.franceinfo.fr/environnement/crise-climatique/des-maisons-completement-inhabitables-le-changement-climatique-fait-grimper-le-prix-des-assurances-habitations_8348672.html": "2026-12-29T17:21:24.536924+00:00",
-  "https://www.franceinfo.fr/monde/cuba/apres-l-attaque-americaine-contre-cuba-la-prudence-des-allemands-vis-a-vis-de-l-allie-americain_8348372.html": "2026-12-29T17:21:24.536924+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-nouvelle-attaque-russe-fait-trois-morts-a-zaporijjia-dans-le-sud-de-l-ukraine_8348477.html": "2026-12-29T17:21:24.536924+00:00",
-  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/apres-le-survol-d-un-missile-russe-la-finlande-va-acheter-un-systeme-radar-antidrones_8348363.html": "2026-12-29T17:21:24.536924+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html": "2026-12-29T23:44:48.473094+00:00",
   "https://www.franceinfo.fr/monde/nouvel-an-2026/guerre-en-ukraine-le-philharmonique-de-vienne-defend-le-choix-controverse-d-un-chef-d-orchestre-russe-pour-son-concert-du-nouvel-an_8348933.html": "2026-12-29T23:44:48.473094+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-causent-une-panne-d-electricite-totale-dans-le-centre-de-l-ukraine-223-mineurs-sont-bloques-sous-terre_8349470.html": "2026-12-30T06:42:49.858155+00:00",
@@ -28,18 +25,60 @@
   "https://www.franceinfo.fr/environnement/energie/energies-fossiles/hausse-de-3-9-en-janvier-plus-de-60-en-un-an-pourquoi-les-prix-du-gaz-augmentent-encore-malgre-la-baisse-des-cours-mondiaux_8351276.html": "2026-12-31T17:17:43.516235+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-on-attend-et-on-surveille-en-ukraine-des-soldats-proches-du-front-esperent-que-la-treve-du-nouvel-an-sera-vraiment-respectee_8351162.html": "2026-12-31T17:17:43.516235+00:00",
   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-dit-avoir-de-nouveau-echange-avec-l-ukraine-350-prisonniers-de-guerre-de-chaque-camp_8351165.html": "2026-12-31T17:17:43.516235+00:00",
-  "https://www.franceinfo.fr/replay-jt/france-2/8-heures/securite-routiere-en-belgique-un-autotest-salivaire-permet-de-detecter-la-fatigue-chez-les-conducteurs_8351114.html": "2026-12-31T17:17:43.516235+00:00",
-  "https://www.franceinfo.fr/replay-magazine/franceinfo/le-22h-23h-info/ukraine-russie-deluge-de-feu-avant-la-treve_8350955.html": "2026-12-31T17:17:43.516235+00:00",
-  "https://www.franceinfo.fr/internet/reseaux-sociaux/la-grece-interdit-les-reseaux-sociaux-aux-moins-de-15-ans_8350559.html": "2026-12-31T17:17:43.516235+00:00",
-  "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html": "2026-12-31T23:41:00.136137+00:00"
+  "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html": "2026-12-31T23:41:00.136137+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-union-europeenne-met-fin-progressivement-a-ses-importations-de-gnl-russe_8352461.html": "2027-01-01T17:32:33.667875+00:00",
+  "https://www.franceinfo.fr/monde/royaume-uni/six-ans-apres-leur-sortie-les-etudiants-britanniques-font-leur-retour-dans-le-programme-erasmus_8351738.html": "2027-01-01T17:32:33.667875+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html": "2027-01-01T17:32:33.667875+00:00",
+  "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/ukraine-russie-une-treve-fragile_8352230.html": "2027-01-01T17:32:33.667875+00:00",
+  "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vos-questions-sur-l-effort-de-guerre-de-la-france/": "2027-01-01T17:32:33.667875+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron Lors de ses traditionnels vœux du Nouvel An, Emmanuel Macron a admis n'avoir \"pas tout réussi\" en dix ans à l'Elysée. Avant de quitter le pouvoir, il a lancé un appel à l'unité, à la paix et à \"l'esprit de résistance\". 31 décembre 2026",
+   "title": "L'Union européenne met fin progressivement à ses importations de GNL russe Cette nouvelle étape s'inscrit dans un vaste plan de l'UE visant à se sevrer totalement des hydrocarbures russes, RePowerEU. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-union-europeenne-met-fin-progressivement-a-ses-importations-de-gnl-russe_8352461.html",
+   "summary": "L'Union européenne met fin progressivement à ses importations de GNL russe",
+   "image": "https://www.franceinfo.fr/pictures/kqpJ93LmgqUTd4-tIvOtmEgkZmA/83x0:5405x3659/432x297/filters:format(jpg)/2027/01/01/6b37a360a6edd543081136.jpg",
+   "date": null,
+   "pubdate": "2027-01-01T17:32:33.667875+00:00"
+  },
+  {
+   "title": "Six ans après leur sortie, les étudiants britanniques font leur retour dans le programme Erasmus+ Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/royaume-uni/six-ans-apres-leur-sortie-les-etudiants-britanniques-font-leur-retour-dans-le-programme-erasmus_8351738.html",
+   "summary": "Six ans après leur sortie, les étudiants britanniques font leur retour dans le programme Erasmus+",
+   "image": "https://www.franceinfo.fr/pictures/7TAjwAMqhuzxO3-MvLsw1E7gpIQ/0x428:8192x5036/432x243/filters:format(jpg)/2026/12/31/6b369852d6c3a873586703.jpg",
+   "date": null,
+   "pubdate": "2027-01-01T17:32:33.667875+00:00"
+  },
+  {
+   "title": "En Ukraine, au moins six personnes ont été tuées lors de violations par Moscou de la trêve de Nouvel An, dénonce l'armée Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html",
+   "summary": "En Ukraine, au moins six personnes ont été tuées lors de violations par Moscou de la trêve de Nouvel An, dénonce l'armée",
+   "image": "https://www.franceinfo.fr/pictures/QSkiwFveu3vuTPbc7AvnijrSm98/0x625:6000x4000/432x243/filters:format(jpg)/2027/01/01/6b375630366cc673147484.jpg",
+   "date": null,
+   "pubdate": "2027-01-01T17:32:33.667875+00:00"
+  },
+  {
+   "title": "Ukraine / Russie : une trêve fragile Aujourd'hui 1:57 vidéo 1 minute 57",
+   "link": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/ukraine-russie-une-treve-fragile_8352230.html",
+   "summary": "",
+   "image": "https://www.franceinfo.fr/pictures/neJ3fNLTk_WPs1FMjvoOoIYdeyY/187x0:1061x492/432x243/filters:format(jpg)/2027/01/01/6b374cc116fd3059068715.jpg",
+   "date": null,
+   "pubdate": "2027-01-01T17:32:33.667875+00:00"
+  },
+  {
+   "title": "Vos questions sur l'effort de guerre de la France 6 contenus",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vos-questions-sur-l-effort-de-guerre-de-la-france/",
+   "summary": "Vos questions sur l'effort de guerre de la France",
+   "image": "https://www.franceinfo.fr/pictures/ntZoU9VrwR_yrQmHdJn-AC2Tq7o/432x297/filters:format(jpg)/2025/04/01/effort-de-guerre-couverture-de-dossier-01-light-67eba0e5ca0a7848911582.jpg",
+   "date": null,
+   "pubdate": "2027-01-01T17:32:33.667875+00:00"
+  },
+  {
+   "title": "Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron 31 décembre 2026",
    "link": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html",
    "summary": "Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
-   "image": "https://www.franceinfo.fr/pictures/QVQTftW2nAcI2FH3N8WaCOQ12Go/0x6:1024x710/432x297/filters:format(jpg)/2026/12/31/6b36b350804bd566540446.jpg",
+   "image": "https://www.franceinfo.fr/pictures/Tu1crJrkQ15b8Tq0AU7KxdcdEoA/0x70:1024x646/432x243/filters:format(jpg)/2026/12/31/6b36b350804bd566540446.jpg",
    "date": "2026-12-31T11:00:00+00:00",
    "pubdate": "2026-12-31T11:00:00+00:00"
   },
@@ -84,34 +123,10 @@
    "pubdate": "2026-12-31T11:00:00+00:00"
   },
   {
-   "title": "La Russie et l'Ukraine ont procédé à un nouvel échange de 350 prisonniers de guerre de chaque camp 31 décembre 2026",
+   "title": "La Russie et l'Ukraine ont procédé à un nouvel échange de 350 prisonniers de guerre de chaque camp Ce nouvel échange, après celui déjà intervenu mercredi, porte à 700 le nombre de soldats russes et ukrainiens rapatriés cette semaine. 31 décembre 2026",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-dit-avoir-de-nouveau-echange-avec-l-ukraine-350-prisonniers-de-guerre-de-chaque-camp_8351165.html",
    "summary": "La Russie et l'Ukraine ont procédé à un nouvel échange de 350 prisonniers de guerre de chaque camp",
    "image": "https://www.franceinfo.fr/pictures/TiZH_lay3GBjpH5AzMejW_kzYB4/0x275:3000x1963/432x243/filters:format(jpg)/2026/12/31/6b363a4f5eaa8764476826.jpg",
-   "date": "2026-12-31T11:00:00+00:00",
-   "pubdate": "2026-12-31T11:00:00+00:00"
-  },
-  {
-   "title": "Sécurité routière : en Belgique, un autotest salivaire permet de détecter la fatigue chez les conducteurs 31 décembre 2026 1:46 vidéo 1 minute 46",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/securite-routiere-en-belgique-un-autotest-salivaire-permet-de-detecter-la-fatigue-chez-les-conducteurs_8351114.html",
-   "summary": "Sécurité routière : en Belgique, un autotest salivaire permet de détecter la fatigue chez les conducteurs",
-   "image": "https://www.franceinfo.fr/pictures/mH9VW7RG6fLoBpoGAngQOQb53Ss/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/31/6b3627b83f953665964564.jpg",
-   "date": "2026-12-31T11:00:00+00:00",
-   "pubdate": "2026-12-31T11:00:00+00:00"
-  },
-  {
-   "title": "Ukraine/Russie : Déluge de feu avant la trêve 31 décembre 2026 1:41 vidéo 1 minute 41",
-   "link": "https://www.franceinfo.fr/replay-magazine/franceinfo/le-22h-23h-info/ukraine-russie-deluge-de-feu-avant-la-treve_8350955.html",
-   "summary": "Ukraine/Russie : Déluge de feu avant la trêve",
-   "image": "https://www.franceinfo.fr/pictures/gfjUvxBrcFt_hpMatG7xh5IbyVk/143x0:1105x541/432x243/filters:format(jpg)/2026/12/31/6b35f8d3249b1598022434.jpg",
-   "date": "2026-12-31T11:00:00+00:00",
-   "pubdate": "2026-12-31T11:00:00+00:00"
-  },
-  {
-   "title": "La Grèce interdit les réseaux sociaux aux moins de 15 ans 31 décembre 2026 2:23 vidéo 2 minutes 23",
-   "link": "https://www.franceinfo.fr/internet/reseaux-sociaux/la-grece-interdit-les-reseaux-sociaux-aux-moins-de-15-ans_8350559.html",
-   "summary": "La Grèce interdit les réseaux sociaux aux moins de 15 ans",
-   "image": "https://www.franceinfo.fr/pictures/6zGcJx-kQDPNB0YrIaJ8giqhUG8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/30/6b35779dc2ac2643072117.jpg",
    "date": "2026-12-31T11:00:00+00:00",
    "pubdate": "2026-12-31T11:00:00+00:00"
   },
@@ -204,14 +219,6 @@
    "pubdate": "2026-12-30T11:00:00+00:00"
   },
   {
-   "title": "Après l'attaque américaine contre Cuba, la prudence des Allemands vis-à-vis de l'allié américain Le ton du gouvernement officiel de Friedrich Merz est aussi réservé en Allemagne. Il questionne la légalité de cette intervention sur le plan du droit international, dit attendre des explications et appelle à l'apaisement mais sans condamnation explicite, comme le demande l'opposition. Le vice-chancelier s'est lui montré plus ferme. 29 décembre 2026",
-   "link": "https://www.franceinfo.fr/monde/cuba/apres-l-attaque-americaine-contre-cuba-la-prudence-des-allemands-vis-a-vis-de-l-allie-americain_8348372.html",
-   "summary": "Après l'attaque américaine contre Cuba, la prudence des Allemands vis-à-vis de l'allié américain",
-   "image": "https://www.franceinfo.fr/pictures/opA_JpO2PahiftZ6nXkphM3rs1Y/0x260:4998x3071/432x243/filters:format(jpg)/2026/12/29/6b3384156bb8d793305428.jpg",
-   "date": null,
-   "pubdate": "2026-12-29T17:21:24.536924+00:00"
-  },
-  {
    "title": "Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An Un nouveau cessez-le-feu est prévu du 31 décembre au 2 janvier pour le Nouvel An. Mais avant son entrée en vigueur, le président ukrainien affirme que Moscou a préparé \"environ 70 missiles\" pour frapper son voisin. 29 décembre 2026",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html",
    "summary": "Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An",
@@ -240,22 +247,6 @@
    "link": "https://www.franceinfo.fr/environnement/crise-climatique/des-maisons-completement-inhabitables-le-changement-climatique-fait-grimper-le-prix-des-assurances-habitations_8348672.html",
    "summary": "\"Des maisons complètement inhabitables\" : le changement climatique fait grimper le prix des assurances habitations",
    "image": "https://www.franceinfo.fr/pictures/s84yvaiCGj29ZJTa7zc803uLMGs/0x357:5341x3362/432x243/filters:format(jpg)/2026/12/29/6b33cacdee48c378638380.jpg",
-   "date": "2026-12-29T11:00:00+00:00",
-   "pubdate": "2026-12-29T11:00:00+00:00"
-  },
-  {
-   "title": "Une nouvelle attaque russe fait trois morts à Zaporijjia, dans le sud de l'Ukraine Cette ville, située à une vingtaine de kilomètres seulement des positions russes, est régulièrement frappée par Moscou. 29 décembre 2026",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-nouvelle-attaque-russe-fait-trois-morts-a-zaporijjia-dans-le-sud-de-l-ukraine_8348477.html",
-   "summary": "Une nouvelle attaque russe fait trois morts à Zaporijjia, dans le sud de l'Ukraine",
-   "image": "https://www.franceinfo.fr/pictures/ttwVqNgmvrFEYZWd-Z_08_59-1A/0x80:4300x2499/432x243/filters:format(jpg)/2026/12/29/6b33920902cfe198073385.jpg",
-   "date": "2026-12-29T11:00:00+00:00",
-   "pubdate": "2026-12-29T11:00:00+00:00"
-  },
-  {
-   "title": "Après le survol d'un missile russe, la Finlande va acheter un système radar antidrones \"Cette acquisition de radars s'inscrit dans un ensemble complet de mesures visant à renforcer la capacité de la Finlande à contrer toutes les menaces aériennes modernes\", a déclaré le ministre de la Défense finlandais. 29 décembre 2026",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/apres-le-survol-d-un-missile-russe-la-finlande-va-acheter-un-systeme-radar-antidrones_8348363.html",
-   "summary": "Après le survol d'un missile russe, la Finlande va acheter un système radar antidrones",
-   "image": "https://www.franceinfo.fr/pictures/gWhAYp7XY6dyytlVBPgK0SbZSOo/0x86:1200x761/432x243/filters:format(jpg)/2026/12/29/6b337c930106b468688565.jpg",
    "date": "2026-12-29T11:00:00+00:00",
    "pubdate": "2026-12-29T11:00:00+00:00"
   },

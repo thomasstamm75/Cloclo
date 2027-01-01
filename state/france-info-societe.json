@@ -1,9 +1,7 @@
 {
- "etag": "\"651590e31ae50f3e3849ada67ce5bfee-gzip\"",
+ "etag": "\"ff428a1b6e2d7b4d1ffd2b666b18a7b7-gzip\"",
  "last_modified": "",
  "first_seen": {
-  "https://www.franceinfo.fr/societe/nos-jours-heureux/": "2026-12-25T10:43:31.126445+00:00",
-  "https://www.franceinfo.fr/societe/euthanasie/comprendre-les-debats-sur-la-fin-de-vie/": "2026-12-25T10:43:31.126445+00:00",
   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-respecter-les-libertes-du-patient-et-du-personnel-comment-le-chu-de-rennes-s-organise-pour-mettre-en-place-l-aide-a-mourir_8315604.html": "2026-12-25T18:46:22.483081+00:00",
   "https://www.franceinfo.fr/decouverte/noel/infographies-millions-d-annonces-beaucoup-moins-cher-que-le-neuf-ventes-entre-particuliers-pourquoi-le-jouet-d-occasion-emballe-de-plus-en-plus-les-francais-pour-noel_8328516.html": "2026-12-26T17:43:10.757304+00:00",
   "https://www.franceinfo.fr/faits-divers/pierre-palmade/j-ai-un-enorme-besoin-de-demander-pardon-aux-victimes-pierre-palmade-sort-du-silence-deux-ans-apres-sa-condamnation-pour-un-accident-de-la-route_8332302.html": "2026-12-27T19:51:02.739167+00:00",
@@ -13,8 +11,6 @@
   "https://www.franceinfo.fr/societe/justice/le-dermatologue-de-perigueux-accuse-d-agressions-sexuelles-de-nouveau-condamne-en-appel_8350229.html": "2026-12-30T20:12:35.068018+00:00",
   "https://www.franceinfo.fr/societe/justice/meurtre-de-marie-therese-bonfanti-le-parquet-de-grenoble-requiert-un-non-lieu-malgre-les-aveux-du-suspect_8350181.html": "2026-12-30T20:12:35.068018+00:00",
   "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/deux-francais-inculpes-aux-etats-unis-soupconnes-d-avoir-massivement-revendu-des-donnees-derobees-lors-de-cyberattaques_8350160.html": "2026-12-30T20:12:35.068018+00:00",
-  "https://www.franceinfo.fr/faits-divers/police/il-a-le-profil-parfait-pour-cette-fonction-l-ancien-prefet-de-police-de-paris-didier-lallement-nomme-a-la-commission-de-qualification-des-emeutes_8350076.html": "2026-12-30T20:12:35.068018+00:00",
-  "https://www.franceinfo.fr/societe/justice/cette-incarceration-devait-cesser-reagit-l-une-des-avocates-de-gael-perdriau-apres-la-remise-en-liberte-de-l-ancien-maire-de-saint-etienne_8350097.html": "2026-12-30T20:12:35.068018+00:00",
   "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/enquete-on-ne-peut-pas-les-obliger-a-rester-loin-d-un-ordinateur-entre-prevention-et-sanction-la-france-tente-d-empecher-les-mineurs-de-basculer-dans-la-cybercriminalite_8320209.html": "2026-12-30T20:12:35.068018+00:00",
   "https://www.franceinfo.fr/monde/israel/une-formation-arabe-israelienne-reclame-une-enquete-de-la-fifa-apres-des-chants-racistes-venus-de-supporters-de-foot_8350490.html": "2026-12-30T23:42:24.670118+00:00",
   "https://www.franceinfo.fr/economie/entreprises/affaire-des-actions-hermes-lvmh-annonce-la-fin-des-procedures-judiciaires-avec-l-heritier-nicolas-puech_8350427.html": "2026-12-30T23:42:24.670118+00:00",
@@ -23,23 +19,49 @@
   "https://www.franceinfo.fr/societe/education/blocage-des-lycees/des-enquetes-ouvertes-apres-des-menaces-de-mort-contre-un-leader-du-mouvement-lyceen_8351570.html": "2026-12-31T17:17:39.236286+00:00",
   "https://www.franceinfo.fr/societe/drogue/protoxyde-d-azote-les-routes-sous-haute-surveillance-en-ce-soir-de-reveillon_8351567.html": "2026-12-31T17:17:39.236286+00:00",
   "https://www.franceinfo.fr/monde/europe/en-hongrie-le-premier-ministre-appelle-au-calme-apres-le-meurtre-horrible-d-une-fillette-rom_8351456.html": "2026-12-31T17:17:39.236286+00:00",
-  "https://www.franceinfo.fr/faits-divers/ils-devaient-impressionner-la-population-locale-par-cette-ouverture-de-feu-un-pere-de-famille-tue-par-une-balle-perdue-a-valence_8351396.html": "2026-12-31T17:17:39.236286+00:00",
   "https://www.franceinfo.fr/societe/immigration/budget-2027-la-creation-d-un-delai-de-carence-pour-que-les-etrangers-touchent-des-aides-est-un-appel-du-pied-a-l-extreme-droite-juge-la-federation-des-acteurs-de-la-solidarite_8351360.html": "2026-12-31T17:17:39.236286+00:00",
-  "https://www.franceinfo.fr/societe/drogue/un-pere-de-famille-victime-d-une-balle-perdue_8351366.html": "2026-12-31T17:17:39.236286+00:00",
   "https://www.franceinfo.fr/societe/armee-securite-defense/nucleaire-militaire/la-validation-par-le-conseil-constitutionnel-de-l-elargissement-de-l-indemnisation-des-victimes-des-essais-nucleaires-francais-est-une-bonne-nouvelle-salue-un-depute_8351351.html": "2026-12-31T17:17:39.236286+00:00",
   "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-parcoursup-indisponible-le-cybercriminel-derriere-l-attaque-contre-le-site-de-l-assemble-nationale-revendique-un-vol-de-donnees_8351309.html": "2026-12-31T17:17:39.236286+00:00",
   "https://www.franceinfo.fr/economie/commerce/ian-brossat-se-dit-favorable-a-la-requisition-provisoire-du-batiment-du-bhv-par-le-prefet-pour-y-faire-de-l-hebergement-d-urgence_8351033.html": "2026-12-31T17:17:39.236286+00:00",
   "https://www.franceinfo.fr/l-actu-pour-les-jeunes/le-reveillon-du-31-qu-en-pense-les-adolescents_8340482.html": "2026-12-31T23:40:55.743908+00:00",
   "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/je-pense-qu-on-peut-etre-fier-les-bonnes-resolutions-de-debut-d-annee-sont-generalement-respectees-selon-une-etude_8351783.html": "2027-01-01T07:07:51.655518+00:00",
-  "https://www.franceinfo.fr/societe/election-presidentielle-coupe-du-monde-de-rugby-eclipse-solaire-les-vingt-sept-evenements-qui-rythmeront-l-annee-2027_8333631.html": "2027-01-01T07:07:51.655518+00:00"
+  "https://www.franceinfo.fr/societe/election-presidentielle-coupe-du-monde-de-rugby-eclipse-solaire-les-vingt-sept-evenements-qui-rythmeront-l-annee-2027_8333631.html": "2027-01-01T07:07:51.655518+00:00",
+  "https://www.franceinfo.fr/societe/justice/le-suspect-interpelle-apres-l-assassinat-de-joseph-menconi-reste-silencieux-en-garde-a-vue_8352728.html": "2027-01-01T17:32:28.348531+00:00",
+  "https://www.franceinfo.fr/societe/education/blocage-des-lycees/face-a-la-persistance-de-debordements-et-de-blocages-la-prefecture-de-police-de-paris-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi_8352614.html": "2027-01-01T17:32:28.348531+00:00",
+  "https://www.franceinfo.fr/monde/royaume-uni/six-ans-apres-leur-sortie-les-etudiants-britanniques-font-leur-retour-dans-le-programme-erasmus_8351738.html": "2027-01-01T17:32:28.348531+00:00",
+  "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html": "2026-12-31T11:00:00+00:00"
  },
  "full_text_cache": {},
  "last_good_items": [
   {
-   "title": "\"Je pense qu'on peut être fier\" : les bonnes résolutions de début d'année sont généralement respectées, selon une étude Faire plus de sport, arrêter de fumer, prendre du temps pour soi… Les bonnes résolutions du 1er janvier ont la réputation d'être abandonnées en quelques semaines. Mais selon une étude suédoise, six personnes sur dix arrivent à les tenir. Aujourd'hui",
+   "title": "Le suspect interpellé après l'assassinat de Joseph Menconi reste silencieux en garde à vue Le tireur présumé, âgé de 57 ans, est déjà connu de la justice. Son dossier ne comporte pour autant \"aucun antécédent de violences ou d'armes\". Plusieurs sources évoquent la piste d'un différend commercial, ont appris vendredi franceinfo et ICI RCFM. Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/justice/le-suspect-interpelle-apres-l-assassinat-de-joseph-menconi-reste-silencieux-en-garde-a-vue_8352728.html",
+   "summary": "Le suspect interpellé après l'assassinat de Joseph Menconi reste silencieux en garde à vue",
+   "image": "https://www.franceinfo.fr/pictures/cJ_mbPxyaJL834POzs53-uhFbIg/333x0:2594x1554/432x297/filters:format(jpg)/2027/01/01/6b37e0fb418a7914983618.jpg",
+   "date": null,
+   "pubdate": "2027-01-01T17:32:28.348531+00:00"
+  },
+  {
+   "title": "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi face à \"la persistance de débordements et de blocages\" Aujourd'hui",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/face-a-la-persistance-de-debordements-et-de-blocages-la-prefecture-de-police-de-paris-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi_8352614.html",
+   "summary": "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi face à \"la persistance de débordements et de blocages\"",
+   "image": "https://www.franceinfo.fr/pictures/TiO3QqiJc7WwVN7cr3oeQQdA92w/0x383:4853x3113/432x243/filters:format(jpg)/2027/01/01/6b37cf51b0e3e844545298.jpg",
+   "date": null,
+   "pubdate": "2027-01-01T17:32:28.348531+00:00"
+  },
+  {
+   "title": "Six ans après leur sortie, les étudiants britanniques font leur retour dans le programme Erasmus+ Aujourd'hui",
+   "link": "https://www.franceinfo.fr/monde/royaume-uni/six-ans-apres-leur-sortie-les-etudiants-britanniques-font-leur-retour-dans-le-programme-erasmus_8351738.html",
+   "summary": "Six ans après leur sortie, les étudiants britanniques font leur retour dans le programme Erasmus+",
+   "image": "https://www.franceinfo.fr/pictures/7TAjwAMqhuzxO3-MvLsw1E7gpIQ/0x428:8192x5036/432x243/filters:format(jpg)/2026/12/31/6b369852d6c3a873586703.jpg",
+   "date": null,
+   "pubdate": "2027-01-01T17:32:28.348531+00:00"
+  },
+  {
+   "title": "\"Je pense qu'on peut être fier\" : les bonnes résolutions de début d'année sont généralement respectées, selon une étude Aujourd'hui",
    "link": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/je-pense-qu-on-peut-etre-fier-les-bonnes-resolutions-de-debut-d-annee-sont-generalement-respectees-selon-une-etude_8351783.html",
    "summary": "\"Je pense qu'on peut être fier\" : les bonnes résolutions de début d'année sont généralement respectées, selon une étude",
-   "image": "https://www.franceinfo.fr/pictures/gwGStzPXB_TiGuxrpXokOACGdRQ/0x0:4848x3333/432x297/filters:format(jpg)/2026/12/31/6b36abb59007f504350678.jpg",
+   "image": "https://www.franceinfo.fr/pictures/yWg7-RG-tRMpy3UCiAE5PjRbAbg/0x493:5000x3306/432x243/filters:format(jpg)/2026/12/31/6b36abb59007f504350678.jpg",
    "date": null,
    "pubdate": "2027-01-01T07:07:51.655518+00:00"
   },
@@ -60,9 +82,9 @@
    "pubdate": "2026-12-31T17:17:39.236286+00:00"
   },
   {
-   "title": "Le réveillon du 31, qu'en pense les adolescents ? 31 décembre 2026 0:38 vidéo 38 secondes",
+   "title": "Le réveillon du 31, qu'en pensent les adolescents ? 31 décembre 2026 0:38 vidéo 38 secondes",
    "link": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/le-reveillon-du-31-qu-en-pense-les-adolescents_8340482.html",
-   "summary": "Le réveillon du 31, qu'en pense les adolescents ?",
+   "summary": "Le réveillon du 31, qu'en pensent les adolescents ?",
    "image": "https://www.franceinfo.fr/pictures/2rmLge_0No_1rWdAH7YAjQgNMcA/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/22/6b2aab61829d8496873974.jpg",
    "date": "2026-12-31T11:00:00+00:00",
    "pubdate": "2026-12-31T11:00:00+00:00"
@@ -92,7 +114,15 @@
    "pubdate": "2026-12-31T11:00:00+00:00"
   },
   {
-   "title": "En Hongrie, le Premier ministre appelle au calme après le meurtre \"horrible\" d'une fillette rom 31 décembre 2026",
+   "title": "Cris \"Allah akbar\" dans des églises à Strasbourg : les gardes à vue ont été levées, aucun lien entre les deux affaires 31 décembre 2026",
+   "link": "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html",
+   "summary": "Cris \"Allah akbar\" dans des églises à Strasbourg : les gardes à vue ont été levées, aucun lien entre les deux affaires",
+   "image": "https://www.franceinfo.fr/pictures/DXZCavH21z52dKj1Rp6yuNNieEI/0x544:5914x3871/432x243/filters:format(jpg)/2026/12/31/6b366cb3170f4768452778.jpg",
+   "date": "2026-12-31T11:00:00+00:00",
+   "pubdate": "2026-12-31T11:00:00+00:00"
+  },
+  {
+   "title": "En Hongrie, le Premier ministre appelle au calme après le meurtre \"horrible\" d'une fillette rom Un homme de 56 ans a tiré au fusil de chasse dans la tête de la fillette \"sans avertissement\", selon Peter Magyar. Le chef du gouvernement a promis une enquête approfondie. 31 décembre 2026",
    "link": "https://www.franceinfo.fr/monde/europe/en-hongrie-le-premier-ministre-appelle-au-calme-apres-le-meurtre-horrible-d-une-fillette-rom_8351456.html",
    "summary": "En Hongrie, le Premier ministre appelle au calme après le meurtre \"horrible\" d'une fillette rom",
    "image": "https://www.franceinfo.fr/pictures/hDR89bwcgaY06JJLpu25GqDVQYw/0x53:1024x629/432x243/filters:format(jpg)/2026/12/31/6b3668069bc38973729707.jpg",
@@ -100,26 +130,10 @@
    "pubdate": "2026-12-31T11:00:00+00:00"
   },
   {
-   "title": "\"Ils devaient impressionner (...) la population locale par cette ouverture de feu\" : un père de famille tué par une balle perdue à Valence 31 décembre 2026 1:53 vidéo 1 minute 53",
-   "link": "https://www.franceinfo.fr/faits-divers/ils-devaient-impressionner-la-population-locale-par-cette-ouverture-de-feu-un-pere-de-famille-tue-par-une-balle-perdue-a-valence_8351396.html",
-   "summary": "\"Ils devaient impressionner (...) la population locale par cette ouverture de feu\" : un père de famille tué par une balle perdue à Valence",
-   "image": "https://www.franceinfo.fr/pictures/mzW0G7ZhqhJeC6MRTNcIG6LO-2w/0x84:1158x735/432x243/filters:format(jpg)/2026/12/31/6b365ceef28e3497080469.png",
-   "date": "2026-12-31T11:00:00+00:00",
-   "pubdate": "2026-12-31T11:00:00+00:00"
-  },
-  {
-   "title": "Budget 2027 : la création d'un délai de carence pour que les étrangers touchent des aides est \"un appel du pied à l'extrême droite\", juge la Fédération des acteurs de la solidarité 31 décembre 2026",
+   "title": "Budget 2027 : la création d'un délai de carence pour que les étrangers touchent des aides est \"un appel du pied à l'extrême droite\", juge la Fédération des acteurs de la solidarité Cette mesure \"alimente une petite musique qui est discriminatoire\", déplore Pascal Brice, président de la Fédération des acteurs de la solidarité, jeudi sur France Inter. 31 décembre 2026",
    "link": "https://www.franceinfo.fr/societe/immigration/budget-2027-la-creation-d-un-delai-de-carence-pour-que-les-etrangers-touchent-des-aides-est-un-appel-du-pied-a-l-extreme-droite-juge-la-federation-des-acteurs-de-la-solidarite_8351360.html",
    "summary": "Budget 2027 : la création d'un délai de carence pour que les étrangers touchent des aides est \"un appel du pied à l'extrême droite\", juge la Fédération des acteurs de la solidarité",
    "image": "https://www.franceinfo.fr/pictures/RgwKzzH_Y8P-oBdlYfyewhPi_7I/0x0:4198x2361/432x243/filters:format(jpg)/2026/12/31/6b3651d3ad83a756986194.jpg",
-   "date": "2026-12-31T11:00:00+00:00",
-   "pubdate": "2026-12-31T11:00:00+00:00"
-  },
-  {
-   "title": "Un père de famille victime d'une balle perdue 31 décembre 2026 1:55 vidéo 1 minute 55",
-   "link": "https://www.franceinfo.fr/societe/drogue/un-pere-de-famille-victime-d-une-balle-perdue_8351366.html",
-   "summary": "Un père de famille victime d'une balle perdue",
-   "image": "https://www.franceinfo.fr/pictures/s0TTRijfRTJU6tVficTw7dIAq3c/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/31/6b364fd591939717305285.jpg",
    "date": "2026-12-31T11:00:00+00:00",
    "pubdate": "2026-12-31T11:00:00+00:00"
   },
@@ -172,14 +186,6 @@
    "pubdate": "2026-12-30T20:12:35.068018+00:00"
   },
   {
-   "title": "\"Il a le profil parfait pour cette fonction\" : l'ancien préfet de police de Paris, Didier Lallement, nommé à la commission de qualification des émeutes \"Le ministre de l'Intérieur a choisi quelqu'un qui connaît bien le domaine de la sécurité publique\", a justifié mercredi l'entourage de Laurent Nuñez auprès de franceinfo. Didier Lallement sera chargé de décider de ce qui relève d'une émeute dans le cadre de la création d'un fonds d'indemnisation dédié. 30 décembre 2026",
-   "link": "https://www.franceinfo.fr/faits-divers/police/il-a-le-profil-parfait-pour-cette-fonction-l-ancien-prefet-de-police-de-paris-didier-lallement-nomme-a-la-commission-de-qualification-des-emeutes_8350076.html",
-   "summary": "\"Il a le profil parfait pour cette fonction\" : l'ancien préfet de police de Paris, Didier Lallement, nommé à la commission de qualification des émeutes",
-   "image": "https://www.franceinfo.fr/pictures/_YmzlzlibAlDWn1_KtpaAveNmqo/0x63:5253x3018/432x243/filters:format(jpg)/2026/12/30/6b351c5a6eb99349289712.jpg",
-   "date": null,
-   "pubdate": "2026-12-30T20:12:35.068018+00:00"
-  },
-  {
    "title": "Une formation arabe israélienne réclame une enquête de la Fifa après des chants racistes venus de supporters de foot La Liste unifiée affirme que des fans du Beitar Jerusalem ont proféré mardi des slogans tels que \"mort aux Arabes\" ou \"Puisse votre village brûler\". 30 décembre 2026",
    "link": "https://www.franceinfo.fr/monde/israel/une-formation-arabe-israelienne-reclame-une-enquete-de-la-fifa-apres-des-chants-racistes-venus-de-supporters-de-foot_8350490.html",
    "summary": "Une formation arabe israélienne réclame une enquête de la Fifa après des chants racistes venus de supporters de foot",
@@ -228,14 +234,6 @@
    "pubdate": "2026-12-30T11:00:00+00:00"
   },
   {
-   "title": "\"Cette incarcération devait cesser\", réagit l'une des avocates de Gaël Perdriau, après la remise en liberté de l'ancien maire de Saint-Etienne L'ancien maire de Saint-Etienne était incarcéré depuis début septembre dans l'affaire du chantage à la sextape. L'une de ses avocates se satisfait mercredi de sa remise en liberté. 30 décembre 2026",
-   "link": "https://www.franceinfo.fr/societe/justice/cette-incarceration-devait-cesser-reagit-l-une-des-avocates-de-gael-perdriau-apres-la-remise-en-liberte-de-l-ancien-maire-de-saint-etienne_8350097.html",
-   "summary": "\"Cette incarcération devait cesser\", réagit l'une des avocates de Gaël Perdriau, après la remise en liberté de l'ancien maire de Saint-Etienne",
-   "image": "https://www.franceinfo.fr/pictures/Y7mWmPyA3dMF3anOENeJjigERZY/0x0:5338x3002/432x243/filters:format(jpg)/2026/12/30/6b35172c27b3a133905496.jpg",
-   "date": "2026-12-30T11:00:00+00:00",
-   "pubdate": "2026-12-30T11:00:00+00:00"
-  },
-  {
    "title": ": Document franceinfo Pierre Palmade s'exprime pour la première fois, deux ans après sa condamnation pour un accident de la route, dans une interview accordée à Mireille Dumas : Document franceinfo 2:00 article 2 minutes",
    "link": "https://www.franceinfo.fr/faits-divers/pierre-palmade/j-ai-un-enorme-besoin-de-demander-pardon-aux-victimes-pierre-palmade-sort-du-silence-deux-ans-apres-sa-condamnation-pour-un-accident-de-la-route_8332302.html",
    "summary": "Pierre Palmade s'exprime pour la première fois, deux ans après sa condamnation pour un accident de la route, dans une interview accordée à Mireille Dumas",
@@ -258,22 +256,6 @@
    "image": "https://www.franceinfo.fr/pictures/K5rO91tb2v8TNdE6GWPTlkLeX3Q/652x0:3348x2696/100x100/filters:format(jpg)/2026/12/18/6b2568a2a080c684029688.jpg",
    "date": null,
    "pubdate": "2026-12-25T18:46:22.483081+00:00"
-  },
-  {
-   "title": "Nos jours heureux 5 contenus",
-   "link": "https://www.franceinfo.fr/societe/nos-jours-heureux/",
-   "summary": "",
-   "image": "https://www.franceinfo.fr/pictures/70hxXkCD_HnVl93vv3dfs138KJQ/432x297/filters:format(jpg)/2026/07/30/6a6b142e19c9c745704318.jpg",
-   "date": null,
-   "pubdate": "2026-12-25T10:43:31.126445+00:00"
-  },
-  {
-   "title": "Comprendre les débats sur la fin de vie 15 contenus",
-   "link": "https://www.franceinfo.fr/societe/euthanasie/comprendre-les-debats-sur-la-fin-de-vie/",
-   "summary": "",
-   "image": "https://www.franceinfo.fr/pictures/gZwL6mlJ39yMRDzurzn4EQx_sgw/432x297/filters:format(jpg)/2025/05/27/illustration-aide-a-mourir-68357ca797624128014806.jpg",
-   "date": null,
-   "pubdate": "2026-12-25T10:43:31.126445+00:00"
   }
  ]
 }
